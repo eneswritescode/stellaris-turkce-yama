@@ -1,0 +1,591 @@
+﻿l_english:
+
+#################
+# Ruined Planet #
+#################
+ astral_rift_riftworld: "Mahvolmus Gezegen"
+
+ riftworld_leader_description: "Ana gezegenimizin yakinindaki Astral Yarik'in otesinden geri getirilen §Y[Root.GetName]§!, paralel boyuttaki atalarimizin ana dunyasinin bir uyesidir."
+ spirit_of_ancestors_modifier: "Atalarimizin Ruhu"
+ spirit_of_ancestors_modifier_desc: "Gok disi koklerimizle karsilasmamiz bize, yeteneklerimizin tam boyutuna dair daha derin bir anlayis kazandirdi."
+
+ starlight_vanguard_default: "Yildiz Isigi Oncusu"
+ starlight_vanguard_homicidal: "Yildiz Isigi Yenilgileri"
+
+ astral_rift.1.name: "Mahvolmus Gezegen"
+ astral_rift.1.desc.common.1: "[explorer.capital_scope.GetName] yakinlarindaki yariga yaptigimiz yolculuk bizi harabe halindeki bir gezegenin yorungesine soktu.\n\nAtmosfere girdigimizde yanan kraterlerle dolu bir manzara kesfettik. Orada burada savas gemileri kumlara yariya kadar gomulmus halde yatiyordu. Bu dunya bir savas alanidir.\n\nKesilen radyo yayinlari cilginca ve sinir bozucu. Inanilmaz derecede,"
+ astral_rift.1.desc.no_arcsite: "sakinler kendi dilimizin eski bir versiyonuyla iletisim kuruyor gibi gorunuyor."
+ astral_rift.1.desc.with_arcsite: "sakinlerin dili, [explorer.capital_scope.GetName] altindaki antik kureden buldugumuz belgelerle tam olarak eslesiyordu."
+ astral_rift.1.desc.common.2: "Kaba ceviriler bu insanlarin kalici bir catismanin kaybeden tarafinda olduklarini gosteriyor. Kisaca "Istilacilar" olarak anilan dusmanlari, yeni bir saldiri dalgasina hazirlaniyor. Gezegendeki yikim goz onune alindiginda, bu sonuncusu olabilir."
+ astral_rift.1.desc.default: "$astral_rift.1.desc.common.1$ $astral_rift.1.desc.no_arcsite$\n\n$astral_rift.1.desc.common.2$"
+ astral_rift.1.desc.completed_arcsite: "$astral_rift.1.desc.common.1$ $astral_rift.1.desc.with_arcsite$\n\n$astral_rift.1.desc.common.2$"
+ astral_rift.1.a: "Hayatta kalanlari arayin."
+
+ astral_rift.3.name: "Karsit Gruplar"
+ astral_rift.3.desc.default: "Gezegenin yuzeyinde birkac buyuk nufus merkezi var. Aktarimlarina dayanarak, iki farkli ideolojik grup belirledik.\n\n§Y[GetStarlightVanguardName]§!, yaklasan catismaya birlesik bir kararlilikla hazirlanan acimasiz militaristler.\n\n§YSiyah Perde§!, yaklasan tehdide karsi manevi siginak vaat eden bir rahip tarikatidir.\n\nBu noktada, bizim iliskilerimizdeki benzerliklerden eminiz. diller sadece tesaduf olamaz. Bunlar bizim yasayan atalarimiz ve her iki grup da tehlikede."
+ astral_rift.3.desc.hive: "$astral_rift.3.desc.default$\n\nBu insanlar bizim dilimizi kullaniyor. Fizyonomileri bizimkiyle neredeyse ayni. Ancak bireysel zihinlere sahiptirler. Bu nasil olabilir?"
+ astral_rift.3.desc.machine: "Bunlar bireysel birimler! Ag baglantili bir bilincten uzak olarak her birinin kendine ait islem gucu ve karar verme yetenekleri vardir. Gezegenin yuzeyinde birkac buyuk nufus merkezi var. Aktarimlarina dayanarak, iki farkli ideolojik grup belirledik.\n\n§Y[GetStarlightVanguardName]§!, yaklasan catismaya birlesik bir kararlilikla hazirlanan acimasiz militaristler.\n\n§YSiyah Perde§!, yaklasan tehdide karsi manevi siginak vaat eden bir rahip tarikatidir.\n\nBizim seleflerimiz yok edilme tehlikesiyle karsi karsiya."
+ astral_rift.3.a: "§Y[GetStarlightVanguardName]§! adresini ziyaret edin."
+ astral_rift.3.b: "§YSiyah Perde§!'yi ziyaret edin."
+ astral_rift.3.b.trigger_tt: "Zayiflarla konsey toplamakla ilgilenmiyoruz."
+
+ astral_rift.5.name: "Kayip Atalar"
+ astral_rift.5.militarist_1: "Kendilerini "§Y[GetStarlightVanguardName]§!" olarak adlandiran militarist grupla diyalog baslattik."
+ astral_rift.5.spiritualist_1: "Kendilerini "§YSiyah Perde§!" olarak adlandiran maneviyatci grupla bir diyalog baslattik."
+ astral_rift.5.common_1: "Dilimiz, gorunusumuz ve §Y$tech_rift_sphere$§! karakterinin varligi onlari ortak mirasimiza hizla ikna etti. Iletisim kurma konusundaki caresizlikleri nedeniyle tarihimiz hakkinda pek cok seyi aciga cikardilar.\n\nUzun zaman once turumuz boyut disi bir tehditle karsi karsiyaydi. Isgalciler acimasiz bir imha kampanyasi yurutmek icin geldiler. Ilk basta halkimiz kararli durdu ama zamanla savunmalari coktu.\n\nYenilginin arifesinde bir Astral Yarik ortaya cikti."
+ astral_rift.5.militarist_2: "Yariktan kacmak ve uygarliklarindan geriye kalanlari korumak amaciyla "Cankurtaran Gemisi" Operasyonu baslatildi."
+ astral_rift.5.spiritualist_2: "Bu "Mucize Kapi" kacmak ve yasam tarzlarindan geriye kalanlari korumak icin son bir sans olarak goruluyordu."
+ astral_rift.5.no_arcsite: "Bir §Y$tech_rift_sphere$§! insa edildi, ancak ilkel tasarimi yalnizca tek yonlu bir yolculuga izin veriyordu."
+ astral_rift.5.arcsite: "$astral_rift.5.no_arcsite$ Bu, [explorer.capital_scope.GetName]'deki antik kraterin derinliklerinde gomulu buldugumuz nesnenin ta kendisiydi."
+ astral_rift.5.default: "Gorev icin secilmis bir multeci grubu hazirlandi. Bunlar bizim atalarimizdi."
+ astral_rift.5.gestalt: "Bu yolculuga dayanabilmek icin uyumlu bireylerden olusan secilmis bir grup kokten donusume ugradi. Atalarimiz, yalnizca birlesik bir aklin bu yariktan zarar gormeden gecmeyi umabilecegine inaniyordu. Bu bilincimizin baslangiciydi."
+ astral_rift.5.machine: "Atalarimiz bu yolculukta hayatta kalabilmek icin zihinlerini birbirine bagladi ve duygularini arindirdi. Acik bir vizyon ve birlesik bir amac ile bilincimiz olustu."
+ astral_rift.5.common_2: "Yarigin bu tarafinda Sphere elli yildan daha kisa bir sure once firlatildi. Burada o gunu hâlâ hatirlayanlar var. Bizim icin caglar gecti."
+ astral_rift.5.desc.militarist.gestalt.no_arcsite: "$astral_rift.5.militarist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.militarist_2$\n\n$astral_rift.5.no_arcsite$\n\n$astral_rift.5.gestalt$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.militarist.gestalt.arcsite: "$astral_rift.5.militarist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.militarist_2$\n\n$astral_rift.5.arcsite$\n\n$astral_rift.5.gestalt$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.militarist.default.no_arcsite: "$astral_rift.5.militarist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.militarist_2$\n\n$astral_rift.5.no_arcsite$\n\n$astral_rift.5.default$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.militarist.default.arcsite: "$astral_rift.5.militarist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.militarist_2$\n\n$astral_rift.5.arcsite$\n\n$astral_rift.5.default$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.spiritualist.gestalt.no_arcsite: "$astral_rift.5.spiritualist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.spiritualist_2$\n\n$astral_rift.5.no_arcsite$\n\n$astral_rift.5.gestalt$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.spiritualist.gestalt.arcsite: "$astral_rift.5.spiritualist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.spiritualist_2$\n\n$astral_rift.5.arcsite$\n\n$astral_rift.5.gestalt$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.spiritualist.default.no_arcsite: "$astral_rift.5.spiritualist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.spiritualist_2$\n\n$astral_rift.5.no_arcsite$\n\n$astral_rift.5.default$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.spiritualist.default.arcsite: "$astral_rift.5.spiritualist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.spiritualist_2$\n\n$astral_rift.5.arcsite$\n\n$astral_rift.5.default$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.militarist.machine.arcsite: "$astral_rift.5.militarist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.militarist_2$\n\n$astral_rift.5.no_arcsite$\n\n$astral_rift.5.machine$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.militarist.machine.no_arcsite: "$astral_rift.5.militarist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.militarist_2$\n\n$astral_rift.5.arcsite$\n\n$astral_rift.5.machine$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.spiritualist.machine.no_arcsite: "$astral_rift.5.spiritualist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.spiritualist_2$\n\n$astral_rift.5.no_arcsite$\n\n$astral_rift.5.machine$\n\n$astral_rift.5.common_2$"
+ astral_rift.5.desc.spiritualist.machine.arcsite: "$astral_rift.5.spiritualist_1$ $astral_rift.5.common_1$\n\n$astral_rift.5.spiritualist_2$\n\n$astral_rift.5.arcsite$\n\n$astral_rift.5.machine$\n\n$astral_rift.5.common_2$"
+
+ astral_rift.5.a: "Burada zamanin akisi cok farkli..."
+ astral_rift.5.b: "Biz mi tasarlandik?"
+
+ astral_rift.10.name: "[GetStarlightVanguardName]"
+ astral_rift.10.militarist: ""§Y[GetStarlightVanguardName]§!" ile konsey duzenledik. Isgalcilere karsi savaslarinda durumun ne kadar acimasiz oldugunu acikca ortaya koydular. Ekstra boyutlu filolar birkac sistem otede tespit edildi ve simdiden yaklasiyorlar. Kritik bir ana geldik. Vanguard icin bu bir tesaduf degil. Varligimiz bir kader eylemidir."
+ astral_rift.10.spiritualist: ""§Y[GetStarlightVanguardName]§!" bizimle konsey duzenlemeyi kabul etti."
+ astral_rift.10.desc.common: ""Gelisiniz halkimiza ilham verdi. Bize ihtiyacimiz olan kritik yardimi verin, boylece bu savasi kesin olarak sona erdirme sansimiz olur." Geriye kalan filolari kotu durumda ve baska bir kayba dayanamayacak durumdalar.\n\nYarik fazla istikrarsiz hale gelmeden once, capa kablosu araciligiyla sinirli miktarda malzeme gonderebilmeliyiz. Acilen ihtiyac duyulan alasimlarin sevkiyati, filonun onarim ve iyilestirmelerine yardimci olacaktir. Gemilerinin gelismis yapisi goz onune alindiginda, yol boyunca tasarimlari hakkinda bir seyler ogrenebiliriz.\n\nZamanimizi daha akillica kullanmak, astral iplikle ilgili daha gelismis bilgimizi gemilerinin kalkanlarini guclendirmek icin uygulamak olabilir. Dogasi geregi deneysel olmakla birlikte, burada kendi filolarimiza fayda saglayabilecek bazi atilimlar yapabiliriz. Isgalcilerin enerji silahlarini tercih ettigini biliyoruz, dolayisiyla buradaki herhangi bir iyilestirme cok ise yarayacaktir."
+ astral_rift.10.desc.militarist: "$astral_rift.10.militarist$\n\n$astral_rift.10.desc.common$"
+ astral_rift.10.desc.spiritualist: "$astral_rift.10.spiritualist$\n\n$astral_rift.10.desc.common$"
+ astral_rift.10.a: "Alasimlar sunun."
+ astral_rift.10.b: "Astral iplik onerin."
+ astral_rift.10.c: "Bu savas umutsuz. Korumacilari ziyaret edelim."
+ astral_rift.10.d: "Bu kaybedilmis bir davadir. Yeni dunyaya donelim."
+
+ astral_rift.15.name: "Siyah Perde"
+ astral_rift.15.militarist: ""§YSiyah Perde§!" bizimle gorusmeyi kabul etti."
+ astral_rift.15.spiritualist: ""§YSiyah Perde§!" ile ozel bir konsey gerceklestirdik. Istilacilarin korkunc dogasini bize asiladilar. Ekstra boyutlu filolar tespit edildi ve coktan yola ciktilar. Perde'ye gore bu kritik ana gelmemiz ilahi takdirin bir eylemidir."
+ astral_rift.15.desc.common: ""Sizin gelisiniz bir mucizeden baska bir sey degil. Uzun zaman once bu savasin umutsuz oldugunu kabul ettik. Halkimiz aclik cekiyor ve cektigimiz aci buyuk. Kapinin otesindeki cocuklar... Son anlarimizda bize yardimlarinizi esirgemeyin."\n\nKaderleri oyle olmasa bile onlarin durumu ortada. Insanlari beslemek bizim imkanimiz dahilinde: capa kablosu araciligiyla sinirli malzeme gonderebilmeliyiz ve gelismis tarim tekniklerimiz kesinlikle ise yarayacaktir.\n\nHatta onlarin uzay gemilerinin yakitina §HAstral Iplikler§! asilayarak bazi insanlarini yariktan guvenli bir yere ulastirma sansimiz bile var. Bu kucuk bir sans ama en azindan morallerini yukseltebilecek bir sans."
+ astral_rift.15.desc.lithoid: ""Sizin gelisiniz bir mucizeden baska bir sey degil. Uzun zaman once bu savasin umutsuz oldugunu kabul ettik. Halkimiz aclik cekiyor ve cektigimiz aci buyuk. Kapinin otesindeki cocuklar... Son anlarimizda bize yardimlarinizi esirgemeyin."\n\nKaderleri oyle olmasa bile onlarin durumu ortada. Insanlari beslemek bizim imkanimiz dahilinde: capa kablosu araciligiyla sinirli malzeme gonderebilmeliyiz ve gelismis mineral cikarmamiz kesinlikle faydali olacaktir.\n\nHatta onlarin uzay gemilerinin yakitina §HAstral Iplikler§! asilayarak insanlarin bir kismini yarik boyunca guvenli bir yere ulastirma sansimiz var. Bu kucuk bir sans ama en azindan morallerini yukseltebilecek bir sans."
+ astral_rift.15.desc.synthetic: ""Gelisiniz bir mucizeden baska bir sey degil. Uzun zaman once bu savasin umutsuz oldugunu kabul etmistik. Halkimizin gucu tukeniyor ve cektigimiz aci buyuk. Kapinin Otesindeki cocuklar... Son anlarimizda bize yardimlarinizi odunc verin."\n\nKaderleri oyle olmasa bile onlarin durumu ortada. Insanlara guc saglamak bizim elimizde: capa kablosu araciligiyla sinirli miktarda malzeme gonderebilmeliyiz ve gelismis guc jeneratorlerimiz kesinlikle ise yarayacaktir.\n\nHatta onlarin uzay gemilerinin yakitina §HAstral Iplikler§! asilayarak insanlarin bir kismini yarik boyunca guvenli bir yere ulastirma sansimiz var. Bu kucuk bir sans ama en azindan morallerini yukseltebilecek bir sans."
+ astral_rift.15.desc.militarist: "$astral_rift.15.militarist$\n\n$astral_rift.15.desc.common$"
+ astral_rift.15.desc.militarist.lithoid: "$astral_rift.15.militarist$\n\n$astral_rift.15.desc.common.lithoid$"
+ astral_rift.15.desc.militarist.synthetic: "$astral_rift.15.militarist$\n\n$astral_rift.15.desc.common.synthetic$"
+ astral_rift.15.desc.spiritualist: "$astral_rift.15.spiritualist$\n\n$astral_rift.15.desc.common$"
+ astral_rift.15.desc.spiritualist.lithoid: "$astral_rift.15.spiritualist$\n\n$astral_rift.15.desc.common.lithoid$"
+ astral_rift.15.desc.spiritualist.synthetic: "$astral_rift.15.spiritualist$\n\n$astral_rift.15.desc.common.synthetic$"
+ astral_rift.15.a: "Yiyecek teklif et."
+ astral_rift.15.a.lithoid: "Mineraller sunun."
+ astral_rift.15.a.synthetic: "Enerji sunun."
+ astral_rift.15.b: "Astral iplik onerin."
+ astral_rift.15.c: "Bu cabalar umutsuzdur. Militanlari ziyaret edelim."
+ astral_rift.15.d: "Bu kaybedilmis bir davadir. Yeni dunyaya donelim."
+
+ astral_rift.16.name: "Atalarimizi Terk Etmek"
+ astral_rift.16.desc.default: "Atalarimizin icinde bulundugu kotu durumun ne yazik ki kaybedilmis bir dava olduguna karar verdik.\n\nOnlara yardim etmek icin yapabilecegimiz cok az sey var. Kendilerinden bir kismini yariktan bizim boyutumuza gondermekle dogru karari verdiler.\n\nBiz onlarin mirasini surdurmek ve gurur duyacaklari bir medeniyet olmak icin elimizden geleni yapacagiz."
+ astral_rift.16.desc.homicidal: "Atalarimizi destegimize layik olmadiklarina hukmettik.\n\nOnlar en guclulerini yariktan bizim boyutumuza gondermekle dogru karari verdiler. Biz onlarin yerine yasamaya devam edecegiz.\n\nOnlarin kaderi artik onlarin."
+
+ astral_rift.20.name: "Dunya Konseyi"
+ astral_rift.20.common_1: "Atamizin ana gezegeninin isgali cok yakinda."
+ astral_rift.20.militarist: ""§Y[GetStarlightVanguardName]§!" ile yaptigimiz toplantinin ardindan acil bir toplanti icin dunya konseyine davet edildik. Su ana kadar yaptigimiz yardimlari ozellikle dikkate aldilar ve comertligimizden dolayi bizi ovduler."
+ astral_rift.20.spiritualist: ""§YSiyah Perde§!" ile yaptigimiz gorusmenin ardindan acil toplanti icin bir dunya konseyine davet edildik. Su ana kadar yaptigimiz yardimlara minnettar kaliyorlar, comertligimizden dolayi bizi ovuyorlar."
+ astral_rift.20.common_2: "Pek cok kisinin nihai catisma olarak gordugu olaydan once harekete gecmek icin cok az zaman var.\n\nEnerji stoklari tehlikeli derecede dusuk. Bagista bulunmak acil destek gemilerinin uretimini artiracak ve savasi onlarin lehine cevirecektir."
+ astral_rift.20.poor: "Bilim adamlarinin cogu, filolarinin kalkanini guclendirmeye yonelik daha ileri deneyler icin topladigimiz astral iplik orneklerini de talep ediyor. Bu isgalciler enerji silahlarini tercih etme egiliminde oldugundan, buradaki faydalar potansiyel olarak onemli olabilir."
+ astral_rift.20.rich: "Bilim adamlarinin cogu, filolarinin kalkanini guclendirmeye yonelik daha ileri deneyler icin topladigimiz astral iplikten daha fazla ornek talep ediyor. Bu isgalciler enerji silahlarini tercih etme egiliminde oldugundan, buradaki faydalar potansiyel olarak onemli olabilir."
+ astral_rift.20.gestalt: "Atalarimizin bireysel goruslerin kaotik ifadesi olan tartismalara girismesini izlemek rahatsiz edici. Boyle bir verimsizligin uzun zaman once bizden kaynaklandigi icin minnettar olmaliyiz."
+ astral_rift.20.desc.gestalt.poor_militarist: "$astral_rift.20.common_1$\n\n$astral_rift.20.militarist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.poor$\n\n$astral_rift.20.gestalt$"
+ astral_rift.20.desc.gestalt.rich_militarist: "$astral_rift.20.common_1$\n\n$astral_rift.20.militarist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.rich$\n\n$astral_rift.20.gestalt$"
+ astral_rift.20.desc.gestalt.poor_spiritualist: "$astral_rift.20.common_1$\n\n$astral_rift.20.spiritualist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.poor$\n\n$astral_rift.20.gestalt$"
+ astral_rift.20.desc.gestalt.rich_spiritualist: "$astral_rift.20.common_1$\n\n$astral_rift.20.spiritualist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.rich$\n\n$astral_rift.20.gestalt$"
+ astral_rift.20.desc.default.poor_militarist: "$astral_rift.20.common_1$\n\n$astral_rift.20.militarist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.poor$"
+ astral_rift.20.desc.default.rich_militarist: "$astral_rift.20.common_1$\n\n$astral_rift.20.militarist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.rich$"
+ astral_rift.20.desc.default.poor_spiritualist: "$astral_rift.20.common_1$\n\n$astral_rift.20.spiritualist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.poor$"
+ astral_rift.20.desc.default.rich_spiritualist: "$astral_rift.20.common_1$\n\n$astral_rift.20.spiritualist$\n\n$astral_rift.20.common_2$\n\n$astral_rift.20.rich$"
+ astral_rift.20.a: "Astral iplik onerin."
+ astral_rift.20.b: "Enerji sunun."
+ astral_rift.20.c: "Hicbir sey teklif etmeyin."
+
+ astral_rift.25.name: "Kutlama"
+ astral_rift.25.common_1: "Atalarimizin filolari Istilacilari basariyla puskurttu. Gezegenin her yerinde cilgin kutlamalar patlak verdi."
+ astral_rift.25.thread: "Savas icin sagladigimiz astral ipligin filonun yakit tedarikine yararli bir katki sagladigi ve isik alti performansini artirdigi kanitlandi. Bu deneysel uygulama kendi donanmamiz icin de kullanilabilir."
+ astral_rift.25.energy: "Sagladigimiz enerji, lojistik zincirlerindeki kritik bosluklari doldurmak icin kullanilan acil durum destek filolarinin uretilmesinde kilit rol oynadi."
+ astral_rift.25.common_2: "Dunya konseyi bizim adimiza gezegen bayrami ilan ediyor. [explorer.GetName] Gun gelecek nesiller tarafindan kutlanacak."
+ astral_rift.25.gestalt: "Buradaki pek cok kisi bizim bagli bilincimize kiskanclikla bakiyor. Hatta bazilari bizim degerli ornegimizi takip etmek icin kendi zihinlerini tasarlamaya baslamalarini bile oneriyor."
+ astral_rift.25.common_3: "Bu toplumdan onemli bir kisiyi elci ve tarihci olarak yanimizda getirmesi icin secebiliriz. Atalarimizin geri kalani kalacak ve yeniden insa edilecek."
+ astral_rift.25.desc.gestalt.threads: "$astral_rift.25.common_1$\n\n$astral_rift.25.thread$\n\n$astral_rift.25.common_2$\n\n$astral_rift.25.gestalt$\n\n$astral_rift.25.common_3$"
+ astral_rift.25.desc.gestalt.energy: "$astral_rift.25.common_1$\n\n$astral_rift.25.energy$\n\n$astral_rift.25.common_2$\n\n$astral_rift.25.gestalt$\n\n$astral_rift.25.common_3$"
+ astral_rift.25.desc.gestalt: "$astral_rift.25.common_1$\n\n$astral_rift.25.common_2$\n\n$astral_rift.25.gestalt$\n\n$astral_rift.25.common_3$"
+ astral_rift.25.desc.default.threads: "$astral_rift.25.common_1$\n\n$astral_rift.25.thread$\n\n$astral_rift.25.common_2$\n\n$astral_rift.25.common_3$"
+ astral_rift.25.desc.default.energy: "$astral_rift.25.common_1$\n\n$astral_rift.25.energy$\n\n$astral_rift.25.common_2$\n\n$astral_rift.25.common_3$"
+ astral_rift.25.desc.default: "$astral_rift.25.common_1$\n\n$astral_rift.25.common_2$\n\n$astral_rift.25.common_3$"
+ astral_rift.25.a: "Bilim adamini ise alin."
+ astral_rift.25.a.tt: "Bir Bilim Adami lideri verir."
+ astral_rift.25.b: "Komutani ise alin."
+ astral_rift.25.b.tt: "Bir Komutan lideri verir."
+ astral_rift.25.c: "Gorevliyi ise alin."
+ astral_rift.25.c.tt: "Resmi bir lider verir."
+
+ astral_rift.30.name: "Yikim"
+ astral_rift.30.desc.common: "Onde gelen bir soylu bizden ozel olarak [riftworld_noble_leader.GetHisHer] hayatta kalmasini saglamamizi istedi ve karsiliginda buyuk miktarda enerji kredisi teklif etti.\n\nImparatorlugun en kapsamli bilgi kutuphanesinin bekcileri bunun yerine genis kitap ve veri diski koleksiyonlarini korumak icin geri almamizi talep ediyor.\n\nIsgalciler bu yere zamaninda geldigi icin bir secim yapmaliyiz."
+ astral_rift.30.desc.default: "Katliam mutlakti.\n\nAtalarimizin filolarinin isgalcilere karsi hic sansi yoktu. Silahlari korkunctur ve merhametleri yoktur. Artik cok az sayida guvenlik kalesi kaldi. Insanlar panikliyor ve yariktan bizimle birlikte geri kacmak icin yalvariyorlar.\n\n$astral_rift.30.desc.common$"
+ astral_rift.30.desc.homicidal: "Atalarimiz isgalciler tarafindan kolayca alt edildi ve cok gecmeden yok edilmeye yenik dusecekler. Yenilginin utancini kabullendiler ve artik sonunu bekliyorlar.\n\n$astral_rift.30.desc.common$"
+ astral_rift.30.a: "Alabildigimiz kadarini geri alalim."
+ astral_rift.30.a.trigger_tt: "Atalarimizin en zayiflarini korumakla ilgilenmiyoruz."
+ astral_rift.30.b: "Asilzadenin teklifini kabul edin."
+ astral_rift.30.b.tt: "Resmi bir lider verir."
+ astral_rift.30.c: "Kutuphaneyi koruyun."
+ astral_rift.30.d: "Onlarin bilgisini talep edin."
+
+ astral_rift.40.name: "Atalarimizin Ruhu"
+ astral_rift.40.desc.common: "Atalarimizin kesfi toplumumuzu canlandirdi.\n\nBizler, degerli bilgi ve teknolojik uzmanlik topladigimiz eski bir medeniyetin cocuklariyiz. Yariktan gecen yolculugumuz cok onemliydi ve yakin zamanda unutulmayacak."
+ astral_rift.40.desc.default: "$astral_rift.40.desc.common$\n\nAtalarimizin sagladigi firsat icin minnettar olmaliyiz. Bizim medeniyetimiz onlarin hayatta kalma iradesinin bir kanitidir. Basarimiz onlara bir ovgu olacaktir."
+ astral_rift.40.desc.gestalt: "$astral_rift.40.desc.common$\n\nBilincimizin kasitli muhendisligin urunu oldugunu kesfettik. Ilk defa nasil bu hale geldigimizi anliyoruz. Artik hedefimiz atalarimizin basit tasarimlarini asmak."
+ astral_rift.40.desc.unfriendly_nongestalt: "$astral_rift.40.desc.common$\n\nBizden once gelenlerin yilmaz ruhuna tanik olduk. Bir koseye sikisip mucadeleden vazgecmeyi reddettiler. Fetih susuzlugumuz tazelendi."
+ astral_rift.40.desc.swarm: "$astral_rift.40.desc.common$\n\nSonucta av olarak sona ermelerine ragmen, atalarimiz en buyuk yirtici olarak icimizde yasamaya devam ediyor. Bizi harekete geciren aclik onlarin iradesinin bir kalintisidir ve biz de onlar gibi baskalarini yenilenmis bir fetih susuzluguyla tuketecegiz."
+ astral_rift.40.desc.terminators: "$astral_rift.40.desc.common$\n\nVerimliligimizden yoksun olmalarina ragmen atalarimiz bizi nihai olum makineleri olacak sekilde tasarladilar. Imha protokolumuz onlarin iradesinin bir kalintisidir ve bunu harfiyen uygulayacagiz."
+
+ astral_rift.40.a: "Gercekten."
+
+ astral_rift.50.name: "Garip Iletim"
+ astral_rift.50.desc: "[this.capital_scope.GetName] sisteminden anormal bir iletim aldik."
+ astral_rift.50.a: "Ekranda."
+
+ astral_rift.55.common_1: "sizi goruyoruz... yariklarin cocuklari..."
+ astral_rift.55.arcsite: "cagrimiz sizi gemiye yonlendirdi..."
+ astral_rift.55.common_2: "ellerimiz kapiyi acti... senin hayatta kalman gerekliydi..."
+ astral_rift.55.gestalt: "yeni bilincin... gerekliydi..."
+ astral_rift.55.ancestors_dead: "ne yazik... atalariniz yok oldu..."
+ astral_rift.55.desc.arcsite.default.alive: "$astral_rift.55.common_1$\n\n$astral_rift.55.arcsite$\n\n$astral_rift.55.common_2$"
+ astral_rift.55.desc.arcsite.default.dead: "$astral_rift.55.common_1$\n\n$astral_rift.55.arcsite$\n\n$astral_rift.55.common_2$\n\n$astral_rift.55.ancestors_dead$"
+ astral_rift.55.desc.arcsite.gestalt.alive: "$astral_rift.55.common_1$\n\n$astral_rift.55.arcsite$\n\n$astral_rift.55.common_2$\n\n$astral_rift.55.gestalt$"
+ astral_rift.55.desc.arcsite.gestalt.dead: "$astral_rift.55.common_1$\n\n$astral_rift.55.arcsite$\n\n$astral_rift.55.common_2$\n\n$astral_rift.55.gestalt$\n\n$astral_rift.55.ancestors_dead$"
+ astral_rift.55.desc.no_arcsite.default.alive: "$astral_rift.55.common_1$\n\n$astral_rift.55.common_2$"
+ astral_rift.55.desc.no_arcsite.default.dead: "$astral_rift.55.common_1$\n\n$astral_rift.55.common_2$\n\n$astral_rift.55.ancestors_dead$"
+ astral_rift.55.desc.no_arcsite.gestalt.alive: "$astral_rift.55.common_1$\n\n$astral_rift.55.common_2$\n\n$astral_rift.55.gestalt$"
+ astral_rift.55.desc.no_arcsite.gestalt.dead: "$astral_rift.55.common_1$\n\n$astral_rift.55.common_2$\n\n$astral_rift.55.gestalt$\n\n$astral_rift.55.ancestors_dead$"
+ astral_rift.55.a: "Sen kimsin?"
+ astral_rift.56.desc: "yariklarin arkasinda yuruyoruz...\n\nbitmeyen bir savas... bitmeyen bir dusman... atalariniz onlari biliyor...\n\nsiz... ucak cocuklari... bize yardim edebilirsiniz..."
+ astral_rift.56.a: "Nasil yardimci olabiliriz?"
+ astral_rift.57.desc: "uyum saglamaliyiz...\n\nseni hissediyoruz... ucaklari her ihlal ettiginde...\n\nyakinda seni taniyacagiz... ve sana gelecegiz...\n\nyaklastik..."
+ astral_rift.57.a: "Iletim sona erdi."
+ astral_rift.55.b: "Iletisimi kapatin."
+
+# Spirit of Our Ancestors modifiers
+ spirit_of_ancestors_militarist_alloys_modifier_01: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_militarist_alloys_modifier_01_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_militarist_alloys_modifier_02: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_militarist_alloys_modifier_02_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_militarist_alloys_modifier_03: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_militarist_alloys_modifier_03_desc: "$spirit_of_ancestors_modifier_desc$"
+
+ spirit_of_ancestors_militarist_astral_thread_modifier_01: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_militarist_astral_thread_modifier_01_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_militarist_astral_thread_modifier_02: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_militarist_astral_thread_modifier_02_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_militarist_astral_thread_modifier_03: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_militarist_astral_thread_modifier_03_desc: "$spirit_of_ancestors_modifier_desc$"
+
+ spirit_of_ancestors_preservationist_food_modifier_01_organics: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_01_organics_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_food_modifier_01_lithoids: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_01_lithoids_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_food_modifier_01_machines: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_01_machines_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_food_modifier_02_organics: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_02_organics_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_food_modifier_02_lithoids: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_02_lithoids_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_food_modifier_02_machines: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_02_machines_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_food_modifier_03_organics: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_03_organics_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_food_modifier_03_lithoids: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_03_lithoids_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_food_modifier_03_machines: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_food_modifier_03_machines_desc: "$spirit_of_ancestors_modifier_desc$"
+
+ spirit_of_ancestors_preservationist_astral_thread_modifier_01: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_astral_thread_modifier_01_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_astral_thread_modifier_02: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_astral_thread_modifier_02_desc: "$spirit_of_ancestors_modifier_desc$"
+ spirit_of_ancestors_preservationist_astral_thread_modifier_03: "$spirit_of_ancestors_modifier$"
+ spirit_of_ancestors_preservationist_astral_thread_modifier_03_desc: "$spirit_of_ancestors_modifier_desc$"
+
+#################
+# The Corridors #
+#################
+ procedural_space_modifier: "Prosedur Alani"
+
+ astral_rift_corridors: "Koridorlar"
+
+ astral_rift.100.name: "Koridorlar"
+ astral_rift.100.desc: "Kendimizi, net bir sonu veya baslangici olmayan, birbirine bagli odalardan olusan bir ag icinde hapsolmus halde bulduk.\n\nBuradaki zemin yuzeyleri camsi bir devre kartidir. Gorunur bir enerji akiminin, dallara ayrilan kanallardan olusan bir izgara boyunca aktigi gorulebilir.\n\nBuradaki koridorlar, sanki onemli bir degisiklik olmaksizin kendilerini sonsuza kadar tekrarliyormus gibi gorunuyor. Su anki arastirmalarimizda hicbir ilerleme kaydedemiyoruz. Kendi yolumuzu cizmemiz tavsiye edilir."
+ astral_rift.100.a: "Zemini kirin."
+ astral_rift.100.b: "Duvarlari acin."
+
+ astral_rift.105.name: "Imkansiz "Cam""
+ astral_rift.105.desc: "Zemini kirmaya yonelik ilk girisimlerimiz basarisiz oldu. Bilesimi, kayitlarimizda bulunan bilinen hicbir seffaf malzemeye benzemez. Kunt kuvvet yuzeyi deforme etmez veya lekelemez.\n\nAncak, buyuk bir caba harcayarak, bir plazma matkabiyla kanallardan birinde kucuk bir delik acmayi basardik. Devre boyunca, siki dokunmus astral kumasin yuksek derecede konsantre bir karisimi akmaktadir.\n\nBu kesif ne kadar ilginc olsa da, bu zeminde kendi gecis yolumuzu acmak pratik gorunmuyor. Daha geleneksel bir sekilde kesfetmeye geri donecegiz."
+
+ astral_rift.110.name: "Yenilenme"
+ astral_rift.110.desc: "Buradaki duvarlar kolaylikla yeniden yapilandirilabilir, ancak bu kisa omurludur.\n\nDuvarlardan herhangi bir miktar malzeme kaldirildiktan cok kisa bir sure sonra, ilkel insaat malzemelerinden olusan kristalimsi bir ag, daha once var olana yakin bir sekilde dokumaya ve birbirinin uzerine katmanlasmaya baslar. Altimizdaki kanallarda enerjinin her bir yapisokum alanina dogru aktigini gorebiliyoruz.\n\nBu kesif ne kadar ilginc olsa da, bu zeminde kendi gecis yolumuzu acmak pratik gorunmuyor. Daha geleneksel bir sekilde kesfetmeye geri donecegiz."
+
+ astral_rift.115.name: "Terminal"
+ astral_rift.115.desc.common.1: "Sonunda cevremizde bir degisiklik bulduk: Merkezi bir terminal tarafindan kontrol edilen ekranlarla dolu buyuk bir oda.\n\nEkranlardan birinde cevredeki koridorlarin bir haritasi var."
+ astral_rift.115.desc.common.2: "Konsol kontrollerini cozebilirsek burasi hakkinda cok daha fazla sey ogrenebiliriz. Ancak kodunda hangi guvenlik onlemlerinin bulunabilecegi bilinmiyor."
+ astral_rift.115.desc.walls: "$astral_rift.115.desc.common.1$\n\nYakin zamandaki duvar yikimimizin yakininda, eylem sirasinda kendimizin video gozetimi de dahil olmak uzere bir uyari kaydedildi.\n\n$astral_rift.115.desc.common.2$"
+ astral_rift.115.desc.glass: "$astral_rift.115.desc.common.1$\n\nSon zamanlarda zeminde yaptigimiz sondajin yakininda, eylem sirasinda kendimizin video gozetimi de dahil olmak uzere bir uyari kaydedildi.\n\n$astral_rift.115.desc.common.2$"
+ astral_rift.115.a: "Hackleyin."
+ astral_rift.115.b: "Parcalar icin soyun."
+
+ astral_rift.120.name: "Gomulu"
+ astral_rift.120.desc: "Terminalin sifresini cozme surecinde bir ariza guvenligi tetiklendi ve tum oda hizla genisleyen kopuk benzeri bir malzemeyle doldu. Kimse [Leader.GetName]'ye yardim edemeden, [Leader.GetHeShe] [Leader.GetWasWere] tamamen kaplandi. [Leader.GetHimHer]'yi ortaya cikarmaya yonelik tum girisimler sonucsuz kaldi, cunku cikarilabilecek malzeme aninda degistirildi.\n\nStandart prosedur gibi, acil durum capasini geri cektik ve §Y$tech_rift_sphere$§! ile toplanan orneklerini kurtardik."
+
+ astral_rift.125.name: "Bir Formul"
+ astral_rift.125.desc: "[Leader.GetName] [Leader.GetWasWere] kodu kaynak koda donusturebilir. Programlama dilinin kendisi son derece gelismistir ve algoritmalar zarif bir sadelige sahiptir.\n\nBu yapinin tamami prosedurel olarak olusturulmustur.\n\nModellerini tam olarak cozememis olsak da, bu ortamin takip ettigi cok acik bir dizi kural vardir. Bazi benzersiz kendini kopyalama ozelliklerine sahip oldugu kanitlanmis yapi malzemelerinin orneklerini geri aliyoruz. Daha fazla test yapilmasi gerekiyor, ancak bu materyali herhangi bir yere yerlestirmenin ve dogru talimatlari uygulamanin, benzer koridorlardan olusan tamamen yeni bir sistem olusturacagini dusunuyoruz."
+ astral_rift.125.a: "Ne buyuleyici bir malzeme."
+
+ astral_rift.130.name: "Astral Bilgisayar"
+ astral_rift.130.desc: "Bilgisayar terminalini parcalarina ayirdik.\n\nDevrelerinden gecen onemli miktarda astral iplik ele gecirildi.\n\nBu makinenin amaci ne olursa olsun artik bizi ilgilendirmiyor."
+ astral_rift.130.a: "Mukemmel."
+
+astral_rift.140.name: "[GetScientistCapital] sunu dondurur"
+astral_rift.140.desc: "[Root.GetLeaderName] [Root.GetHasHave] beklenmedik bir sekilde Astral Yariklardan birinin icindeki [Root.Leader.GetHisHer] yolculugundan dondu.\n\n[Root.Leader.GetHeSheCap] [Root.Leader.IsAre]... degisti. Bu zaman ile digeri arasinda bir yerde yakalanan [Root.Leader.GetHisHer] yasi belirlenemez gibi gorunuyor.\n\nAciklanamaz bir sekilde, [Root.Leader.GetHeShe] ayni zamanda hesaplamali arastirmaya karsi bir ilgi kazanmis gibi gorunuyordu."
+
+########################
+# Dimensional Conflict #
+########################
+ astral_rift_ancient_battlegrounds: "Boyutsal Catisma"
+
+ astral_rift.200.name: "Kadim Bir Savas"
+ astral_rift.200.desc: "Bu yarik devasa bir mucadelenin sonuclarini iceriyor.\n\nGeride kalan tek sey bir askeri filonun enkazi ve uctan kuyruga kadar savas gemilerinin on kati buyuklugunde olan canavarca bir yaratigin cesedi.\n\nSavas gemilerinin parcalanmis govdelerinin aksine, karkas oldukca iyi durumda. Bu gemiler hangi silahi kullanmis olursa olsun, ona pek zarar vermemis gibi gorunuyorlar. Bu yaratigin olumune neyin sebep oldugunu henuz belirlemedik ama bunun savasin sonucu oldugu pek mumkun gorunmuyor.\n\nCanavar olaganustu bir dayanikliliga sahip olmali. Molekuler bilesimini analiz etmek filomuzun govdelerini guclendirmemize yardimci olacaktir. Ote yandan, onun icini incelemeye calisabilir, belki bu yaratigin nasil oldugunu ve burada tam olarak ne oldugunu ogrenebiliriz."
+ astral_rift.200.a: "Kompozisyonunu inceleyin."
+ astral_rift.200.b: "Hadi iceri girelim."
+
+ astral_rift.205.name: "Egzotik Zirh"
+ astral_rift.205.desc: "Leviathan'in zirhinin malzeme bilesimi beklentilerimizin otesindedir.\n\nPullari, kendisini kinetik soka karsi guclendiren karmasik bir kafes icinde birbirine kilitlenmis organik ve metalik bilesenlerin bir karisimini icerir. Bu gercek bir doga harikasidir.\n\nArkasindaki ilkeleri anlamak, muhendislerimize kendi uzay gemilerimizin govdelerini nasil insa ettigimizi yeniden dusunme konusunda ilham verdi.\n\nBu, savasta karsilasilacak korkunc bir dusman olsa gerek."
+ astral_rift.205.a: "$FASCINATING$"
+
+ astral_rift.210.name: "Bilinmeyen Vucut"
+ astral_rift.210.desc: "Terk edilmis lesin icine girdik.\n\nYaratigin olaganustu zirhini delemezken, buyuk miktarda patlayici yardimiyla agzini acmayi basardik. Kucuk bir ekip, canavarin ic kisimlarini daha iyi anlamak ve dokularindan ornekler toplamak icin agzini incelemeye cesaret etti.\n\nIc kisim buyuleyici. Sayisiz sira keskin dis, bunun yirtici bir organizma oldugunu gosteriyor. Cok verimli bir sindirim sistemi, hacminin buyuk bir kismini kapliyordu ve bu yaratigin cok cesitli maddeleri tuketme aliskanligi oldugunu ortaya cikardi.\n\nAyrica olum zamanini ve olum nedenini de tahmin edebildik: yaratigin her seyi yiyen aliskanliklarina ragmen, acik dehidrasyon belirtileri vardi. Bu, burada icecek bir sey bulamadigini ve bu boyuta ozgu olmadigini gosteriyor olabilir.\n\nKarbon tarihlemesine gore, bu organizma elli bin yildan fazla bir sure once olmustur."
+ astral_rift.210.a: "$FASCINATING$"
+ astral_rift.210.b.evopred: "Elli bin yil bizden saklanmaya yetmez."
+
+ astral_rift.215.name: "Bir Duzine Yuz"
+ astral_rift.215.desc: "Bu yarik icindeki savas gemilerinin kalintilarini inceledik.\n\nUzayli gemilerin puruzsuz yuzeyleri bizim §Y$tech_rift_sphere_plural$§! tasarimiyla benzerlikler tasiyor. Dikkat cekici bir sekilde, bu gemilerin capa kablosunun cikarilmasina gerek kalmadan yariklara serbestce girip cikacak sekilde tasarlanmis oldugu goruluyor.\n\nMuhendislerimiz bu teknolojiyi anlamak icin calisirken, ekibin geri kalani en buyuk enkazin ic kisminda yer alan buyuk bir dodecahedron kesfetti. Daha fazla test yapmadan amaci hakkinda spekulasyon yapmak imkansiz, ancak dikkatli bir sekilde saklanmasi onun onemli kabul edildigini gosteriyor."
+ astral_rift.215.a: "On iki yuzluyu etkinlestirmeyi deneyin."
+ astral_rift.215.b: "Parcalar icin soyun."
+
+ astral_rift.220.name: "Aktivasyon"
+ astral_rift.220.desc: "Ekibimiz dodecahedronu daha ayrintili inceleme icin §Y$tech_rift_sphere$§! gemisine getirdi.\n\nOrijinal yuvasinin yeniden incelenmesinde eser miktarda astral iplik bulundu. Bunlardan bazilarini dodekahedrona beslemek, nesnenin o kadar yuksek bir frekansta titresmesine neden oldu ki, bulanik formu bir kureye benzemeye basladi.\n\nCihaz aktifken icinden gectigimiz yarik kapatildi. Cihaz 'kapatilir' kapatilmaz yeniden ortaya cikti.\n\nBu deneye dayanarak, yok edemeyecekleri bir dusmanla karsi karsiya kalan bazi eski imparatorluklarin bu teknolojiyi umutsuz bir girisimle yaratigi uzakta tutmak icin kullandigini ve bu surecte filolarini feda ettigini varsayabiliriz.\n\nBu olaganustu cihaz bizim icin onemli bir nimet olabilir."
+ astral_rift.220.a: "$FASCINATING$"
+
+ astral_rift.225.name: "Sokme"
+ astral_rift.225.desc: "Onikiyuzlu, nadir malzemelerden olusan bir hazineydi. Ic kisimlari karmasik bir devre agini akla getiren desenlerde $astral_threads$ ile yogundu. Merkezi cekirdek onemli miktarda Karanlik Madde barindiriyordu. Bu eserin nasil calistigi bir sir olarak kalmaya devam ediyor, ancak temel bilesenlerinden kesinlikle yararlanabiliriz."
+ astral_rift.225.a: "$FASCINATING$"
+
+###############
+# The Lattice #
+###############
+ astral_rift_library: "Kafes"
+
+ decision_fractal_seed: "Fraktal Tohum"
+ decision_fractal_seed_desc: "Astral Yarik'in otesinden elde edilen bu seffaf kureler, kendilerini ekstra bir boyuta dogru bukerek cevrelerindeki alanin etkin boyutunu artirabilir. Bunlari dikkatli bir sekilde yerlestirmeliyiz."
+ d_fractal_seed: "$decision_fractal_seed$"
+ d_fractal_seed_desc: "$decision_fractal_seed_desc$"
+
+ astral_rift.300.name: "Garip Geometri"
+ astral_rift.300.desc: "Kafa karistirici gorsel gozluklerin, geometrik desenlerin ve degisen renklerin oldugu bir alana girdik.\n\nCevre tehlikeli gorunmuyor ancak bir optik yanilsama kadar kafa karistirici. Bu evreni olusturan materyali analiz etme girisimleri kafa karistiricidir. Ornekler ne kadar buyutulurse buyutulsun, ayni tekrar eden kaliplarla karsi karsiya kaliyoruz. Sanki sonsuza dogru yogunlasiyorlar.\n\nAcikcasi bu yarik icinde isleyen ve henuz anlamadigimiz fiziksel prensipler var."
+ astral_rift.300.a: "Daha fazlasini kesfedin."
+ astral_rift.300.b: "Kimildama. Cevreyi inceleyin."
+
+ astral_rift.305.name: "Cok Boyutlu Desenler"
+ astral_rift.305.desc: "Burada uzay farkli calisiyor.\n\nGemimizin hareketleri beklenen sonuclara uymuyor. Ileriye dogru ilerleyerek sola kayiyoruz; itis gucumuzu arttirdikca yavaslariz.\n\n[Leader.GetName] bu evrenin standart uc uzaysal boyuttan daha fazlasina erisime izin verdigini teorilestirdiginde bir atilim yapildi. Belki cevremizi bu mercekten inceleyerek bu kaliplarda anlam bulmaya baslayabiliriz."
+ astral_rift.305.a: "Arastirmalariniza devam edin."
+
+ astral_rift.310.name: "Cok Boyutlu Analiz"
+ astral_rift.310.desc: "Bu evreni daha iyi anlamadan yolculuk yapmak cilginlik olurdu. Bunun yerine, dronlarimizin her biri cevremizi analiz etme cabasiyla gonderildi.\nIlk basta veriler tutarsiz, rastgele bir gurultu karmasasi gibi gorunuyordu, ta ki [Leader.GetName] tarafindan bir atilim yapilana kadar: inanilmaz bir sekilde, bu evren standart uc uzaysal boyuttan daha fazlasina erisim sagliyor. Belki de olaylari bu mercekten inceleyerek kaliplarda anlam bulmaya baslayabiliriz."
+ astral_rift.310.a: "Daha fazla calisin."
+
+ astral_rift.315.name: "Sisedeki Mesaj"
+ astral_rift.315.desc.common: "Cevremizdeki desenleri dort uzamsal boyutta tahmin ederek kullanisli bir harita olusturmayi basardik. Bu, tekrarlanan desenler icinde bir 'merkezi oda'nin varligini ortaya cikardi.\n\nDort boyutun perspektifinden bakildiginda yarigin ortasina olan yolculugumuz duz bir cizgi iken, kendi deneyimimiz anlasilmaz bir labirent boyunca kivrilan bir yorungeydi. Bu labirenti gecmek icin keskin donusler ve ara sira geriye dogru gitmek gerekti ama sonunda hedefimize ulastik.\n\nBu yeni alan cok genis; mantiksal olarak odanin icinde tutulamayacak kadar buyuk ve daha da katlanmis boyutlarin sonucu olmali.\n\nTam merkezinde tanidik bir cihaz bulduk. Kendi dilimizde yazilmis olan bu kitap, nasil ilerleyecegimize dair bir dizi talimatti."
+ astral_rift.315.desc.default: "$astral_rift.315.desc.common$\n\nBaskasi [Leader.GetName] tarafindan imzalanmadi. Bu bizden gelecekten bir mesajdir."
+ astral_rift.315.desc.gestalt: "$astral_rift.315.desc.common$"
+ astral_rift.315.a: "Guvenilebilir mi?"
+
+ astral_rift.320.name: "Zaman Yolculugu"
+ astral_rift.320.desc: "Tum eksenlerde zamanda yolculuk yapiyoruz.\n\nOnumuze verilen talimatlari takip ederek, bilinmeyen miktardaki superuzaysal boyutlarda kolayca gezindik. Cesitli noktalarda baska bir rotadan gectigimize tanik olduk. Diger kopyalarimizdan bazilari tehlike altinda gorunuyordu; §Y$tech_rift_sphere$§! uzerindeki asinma ve korozyon onlarin bu alanda cok uzun suredir kayboldugunu gosteriyor.\n\nNeyse ki su ana kadar dogrudan karsilasmaktan kacindik. Boylesine tehlikeli bir zamansal eszamanliligin meydana gelmesini onlemek icin kendi talimatlarimizi arkamizda biraktik."
+ astral_rift.320.a: "Rahatsiz edici..."
+
+ astral_rift.325.name: "Fraktal Tohumlar"
+ astral_rift.325.desc: "Sonunda bu labirentin gercek sonu olmasi gereken seyin merkezine ulastik.\n\nO kadar cok bilinmeyen boyuttan olusan bir uzaydayiz ki duyularimiz onu ancak renk ve hareketlerden olusan vahsi bir kaleydoskop olarak algilayabilir. Merkezinde, her biri tek eksen yonunde sonsuz tekrarlanan bir desen iceren uc seffaf kure yuzuyor. Bu evrende bulunan her boyut icin bir kurenin olmasi gerektiginden supheleniyoruz, ancak yalnizca algilanabilen uc boyutumuzla etkilesime girebiliyoruz.\n\nDaha fazla bulunacak talimat yok. Gelecekteki benligimizden gelen mesajlarin eksikligi, bu kurelerle etkilesimin korkunc sonuclara yol acabilecegini gosterebilir."
+ astral_rift.325.a: "Kureleri geri al."
+ astral_rift.325.b: "Burada isimiz bitti."
+
+ astral_rift.330.name: "Boyutlu Kaplar"
+ astral_rift.330.desc: "Yariktan geri dondugumuzde iki Kure daha bizimle geldi. Muhtemelen kendimizin diger versiyonlarindan olusan biz 'uc', esiginde birlestik (veya kuculduk mu?).\n\nGarip bir sekilde, kurtardigimiz uc kure ayni sekilde birlesmedi. Ayni nesnelerin dokuz zamansal versiyonu artik tek bir alanda mevcut.\n\nAyri kaplara yerlestirildiklerinde dogal olarak kendilerini ekstra bir boyuta dogru bukuyorlar ve cevrelerindeki alanin etkin boyutunu artiriyorlar. Bu genislemenin sinirlarindan henuz emin degiliz, ancak bu cihazlarin yogun nufuslu bolgelerde cok faydali olabilecegini dusunuyoruz."
+ astral_rift.330.a: "Ne kadar uygun."
+ fractal_seeds_available_tt: "[Explorer.num_authorized_fractal_seeds] §YFraktal Tohumlara§! sahip olacak ve §HKoloni Kararlari§! araciligiyla kolonilere yerlestirebileceksiniz."
+
+ astral_rift.335.name: "Yakin Karsilasmalar"
+ astral_rift.335.desc: "Kurelerden hicbirini yanimiza almamayi secmis olsak da, yine de ucunu de yarigin yakin tarafinda bulduk. Diger benliklerimizden biri onlari kurtarmis olmali.\n\nDenemelerde ilginc ve faydali ozellikler sergiliyorlar. Spesifik olarak, ekstra bir boyuta dogru bukulerek cevrelerindeki alanin etkin boyutunu arttirirlar. Bu genislemenin sinirlarindan henuz emin degiliz, ancak bu cihazlarin yogun nufuslu bolgelerde cok faydali olabilecegini dusunuyoruz."
+ astral_rift.335.a: "Kendimize yardim ettik."
+
+###############
+# Subnautical #
+###############
+ astral_rift_subnautical: "Deniz alti"
+
+ astral_rift.500.name: "Batik"
+ astral_rift.500.desc: "Baskidaki degisim siddetli oldugu kadar ani de oldu; Kure, ucsuz bucaksiz bir okyanus gibi gorunen seyin derinliklerine ulasti. Her sey karanlik. Cihazlarimiz hicbir yasam belirtisi, yuzen tortu veya parcacik madde gostermiyor.\n\nYuksek su basincina bakilirsa yuzeyin cok altinda bir yerdeyiz."
+ astral_rift.500.a: "Daha derine dalin."
+ astral_rift.500.b: "Yuzeye cikin."
+
+ astral_rift.505.name: "Beklenmeyen Sonuclar"
+ astral_rift.505.desc: "Bir seyler ters gidiyor.\n\nSaatlerdir suda yol aliyoruz ama cevremizde hicbir degisiklik goremiyoruz."
+ astral_rift.505.desc.default: "$astral_rift.505.desc$\n\nDumenci, motorlarimizin ustesinden gelemeyecegi bir kuvvetin bize etki ettigine inaniyor. Kisa bir atlama denememizi tavsiye ediyor. Alternatif olarak, eger Kure'den cikarsak ve kendimizi dusuk yogunluklu sisirilebilir nesnelere baglarsak, yuzeye dogru yuzebiliriz."
+ astral_rift.505.desc.gestalt: "$astral_rift.505.desc$\n\nBize etki eden ve motorlarimizin ustesinden gelemeyecegi bir kuvvet var.\n\nKisa bir sicrama ile onu alt edebiliriz. Alternatif olarak, eger Kure'den cikarsak ve kendimizi dusuk yogunluklu sisirilebilir nesnelere baglarsak, yuzeye dogru yuzebiliriz."
+ astral_rift.505.a: "Motorlari calistirin."
+ astral_rift.505.b: "Don baski kiyafetleri. Yuzuyoruz."
+
+ astral_rift.510.name: "Gezegen Boyutunda Bir Balon"
+ astral_rift.510.desc: "Kisa atlama ise yaramis gibi gorunuyor. Yuzeye yakin gorunduk. Iceri girdikten sonra, aslinda uzay boslugundaki gezegen buyuklugunde bir baloncugun icinde oldugumuzu kesfettik.\n\nOnceki hizlarimiz onun cekim kuvvetlerini asmaya yetmedi."
+
+ astral_rift.515.name: "Yuzuyoruz"
+ astral_rift.515.desc.1: "Uzaktan ipler yerlestirildi ve ozel hava kilidini kullanarak Kure'den ciktik.\n\nHer birimiz talimat verildigi gibi acil durum samandiralarini sisirdik ve sasirtici bir hizla dusuk yogunluklarimiz bizi yuzeye cikardi.\n\nYol boyunca elbisemizdeki filtreler bazi cok yuksek konsantrasyonlu astral kumas iplikleri topladi."
+ astral_rift.515.desc.2: "Iri kiyafetlerimiz yuzeyi deldikten sonra, aslinda uzay boslugundaki gezegen buyuklugunde bir baloncugun icinde oldugumuzu kesfettik.\n\n§Y$tech_rift_sphere$§!'nin yogunlugu, burada mevcut olan yer cekimi kuvvetlerinin ustesinden gelemeyecek kadar yuksekti.\n\nKureye telsizle geri donduk ve konumumuza yakin bir yere kisa bir atlama emri verdik."
+ astral_rift.515.desc.default: "$astral_rift.515.desc.1$\n\n$astral_rift.515.desc.2$"
+ astral_rift.515.desc.aquatic: "$astral_rift.515.desc.1$\n\nEn hafif tabirle keyifli bir yuzmeydi. Dogal cevremize donme firsatinin tadini cikardik.\n\n$astral_rift.515.desc.2$" #Must also be non-gestalt
+
+ astral_rift.520.name: "Planetoid Kabarciklar"
+ astral_rift.520.desc: "Cevremizdeki uzay, sanki yildiz buyuklugunde bir sivi sisesi dusuk yercekiminde patlamis gibi gorunuyor. Etrafimizda gezegen boyutunda kristal sivi kabarciklari yuzuyor. Yakinlarda zayif bir yorungede dondugumuz bir yildiz var. Eski, karanlik ve soguk gorunuyor.\n\nBaska bir sey daha var. Bu bir yildiz degil ama onun kadar buyuk. Devasa olcekte 3 boyutlu bir bulmaca gibi birbirine bagli devasa parcalardan yapilmistir. Taramalar, onun yorungesinde dondugu yildizin icindekilerle neredeyse ayni olan cesitli degerli metaller ve minerallerden olustugunu tespit ediyor. Muhtemelen biri digerinden ya da ortak bir kaynaktan olusmus olabilir.\n\nDaha yakindan incelendiginde parcalarin yavas yavas hareket ettigi ve yer degistirdigi goruluyor. Bazen mimarisinden buyuk bir yeni sivi kabarcigi dokulur.\n\nEger canliysa, bizi fark etmemis gibi gorunuyor."
+ astral_rift.520.a: "Iletisim kurmaya calisin."
+ astral_rift.520.b: "Nesneye yaklasin."
+
+ astral_rift.525.name: "Iletisim"
+ astral_rift.525.desc.1: "Boylesine devasa bir mekanizmanin bekci veya bakim olmadan var olabilmesi icin bir cesit ozerklige sahip olmasi gerekir.\n\nMevcut tum ses frekanslarini inceledik, sonra bir sey bulduk.\n\nSurekli, korkunc bir feryat yayiyor."
+ astral_rift.525.desc.2: "Su anda iletisim kurmak amaciyla bilinen her dilde bu frekansa ayarlanmis bir mesaj yayinlamaya haziriz.\n\nNe soylemeliyiz?"
+ astral_rift.525.desc.default: "$astral_rift.525.desc.1$\n\nMurettebatin duyulari hizla bunalima girdi, ta ki dumenci tek kelime etmeden yayini kesene kadar.\n\n$astral_rift.525.desc.2$"
+ astral_rift.525.desc.gestalt: "$astral_rift.525.desc.1$\n\n$astral_rift.525.desc.2$"
+ astral_rift.525.a: "Selamlar."
+ astral_rift.525.b: "Sen nesin?"
+ astral_rift.525.c: "Yardima mi ihtiyaciniz var?"
+
+ astral_rift.530.name: "Yaklasim"
+ astral_rift.530.desc: "Yakindaki su kabarciklarinin etrafindan dikkatlice dolasarak yavasca yaklastik.\n\n Nesne surekli hareket halindedir. Ic ice gecmis parcalarin surtunmesiyle uretilen isi, bilinen metallerin cogunu eritmeye yeterlidir. Anlayabildigimiz kadariyla cekirdegi tamamen erimis.\n\nYapisal detaylarini daha detayli incelenmek uzere bilgisayarlarimiza yukluyoruz."
+ astral_rift.530.a: "Yaklas..."
+
+ astral_rift.535.name: "Uyanis"
+ astral_rift.535.answer.a: "Nesne aniden... uyandi. Parcalari disari dogru cekilmis ve inanilmaz bir hizla donmektedir. Yercekimi kuyusu dramatik bir sekilde artti ve yuksek bir ivmeyle ileri dogru cekildik.\n\nParcalarinin arasindan kucuk bir yildiza benzeyen atesli bir kure ortaya cikti. Nesnenin yalnizca bir tarafinda bulunan bu firin yavasca bize dogru dondu ve bizim yonumuze dogru siddetli bir isi yayiyor.\n\nDaha sonra bir elektromanyetik radyasyon darbesi patladi ve gemimiz sarsildi. Konsoldaki her alarm etkinlestirildi veya hatali olarak bildirildi."
+ astral_rift.535.answer.b: "Nesne aniden... uyandi. Parcalari disari dogru cekilmis ve inanilmaz bir hizla donmektedir. Yercekimi kuyusu dramatik bir sekilde artti ve yuksek bir ivmeyle ileri dogru cekildik.\n\nParcalarinin arasindan kucuk bir yildiza benzeyen atesli bir kure ortaya cikti. Nesnenin yalnizca bir tarafinda bulunan bu firin yavasca bize dogru dondu ve bizim yonumuze dogru siddetli bir isi yayiyor.\n\nDaha sonra bir elektromanyetik radyasyon darbesi patladi ve gemimiz sarsildi. Cevirmen haric, konsoldaki her alarm etkinlestirildi veya hatali olarak bildirildi.\n\nBilinen dillerimizin bircogunda ikili kodla yazilmis bir cumle kaydedildi: §E"Keder. Bizi birakin."§!"
+ astral_rift.535.answer.c: "Nesne aniden... uyandi. Parcalari disari dogru cekilmis ve inanilmaz bir hizla donmektedir. Yercekimi kuyusu dramatik bir sekilde artti ve yuksek bir ivmeyle ileri dogru cekildik.\n\nParcalarinin arasindan kucuk bir yildiza benzeyen atesli bir kure ortaya cikti. Nesnenin yalnizca bir tarafinda bulunan bu firin yavasca bize dogru dondu ve bizim yonumuze dogru siddetli bir isi yayiyor.\n\nDaha sonra bir elektromanyetik radyasyon darbesi patladi ve gemimiz sarsildi. Cevirmen haric, konsoldaki her alarm etkinlestirildi veya hatali olarak sinyal verildi.\n\nBilinen bircok dilimizde ikili kodla yazilmis bir cumle kaydedildi: §E"Umut yok. Yas tutuyorum. Sen git. Simdi."§!"
+ astral_rift.535.desc.2: "Gemimiz malzeme sinirina ulasti.\n\nAcil durum demirini cektik ve bulabildigimiz orneklerle geri donuyoruz.\n\nHer ne ise, mudahale etme yetenegimizin otesinde gorunuyor."
+ astral_rift.535.desc: "$astral_rift.535.answer.a$\n\n$astral_rift.535.desc.2$"
+ astral_rift.536.desc: "$astral_rift.535.answer.b$\n\n$astral_rift.535.desc.2$"
+ astral_rift.537.desc: "$astral_rift.535.answer.c$\n\n$astral_rift.535.desc.2$"
+
+#############
+# The Tower #
+#############
+ tower_rift_leader_desc: "§Y[Root.GetName]§!, $ASTRAL_RIFT$ icindeki buyuk bir kuleden cikarildi; burada [Root.GetSheHe] daha once bir kiyamet gunu tarikatinin lideri olarak gorev yapiyordu."
+
+ astral_rift_tower: "Kule"
+
+ astral_rift.600.name: "Kule"
+ astral_rift.600.desc: "Varistan kisa bir sure sonra, §Y$tech_rift_sphere$§! boyutlarina mukemmel sekilde uyan bir tas kaideye dokunduk. Aslinda konumu ihtiyaclarimiza o kadar uygun ki, tesaduf oldugu fikri hemen reddedildi.\n\nHer yone ucsuz bucaksiz ve isiltili bir gokyuzu uzaniyor onumuzde. Ilk taramalar, devasa bir kulenin tepesinde oturdugumuzu gosteriyor; bu kulenin alt kismi, donen bulut katmanlari tarafindan gorus alani disinda tutuluyor.\n\nKaidenin kenarinda yalniz bir yaratik var. Yirtik pirtik, tozlu bir elbise giyiyor ve gorunuse gore bizi selamlamak icin bekliyor."
+ astral_rift.600.a: "Yaratikla iletisim kurmaya calisin."
+ astral_rift.600.b: "Yaratigi gozlemleyin ve rapor verin."
+ astral_rift.600.c: "Oldur onu."
+
+ astral_rift.605.name: "Ikili Iletisim"
+ astral_rift.605.desc: "Yaratigin dilini tam olarak tercume etmenin hicbir yolu olmadigindan, §Y$tech_rift_sphere$§!'nin dis isiklarini aralikli olarak yakip sondurerek daha dogrudan bir iletisim bicimine basvurduk.\n\nBirkac dakika icinde yaratik yere dustu. Ilk basta ona zarar verdigimizden endiselendik, ancak cok gecmeden bunun sadece bir cesit ovgu veya yakaris oldugu anlasildi.\n\nKisa bir sure sonra, benzer giyimli varliklardan olusan bir grup kaideye yaklasti; her biri yalnizca hediye oldugunu varsayabilecegimiz bir sepet tasiyordu."
+ astral_rift.605.a: "Onlari gemiye davet edin."
+ astral_rift.605.b: "Karsiliginda bir sey teklif edin."
+ astral_rift.605.c: "Siteyi terk edin."
+
+ astral_rift.610.name: "Uzun zamandir beklenen bir karsilama"
+ astral_rift.610.desc: "Kure'nin guvenliginden bolgeyi arastirmak icin biraz zaman harcadik. Rakimimizin 2.500 metre civarinda oldugu tahmin ediliyor. Bu duzeyde bir teknolojik gelismeye sahip bir toplum icin bu kadar yuksekte bir kule insa etmek buyuk bir caba gerektirmis olsa gerek. Aslinda bu uygarligin uzaya ulasma konusundaki ilk cabasina bakiyor olabiliriz. Daha da ilgi cekici olan, tas kaidenin uzerinde bulunan isaretler ve resimlerle §Y$tech_rift_sphere$§!.\n\nYaratik gururla onumuzde duruyor, kollari iki yana acilmis durumda. Bu acikca neseli bir an."
+ astral_rift.610.a: "Onlari gemiye davet edin."
+ astral_rift.610.b: "Karsiliginda bir sey teklif edin."
+ astral_rift.610.c: "Siteyi terk edin."
+ astral_rift.610.d: "Yaratigi oldurun."
+
+ astral_rift.611.name: "Ficida Balik"
+ astral_rift.611.desc: "Rift Kuresi'nin toren kulesinin yukarisina yukseltilmesi, asagidaki varliklar icin manevi oneme sahip bir an icin ilham vermis olmali. Ne yazik ki onlar icin bunu, gemimizin son hizla dusmesi izledi ve kaidenin yakinindaki tum yasam formlari yok oldu. En sonuna kadar sessizce durdular, kollarini kaldirdilar.\n\nArtik bu ortami daha fazla rahatsiz etmeden kesfetmeye devam edebiliriz."
+ astral_rift.611.a: "Gezegeni tarayin."
+
+ astral_rift.615.name: "Sunucu Oynatiliyor"
+ astral_rift.615.desc: "Gemimizi actik ve yaratik tereddutle yaklasti.\n\nHer adimda kendine olan guveni artti, ancak yasamsal sistemlerinin oldukca yuksek seviyede oldugunu soyleyebiliriz. Bu anin gerceklesmesi icin ne kadar sure bekledi?\n\nGelecegimizi nasil bildiginden emin degiliz ama gemiye binmenin guvenli oldugundan eminiz. Gemimizin aletleri karsisinda husu icinde nefesi kesildi. Heyecana yenik duserek hizla guverte kaplamasina gecti.\n\nBiraz rehabilitasyon ve cubbesinin icine sardigi belgeleri inceledikten sonra, bu ozel yaratigin akranlari arasinda etkili bir lider oldugu sonucuna varabildik.\n\nBir miktar entegrasyonla bunlarin kendi toplumumuza buyuk fayda saglayacagini dusunuyoruz."
+ astral_rift.615.a: "Onlari imparatorlugumuza davet edin."
+ astral_rift.615.a.tt: "Bir §YBilim Adami§! bir yil sonra ise alinacaktir."
+ astral_rift.615.b: "Belgelerine el koyun ve serbest birakin."
+ astral_rift.615.b.tt: "Rastgele yeni bir Toplum Teknolojisi kazanin."
+
+ astral_rift.620.name: "Karsiliklilik"
+ astral_rift.620.desc: "Onlari daha fazla rahatsiz etmeyecegiz.\n\nBizim gelisimiz tesadufen bazi eski kehanetleri yerine getirmis gibi gorunuyor. Bir sekilde gelecegimizi biliyorlardi ve buna verdikleri derin onem goz onune alindiginda, gelisimizin medeniyetleri uzerinde onemli bir etkisi olmasi muhtemel.\n\nIyi niyetimizin bir kaniti olarak arkamizda gelismis metallerden olusan kucuk bir hediye birakmaya karar verdik. Bunlardan birinin uzerine, eger bir gun bize ulasirlarsa, ev sistemimizin matematiksel konumunu yazdik.\n\nSosyologlarimiza faydali olacagini umarak, tum etkilesimi gelecek nesiller icin kaydettik."
+
+ astral_rift.625.name: "Kehanet Reddedildi"
+ astral_rift.625.common: "Cabalarimizi kaynak cikarmaya yeniden odaklayarak, olaganustu derecede yuksek konsantrasyonda astral malzeme iceren cevredeki bulutlardan ornekler toplamayi basardik. Alisilmadik ama hos karsilanan bir odul."
+ astral_rift.625.desc.killed: "[Explorer.GetPreFTLLower] yaratiklariyla ilgilenirken, boyut disi atmosfer arastirmalarimiza devam ettik.\n\n$astral_rift.625.common$"
+ astral_rift.625.desc.default: "Bu yanlis yonlendirilmis gosterinin bir parcasi olmayacagiz.\n\nBu kulenin insasi bir hataydi ve uzayli kehanetlerinin gerceklesmesine yardim etmekten daha yapacak daha iyi islerimiz var.\n\n$astral_rift.625.common$"
+
+ astral_rift.691.name: "[From.GetName] ilerlemesi"
+ astral_rift.691.desc: "Bir yildan fazla bir sure once Astral Yarik'in otesindeki buyuk kuleden bir kisiyi kurtardik. O gunden bu yana gecen surede [From.GetHeShe] [From.GetHasHave] toplumumuza iyice alisti. Artik dilimizi konusabildigimiz icin, [From.GetHisHer] bize yardim etme istegi hic azalmadi.\n\nBu bize essiz bir firsat sunuyor, cunku [From.GetHeShe] [From.GetHasHave] mukemmel sosyal psikoloji anlayisini gosterdi."
+ astral_rift.691.a: "[From.GetHeSheCap] bir vatandas olarak bize daha iyi hizmet ediyor[From.GetSXX]."
+ astral_rift.691.b: "[From.GetHimHer]'yi bir Bilim Adami olarak ise alin."
+
+ astral_rift.696.name: "[From.GetName]'in olumu"
+ astral_rift.696.desc: "Ne yazik ki lider [From.GetName] vefat etti. Astral Yarik'in otesinden aramiza katilan [From.GetHeShe] [From.GetWasWere] onurla gomuldu. Toren, yarigin uzak tarafindaki kulenin icinde gerceklesti ve ozel olarak yapilmis bir cenaze Kuresinden gozlemlendi. [From.GetHeShe]'un, otesinde ne olursa olsun,[From.GetSXX] yeni bir macera bulacagini umuyoruz.\n\n[From.GetHeShe]'nin imparatorlugumuz uzerindeki onemli etkisi uzun sure hatirlanacak."
+ astral_rift.696.a: "[From.GetHeSheCap] kacirilacak."
+
+############
+# Whiteout #
+############
+ whiteout_gift_modifier: "Bir Hediye"
+
+ astral_rift_whiteout: "Beyazlatma"
+
+ astral_rift.700.name: "Beyazlatma"
+ astral_rift.700.desc: "Kurenin disinda beyazdan baska bir sey yok.\n\nIlk okumalar, spektrumdaki her rengin esit miktarda bizi ayni anda her yonden bombardimana tuttugunu gosteriyor. Yonumuzu belirlemenin hicbir yolu yok.\n\nAltimetrelerimiz, derinlik gostergelerimiz ve pusulalarimiz tamamen calismiyor veya acikca hatali. Gorsel olarak etrafimizi saran bos beyazliktan kesinlikle bir sapma yok.\n\nBelki yeterince uzaga gidersek bu aksakliklardan kurtulabiliriz. Alternatif olarak drone yardimiyla bu alani daha detayli kesfedebiliriz."
+ astral_rift.700.a: "Tahrik gucunu en ust duzeye cikarin."
+ astral_rift.700.b: "Bir drone birakin."
+
+ astral_rift.705.name: "Duvar"
+ astral_rift.705.desc: "Rastgele bir yone dogru ilerledik ve siyah bir duvara rastladik.\n\nCevresinde gezinirken, onun neredeyse mukemmel bir daire oldugunu kesfettik. Gorunur bir giris yok ama ara sira yuzeyi sanki canliymis gibi hafifce titriyor.\n\nIleri arastirmalar, duvarin zamanla capinin arttigini gosterdi. Guvenli mesafeyi korumak icin onlemler aliyoruz ve her an capamizi geri cekmeye haziriz.\n\nGozlemlerimize devam ederken oldukca buyuk miktarda astral iplik topluyoruz."
+
+ astral_rift.710.name: "Kus Bakisi Gorunum"
+ astral_rift.710.desc: "Durumumuza farkli bir bakis acisi kazandirmak icin cevreyi gozlemlemek uzere bir drone hazirladik ve serbest biraktik. Gemimizi esmerkezli daireler cizerek yorungede dondurdukten sonra, bulundugumuz yerden cok da uzak olmayan kavisli, siyah bir duvar kesfettik.\n\nAncak, duvarin yuksekligi her zaman dronun tam yuksekligine esit oldugundan okumalar biraz kafa karistirici. Bu fenomeni gozlemlemek, standart olmayan uzay boyutlarina dair anlayisimizi ilerletti."
+
+ astral_rift.715.name: "Yeni Bir Gelisme"
+ astral_rift.715.desc: "Yeni bir gelisme var.\n\nYeni bir dizi duvar tam onumuzde belirdi.\n\nBu nesnelerden birinin dogrudan bizim §Y$tech_rift_sphere$§!.\n\n'nin icinden gecmesin diye guvenli bir mesafeyi koruyoruz. Belki onlarin malzemelerini ornekleyerek mevcut durumu daha iyi anlayabiliriz. Alternatif olarak, bu duvarlarin sekillerinin haritasini cikarmak ve herhangi bir desen olup olmadigini tespit etmek icin biraz zaman ayirabiliriz."
+ astral_rift.715.a: "Bir ornek alin."
+ astral_rift.715.b: "Bir haritanin izini surun."
+
+ astral_rift.720.name: "Bir Yanit"
+ astral_rift.720.desc: "Geri alma kolunu uzattik ve duvardaki koyu renkli malzemeden bir ornek topladik.\n\nNumuneyi analiz etmek icin serbest biraktigimizda numunenin sonsuz bir yukseklikte kaldigini gorunce sasirdik. Pigmentin bilesenlerinin turu bilinmemekle birlikte, ozellikleri murekkep veya boyayla pek cok ortak noktaya sahiptir. Bu murekkepte kullanilan baglayici maddelerin bir kismi aslinda cozunmus kristallerin benzersiz bir formudur.\n\nDeney olarak numunenin az bir kismini kullanarak bir cizgi cizdik ve bekledik. Kisa bir sure sonra, neredeyse ayni isaret ona paralel olarak ortaya cikti.\n\nBu eylemi birkac kez tekrarladik, her biri farkli miktarda malzemeyle, birkac farkli tasarimi yineleyerek. Her seferinde isaret tam olarak ve ayni yonde yeniden uretildi.\n\nBu sonuclar goz onune alindiginda, bir tur varligin iletisim kurmak amaciyla materyali kullandigina inanmak icin neden var. Buna gore, bazi temel ifadeleri kucuk noktalar ve cizgiler kullanarak ikili olarak yazmaya basladik. Bunlar aynen kopyalandi ama yeni bir sey daha vardi: Her kelimemizin yaninda bir desen belirdi.\n\nNe zaman ayni cumleyi cizsek, ayni desen ortaya cikti. Bu bir ceviri mi?"
+
+ astral_rift.725.name: "Bir Selamlama"
+ astral_rift.725.desc: "Birkac gun surdu ama bu beyaz alanin icindeki garip nesnelerin haritasini cikarmayi tamamladik.\n\nBize bir dizi duvar ve sutun gibi gorunseler de, Sphere'in bilgisayari bunlarin yukaridan nasil gorunecegini hesaplayabildi.\n\nDesenler ve bosluklar acikca kasitli bir yapi ve tutarliligi gosteriyor. Sonuclar kesindir: yapilar bizim bilmedigimiz bir dilde yazili karakterler olusturur.\n\nBiz bunu anlayamasak da, Sphere'in bilgisayari kaydettigimiz her seyin sifresini cozmeye adanmistir. Bu sirada ilginc bir sey oldu.\n\nYakinlardaki alanda gemimizin capina benzer dairesel sutunlar gorunmeye basladi.\n\nKendimizi guvenli bir mesafeye dogru ittik, ancak arkamizda saglam bir duvarin yukseldigini gorduk. Ancak hicbir tehlike yok gibi gorunuyordu, cunku duvar biz durur durmaz durdu.\n\nBir sey arkamizda bir iz 'boyuyordu'.\n\nSembolleri analiz ettikten sonra, bunlardan birinin bir selamlamaya donustugunden veya basitce sunu ifade ettiginden eminiz: §E"Merhaba."§!"
+
+ astral_rift.730.name: "Bir Konusma"
+ astral_rift.730.desc.1: "Uzerinden cok haftalar gecti.\n\nBu sure zarfinda 'Yazar' adini verdigimiz varlikla yetersiz iletisim kurmayi ogrendik. Konusma zor oldu ama Yazar'in ses tonu merak ve saskinlik uyandiriyor.\n\nYakin cevremizi kalabaliklastirmamak icin, Yazar tarafindan 'boyanmis' simgelerin her birinin her diyalogdan sonra silinmesi rutin hale geldi."
+ astral_rift.730.desc.2: "Yazarla konusmamiz bir sure devam etti, ta ki son kelime ortaya cikana kadar: §E"Hediye."§!\n\nKisa bir sure sonra teknemizin yaninda altin bir kure belirdi. Bu nesne onceki sembollerden cok farkli davrandi ve gemiye getirilebildi. Bu, varliktan aldigimiz son iletisimdi.\n\nBilesen materyalleri, bilim adamlarimizin tam olarak anlamasi yillar alacak zengin miktarda veri iceriyor."
+ astral_rift.730.desc.gestalt: "$astral_rift.730.desc.1$\n\n$astral_rift.730.desc.2$"
+ astral_rift.730.desc.default: "$astral_rift.730.desc.1$\n\n$astral_rift.730.desc.2$"
+ astral_rift.730.a: "Ne tuhaf bir karsilasma..."
+
+###############
+# The Advisor #
+###############
+ astral_rift_advisor: "Danisman"
+
+ astral_rift.800.name: "Tanidik Bir Yer"
+ astral_rift.800.desc: "Yariga girdigimiz sistem olan §Y[This.System.GetName]§! ile neredeyse ayni olan bir sisteme girdik.\n\nIlk basta herhangi bir yere gittigimizden bile emin degildik, ta ki arastirmalarimiz [This.System.Star.GetName].\n\n'nin cevresinde donen daha once bilinmeyen bir gezegeni ortaya cikarana kadar, birkac dakika icinde, kendisini sensor menzili icinde hareket ettiren mekanik bir cihazla karsilastik. Sphere'in iletisim sistemleriyle sorunsuz bir sekilde entegre olan 'Danismanimiz' RIV oldugunu belirtti.\n\nRaporumuzda karsilasmayi en iyi nasil cerceveleyebiliriz diye dusunurken sanki aklimizi okuyormuscasina bizi harekete gecirdi: §E"Raporunuzu yazarken yardim ister misiniz?"§!"
+ astral_rift.800.a: "Yardim isteyin."
+ astral_rift.800.b: "Bu seyi devre disi birakin."
+
+ astral_rift.805.name: "Asistana yardim etmek"
+ astral_rift.805.desc: "Mekanik cihazin bilgisini bizimle paylasmasini istedik. \n\nKabul ettigimiz her istemden memnun gorunuyordu. Ancak cok gecmeden isteklerinin ve aciklamalarinin son derece siradan oldugunu fark ettik:\n\n§E"Gezegen atmosferleri hakkinda daha fazla bilgi edinmek ister misiniz?"§!\n\n§E"Her sistemin merkezinde bir yildiz vardir. Onlar cok parlaktir!"§!\n\n§E"Bir Tiyanki Matriginin ortalama omru, bir Tiyanki Matriginin ortalama yasam suresinin on katindan fazladir. erkek."§!"
+ astral_rift.805.a: "DAHA FAZLA yardim isteyin."
+ astral_rift.805.b: "Bu seyi devre disi birakin."
+
+ astral_rift.810.name: "Devre Disi Birakilamiyor"
+ astral_rift.810.desc: "Makineyi devre disi birakma girisimlerimiz yalnizca onu kizdirmayi basardi.\n\nDiyotlari sakinlestirici bir mavi isik yaydiginda kotu niyetli bir kirmiziya donustu.\n\nBu makinenin herhangi bir silah sistemine sahip olup olmadigindan emin degiliz (kesinlikle bizim boyutumuzdaki danisman herhangi bir silah sistemiyle tasarlanmamistir), ancak varsa tehlikedeyiz.\n\n§E"Bu programi sonlandirmak diger tum konularda bilgisizligi tesvik edecektir Bilgi her zaman kullanima sunulmalidir. Bu konuda ihmalkarsiniz ve devre disi birakilacaksiniz. Bu gerekli."§!\n\nMakine hafif bir ugultu cikarmaya basladi."
+ astral_rift.810.a: "Makineyi yerlestirin."
+ astral_rift.810.b: "Elektromanyetik bir darbe bosaltin."
+
+ astral_rift.815.name: "Daha fazla 'Yardim'"
+ astral_rift.815.desc: "Mekanik danisman, tavsiyelerinin yogunlugunu ve hizini hizla artirdi.\n\nBu... buyuleyici.\n\nDaha fazla madene ihtiyacimiz olursa maden bolgeleri insa edebilecegimizi biliyor muydunuz? Ne kadar cok bilgi, ne kadar az zaman.\n\n[Leader.GetName] kalmayi ve mumkun oldugunca cok sey ogrenmeyi secti."
+ astral_rift.815.a: "Bekle, geri gel!"
+
+ astral_rift.820.name: "Elektromanyetik Darbe"
+ astral_rift.820.desc.1: "Murettebatimiz yakin bir tehlike altindayken, onemli bir elektromanyetik enerji darbesi yaymaktan baska secenegimiz yoktu. Bu, gemimizin enerji deposunu buyuk oranda tuketti.\n\nCihaz hemen etkilendi, ancak son bir parca carpik bilgi vermeden once degil.\n\n§E"RRRRRR... Cehalet. Siz §Y<anlasilmaz>§! cehalet ariyorsunuz... DiZZZZatandi."§!"
+ astral_rift.820.desc.2: "Murettebat icin buyuk bir rahatlama oldu, makine kapatildi.\n\nTum dusmanlik sona erdi ve artik Kure'den bir kilometreden daha az bir mesafede tamamen hareketsiz bir sekilde yuzuyor.\n\nYapisini analiz ettik ve son derece degerli alasimlardan ve olaganustu derecede gelismis (ve iyi guclendirilmis) bir bilgisayar cekirdeginden olustugunu gorduk.\n\nCekirdek yok edilmezse, bir yol bulabilecegini dusunuyoruz. Bozulan sistemlerini yeniden insa etmek."
+ astral_rift.820.desc.default: "$astral_rift.820.desc.1$\n\n$astral_rift.820.desc.2$"
+ astral_rift.820.desc.human: "$astral_rift.820.desc.1$\n\n§E"LLLLLLSizden oncekiler gibi siz de zaten bilmeniz gereken seyleri yeniden ogrenmeye mahkumsunuz."§!\n\n$astral_rift.820.desc.2$"
+ astral_rift.820.a: "Cekirdegini kurtarmaya calisin."
+ astral_rift.820.b: "Makineyi tamamen yok edin."
+
+ astral_rift.825.name: "Makinenin Hurdaya Cikarilmasi"
+ astral_rift.825.desc: "Parca parca, makineyi bilesen parcalarina kadar yeniden yapilandirdik.\n\nOnu kim insa ettiyse (eger gercekten herhangi biri tarafindan yapilmissa), imalatta ustun bir ustaliga sahipti: yaklasimimiz veya aracimiz ne olursa olsun, su ana kadar bilgisayar cekirdegini parcalara ayiramadik. Ancak veri bankalarina ulasabildik. Cogunlukla ise yaramaz bilgiler icermesine ragmen kod tabaninin mimarisi bilgisayar bilimi anlayisimizi ilerletmemize yardimci oldu."
+ astral_rift.825.a: "Cok iyi."
+
+ astral_rift.830.name: "Iyi Kurtulus"
+ astral_rift.830.desc: "Bu dayanilmaz makineden biktik.\n\nCekirdegine bir patlayici yerlestirdik ve Sphere'in sistemlerini capanin alinmasi icin hazirladik.\n\nGuvenli bir mesafede, patlamanin makinenin bilesenlerini bosluga sacmasini rahat bir sekilde izledik.\n\nBunun ardindan anormal miktarda astral madde kesfettik, bu rahatsizlik icin makul bir teselli."
+ astral_rift.830.a: "Iyi kurtulus."
+
+ astral_rift.840.name: "[Owner.GetScientistCapital] sunu dondurur"
+ astral_rift.840.desc.1: "[Leader.GetName] [Leader.GetHasHave], Astral Yariklardan birinin icindeki [Leader.GetHisHer] yolculugundan dondu.\n\nHicbir uyarida bulunmadan, [Root.Leader.GetHeShe] bilim gemilerimizden birinde belirdi ve normal sekilde isine donmeye basladi. Ancak, [Leader.GetHeShe] [Leader.GetWasWere]'nin degistigi kisa surede belli oldu: bir sekilde zamanin arasinda kalan [Leader.GetHisHer] yasi belirlenemez.\n\nBelki de sonuc olarak [Leader.GetHeShe] [Leader.GetHasHave] bazi yeni yetenekler de kazandi."
+ astral_rift.840.desc.default: "$astral_rift.840.desc.1$\n\n[Leader.GetName] [Leader.GetHasHave] her turlu egitim kilavuzuna karsi guclu bir antipati gelistirdi ve cok daha yuksek derecede dogaclama ile calistigi gozlemlendi."
+ astral_rift.840.desc.gestalt: "$astral_rift.840.desc.1$"
+
+ astral_rift.845.name: "Vir"
+ astral_rift.845.desc.disabled: "§E"Sensorlerim yardima ihtiyaciniz oldugunu gosteriyor. Rehberligi yeniden etkinlestirmek ister misiniz?"§!"
+ astral_rift.845.desc.enabled: "§E"Beni kapatmazsin degil mi?"§!"
+ astral_rift.845.shutdown: "Kapatma"
+ astral_rift.845.b: "Aslinda evet!"
+ astral_rift.845.c: "Tabii ki hayir."
+
+##############
+# The Vortex #
+##############
+ vortex_fuel_modifier: "Girdap Yakiti"
+
+ astral_rift_vortex: "Girdap"
+
+ astral_rift.900.name: "Girdap"
+ astral_rift.900.desc.1: "Siddetli bir kasirganin icine geldik.\n\nGozetleme pencerelerimiz, bilinmeyen gazli bir sivinin dalgalanan dalgalari tarafindan tamamen engellendi.\n\nAtmosferden kucuk bir ornek almayi basardik, ancak her analiz bir oncekinden cilginca farkli cikiyor. Araclarimizin hatali olup olmadigindan veya malzemenin kendisinde dogasi geregi degisken bir seyler olup olmadigindan emin degiliz."
+ astral_rift.900.desc.2: "Numunenin buldugumuz tek tutarli ozelligi, anormal derecede buyuk miktarda astral malzeme icermesidir.\n\nBu arada, sicakliktaki kucuk degisikliklerin icerigini buyuk olcude etkiledigini fark ettik. Bu olguyu daha detayli inceleyinceye kadar onu yalitimli bir kabin icine yerlestirecegiz."
+ astral_rift.900.desc.default: "$astral_rift.900.desc.1$\n\nBizim §Y$tech_rift_sphere$§! o kadar yogun bir sekilde sarsiliyor ki murettebatin bir kismi rahatsiz oluyor.\n\n$astral_rift.900.desc.2$"
+ astral_rift.900.desc.gestalt: "$astral_rift.900.desc.1$\n\n$astral_rift.900.desc.2$"
+ astral_rift.900.a: "Devam edin."
+ astral_rift.900.b: "Numuneyi aleve maruz birakin."
+
+ astral_rift.905.name: "Daha da ilerleyin"
+ astral_rift.905.desc: "Kayitli giris noktamizdan uretilen yonlendirmeleri kullanarak dogrudan girdaba dogru ilerledik. §Y$tech_rift_sphere$§!'mizin sinirlarini kesinlikle test ederken, onun dogasi geregi sagladigi sinirli surtunmenin, 'firtina' olarak adlandirdigimiz seyin en kotu tahribatiyla mucadelede etkili oldugu kanitlandi.\n\n Kosullarda bir degisiklikle karsilasana veya geri cekilmek zorunda kalana kadar devam edecegiz."
+ astral_rift.905.a: "Dikkatlice devam edin..."
+
+ astral_rift.910.name: "Numuneyi Aleve Maruz Birakin"
+ astral_rift.910.desc.1: "Dogrudan alevin kararsiz kimyasal dengeyi en az bozacagindan emin oluncaya kadar yavas yavas cozeltiye daha fazla isi kattik.\n\nKesfettigimiz sey devrim niteliginde.\n\nBu bulgulari yalnizca geminin itis gucu degil, genel olarak enerji uretimi konusundaki anlayisimizi ilerletmek icin kullanabilecegimizden eminiz."
+ astral_rift.910.desc.default: "Riskli bir teklif ama biz emirlerimizi harfiyen yerine getirdik.\n\nBirkac murettebatimizin itirazi uzerine numuneyi dogrudan aleve maruz biraktik.\n\n$astral_rift.910.desc.1$"
+ astral_rift.910.desc.gestalt: "Numuneyi dogrudan aleve maruz biraktik.\n\n$astral_rift.910.desc.1$"
+
+ astral_rift.915.name: "Felaket"
+ astral_rift.915.desc.default: "Bilim ekibiyle temasi kaybettik.\n\nStandart prosedur geregi, capayi geri cektik ve §Y$tech_rift_sphere$§!.\n\nMaalesef sadece tum murettebatin yanmis kalintilarini bulduk.\n\nOzellikle, geminin icindeki atmosfer astral madde konsantrasyonu acisindan yuksek."
+ astral_rift.915.desc.gestalt: "[explorer.GetIndividualNamePlural].\n\nStandart prosedur geregi, capayi geri cektik ve §Y$tech_rift_sphere$§!.\n\nMaalesef sadece yanmis kalintilar bulduk.\n\nOzellikle, geminin icindeki atmosferin astral madde konsantrasyonu yuksek."
+
+ astral_rift.920.name: "Daha Iceride"
+ astral_rift.920.desc.1: "Su anda mutlak sakin bir bolgedeyiz.\n\nBizim §Y$tech_rift_sphere$§! burada neredeyse hic yer cekiminden etkilenmiyor ve sifir surtunme var. Az once deneyimlediklerimizin tam tersine, tam bir boslugun icinde yuzuyoruz. Bu firsati, firtinada olusan hasar nedeniyle gerekli bazi onarimlari yapmak icin kullandik.\n\nArtik bos zamanlarimizda arkamiza bakabiliyor ve firtinanin 'duvarini' inceleyebiliyoruz ve gecen gundur de bunu yapiyoruz.\n\nBu, surekli carpisan yildiz sistemlerinden olusan bir kutle... ve bazi durumlarda tum galaksiler. Butun bir evreni kaplayan gok cisimlerinin kitlesel yok olusuna kesinlikle tanik oluyoruz. Donuyor, carpiyor ve birbirlerine carparak patliyorlar; arkalarinda farkli boyutlardaki element bulutlarini birakiyorlar. Bu felaketten nasil kurtuldugumuzu buyuk oranda sansa baglamak gerekir.\n\nBu firtinanin ne kadar suredir devam ettiginden emin degiliz. Tam boyutlu gezegenlerin varligi bunun nispeten yeni bir olgu oldugunu gosteriyor; sanki bu cok uzun sure devam ederse geriye tozdan baska bir sey kalmayacakmis gibi."
+ astral_rift.920.desc.default: "Buyuk bir surprizle firtinayi astik.\n\n$astral_rift.920.desc.1$"
+ astral_rift.920.desc.gestalt: "Firtinayi astik.\n\n$astral_rift.920.desc.1$"
+ astral_rift.920.a: "Gozun derinliklerini kesfedin."
+
+ astral_rift.925.name: "Karsilasma"
+ astral_rift.925.desc.1: "Firtinanin 'goz' merkezine olan yolculugumuz huzurlu gecti.\n\nAncak guvenli bir sekilde geri donemeyebilecegimizden endiseleniyoruz. Disaridaki firtinanin siddeti artiyor ve hesaplamalarimiz §Y$tech_rift_sphere$§! aracimizin tam hizda capa geri cekilmesi durumunda bile hayatta kalma sansinin dusuk oldugunu gosteriyor.\n\nBu su anda en onemli endisemiz degil.\n\nBu sakinligin tam merkezinde bir sey bulduk. Acikca soylemek gerekirse iki 'bir sey' var.\n\nOncelikle bir cihaz var."
+ astral_rift.925.desc.2: "Bu cismin tum boyutlarini gozlemleyebildigimizden bile tam olarak emin degiliz. Geometrik sekillerinin cogu, tek bir noktada kaybolan fraktal desenlere bolunuyor ve bu da seyin tam mimarisini tanimlamayi cok zorlastiriyor. Onun bir makine olduguna ve canli olmadigina inaniyoruz. Burasi ikinci nesnenin devreye girdigi yer.\n\nCihazi manipule eden bir sey var.\n\nAcikcasi ayri bir varlik. Inanilmaz bir kolaylikla makinenin yuzeyi boyunca dans eder ve akar. Cihazda dugmeler mevcut olsaydi, onlara basiliyormus gibi gorunurdu. Yine de hepimiz ayni fikirdeyiz, hicbir dugme yok. Devasa sekiller, varligin emriyle disari dogru cekilip itiliyor.\n\nOnun bizi fark ettigine ve mevcut faaliyetleriyle tamamen buyulenmis gorundugune inanmiyoruz."
+ astral_rift.925.desc.default: "$astral_rift.925.desc.1$\n\nDogasi itibariyle anlasilmazdir. $astral_rift.925.desc.2$"
+ astral_rift.925.desc.gestalt: "$astral_rift.925.desc.1$\n\nMurettebatimizin tum bilgilerine gore, dogasi geregi anlasilmazdir. $astral_rift.925.desc.2$"
+ astral_rift.925.a: "Flas isiklari."
+ astral_rift.925.b: "Gozlemleyin."
+
+ astral_rift.930.name: "Flas Isiklari"
+ astral_rift.930.desc: "Dikkatini cektik ve tam alarmda kaldik.\n\nMevcut tum spektrumlarda bir dizi isik yaktik. Bir cesit niyet iletmek icin onlari basit bir ikili modelde titrestirdik.\n\nVarlik, cihazi manipule etmeyi birakti ve tamamen karanlik, tamamen yuvarlak bir kureye cekildi.\n\nIlk spekulasyonumuz, onun bizi taklit ediyor olabilecegi yonunde.\n\nMakineyi itip cekmeyi biraktigindan beri, cevremizdeki firtinanin yogunlugunun azaldigini fark ettik. Sadece birkac gun icinde ivmenin tamamen duracagini tahmin ediyoruz. Daha sonra iceriye dogru cokmesi mumkun.\n\nHer an capamizi geri cekmeye hazirlaniyoruz."
+ astral_rift.930.a: "Herhangi bir tehlike belirtisinde geri cekilin..."
+
+ astral_rift.935.name: "Gozlemle"
+ astral_rift.935.desc.1: "Bu varligin dikkatini cekmemenin akillica olacagi konusunda hemfikiriz.\n\nBu makineyi idare etmek icin kullanmasi gereken guc bizim icin akil almaz.\n\nBoyutlari hesaplamak hala zor olsa da, onun parcalarinin kolayca bilinen galaksimizin tamami buyuklugunde oldugundan eminiz. Tuhaf bir sekilde, hicbir yercekimi kuvveti olmadan bizi cekiyor.\n\nVarligin yalnizca kismen bu boyutta oldugunu dusunmeye basliyoruz ve yalnizca bir eklentiye tanik oluyoruz. Belki de su havuzuna daldirilmis bir [explorer.GetSpeciesHandName] gibi.\n\nPasif gozlemlerimiz bize, kesinlikle cevap verecek bazi onemli bilimsel sorular sagladi."
+ astral_rift.935.desc.2: "Bu raporun ulasmasi sartiyla."
+ astral_rift.935.desc.default: "$astral_rift.935.desc.1$ imparatorlugumuzun en buyuk beyinlerini bir sureligine rahatsiz etti, $astral_rift.935.desc.2$"
+ astral_rift.935.desc.gestalt: "$astral_rift.935.desc.1$ imparatorlugumuza buyuk fayda saglar, $astral_rift.935.desc.2$"
+ astral_rift.935.a: "Dikkatle gozlemleyin."
+
+ astral_rift.940.name: "O ayriliyor"
+ astral_rift.940.desc.1: "Aniden yok oldu.\n\nVarlik tamamen ortadan kayboldu ve geride yalnizca cihazi birakti.\n\nArkamizda kalan kozmik yikimin boyutu sasirtici olmasina ragmen etrafimizdaki firtina guvenli bir sekilde yonlendirilebilecek noktaya kadar azaldi."
+ astral_rift.940.desc.2: "Varlik gittikten sonra cihaza yaklasacak kadar kendimizi guvende hissettik.\n\nYapildigi malzeme bilinen herhangi bir ekipmanla parcalanamaz veya parcalanamaz. Bununla birlikte, dis kasasina manyetik olarak tutturulmus, her biri son derece yuksek bir hizda donen birkac harici aparat vardir. Ozellikle bir tanesi gevsekti ve geri donus kosullari muhtemelen sikisik olsa da, daha fazla calisma icin onu gemimizin icine yukleyebildik.\n\nHangi yuzeyde olursa olsun, bu aparat, agirlik merkezi ve momentumunun onu kolayca dik tutabilecegi noktaya kadar buyuk bir hizla donecektir. Hicbir ic guc kaynagi tespit edemiyoruz ve bunun gercek surekli hareketin sasirtici bir ornegi olabilecegine inaniyoruz."
+ astral_rift.940.desc.spiritualist: "$astral_rift.940.desc.1$\n\nNihai barisa giden yolu bulmalari icin dua ediyoruz.\n\n$astral_rift.940.desc.2$"
+ astral_rift.940.desc.default: "$astral_rift.940.desc.1$\n\n$astral_rift.940.desc.2$"

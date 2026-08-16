@@ -1,0 +1,1342 @@
+﻿l_english:
+
+ # Gestalt trait names and desc
+ leader_trait_fallible_hive: "Yanilabilir"
+ leader_trait_fallible_hive_desc:0 "Bu [GetIndividualName] gelecekte sorunlara yol acabilecek dengesiz davranislardan muzdariptir."
+ leader_trait_fallible_machine: "Arizali"
+ leader_trait_fallible_machine_desc:0 "Bu birim gelecekte sorunlara yol acabilecek kucuk aksakliklardan muzdariptir."
+
+ leader_trait_stubborn_machine:0 "Kati Programlama"
+ leader_trait_stubborn_machine_desc:1 "Bu birim, davranissal iyilestirmelere nadiren izin veren, ozellikle kati bir programa sahiptir."
+ leader_trait_stubborn_hive:0 "Sert Arayuz"
+ leader_trait_stubborn_hive_desc:1 "Bu [owner.GetIndividualName] ozellikle dusunce yapisinda katidir ve davranis degisikliklerini kabul edemez."
+
+ leader_trait_destructive_hive_desc:1 "Bu [owner.GetIndividualName], ekipmaninda gerekli rutin bakimi goz ardi ederek daha ciddi arizalara yol acar."
+ leader_trait_destructive_machine_desc:1 "Bu unite, ekipmaninin gerekli rutin bakimlarini yapmamakta ve daha ciddi arizalara yol acmaktadir."
+
+ leader_trait_lavish_lifestyle_hive:0 "Yuksek Bakim"
+ leader_trait_lavish_lifestyle_hive_desc:0 "Bu [owner.GetIndividualName]'nin duzensiz davranisi onu oldukca verimsiz kiliyor."
+ leader_trait_lavish_lifestyle_machine:0 "Yuksek Bakim"
+ leader_trait_lavish_lifestyle_machine_desc:0 "Bu unite, onu oldukca verimsiz kilan hatali programlamaya sahiptir."
+
+ leader_trait_tyrannical_hive:0 "Akilci"
+ leader_trait_tyrannical_hive_desc:1 "Bu dugum kaynaklarin paylastirilmasina asiri oncelik veriyor."
+ leader_trait_tyrannical_machine:0 "Akilci"
+ leader_trait_tyrannical_machine_desc:1 "Bu birim kaynaklarin paylastirilmasina asiri oncelik veriyor."
+
+ leader_trait_righteous_hive:0 "Bozulamaz"
+ leader_trait_righteous_hive_desc:0 "Bu [owner.GetIndividualName] yolsuzluga karsi dayaniklidir ve [owner.GetGestaltEntityName]'deki sapkin davranislari sinirlandirir."
+ leader_trait_righteous_machine:0 "Yama Rutinleri"
+ leader_trait_righteous_machine_desc:0 "Bu birim, diger birimler uzerinde sik sik guncelleme yamalari gerceklestirir."
+
+ leader_trait_embezzler_hive:0 "Enerji Kaybi"
+ leader_trait_embezzler_hive_desc:1 "Bu [owner.GetIndividualName], asiri miktarda enerji kullanmasina neden olan fizyolojik bir duzensizlige sahiptir."
+ leader_trait_embezzler_machine:0 "Enerji Kaybi"
+ leader_trait_embezzler_machine_desc:0 "Bu unitenin alisilmadik derecede yuksek miktarda enerji tuketmesine neden olan bir sistem hatasi var."
+
+ leader_trait_gullible_hive:0 "Veri Sizintisi"
+ leader_trait_gullible_hive_desc:1 "Bu dugumun guvenilir yapisi onemli guvenlik zayifliklarina neden olur."
+ leader_trait_gullible_machine:0 "Veri Sizintisi"
+ leader_trait_gullible_machine_desc:0 "Bu dugumun isletim sisteminde onemli bir guvenlik zayifligi var."
+
+ leader_trait_bureaucratic_hive:0 "Iletisim Kesintileri"
+ leader_trait_bureaucratic_hive_desc:1 "Bu dugum, daha buyuk bilinci bireysellestirilmis [owner.GetIndividualNamePlural] ile birlestirirken iletisim kesintileri yasar."
+ leader_trait_bureaucratic_machine:0 "Iletim Hatalari"
+ leader_trait_bureaucratic_machine_desc:1 "Bu dugum, bireysellestirilmis dronlara baglanirken iletim hatalariyla karsilasiyor."
+
+ leader_trait_micromanager_hive: "senkronize edilmemis"
+ leader_trait_micromanager_hive_desc:0 "Bu [owner.GetIndividualName] karmasik filo manevralarini senkronize ederken verimsizdir."
+ leader_trait_micromanager_machine:1 "senkronize edilmemis"
+ leader_trait_micromanager_machine_desc:0 "Bu unite karmasik filo manevralarini senkronize ederken verimsizdir."
+
+ leader_trait_reckless_hive:0 "Yanlis hesaplamalar"
+ leader_trait_reckless_hive_desc:1 "Bu [owner.GetIndividualName] riskleri yanlis hesapliyor, mantikli olan geri cekilmek, onarmak ve yeniden gruplanmak oldugunda savasmaya devam ediyor."
+ leader_trait_reckless_machine:0 "Risk Hesaplama Hatalari"
+ leader_trait_reckless_machine_desc:1 "Bu birim riskleri yanlis hesapliyor; mantikli olan geri cekilmek, onarmak ve yeniden toplanmak oldugunda savasmaya devam ediyor."
+
+ leader_trait_slipshod_hive:0 "Zayiflamis Savunmalar"
+ leader_trait_slipshod_hive_desc:0 "Bu [owner.GetIndividualName], filonun savunma yeteneklerini zayiflatan duzensiz ve verimsiz bir savas bilinci gelistirdi."
+ leader_trait_slipshod_machine:0 "Zayiflamis Savunmalar"
+ leader_trait_slipshod_machine_desc:0 "Bu birim, filonun savunma yeteneklerini zayiflatan duzensiz ve verimsiz bir savas programi gelistirdi."
+
+ leader_trait_slothful_hive:0 "Tepkisiz Taktikler"
+ leader_trait_slothful_hive_desc:1 "Bu [owner.GetIndividualName]'nin yavas ve duzensiz davranisi ordularimizi gereksiz tehlikeye sokuyor."
+ leader_trait_slothful_machine:0 "Hatali Savas Algoritmalari"
+ leader_trait_slothful_machine_desc:1 "Bu birimin hatali ve duzensiz algoritmalari mekanize birliklerimizi gereksiz tehlikeye atiyor."
+
+ leader_trait_victory_or_death_hive:0 "Zafer ya da Olum"
+ leader_trait_victory_or_death_hive_desc:1 "Bu [owner.GetIndividualName] kendini korumaya hic onem vermiyor, son ana kadar savasmayi tercih ediyor."
+ leader_trait_victory_or_death_machine:0 "Ayrilmama Protokolu"
+ leader_trait_victory_or_death_machine_desc:1 "Bu birimin hatali bir ayrilma protokolu var ve sonuna kadar savasacak."
+
+ leader_trait_disorganized_hive:0 "Belirsiz Komutlar"
+ leader_trait_disorganized_hive_desc:1 "Bu [owner.GetIndividualName]'nin eksantrik davranisi belirsiz taktiksel komutlara yol acabilir."
+ leader_trait_disorganized_machine:0 "Lojistik Hata"
+ leader_trait_disorganized_machine_desc:1 "Bu birim, ordularimizin maliyetini artiran hatali lojistik hesaplamalar uzerinden hareket ediyor."
+
+ leader_trait_paranoid_hive:0 "Gizli Komutlar"
+ leader_trait_paranoid_hive_desc:1 "Bu dugum, bilgiyi guvende tutmak icin karmasik kaliplari devreye sokarak arastirma ciktisini azaltir."
+ leader_trait_paranoid_machine:0 "Asiri Gayretli Guvenlik Protokolleri"
+ leader_trait_paranoid_machine_desc:1 "Bu birim, bilgiyi guvende tutmak icin karmasik kaliplari devreye sokarak arastirma ciktisini azaltir."
+
+ leader_trait_narrow_minded_hive:1 "Dar Goruslu"
+ leader_trait_narrow_minded_hive_desc:1 "Bu [owner.GetIndividualName], kendisine verilen arastirma gorevlerine cok dar bir sekilde odaklaniyor ve bazi secenekleri gereksiz olarak goz ardi ediyor."
+ leader_trait_narrow_minded_machine:0 "Ana Bilgisayar Hatasi"
+ leader_trait_narrow_minded_machine_desc:1 "Cekirdek islemci islevleri yalitilmistir ve bu da karar vermede katiliga neden olur."
+
+ leader_trait_neurotic_hive:0 "Duzensiz Kesif"
+ leader_trait_neurotic_hive_desc:0 "Bu [owner.GetIndividualName] dikkati dagilmis ve dengesiz bir mizaca sahip."
+ leader_trait_neurotic_machine:0 "Eksik Olcme Protokolleri"
+ leader_trait_neurotic_machine_desc:1 "Bu birimin kaotik bir arastirma protokolu var."
+
+ leader_trait_opinionated_hive:0 "Cakisan Sinapslar"
+ leader_trait_opinionated_hive_desc:1 "Bu [owner.GetIndividualName] bilgiyi derlemeyi ve sentezlemeyi zorlastiran mutasyona ugramis sinapslara sahiptir."
+ leader_trait_opinionated_machine:0 "Cakisan Veriler"
+ leader_trait_opinionated_machine_desc:1 "Bu birim verileri verimsiz bir sekilde derler."
+
+ leader_trait_profligate_hive:0 "Artan Bakim"
+ leader_trait_profligate_hive_desc:1 "Bu [owner.GetIndividualName] gezegendeki diger tum [owner.GetIndividualNamePlural]'lerin bakimini artiran bir eksiklige sahiptir."
+ leader_trait_profligate_machine:0 "Artan Drone Bakimi"
+ leader_trait_profligate_machine_desc:1 "Bu unitenin programlamasinda, gezegendeki diger tum unitelerin bakimini arttiran tutarli bir hata var."
+
+ leader_trait_procrastinator_hive:0 "Durgun Insaat"
+ leader_trait_procrastinator_hive_desc:1 "Bu [owner.GetIndividualName] gezegensel insaat projelerini yonetmede yetersizdir."
+ leader_trait_procrastinator_machine:0 "Durgun Insaat"
+ leader_trait_procrastinator_machine_desc:1 "Bu birim gezegen insaat projelerini yonetmede yetersizdir."
+
+ leader_trait_insider_trading_hive:0 "Verimsiz Cikti"
+ leader_trait_insider_trading_hive_desc:1 "Bu [owner.GetIndividualName], gezegen tarafi [owner.GetIndividualNamePlural]'nin verimsiz bir yoneticisidir."
+ leader_trait_insider_trading_machine:0 "Verimsiz Drone Cikisi"
+ leader_trait_insider_trading_machine_desc:1 "Bu birim, gezegensel dronlarin verimsiz bir yoneticisidir."
+
+ leader_trait_eager_machine:0 "Primebot"
+ leader_trait_eager_machine_desc:1 "Bu unite ozellikle iyi durumdadir ve calisir durumda kalmasi icin cok daha az bakim gerektirir."
+ leader_trait_eager_hive:0 "Basbakan Numune"
+ leader_trait_eager_hive_desc:0 "Bu [owner.GetIndividualName] ozellikle sagliklidir ve en yuksek verimliligi korumak icin cok daha az bakim gerektirir."
+
+ leader_trait_martinet_hive:0 "Martinet"
+ leader_trait_martinet_hive_desc:0 "Siki bir uyum talep eden keskin bir gozlemci olan bu [owner.GetIndividualName], sapkinligin sinirlandirilmasi konusunda kusursuz bir sicile sahiptir."
+ leader_trait_martinet_machine:0 "Martinet"
+ leader_trait_martinet_machine_desc:0 "Mukemmel gozlem yeteneklerine sahip bu drone, siki bir uyumluluk gerektirir. Sapkinligin sinirlandirilmasi soz konusu oldugunda sicili kusursuzdur."
+
+ trait_ruler_charismatic_hive:0 "Genisletilmis Alt Surecler"
+ trait_ruler_charismatic_hive_desc:1 "Bu dugumun guclendirilmis alt surecleri, manevra yapmak ve fermanlari genisletmek icin daha fazla alan yaratir."
+ trait_ruler_charismatic_machine:0 "Genisletilmis Alt Surecler"
+ trait_ruler_charismatic_machine_desc:1 "Bu birim, manevra yapmak ve fermanlari genisletmek icin daha fazla alan yaratan guclendirilmis alt sureclere sahiptir."
+
+ trait_ruler_warlike_hive:0 "Isinma"
+ trait_ruler_warlike_hive_desc:0 "Bu dugum uzay ve kara savasi icin uzmanlasmistir."
+ trait_ruler_warlike_machine:0 "Savas Algoritmalari"
+ trait_ruler_warlike_machine_desc:0 "Bu dugum uzay ve kara savasi icin uzmanlasmistir."
+
+ trait_ruler_warlike_2_hive:0 "$trait_ruler_warlike_hive$ II"
+ trait_ruler_warlike_2_hive_desc:0 "$trait_ruler_warlike_hive_desc$"
+ trait_ruler_warlike_2_machine:0 "$trait_ruler_warlike_machine$ II"
+ trait_ruler_warlike_2_machine_desc:0 "$trait_ruler_warlike_machine_desc$"
+
+ trait_ruler_logistic_understanding_hive:0 "Lojistik Anlayis"
+ trait_ruler_logistic_understanding_hive_desc:0 "Bu baglanti noktasi ordularin ve gemilerin bakim masraflarini azaltmada etkilidir."
+ trait_ruler_logistic_understanding_machine:0 "Lojistik Programlama"
+ trait_ruler_logistic_understanding_machine_desc:1 "Bu birim ordularin ve gemilerin bakim masraflarini azaltmada etkilidir."
+
+ trait_ruler_logistic_understanding_2_hive:0 "$trait_ruler_logistic_understanding_hive$ II"
+ trait_ruler_logistic_understanding_2_hive_desc:0 "$trait_ruler_logistic_understanding_hive_desc$"
+ trait_ruler_logistic_understanding_2_machine:0 "$trait_ruler_logistic_understanding_machine$ II"
+ trait_ruler_logistic_understanding_2_machine_desc:0 "$trait_ruler_logistic_understanding_machine_desc$"
+
+ trait_ruler_eye_for_talent_hive:0 "Bilgi Toplama"
+ trait_ruler_eye_for_talent_hive_desc:0 "Bu [owner.GetIndividualName] bilgiyi toplar, isler ve mukemmellik arayisi icinde yeni yontemleri uyarlar."
+ trait_ruler_eye_for_talent_machine:0 "Bilgi Isleme"
+ trait_ruler_eye_for_talent_machine_desc:0 "Bu birim bilgiyi toplar, isler ve mukemmellik arayisinda yeni yontemleri benimser."
+
+ trait_ruler_eye_for_talent_2_hive:0 "$trait_ruler_eye_for_talent_hive$ II"
+ trait_ruler_eye_for_talent_2_hive_desc:0 "$trait_ruler_eye_for_talent_hive_desc$"
+ trait_ruler_eye_for_talent_2_machine:0 "$trait_ruler_eye_for_talent_machine$ II"
+ trait_ruler_eye_for_talent_2_machine_desc:0 "$trait_ruler_eye_for_talent_machine_desc$"
+
+ leader_trait_gifted_hive: "Ustun yetenekli"
+ leader_trait_gifted_hive_desc:1 "Bu [owner.GetIndividualName]'nin islevselligi olagandisi bir sinaptik buyume ile onemli olcude iyilestirildi."
+ leader_trait_gifted_machine: "Yukseltildi"
+ leader_trait_gifted_machine_desc:1 "Bu birimin islevselligi deneysel bir yukseltmeyle onemli olcude iyilestirildi."
+
+ leader_trait_educator_hive:0 "Genisletilmis Bilgi"
+ leader_trait_educator_machine:0 "Genisletilmis Veri Bankalari"
+
+ leader_trait_fleet_organizer_hive:0 "Filo Organizatoru"
+ leader_trait_fleet_organizer_hive_desc:1 "Bu dugum filonun kapasitesini organize eder ve genisletir."
+ leader_trait_fleet_organizer_machine:0 "Filo Organizatoru"
+ leader_trait_fleet_organizer_machine_desc:1 "Bu birim filonun kapasitesini organize eder ve genisletir."
+
+ leader_trait_fleet_organizer_2_hive:0 "$leader_trait_fleet_organizer_hive$ II"
+ leader_trait_fleet_organizer_2_hive_desc:0 "$leader_trait_fleet_organizer_hive_desc$"
+ leader_trait_fleet_organizer_2_machine:0 "$leader_trait_fleet_organizer_machine$ II"
+ leader_trait_fleet_organizer_2_machine_desc:0 "$leader_trait_fleet_organizer_machine_desc$"
+
+ leader_trait_skirmisher_hive:0 "Avci"
+ leader_trait_skirmisher_hive_desc:0 "Bu dugum, filodaki tum gemilerin verimliligini artirir."
+ leader_trait_skirmisher_machine:0 "Avci"
+ leader_trait_skirmisher_machine_desc:1 "Bu dugum, gelismis catisma taktiklerini isleyerek filodaki tum gemilerin verimliligini artirir."
+
+ leader_trait_skirmisher_2_hive:0 "$leader_trait_skirmisher_hive$ II"
+ leader_trait_skirmisher_2_hive_desc:0 "$leader_trait_skirmisher_hive_desc$"
+ leader_trait_skirmisher_2_machine:0 "$leader_trait_skirmisher_machine$ II"
+ leader_trait_skirmisher_2_machine_desc:0 "$leader_trait_skirmisher_machine_desc$"
+
+ leader_trait_aggressive_hive:0 "Agresif Saldiri Modeli"
+ leader_trait_aggressive_hive_desc:1 "Bu [owner.GetIndividualName] filo savasinda agresif saldiri modellerini kullanir."
+ leader_trait_aggressive_machine:0 "Agresif Saldiri Modeli"
+ leader_trait_aggressive_machine_desc:1 "Bu birim filo savasinda agresif saldiri modellerini kullanir."
+
+ leader_trait_aggressive_2_hive:0 "$leader_trait_aggressive_hive$ II"
+ leader_trait_aggressive_2_hive_desc:0 "$leader_trait_aggressive_hive_desc$"
+ leader_trait_aggressive_2_machine:0 "$leader_trait_aggressive_machine$ II"
+ leader_trait_aggressive_2_machine_desc:0 "$leader_trait_aggressive_machine_desc$"
+
+ leader_trait_engineer_hive:0 "Otomatik Onarim Sistemleri"
+ leader_trait_engineer_hive_desc:1 "Bu [owner.GetIndividualName], yanasma alaninin disindaki gemi govdelerini onarmak icin otomatik sistemlerden yararlaniyor."
+ leader_trait_engineer_machine:0 "Otomatik Onarim Sistemleri"
+ leader_trait_engineer_machine_desc:1 "Bu unite, yanasma alaninin disindaki gemi govdelerini onarmak icin otomatik sistemlerden yararlaniyor."
+
+ leader_trait_engineer_2_hive:0 "$leader_trait_engineer_hive$ II"
+ leader_trait_engineer_2_hive_desc:0 "$leader_trait_engineer_hive_desc$"
+ leader_trait_engineer_2_machine:0 "$leader_trait_engineer_machine$ II"
+ leader_trait_engineer_2_machine_desc:0 "$leader_trait_engineer_machine_desc$"
+
+ leader_trait_annihilator_hive:0 "Yok Edici"
+ leader_trait_annihilator_hive_desc:1 "Bu [owner.GetIndividualName] gezegen savunmalarinin hizla yok edilmesine, kalelerin yerle bir edilmesine odaklaniyor."
+ leader_trait_annihilator_machine:0 "Yok Edici"
+ leader_trait_annihilator_machine_desc:1 "Bu birim gezegen savunmalarinin hizla yok edilmesine, kalelerin yerle bir edilmesine odaklaniyor."
+
+ leader_trait_artillerist_hive:0 "Topcu"
+ leader_trait_artillerist_hive_desc:0 "Bu [owner.GetIndividualName]'nin filonun silah sistemlerini calistirma yetenegi son derece isabetli ve olumculdur."
+ leader_trait_artillerist_machine:0 "Topcu"
+ leader_trait_artillerist_machine_desc:0 "Bu birimin filonun silah sistemlerini calistirma yetenegi son derece isabetli ve olumculdur."
+
+ leader_trait_artillerist_2_hive:0 "$leader_trait_artillerist_hive$ II"
+ leader_trait_artillerist_2_hive_desc:0 "$leader_trait_artillerist_hive_desc$"
+ leader_trait_artillerist_2_machine:0 "$leader_trait_artillerist_machine$ II"
+ leader_trait_artillerist_2_machine_desc:0 "$leader_trait_artillerist_machine_desc$"
+
+ leader_trait_commanding_presence_hive:0 "Komut Yapisi"
+ leader_trait_commanding_presence_hive_desc:1 "Bu [owner.GetIndividualName] buyuk filolarin bakimi ve komutasi konusunda uzmanlasmistir."
+ leader_trait_commanding_presence_machine:0 "Komut Ana Bilgisayari"
+ leader_trait_commanding_presence_machine_desc:1 "Bu birim buyuk filolarin bakimi ve komutasi konusunda uzmanlasmistir."
+
+ leader_trait_commanding_presence_2_hive:0 "$leader_trait_commanding_presence_hive$ II"
+ leader_trait_commanding_presence_2_hive_desc:0 "$leader_trait_commanding_presence_hive_desc$"
+ leader_trait_commanding_presence_2_machine:0 "$leader_trait_commanding_presence_machine$ II"
+ leader_trait_commanding_presence_2_machine_desc:0 "$leader_trait_commanding_presence_machine_desc$"
+
+ leader_trait_corsair_hive:0 "Sokucu"
+ leader_trait_corsair_hive_desc:0 "Bu [owner.GetIndividualName] dusman gemilerini parcalara ayirir ve degerli her seyi kurtarir."
+ leader_trait_corsair_machine:0 "Sokucu"
+ leader_trait_corsair_machine_desc:0 "Bu birim dusman gemilerini parcalara ayirir ve degerli olan her seyi kurtarir."
+
+ leader_trait_par_zealot_hive:0 "Uyarlanabilir Davranis"
+ leader_trait_par_zealot_hive_desc:0 "Bu [owner.GetIndividualName]'nin hayatta kalmamizi surdurmeye olan bagliligi, yalnizca dusmanlarimizin gudulerini ve itici guclerini anlama, [owner.GetGestaltEntityName]'nin yeteneklerini ogrenme ve gelistirme amaciyla anlama konusundaki susuzluguyla eslesiyor."
+ leader_trait_par_zealot_machine:0 "Uyarlanabilir Ogrenme Modelleri"
+ leader_trait_par_zealot_machine_desc:0 "Bu unite, bilincin hayatta kalmasini ve refahini saglamak amaciyla, dusman turlerin gudulerini ve itici guclerini analiz etmek uzere tasarlanmistir."
+
+ leader_trait_demolisher_hive:0 "Yikici"
+ leader_trait_demolisher_hive_desc:1 "Bu [owner.GetIndividualName] Yildizuslerini ve Savunma Platformlarini yok etme konusunda uzmanlasmistir."
+ leader_trait_demolisher_machine:0 "Yikici"
+ leader_trait_demolisher_machine_desc:1 "Bu birim Yildizuslerini ve Savunma Platformlarini yok etmek icin optimize edilmistir."
+
+ leader_trait_shipbreaker_hive:0 "Gemi sokucu"
+ leader_trait_shipbreaker_hive_desc:0 "Bu [owner.GetIndividualName] yok edilen dusman gemilerinden degerli alasimlari kurtarir."
+ leader_trait_shipbreaker_machine:0 "Gemi sokucu"
+ leader_trait_shipbreaker_machine_desc:0 "Bu birim, yok edilen dusman gemilerinden degerli alasimlari kurtarir."
+
+ leader_trait_shipbreaker_2_hive:0 "$leader_trait_shipbreaker_hive$ II"
+ leader_trait_shipbreaker_2_hive_desc:0 "$leader_trait_shipbreaker_hive_desc$"
+ leader_trait_shipbreaker_2_machine:0 "$leader_trait_shipbreaker_machine$ II"
+ leader_trait_shipbreaker_2_machine_desc:0 "$leader_trait_shipbreaker_machine_desc$"
+
+ leader_trait_artillery_focus_hive_desc:0 "Bu [owner.GetIndividualName] topcu silahlarinda uzmanlasmistir."
+ leader_trait_artillery_specialization_hive_desc:0 "$leader_trait_artillery_focus_hive_desc$"
+ leader_trait_artillery_focus_machine_desc:0 "Bu birim topcu silahlari konusunda uzmanlasmistir."
+ leader_trait_artillery_specialization_machine_desc:0 "$leader_trait_artillery_focus_machine_desc$"
+
+ leader_trait_carrier_focus_hive_desc:0 "Bu [owner.GetIndividualName] grev el sanatlarinda uzmanlasmistir."
+ leader_trait_carrier_specialization_hive_desc:0 "$leader_trait_carrier_focus_hive_desc$"
+ leader_trait_carrier_focus_machine_desc:0 "Bu birim saldiri el sanatlarinda uzmanlasmistir."
+ leader_trait_carrier_specialization_machine_desc:0 "$leader_trait_carrier_focus_machine_desc$"
+
+ leader_trait_rocketry_focus_hive_desc:0 "Bu [owner.GetIndividualName] patlayici silahlarda uzmanlasmistir."
+ leader_trait_rocketry_specialization_hive_desc:0 "$leader_trait_rocketry_focus_hive_desc$"
+ leader_trait_rocketry_focus_machine_desc:0 "Bu birim patlayici silahlar konusunda uzmanlasmistir."
+ leader_trait_rocketry_specialization_machine_desc:0 "$leader_trait_rocketry_focus_machine_desc$"
+
+ leader_trait_gunship_focus_hive_desc:0 "Bu [owner.GetIndividualName] savas gemileri konusunda uzmanlasmistir."
+ leader_trait_gunship_specialization_hive_desc:0 "$leader_trait_gunship_focus_hive_desc$"
+ leader_trait_gunship_focus_machine_desc:0 "Bu birim savas gemileri konusunda uzmanlasmistir."
+ leader_trait_gunship_specialization_machine_desc:0 "$leader_trait_gunship_focus_machine_desc$"
+
+ leader_trait_juryrigger_hive:1 "Juri Duzenleyicisi"
+ leader_trait_juryrigger_hive_desc:0 "Bu [owner.GetIndividualName], filosundaki gemileri onarmak icin yenilmis dusmanlarin enkazini kullaniyor."
+ leader_trait_juryrigger_machine:1 "Juri Duzenleyicisi"
+ leader_trait_juryrigger_machine_desc:0 "$leader_trait_juryrigger_hive_desc$"
+
+ leader_trait_juryrigger_2_hive:0 "$leader_trait_juryrigger_hive$ II"
+ leader_trait_juryrigger_2_hive_desc:0 "$leader_trait_juryrigger_hive_desc$"
+ leader_trait_juryrigger_2_machine:0 "$leader_trait_juryrigger_machine$ II"
+ leader_trait_juryrigger_2_machine_desc:0 "$leader_trait_juryrigger_machine_desc$"
+
+ leader_trait_surgical_bombardment_hive:0 "Cerrahi Bombardiman"
+ leader_trait_surgical_bombardment_hive_desc:1 "Hassas sensor verilerini kullanan bu [owner.GetIndividualName], minimum ikincil hasarla kara ordularina yikici saldirilar gerceklestirebilir."
+ leader_trait_surgical_bombardment_machine:0 "Cerrahi Bombardiman"
+ leader_trait_surgical_bombardment_machine_desc:1 "Hassas sensor verilerini kullanan bu birim, kara ordularina minimum ikincil hasarla yikici saldirilar gerceklestirebilir."
+
+ leader_trait_scholar_of_war_hive:1 "Taktik Analisti"
+ leader_trait_scholar_of_war_hive_desc:1 "Bu [owner.GetIndividualName] zaman icindeki performansini artirmak icin kapsamli savas verileri toplar."
+ leader_trait_scholar_of_war_machine:1 "Taktik Analisti"
+ leader_trait_scholar_of_war_machine_desc:1 "Bu birim, zaman icinde performansini artirmak icin kapsamli savas verileri toplar."
+
+ leader_trait_scholar_of_war_2_hive:0 "$leader_trait_scholar_of_war_hive$ II"
+ leader_trait_scholar_of_war_2_hive_desc:0 "$leader_trait_scholar_of_war_hive_desc$"
+ leader_trait_scholar_of_war_2_machine:0 "$leader_trait_scholar_of_war_machine$ II"
+ leader_trait_scholar_of_war_2_machine_desc:0 "$leader_trait_scholar_of_war_machine_desc$"
+
+ leader_trait_gale_speed_hive:0 "Firtina Hizi"
+ leader_trait_gale_speed_hive_desc:1 "Bu dugum, tum gemilerin isik alti hizini artirmak icin gelismis sensorler kullanir."
+ leader_trait_gale_speed_machine:0 "Firtina Hizi"
+ leader_trait_gale_speed_machine_desc:1 "Bu unite, tum gemilerin isik alti hizini artirmak icin gelismis sensorler kullanir."
+
+ leader_trait_gale_speed_2_hive:0 "$leader_trait_gale_speed_hive$ II"
+ leader_trait_gale_speed_2_hive_desc:0 "$leader_trait_gale_speed_hive_desc$"
+ leader_trait_gale_speed_2_machine:0 "$leader_trait_gale_speed_machine$ II"
+ leader_trait_gale_speed_2_machine_desc:0 "$leader_trait_gale_speed_machine_desc$"
+
+ trait_ruler_fortifier_hive:0 "Guclendirici"
+ trait_ruler_fortifier_hive_desc:0 "Bu baglanti noktasi, Yildizuslerinin ve Savunma Platformlarinin daha dusuk maliyetle insa edilmesine olanak taniyan savunma onlemlerinde uzmanlasmistir."
+ trait_ruler_fortifier_machine:0 "Guclendirici"
+ trait_ruler_fortifier_machine_desc:1 "Bu birim, Yildizuslerinin ve Savunma Platformlarinin daha dusuk maliyetle insa edilmesine olanak taniyan savunma onlemlerinde uzmanlasmistir."
+
+ trait_ruler_fortifier_2_hive:0 "$trait_ruler_fortifier_hive$ II"
+ trait_ruler_fortifier_2_hive_desc:0 "$trait_ruler_fortifier_hive_desc$"
+ trait_ruler_fortifier_2_machine:0 "$trait_ruler_fortifier_machine$ II"
+ trait_ruler_fortifier_2_machine_desc:0 "$trait_ruler_fortifier_machine_desc$"
+
+ leader_trait_armada_logistician_hive:0 "Armada Lojistikcisi"
+ leader_trait_armada_logistician_hive_desc:1 "Bu dugum, gemiler arasinda degistirilebilir moduller ve onarim [owner.GetIndividualNamePlural] ile filo bakimini optimize eder."
+ leader_trait_armada_logistician_machine:0 "Armada Lojistikcisi"
+ leader_trait_armada_logistician_machine_desc:1 "Bu unite, gemiler ve onarim dronlari arasindaki degistirilebilir modullerle filo bakimini optimize eder."
+
+ leader_trait_armada_logistician_2_hive:0 "$leader_trait_armada_logistician_hive$ II"
+ leader_trait_armada_logistician_2_hive_desc:0 "$leader_trait_armada_logistician_hive_desc$"
+ leader_trait_armada_logistician_2_machine:0 "$leader_trait_armada_logistician_machine$ II"
+ leader_trait_armada_logistician_2_machine_desc:0 "$leader_trait_armada_logistician_machine_desc$"
+
+ trait_ruler_military_pioneer_hive:0 "Moduler Gemi Semalari"
+ trait_ruler_military_pioneer_hive_desc:1 "Bu dugum, yukseltme ve insaat maliyetlerini azaltan moduler gemi semalarini korur ve gelistirir."
+ trait_ruler_military_pioneer_machine:0 "Moduler Gemi Semalari"
+ trait_ruler_military_pioneer_machine_desc:1 "Bu birim, yukseltme ve insaat maliyetlerini azaltan moduler gemi semalarini korur ve gelistirir."
+
+ trait_ruler_military_pioneer_2_hive:0 "$trait_ruler_military_pioneer_hive$ II"
+ trait_ruler_military_pioneer_2_hive_desc:0 "$trait_ruler_military_pioneer_hive_desc$"
+ trait_ruler_military_pioneer_2_machine:0 "$trait_ruler_military_pioneer_machine$ II"
+ trait_ruler_military_pioneer_2_machine_desc:0 "$trait_ruler_military_pioneer_machine_desc$"
+
+ leader_trait_defence_engineer_hive:0 "Savunma Platform Muhendisligi"
+ leader_trait_defence_engineer_hive_desc:1 "Bu dugum, Savunma Platformlarina optimize edilmis yukseltmeler saglar."
+ leader_trait_defence_engineer_machine:0 "Savunma Platform Muhendisligi"
+ leader_trait_defence_engineer_machine_desc:1 "Bu birim Savunma Platformlarina optimize edilmis yukseltmeler saglar."
+
+ leader_trait_defence_engineer_2_hive:0 "$leader_trait_defence_engineer_hive$ II"
+ leader_trait_defence_engineer_2_hive_desc:0 "$leader_trait_defence_engineer_hive_desc$"
+ leader_trait_defence_engineer_2_machine:0 "$leader_trait_defence_engineer_machine$ II"
+ leader_trait_defence_engineer_2_machine_desc:0 "$leader_trait_defence_engineer_machine_desc$"
+
+ leader_trait_spycraft_hive: "Istihbarat Toplama"
+ leader_trait_spycraft_hive_desc:1 "Bu dugum, devam eden casusluk operasyonlarindan toplanan bilgileri isler."
+ leader_trait_spycraft_machine:0 "Casusluk Alt Programlari"
+ leader_trait_spycraft_machine_desc:1 "Bu dugum, devam eden casusluk operasyonlarindan toplanan bilgileri isler."
+
+ leader_trait_spycraft_2_hive:0 "$leader_trait_spycraft_hive$ II"
+ leader_trait_spycraft_2_hive_desc:0 "$leader_trait_spycraft_hive_desc$"
+ leader_trait_spycraft_2_machine:0 "$leader_trait_spycraft_machine$ II"
+ leader_trait_spycraft_2_machine_desc:0 "$leader_trait_spycraft_machine_desc$"
+
+ leader_trait_butcher_hive:0 "Yok edici"
+ leader_trait_butcher_hive_desc:1 "Bu [owner.GetIndividualName], ordulari onemli ikincil hasara neden olan amansiz ve yikici saldirilarla serbest birakir."
+ leader_trait_butcher_machine:0 "Yok edici"
+ leader_trait_butcher_machine_desc:1 "Bu birim, onemli ikincil hasara neden olan amansiz ve yikici saldirilarla ordulari serbest birakir."
+
+ leader_trait_butcher_2_hive:0 "$leader_trait_butcher_hive$ II"
+ leader_trait_butcher_2_hive_desc:0 "$leader_trait_butcher_hive_desc$"
+ leader_trait_butcher_2_machine:0 "$leader_trait_butcher_machine$ II"
+ leader_trait_butcher_2_machine_desc:0 "$leader_trait_butcher_machine_desc$"
+
+ leader_trait_butcher_3_hive:0 "$leader_trait_butcher_hive$ III"
+ leader_trait_butcher_3_hive_desc:0 "$leader_trait_butcher_hive_desc$"
+ leader_trait_butcher_3_machine:0 "$leader_trait_butcher_machine$ III"
+ leader_trait_butcher_3_machine_desc:0 "$leader_trait_butcher_machine_desc$"
+
+ trait_ruler_investor_hive:0 "Optimize Edici"
+ trait_ruler_investor_hive_desc:1 "Bu dugum, calisan [owner.GetIndividualNamePlural]'nin potansiyelini en ust duzeye cikarmaktan sorumludur."
+ trait_ruler_investor_2_hive:0 "$trait_ruler_investor_hive$ II"
+ trait_ruler_investor_2_hive_desc:0 "$trait_ruler_investor_hive_desc$"
+ trait_ruler_investor_3_hive:0 "$trait_ruler_investor_hive$ III"
+ trait_ruler_investor_3_hive_desc:0 "$trait_ruler_investor_hive_desc$"
+
+ trait_ruler_investor_machine:0 "Is Optimizasyon Birimi"
+ trait_ruler_investor_machine_desc:1 "Bu birim, calisan birimlerinin potansiyelini en ust duzeye cikarmaktan sorumludur."
+ trait_ruler_investor_2_machine:0 "$trait_ruler_investor_machine$ II"
+ trait_ruler_investor_2_machine_desc:0 "$trait_ruler_investor_machine_desc$"
+ trait_ruler_investor_3_machine:0 "$trait_ruler_investor_machine$ III"
+ trait_ruler_investor_3_machine_desc:0 "$trait_ruler_investor_machine_desc$"
+
+ leader_trait_army_logistician_hive:0 "Ordu Lojistikcisi"
+ leader_trait_army_logistician_hive_desc:1 "Bu [owner.GetIndividualName] ordunun bakimini azaltan rutinlere bagli kaliyor."
+ leader_trait_army_logistician_machine:0 "Ordu Lojistikcisi"
+ leader_trait_army_logistician_machine_desc:1 "Bu birim ordunun bakimini azaltan rutinlere bagli kaliyor."
+
+ leader_trait_army_logistician_2_hive:0 "$leader_trait_army_logistician_hive$ II"
+ leader_trait_army_logistician_2_hive_desc:0 "$leader_trait_army_logistician_hive_desc$"
+ leader_trait_army_logistician_2_machine:0 "$leader_trait_army_logistician_machine$ II"
+ leader_trait_army_logistician_2_machine_desc:0 "$leader_trait_army_logistician_machine_desc$"
+
+ leader_trait_restrained_hive: "Hesaplaniyor"
+ leader_trait_restrained_hive_desc:1 "Bu [owner.GetIndividualName] ikincil hasari en aza indiren taktiksel saldirilari hesaplar."
+ leader_trait_restrained_machine: "Hesaplaniyor"
+ leader_trait_restrained_machine_desc:1 "Bu birim ikincil hasari en aza indirecek taktiksel saldirilari hesaplar."
+
+ leader_trait_restrained_2_hive:0 "$leader_trait_restrained_hive$ II"
+ leader_trait_restrained_2_hive_desc:0 "$leader_trait_restrained_hive_desc$"
+ leader_trait_restrained_2_machine:0 "$leader_trait_restrained_machine$ II"
+ leader_trait_restrained_2_machine_desc:0 "$leader_trait_restrained_machine_desc$"
+
+ leader_trait_restrained_3_hive:0 "$leader_trait_restrained_hive$ III"
+ leader_trait_restrained_3_hive_desc:0 "$leader_trait_restrained_hive_desc$"
+ leader_trait_restrained_3_machine:0 "$leader_trait_restrained_machine$ III"
+ leader_trait_restrained_3_machine_desc:0 "$leader_trait_restrained_machine_desc$"
+
+ leader_trait_inspiring_hive: "kararli"
+ leader_trait_inspiring_hive_desc:1 "Bu [owner.GetIndividualName] tarafindan kontrol edilen ordular moral kaybina karsi dayaniklidir."
+
+ leader_trait_inspiring_2_hive:0 "$leader_trait_inspiring_hive$ II"
+ leader_trait_inspiring_2_hive_desc:0 "$leader_trait_inspiring_hive_desc$"
+
+ leader_trait_glory_seeker_hive:0 "Kolektif Irade"
+ leader_trait_glory_seeker_hive_desc:1 "Bu dugum tarafindan kontrol edilen ordular mukemmel bir koordinasyon icinde hareket eder."
+ leader_trait_glory_seeker_machine:0 "Kolektif Irade"
+ leader_trait_glory_seeker_machine_desc:1 "Bu birimin kontrol ettigi ordular mukemmel bir uyum icinde hareket eder."
+
+ leader_trait_glory_seeker_2_hive:0 "$leader_trait_glory_seeker_hive$ II"
+ leader_trait_glory_seeker_2_hive_desc:0 "$leader_trait_glory_seeker_hive_desc$"
+ leader_trait_glory_seeker_2_machine:0 "$leader_trait_glory_seeker_machine$ II"
+ leader_trait_glory_seeker_2_machine_desc:0 "$leader_trait_glory_seeker_machine_desc$"
+
+ leader_trait_dreaded_hive:0 "moral bozucu"
+ leader_trait_dreaded_hive_desc:1 "Bu [owner.GetIndividualName] tarafindan kontrol edilen ordular dusmanin moralini bozmada mukemmeldir."
+ leader_trait_dreaded_machine:0 "moral bozucu"
+ leader_trait_dreaded_machine_desc:1 "Bu birim tarafindan kontrol edilen ordular dusmanin moralini bozma konusunda mukemmeldir."
+
+ leader_trait_dreaded_2_hive:0 "$leader_trait_dreaded_hive$ II"
+ leader_trait_dreaded_2_hive_desc:0 "$leader_trait_dreaded_hive_desc$"
+ leader_trait_dreaded_2_machine:0 "$leader_trait_dreaded_machine$ II"
+ leader_trait_dreaded_2_machine_desc:0 "$leader_trait_dreaded_machine_desc$"
+
+ leader_trait_hardy_hive: "Cesur"
+ leader_trait_hardy_hive_desc:1 "Bu [owner.GetIndividualName] tarafindan kontrol edilen ordular hasara karsi oldukca dayaniklidir."
+ leader_trait_hardy_machine: "Cesur"
+ leader_trait_hardy_machine_desc:1 "Bu birim tarafindan kontrol edilen ordular hasara karsi oldukca dayaniklidir."
+
+ leader_trait_hardy_2_hive:0 "$leader_trait_hardy_hive$ II"
+ leader_trait_hardy_2_hive_desc:0 "$leader_trait_hardy_hive_desc$"
+ leader_trait_hardy_2_machine:0 "$leader_trait_hardy_machine$ II"
+ leader_trait_hardy_2_machine_desc:0 "$leader_trait_hardy_machine_desc$"
+
+ leader_trait_heavy_hitter_hive:0 "Agir Vurucu"
+ leader_trait_heavy_hitter_hive_desc:1 "Bu [owner.GetIndividualName] dusmana buyuk hasar vermek icin agir saldiri taktikleri kullanir."
+ leader_trait_heavy_hitter_machine:0 "Agir Vurucu"
+ leader_trait_heavy_hitter_machine_desc:1 "Bu birim, dusmana buyuk hasar vermek icin agir saldiri taktikleri kullanir."
+
+ leader_trait_heavy_hitter_2_hive:0 "$leader_trait_heavy_hitter_hive$ II"
+ leader_trait_heavy_hitter_2_hive_desc:0 "$leader_trait_heavy_hitter_hive_desc$"
+ leader_trait_heavy_hitter_2_machine:0 "$leader_trait_heavy_hitter_machine$ II"
+ leader_trait_heavy_hitter_2_machine_desc:0 "$leader_trait_heavy_hitter_machine_desc$"
+
+ leader_trait_scrambler_hive:0 "Karistirici"
+ leader_trait_scrambler_hive_desc:1 "Bu [owner.GetIndividualName] dusman kolonilerini isgal ederken iletisimleri ve sensorleri karistirir."
+ leader_trait_scrambler_machine:0 "Karistirici"
+ leader_trait_scrambler_machine_desc:1 "Bu birim, dusman kolonilerini isgal ederken iletisim ve sensorleri karistirir."
+
+ #leader_trait_kidnapper_machine: "Enslaver"
+ #leader_trait_kidnapper_machine_desc: "This unit captures and enslaves parts of the enemy population when occupying a planet."
+
+ #leader_trait_kidnapper_2_machine: "$leader_trait_kidnapper_machine$ II"
+ #leader_trait_kidnapper_2_machine_desc: "$leader_trait_kidnapper_machine_desc$"
+
+ trait_ruler_deep_connections_hive:0 "Derin Zihin"
+ trait_ruler_deep_connections_hive_desc:1 "Kolektif bilincin labirent aginda zahmetsizce gezinen bu dugum, uyumlu isbirligini tesvik eder."
+ trait_ruler_deep_connections_2_hive:0 "$trait_ruler_deep_connections_hive$ II"
+ trait_ruler_deep_connections_2_hive_desc:0 "$trait_ruler_deep_connections_hive_desc$"
+
+ trait_ruler_deep_connections_machine:0 "Derin Analiz Alt Programi"
+ trait_ruler_deep_connections_machine_desc:1 "Kolektif agin labirent aginda zahmetsizce gezinen bu unite, uyumlu bir arayuz saglar."
+ trait_ruler_deep_connections_2_machine:0 "$trait_ruler_deep_connections_machine$ II"
+ trait_ruler_deep_connections_2_machine_desc:0 "$trait_ruler_deep_connections_machine_desc$"
+
+ leader_trait_interrogator_hive:0 "Sorgulayici"
+ leader_trait_interrogator_hive_desc:1 "Bu [owner.GetIndividualName] isgal altindaki nufuslar uzerinde ozel sorgulama teknikleri kullaniyor. Toplanan veriler devam eden istihbarat operasyonlarina yardimci olur."
+ leader_trait_interrogator_machine:0 "Sorgulayici"
+ leader_trait_interrogator_machine_desc:1 "Bu birim isgal altindaki nufus uzerinde ozel sorgulama teknikleri kullaniyor. Toplanan veriler devam eden istihbarat operasyonlarina yardimci olur."
+
+ leader_trait_interrogator_2_hive:0 "$leader_trait_interrogator_hive$ II"
+ leader_trait_interrogator_2_hive_desc:0 "$leader_trait_interrogator_hive_desc$"
+ leader_trait_interrogator_2_machine:0 "$leader_trait_interrogator_machine$ II"
+ leader_trait_interrogator_2_machine_desc:0 "$leader_trait_interrogator_machine_desc$"
+
+ leader_trait_crusader_hive:0 "Guclu Feromonlar"
+ leader_trait_crusader_hive_desc:0 "Bu [owner.GetIndividualName] aktif savascilara sakinlestirici feromonlar salgilayan degistirilmis bir beze sahiptir."
+ leader_trait_crusader_2_hive:0 "$leader_trait_crusader_hive$ II"
+ leader_trait_crusader_2_hive_desc:0 "$leader_trait_crusader_hive_desc$"
+ leader_trait_crusader_machine:0 "Taktisyen"
+ leader_trait_crusader_machine_desc:0 "Birim, aktif savas birimlerinde taktiksel uyumu destekleyen degistirilmis bir yazilima sahiptir."
+ leader_trait_crusader_2_machine:0 "$leader_trait_crusader_machine$ II"
+ leader_trait_crusader_2_machine_desc:0 "$leader_trait_crusader_machine_desc$"
+
+ leader_trait_industrial_espionage_hive:0 "Tekno-Sokucu"
+ leader_trait_industrial_espionage_hive_desc:1 "Bu [owner.GetIndividualName] bir dusman kolonisini isgal ettiginde uzayli teknolojisini parcalara ayirir."
+ leader_trait_industrial_espionage_machine:0 "Tekno-Cikarici"
+ leader_trait_industrial_espionage_machine_desc:1 "Bu birim, bir dusman kolonisini isgal ettiginde uzayli teknolojisini parcalara ayirir."
+
+ leader_trait_industrial_espionage_2_hive:0 "$leader_trait_industrial_espionage_hive$ II"
+ leader_trait_industrial_espionage_2_hive_desc:0 "$leader_trait_industrial_espionage_hive_desc$"
+ leader_trait_industrial_espionage_2_machine:0 "$leader_trait_industrial_espionage_machine$ II"
+ leader_trait_industrial_espionage_2_machine_desc:0 "$leader_trait_industrial_espionage_machine_desc$"
+
+ leader_trait_warden_hive:0 "gardiyan"
+ leader_trait_warden_hive_desc:1 "Bu [owner.GetIndividualName] gezegenin korunmasina yardimci olacak bircok savunma ordusuna komuta ediyor."
+ leader_trait_warden_machine:0 "gardiyan"
+ leader_trait_warden_machine_desc:1 "Bu birim, gezegenin korunmasina yardimci olacak cesitli savunma ordularina komuta ediyor."
+
+ leader_trait_warden_2_hive:0 "$leader_trait_warden_hive$ II"
+ leader_trait_warden_2_hive_desc:0 "$leader_trait_warden_hive_desc$"
+ leader_trait_warden_2_machine:0 "$leader_trait_warden_machine$ II"
+ leader_trait_warden_2_machine_desc:0 "$leader_trait_warden_machine_desc$"
+
+ leader_trait_reinforcer_hive:0 "Guclendirici"
+ leader_trait_reinforcer_hive_desc:1 "Bu [owner.GetIndividualName] savunma savasina odaklanarak hasarli savas birimlerini guclendirir."
+ leader_trait_reinforcer_machine:0 "Guclendirici"
+ leader_trait_reinforcer_machine_desc:1 "Bu birim, savunma savasina odaklanarak hasarli savas birimlerini guclendirmek icin ozel komuta protokolleri kullanir."
+
+ leader_trait_reinforcer_2_hive:0 "$leader_trait_reinforcer_hive$ II"
+ leader_trait_reinforcer_2_hive_desc:0 "$leader_trait_reinforcer_hive_desc$"
+ leader_trait_reinforcer_2_machine:0 "$leader_trait_reinforcer_machine$ II"
+ leader_trait_reinforcer_2_machine_desc:0 "$leader_trait_reinforcer_machine_desc$"
+
+ leader_trait_guardian_hive:0 "Gardiyan"
+ leader_trait_guardian_hive_desc:1 "Bu [owner.GetIndividualName] sistemdeki Yildiz Ussu'nu ve Savunma Platformlarini kontrol ederek savunma yeteneklerini artirir."
+ leader_trait_guardian_machine:0 "Gardiyan"
+ leader_trait_guardian_machine_desc:0 "Bu birim kendisini sistemdeki Yildiz Ussu'ne ve Savunma Platformlarina baglayarak savunma yeteneklerini artirir."
+
+ leader_trait_guardian_2_hive:0 "$leader_trait_guardian_hive$ II"
+ leader_trait_guardian_2_hive_desc:0 "$leader_trait_guardian_hive_desc$"
+ leader_trait_guardian_2_machine:0 "$leader_trait_guardian_machine$ II"
+ leader_trait_guardian_2_machine_desc:0 "$leader_trait_guardian_machine_desc$"
+
+ leader_trait_conscripter_hive:0 "Ordu Buyumesi"
+ leader_trait_conscripter_hive_desc:1 "Bu [owner.GetIndividualName] gezegendeki ordunun buyume hizini artirir ve yeni askerlere gelismis savas komutlari asilar."
+ leader_trait_conscripter_machine:0 "Ordu Montajcisi"
+ leader_trait_conscripter_machine_desc:1 "Bu birim, gezegendeki ordu uretim hizini artirir ve gelismis taktik savas protokollerini yeni savas birimlerine yukler."
+
+ trait_ruler_from_the_ranks_hive:0 "Savas Bilgisi"
+ trait_ruler_from_the_ranks_hive_desc:1 "Bu dugum, tum kara muharebe birimlerinin verimliligini ve ogrenme yetenegini artirir."
+ trait_ruler_from_the_ranks_machine:0 "Savas Bilgisi"
+ trait_ruler_from_the_ranks_machine_desc:1 "Bu birim, tum kara muharebe birimlerinin verimliligini ve ogrenme yetenegini artirir."
+
+ trait_ruler_recruiter_hive:0 "Istilaci"
+ trait_ruler_recruiter_hive_desc:1 "Bu baglanti noktasi, ordularin yuksek hizda ve dusuk maliyetle buyumesine olanak taniyan istila dongulerinde uzmanlasmistir."
+ trait_ruler_recruiter_machine:0 "Savas Toplantisi Protokolleri"
+ trait_ruler_recruiter_machine_desc:1 "Bu birim, ordularin yuksek hizda ve dusuk maliyetle insa edilmesini mumkun kilan montaj protokollerini ileri surer."
+
+ leader_trait_science_communicator_hive:0 "Bilim Borusu"
+ leader_trait_science_communicator_hive_desc:1 "Surekli yeni bilgi akisiyla bu dugum, diger lider [owner.GetIndividualNamePlural]'nin bilim ciktisini gelistirir."
+ leader_trait_science_communicator_machine:0 "Bilim Birimi Yukselticisi"
+ leader_trait_science_communicator_machine_desc:1 "Surekli yeni bilgi akisiyla bu birim, diger lider birimlerin bilimsel ciktilarini gelistirir."
+
+ leader_trait_science_communicator_2_hive:0 "$leader_trait_science_communicator_hive$ II"
+ leader_trait_science_communicator_2_hive_desc:0 "$leader_trait_science_communicator_hive_desc$"
+ leader_trait_science_communicator_2_machine:0 "$leader_trait_science_communicator_machine$ II"
+ leader_trait_science_communicator_2_machine_desc:0 "$leader_trait_science_communicator_machine_desc$"
+
+ leader_trait_carefree_hive: "Hizli"
+ leader_trait_carefree_hive_desc:1 "Bu [owner.GetIndividualName], bilinmeyen bir olguyu arastirirken verileri verimli bir sekilde inceler."
+ leader_trait_carefree_machine:0 "Hizli Hesaplamalar"
+ leader_trait_carefree_machine_desc:1 "Bu birim, bilinmeyen bir olguyu arastirirken verileri verimli bir sekilde inceler."
+
+ leader_trait_carefree_2_hive:0 "$leader_trait_carefree_hive$ II"
+ leader_trait_carefree_2_hive_desc:0 "$leader_trait_carefree_hive_desc$"
+ leader_trait_carefree_2_machine:0 "$leader_trait_carefree_machine$ II"
+ leader_trait_carefree_2_machine_desc:0 "$leader_trait_carefree_machine_desc$"
+
+ leader_trait_civil_engineer_hive:0 "Mimari Zihin"
+ leader_trait_civil_engineer_hive_desc:0 "Bu [owner.GetIndividualName] ilcelerin ve binalarin insaat suresini azaltir."
+ leader_trait_civil_engineer_machine:0 "Mimari Hesaplamalar"
+ leader_trait_civil_engineer_machine_desc:0 "Bu birim, bolgelerin ve binalarin insaat suresini azaltmak icin gelismis hesaplamalar kullanir."
+
+ leader_trait_civil_engineer_2_hive:0 "$leader_trait_civil_engineer_hive$ II"
+ leader_trait_civil_engineer_2_hive_desc:0 "$leader_trait_civil_engineer_hive_desc$"
+ leader_trait_civil_engineer_2_machine:0 "$leader_trait_civil_engineer_machine$ II"
+ leader_trait_civil_engineer_2_machine_desc:0 "$leader_trait_civil_engineer_machine_desc$"
+
+ leader_trait_collaborator_hive:0 "Sinaps Baglantisi"
+ leader_trait_collaborator_hive_desc:1 "Bu [owner.GetIndividualName], [owner.GetGovernmentName]'nin diger bolumleriyle bilgi paylasiminda etkilidir."
+ leader_trait_collaborator_machine:0 "Bilgisayar Baglantisi"
+ leader_trait_collaborator_machine_desc:1 "Bu birim, agin diger bolumleriyle bilgi paylasiminda etkilidir."
+
+ leader_trait_collaborator_2_hive:0 "$leader_trait_collaborator_hive$ II"
+ leader_trait_collaborator_2_hive_desc:0 "$leader_trait_collaborator_hive_desc$"
+ leader_trait_collaborator_2_machine:0 "$leader_trait_collaborator_machine$ II"
+ leader_trait_collaborator_2_machine_desc:0 "$leader_trait_collaborator_machine_desc$"
+
+ leader_trait_engineering_focus_hive:0 "Muhendislik Odagi"
+ leader_trait_engineering_focus_hive_desc:0 "Bu dugum Muhendislik arastirmalarina odaklanir."
+ leader_trait_engineering_focus_machine:0 "Muhendislik Odagi"
+ leader_trait_engineering_focus_machine_desc:1 "Bu birim Muhendislik arastirmalarina odaklanmaktadir."
+
+ leader_trait_engineering_focus_2_hive:0 "$leader_trait_engineering_focus_hive$ II"
+ leader_trait_engineering_focus_2_hive_desc:0 "$leader_trait_engineering_focus_hive_desc$"
+ leader_trait_engineering_focus_2_machine:0 "$leader_trait_engineering_focus_machine$ II"
+ leader_trait_engineering_focus_2_machine_desc:0 "$leader_trait_engineering_focus_machine_desc$"
+
+ trait_ruler_explorer_hive:0 "Anormallik Anlayisi"
+ trait_ruler_explorer_hive_desc:1 "Bu dugum, kozmosun duzensizliklerini arastirmaya cok iyi uyarlanmistir."
+ trait_ruler_explorer_machine:0 "Anormallik Isleme"
+ trait_ruler_explorer_machine_desc:1 "Bu birim kozmosun duzensizliklerini arastirmaya cok iyi adapte olmus durumda."
+
+ trait_ruler_explorer_2_hive:0 "$trait_ruler_explorer_hive$ II"
+ trait_ruler_explorer_2_hive_desc:0 "$trait_ruler_explorer_hive_desc$"
+ trait_ruler_explorer_2_machine:0 "$trait_ruler_explorer_machine$ II"
+ trait_ruler_explorer_2_machine_desc:0 "$trait_ruler_explorer_machine_desc$"
+
+ trait_ruler_expansionist_hive:1 "Genisleme Amacli"
+ trait_ruler_expansionist_hive_desc: "Bu dugum yildizlara erisimimizi daha da ileriye tasiyacak sekilde uyarlanmistir."
+ trait_ruler_expansionist_machine:0 "Hesaplanan Genisleme"
+ trait_ruler_expansionist_machine_desc: "Bu birim yildizlara ulasmamizi daha da ileriye tasiyacak sekilde uyarlandi."
+
+ trait_ruler_expansionist_2_hive:0 "$trait_ruler_expansionist_hive$ II"
+ trait_ruler_expansionist_2_hive_desc:0 "$trait_ruler_expansionist_hive_desc$"
+ trait_ruler_expansionist_2_machine:0 "$trait_ruler_expansionist_machine$ II"
+ trait_ruler_expansionist_2_machine_desc:0 "$trait_ruler_expansionist_machine_desc$"
+
+ leader_trait_experimenter_hive:0 "Deneyci"
+ leader_trait_experimenter_hive_desc:1 "Bu [owner.GetIndividualName]'nin devam eden deneyleri [owner.GetGestaltEntityName] icin bir nimettir."
+ leader_trait_experimenter_machine:0 "Deneysel Simulasyonlar"
+ leader_trait_experimenter_machine_desc:1 "Bu birimin deneysel simulasyonlari ag icin bir nimettir."
+
+ leader_trait_experimenter_2_hive:0 "$leader_trait_experimenter_hive$ II"
+ leader_trait_experimenter_2_hive_desc:0 "$leader_trait_experimenter_hive_desc$"
+ leader_trait_experimenter_2_machine:0 "$leader_trait_experimenter_machine$ II"
+ leader_trait_experimenter_2_machine_desc:0 "$leader_trait_experimenter_machine_desc$"
+
+ leader_trait_inquisitive_hive:0 "Genisletilmis Zeka"
+ leader_trait_inquisitive_hive_desc:1 "Bu dugumun genisletilmis sinapslari teknolojik arastirmalara yeni bir yon sunuyor."
+ leader_trait_inquisitive_machine:0 "Analitik"
+ leader_trait_inquisitive_machine_desc:1 "Bu birimin analitik yazilimi teknolojik arastirmalara yeni bir yon sunuyor."
+
+ leader_trait_insightful_hive: "Anlayisli"
+ leader_trait_insightful_hive_desc:1 "Bu [owner.GetIndividualName] anormallik verilerinin ayrintili analizini gerceklestirir."
+ leader_trait_insightful_machine: "gozlemci"
+ leader_trait_insightful_machine_desc:1 "Bu birim anormallik verilerinin ayrintili analizini gerceklestirir."
+ leader_trait_insightful_2_hive:0 "$leader_trait_insightful_hive$ II"
+ leader_trait_insightful_2_hive_desc:0 "$leader_trait_insightful_hive_desc$"
+ leader_trait_insightful_2_machine:0 "$leader_trait_insightful_machine$ II"
+ leader_trait_insightful_2_machine_desc:0 "$leader_trait_insightful_machine_desc$"
+
+ leader_trait_maniacal_hive:0 "Sinirsel Hiz Asirtma"
+ leader_trait_maniacal_hive_desc:1 "Bu dugum beklenen sinirlarin otesinde calismaya tesvik edilerek arastirma ciktisi artirilir."
+ leader_trait_maniacal_machine: "Hiz asirtmali"
+ leader_trait_maniacal_machine_desc:1 "Bu birim onerilen sinirlarin otesine gecerek arastirma ciktisini artirir."
+
+ leader_trait_maniacal_2_hive:0 "$leader_trait_maniacal_hive$ II"
+ leader_trait_maniacal_2_hive_desc:0 "$leader_trait_maniacal_hive_desc$"
+ leader_trait_maniacal_2_machine:0 "$leader_trait_maniacal_machine$ II"
+ leader_trait_maniacal_2_machine_desc:0 "$leader_trait_maniacal_machine_desc$"
+
+ leader_trait_manufacturer_hive:0 "Destekli Bakim"
+ leader_trait_manufacturer_hive_desc:1 "Bu [owner.GetIndividualName] populasyonun bakimina ve islevine yardimci olur."
+ leader_trait_manufacturer_machine:0 "Destekli Bakim"
+ leader_trait_manufacturer_machine_desc:1 "Bu unite planeter makine unitesinin bakimina ve islevine yardimci olur."
+
+ leader_trait_manufacturer_2_hive:0 "$leader_trait_manufacturer_hive$ II"
+ leader_trait_manufacturer_2_hive_desc:0 "$leader_trait_manufacturer_hive_desc$"
+ leader_trait_manufacturer_2_machine:0 "$leader_trait_manufacturer_machine$ II"
+ leader_trait_manufacturer_2_machine_desc:0 "$leader_trait_manufacturer_machine_desc$"
+
+ leader_trait_meticulous_hive: "Titiz"
+ leader_trait_meticulous_hive_desc:1 "Bu [owner.GetIndividualName] ozellikle aciklanamayan olaylari arastirirken kapsamlidir."
+ leader_trait_meticulous_machine: "Titiz Hesaplamalar"
+ leader_trait_meticulous_machine_desc:1 "Bu unite aciklanamayan olaylari incelemek icin gelismis alt programlara sahiptir."
+
+ leader_trait_meticulous_2_hive:0 "$leader_trait_meticulous_hive$ II"
+ leader_trait_meticulous_2_hive_desc:0 "$leader_trait_meticulous_hive_desc$"
+ leader_trait_meticulous_2_machine:0 "$leader_trait_meticulous_machine$ II"
+ leader_trait_meticulous_2_machine_desc:0 "$leader_trait_meticulous_machine_desc$"
+
+ leader_trait_roamer_hive:0 "Katalogcu"
+ leader_trait_roamer_hive_desc:1 "Bu [owner.GetIndividualName] ozellikle yildizlararasi verileri kataloglamak icin uretildi."
+ leader_trait_roamer_machine:0 "Katalogcu"
+ leader_trait_roamer_machine_desc:1 "Bu birim ozellikle yildizlararasi verileri kataloglamak icin tasarlandi."
+
+ leader_trait_roamer_2_hive:0 "$leader_trait_roamer_hive$ II"
+ leader_trait_roamer_2_hive_desc:0 "$leader_trait_roamer_hive_desc$"
+ leader_trait_roamer_2_machine:0 "$leader_trait_roamer_machine$ II"
+ leader_trait_roamer_2_machine_desc:0 "$leader_trait_roamer_machine_desc$"
+
+ leader_trait_salvager_hive:0 "$leader_trait_salvager$"
+ leader_trait_salvager_hive_desc: "$leader_trait_salvager_desc$"
+ leader_trait_salvager_hive_regular_desc:1 "Bu [owner.GetIndividualName] gemileri enkazdan kurtarma konusunda mukemmeldir."
+ leader_trait_salvager_machine:0 "$leader_trait_salvager$"
+ leader_trait_salvager_machine_desc: "$leader_trait_salvager_desc$"
+ leader_trait_salvager_machine_regular_desc:1 "Bu unitede optimize edilmis gemi enkazi kurtarma protokolleri kuruludur."
+
+ leader_trait_slippery_hive: "kaygan"
+ leader_trait_slippery_hive_desc:0 "Bu [owner.GetIndividualName] onu tehlikeden uzak tutan keskin icgudulere sahiptir."
+ leader_trait_slippery_machine:0 "Acil Durum Protokolleri"
+ leader_trait_slippery_machine_desc:0 "Bu unite kendisini tehlikeden uzak tutan gelismis acil durum protokollerini takip eder."
+
+ leader_trait_surveyor_hive:0 "Gezegen Izleme"
+ leader_trait_surveyor_hive_desc:1 "Bu [owner.GetIndividualName] gezegen yuvalarindaki kaynak ciktisini iyilestirmek icin uzmanlasmistir."
+ leader_trait_surveyor_machine:0 "Gezegen Izleme"
+ leader_trait_surveyor_machine_desc:1 "Bu birim, gezegen tarafi operasyonlarinda kaynak ciktisini iyilestirmek icin optimize edilmistir."
+
+ leader_trait_tuner_hive:0 "tuner"
+ leader_trait_tuner_hive_desc:0 "Bu [owner.GetIndividualName] her yildiz sistemindeki dogal cekim alanlari boyunca hareket eder."
+ leader_trait_tuner_machine:0 "tuner"
+ leader_trait_tuner_machine_desc:0 "Bu birim, her yildiz sistemindeki dogal cekim alanlari boyunca hareket eder."
+
+ leader_trait_tuner_2_hive:0 "$leader_trait_tuner_hive$ II"
+ leader_trait_tuner_2_hive_desc:0 "$leader_trait_tuner_hive_desc$"
+ leader_trait_tuner_2_machine:0 "$leader_trait_tuner_machine$ II"
+ leader_trait_tuner_2_machine_desc:0 "$leader_trait_tuner_machine_desc$"
+
+ trait_ruler_world_shaper_hive:0 "Dunya Sekillendirici"
+ trait_ruler_world_shaper_hive_desc:0 "Bu baglanti noktasi somurgelestirilmis dunyalari iyilestirmek icin uzmanlasmistir."
+ trait_ruler_world_shaper_machine:0 "Dunya Sekillendirici"
+ trait_ruler_world_shaper_machine_desc:1 "Bu birim somurgelestirilmis dunyalari iyilestirmek icin uzmanlasmistir."
+
+ leader_trait_bureaucrat_hive:0 "Farkindalik"
+ leader_trait_bureaucrat_hive_desc:1 "Bu [owner.GetIndividualName] performans standartlarini yukseltir ve tum [owner.GetBureaucratPlural]'nin verimliligini artirir."
+ leader_trait_bureaucrat_machine:0 "Amplifikator"
+ leader_trait_bureaucrat_machine_desc:1 "Bu birim ortalama ciktiyi yukseltir ve tum idari birimlerin verimliligini artirir."
+
+ trait_ruler_industrialist_hive:1 "Koleksiyoncu"
+ trait_ruler_industrialist_hive_desc:1 "Bu [owner.GetIndividualName]'nin oncelikli odak noktasi madencilik ciktisini arttirmaktir."
+ trait_ruler_industrialist_machine:1 "Akumulator"
+ trait_ruler_industrialist_machine_desc:1 "Bu birimin oncelikli odak noktasi madencilik ciktisini arttirmaktir."
+
+ leader_trait_industrial_focus_hive:0 "$leader_trait_industrial_focus$"
+ leader_trait_industrial_focus_hive_desc:0 "$trait_ruler_industrialist_hive_desc$"
+ leader_trait_industrial_focus_machine:0 "$leader_trait_industrial_focus$"
+ leader_trait_industrial_focus_machine_desc:0 "$trait_ruler_industrialist_machine_desc$"
+
+ leader_trait_pop_focused_hive:0 "Princeps[owner.GetIndividualNameCap]"
+ leader_trait_pop_focused_hive_desc:0 "Bu [owner.GetIndividualName] icgudusel olarak hangi [owner.GetIndividualName]'nin kritik gorevleri ve rolleri yerine getirmeye daha yatkin oldugunu biliyor."
+ leader_trait_pop_focused_machine:0 "Tahsis Algoritmasi"
+ leader_trait_pop_focused_machine_desc:0 "Bu birim, hangi makinelerin kritik gorev ve rollere yatkin oldugunu hesaplama konusunda uzmandir."
+
+ leader_trait_academic_hive:0 "$leader_trait_intellectual_hive$"
+ leader_trait_academic_hive_desc:0 "$leader_trait_intellectual_hive_desc$"
+ leader_trait_academic_machine:0 "$leader_trait_intellectual_machine$"
+ leader_trait_academic_machine_desc:0 "$leader_trait_intellectual_machine_desc$"
+
+ leader_trait_frontier_spirit_hive:0 "$trait_ruler_frontier_spirit$"
+ leader_trait_frontier_spirit_hive_desc: "Bu dugum, yeni sistemler uzerinde hakimiyet kurma durtusunu gelistirdi."
+ leader_trait_frontier_spirit_machine:0 "Kolonizasyon Alt Programi"
+ leader_trait_frontier_spirit_machine_desc:0 "Bu unite, genisletme verimliligini en ust duzeye cikarmak icin alt programlarla yukseltildi."
+
+ leader_trait_distribution_lines_hive:0 "Kaynak Dagitici"
+ leader_trait_distribution_lines_hive_desc:0 "Bu [owner.GetIndividualName], endustriyel komplekslerin gerekli kaynaklarini ve tedarik yollarini hizli bir sekilde hesaplar."
+ leader_trait_distribution_lines_machine:0 "Tedarik Hesaplamalari"
+ leader_trait_distribution_lines_machine_desc:0 "Bu unite, yuksek verimlilige sahip talep uzerine tedarik hesaplama yazilimiyla kuruldu."
+
+ leader_trait_border_guard_hive:0 "Koruyucu"
+ leader_trait_border_guard_hive_desc:1 "Bu dugum, savasi kazanmanin en iyi yolunun siki ve guclu sinir savunmasini surdurmek oldugunun bilincindedir."
+ leader_trait_border_guard_machine:0 "Savunma Amacli Bilisim"
+ leader_trait_border_guard_machine_desc:1 "Bu birim, savasi kazanmanin en iyi yolunun siki ve guclu sinir savunmasini surdurmek oldugunu hesapliyor."
+
+ leader_trait_crew_trainer_hive:0 "Savas Beyni"
+ leader_trait_crew_trainer_hive_desc:1 "Bu dugum, aktif deniz gorevine verilmeden once [owner.GetIndividualNamePlural] gelistirmeye odaklanmistir."
+ leader_trait_crew_trainer_machine:0 "Savas Veritabani"
+ leader_trait_crew_trainer_machine_desc:1 "Bu birim, her gobek birimine yuklenen, uzay savasi taktikleri hakkinda asiri bir veri tabanina sahiptir."
+
+ leader_trait_space_miner_hive:0 "$leader_trait_space_miner_machine$"
+ leader_trait_space_miner_hive_desc:0 "Bu [owner.GetIndividualName] gezegen kenarindaki madencilik tesisleri icin zengin cevher damarlarini tespit edebilir."
+ leader_trait_space_miner_machine:0 "Cografi Esleyici"
+ leader_trait_space_miner_machine_desc:0 "Bu birim, gezegendeki madencilik tesisleri icin zengin cevher damarlarini tespit edebilir."
+
+ leader_trait_home_guard_hive:0 "Guvenlik Odakli"
+ leader_trait_home_guard_hive_desc:1 "Bu dugum, dusman istilasi durumunda ayrintili gezegen savunma sistemleri hazirlar."
+ leader_trait_home_guard_machine:0 "Gezegenlerarasi Savunma"
+ leader_trait_home_guard_machine_desc:1 "Bu birim, dusman istilasi durumunda ayrintili gezegen savunmalari hazirlar."
+
+ trait_ruler_frontier_spirit_hive:0 "Koloni Odagi"
+ trait_ruler_frontier_spirit_hive_desc:1 "Bu [owner.GetIndividualName]'nin oncelikli odak noktasi yabanci dunyalarin kolonilestirilmesidir."
+ trait_ruler_frontier_spirit_machine:0 "Koloni Odagi"
+ trait_ruler_frontier_spirit_machine_desc:1 "Bu birimin programi yabanci dunyalarin kolonilestirilmesine yoneliktir."
+
+ leader_trait_army_veteran_machine:0 "Warbot Tamircisi"
+ leader_trait_army_veteran_machine_desc:1 "Bu birim, aktif savas birimlerine hizmet vermek ve bunlari yukseltmek icin ozel olarak tasarlanmistir."
+ leader_trait_army_veteran_hive:0 "Savas [owner.GetIndividualNameCap]"
+ leader_trait_army_veteran_hive_desc:1 "Bu [owner.GetIndividualName] secici olarak savas icin egitildi ve yetistirildi."
+
+ leader_trait_retired_fleet_officer_machine:1 "Yapay Zeka Destekli Tasarim"
+ leader_trait_retired_fleet_officer_machine_desc:1 "Bu unite ozellikle yeni gemi tasarimlari olusturmak icin tasarlandi."
+ leader_trait_retired_fleet_officer_hive:0 "Gemi yapimcisi [owner.GetIndividualNameCap]"
+ leader_trait_retired_fleet_officer_hive_desc:1 "Bu [owner.GetIndividualName], son teknoloji gemi tasarimlari gelistirmek icin secici olarak yetistirildi."
+
+ leader_trait_agrarian_upbringing_hive:0 "Tarim Odakliligi"
+ leader_trait_agrarian_upbringing_hive_desc:1 "Bu [owner.GetIndividualName] gezegendeki gida uretimini tesvik eder."
+
+ trait_ruler_fertility_preacher_hive:0 "Dinamik Buyume"
+ trait_ruler_fertility_preacher_hive_desc:1 "Bu dugum [owner.GetIndividualName] gubrelemeyi tesvik ederek populasyon artisini tesvik eder."
+ trait_ruler_fertility_preacher_machine:0 "Hizlandirilmis Cogalticilar"
+ trait_ruler_fertility_preacher_machine_desc:1 "Bu birim, makine yerlestirme montajini ustalikla yurutur."
+
+ trait_ruler_fertility_preacher_2_hive:0 "$trait_ruler_fertility_preacher_hive$ II"
+ trait_ruler_fertility_preacher_2_hive_desc:0 "$trait_ruler_fertility_preacher_hive_desc$"
+ trait_ruler_fertility_preacher_2_machine:0 "$trait_ruler_fertility_preacher_machine$ II"
+ trait_ruler_fertility_preacher_2_machine_desc:0 "$trait_ruler_fertility_preacher_machine_desc$"
+
+ leader_trait_environmental_engineer_hive_desc:1 "Bu [owner.GetIndividualName] verimli bir cevre muhendisi olmak icin secici olarak yetistirildi."
+ leader_trait_environmental_engineer_machine:0 "Buldozer"
+ leader_trait_environmental_engineer_machine_desc:1 "Bu unite cevre muhendisligi protokolleri onceden yuklenmis olarak gelir."
+
+ leader_trait_enlister_hive:0 "Ordu Gelistirme Odagi"
+ leader_trait_enlister_hive_desc:1 "Bu [owner.GetIndividualName], ordularimizin egitim maliyetlerini azaltabilecek etkili bir asker toplama uzmanidir."
+ leader_trait_enlister_machine:0 "Ordu Gelistirme Odagi"
+ leader_trait_enlister_machine_desc:1 "Bu birim, ordularimizin egitim maliyetlerini azaltabilecek etkili bir asker toplama aracidir."
+
+ leader_trait_enlister_2_hive:0 "$leader_trait_enlister_hive$ II"
+ leader_trait_enlister_2_hive_desc:0 "$leader_trait_enlister_hive_desc$"
+ leader_trait_enlister_2_machine:0 "$leader_trait_enlister_machine$ II"
+ leader_trait_enlister_2_machine_desc:0 "$leader_trait_enlister_machine_desc$"
+
+ leader_trait_shipwright_hive:0 "Gemi Insa Odakliligi"
+ leader_trait_shipwright_hive_desc:1 "Bu [owner.GetIndividualName] sistemdeki filolarin verimli ve ekonomik acidan uygun sekilde insa edilmesine odaklanmaktadir."
+ leader_trait_shipwright_machine:0 "Gemi Insa Odakliligi"
+ leader_trait_shipwright_machine_desc:1 "Bu birim, sistemdeki filolarin verimli ve ekonomik acidan uygulanabilir sekilde insa edilmesine odaklanacak sekilde programlanmistir."
+
+ leader_trait_shipwright_2_hive:0 "$leader_trait_shipwright_hive$ II"
+ leader_trait_shipwright_2_hive_desc:0 "$leader_trait_shipwright_hive_desc$"
+ leader_trait_shipwright_2_machine:0 "$leader_trait_shipwright_machine$ II"
+ leader_trait_shipwright_2_machine_desc:0 "$leader_trait_shipwright_machine_desc$"
+
+ leader_trait_architectural_interest_hive:0 "Verimli Olusturucu"
+ leader_trait_architectural_interest_hive_desc:1 "Bu [owner.GetIndividualName] insaat ve muhendislik konusunda uzmandir."
+ leader_trait_architectural_interest_machine:0 "Verimli Olusturucu"
+ leader_trait_architectural_interest_machine_desc:1 "Bu unite insaat ve muhendislik icin tasarlanmistir."
+
+ leader_trait_architectural_interest_2_hive:0 "$leader_trait_architectural_interest_hive$ II"
+ leader_trait_architectural_interest_2_hive_desc:0 "$leader_trait_architectural_interest_hive_desc$"
+ leader_trait_architectural_interest_2_machine:0 "$leader_trait_architectural_interest_machine$ II"
+ leader_trait_architectural_interest_2_machine_desc:0 "$leader_trait_architectural_interest_machine_desc$"
+
+ trait_ruler_architectural_sense_hive:0 "Mimari Odak"
+ trait_ruler_architectural_sense_hive_desc:1 "Bu dugum mimari teoride uzmanlasarak koloni gelistirme hizini ve maliyetini azaltir."
+ trait_ruler_architectural_sense_machine:0 "Mimari Odak"
+ trait_ruler_architectural_sense_machine_desc:1 "Bu unite mimari teoriye gore optimize edilmis olup koloni gelistirme hizini ve maliyetini azaltir."
+
+ trait_ruler_architectural_sense_2_hive:0 "$trait_ruler_architectural_sense_hive$ II"
+ trait_ruler_architectural_sense_2_hive_desc:0 "$trait_ruler_architectural_sense_hive_desc$"
+ trait_ruler_architectural_sense_2_machine:0 "$trait_ruler_architectural_sense_machine$ II"
+ trait_ruler_architectural_sense_2_machine_desc:0 "$trait_ruler_architectural_sense_machine_desc$"
+
+ leader_trait_mining_focus_hive:0 "Madencilik Odagi"
+ leader_trait_mining_focus_hive_desc:1 "Bu [owner.GetIndividualName] benzersiz madencilik ve isleme tekniklerini kullanarak maden rezervlerimizi gelistiriyor."
+ leader_trait_mining_focus_machine:0 "Madencilik Odagi"
+ leader_trait_mining_focus_machine_desc:1 "Bu birim, maden rezervlerimizi gelistiren benzersiz madencilik ve isleme tekniklerinden yararlanmaktadir."
+
+ leader_trait_generator_focus_hive:0 "Jenerator Odagi"
+ leader_trait_generator_focus_hive_desc:1 "Bu [owner.GetIndividualName] enerji cikarma ve depolama konusunda uzmandir."
+ leader_trait_generator_focus_machine:0 "Jenerator Odagi"
+ leader_trait_generator_focus_machine_desc:1 "Bu unite enerjinin cikarilmasi ve depolanmasi icin optimize edilmistir."
+
+ leader_trait_farming_focus_2_hive:0 "$leader_trait_farming_focus_hive$ II"
+ leader_trait_farming_focus_2_hive_desc:0 "$leader_trait_farming_focus_hive_desc$"
+ leader_trait_farming_focus_2_machine:0 "$leader_trait_farming_focus_machine$ II"
+ leader_trait_farming_focus_2_machine_desc:0 "$leader_trait_farming_focus_machine_desc$"
+
+ leader_trait_mining_focus_2_hive:0 "$leader_trait_mining_focus_hive$ II"
+ leader_trait_mining_focus_2_hive_desc:0 "$leader_trait_mining_focus_hive_desc$"
+ leader_trait_mining_focus_2_machine:0 "$leader_trait_mining_focus_machine$ II"
+ leader_trait_mining_focus_2_machine_desc:0 "$leader_trait_mining_focus_machine_desc$"
+
+ leader_trait_generator_focus_2_hive:0 "$leader_trait_generator_focus_hive$ II"
+ leader_trait_generator_focus_2_hive_desc:0 "$leader_trait_generator_focus_hive_desc$"
+ leader_trait_generator_focus_2_machine:0 "$leader_trait_generator_focus_machine$ II"
+ leader_trait_generator_focus_2_machine_desc:0 "$leader_trait_generator_focus_machine_desc$"
+
+ leader_trait_farming_focus_hive:0 "Ciftcilik Odakliligi"
+ leader_trait_farming_focus_hive_desc:1 "Bu [owner.GetIndividualName] yiyecek yetistirme ve koruma konusunda uzmandir."
+ leader_trait_farming_focus_machine:0 "Ciftcilik Odakliligi"
+ leader_trait_farming_focus_machine_desc:1 "Bu unite, gida yetistirme ve koruma konusunda uzman olacak sekilde optimize edilmistir."
+
+ leader_trait_settler_hive:0 "Icguduleri Saglama"
+ leader_trait_settler_hive_desc: "Bu [owner.GetIndividualName], kolektifin yasam alanlarinin verimli bir sekilde korunmasini ve tum uyelerin iyi bir sekilde beslenmesini saglar."
+ leader_trait_settler_machine:0 "Hazirlama Birimi"
+ leader_trait_settler_machine_desc: "Bu birim, yerlesim verimliligini en ust duzeye cikarmak ve gorevlendirilen tum birimlerin operasyonel ihtiyaclarinin karsilandigindan emin olmak icin optimize edilmistir."
+
+ leader_trait_settler_2_hive:0 "$leader_trait_settler_hive$ II"
+ leader_trait_settler_2_hive_desc:0 "$leader_trait_settler_hive_desc$"
+ leader_trait_settler_2_machine:0 "$leader_trait_settler_machine$ II"
+ leader_trait_settler_2_machine_desc:0 "$leader_trait_settler_machine_desc$"
+
+ leader_trait_cartographer_hive: "Kartografik Icguduler"
+ leader_trait_cartographer_hive_desc: "Bu [owner.GetIndividualName] yeni dunyalarin haritasini cikarmak icin benzersiz bir sekilde uzmanlasmistir."
+ leader_trait_cartographer_machine: "Kartografik Algoritmalar"
+ leader_trait_cartographer_machine_desc: "Bu birim yeni dunyalarin haritasini cikarmak icin programlandi."
+
+ leader_trait_cartographer_2_hive:0 "$leader_trait_cartographer_hive$ II"
+ leader_trait_cartographer_2_hive_desc:0 "$leader_trait_cartographer_hive_desc$"
+ leader_trait_cartographer_2_machine:0 "$leader_trait_cartographer_machine$ II"
+ leader_trait_cartographer_2_machine_desc:0 "$leader_trait_cartographer_machine_desc$"
+
+ leader_trait_expeditionist_hive:0 "Gezegen Oymacisi"
+ leader_trait_expeditionist_hive_desc:1 "Bu [owner.GetIndividualName] jeolojik heykeltiraslik ve arazi kullanimi icin uzmanlasmistir."
+ leader_trait_expeditionist_machine:0 "Gezegen Oymacisi"
+ leader_trait_expeditionist_machine_desc:1 "Bu birim jeolojik heykeltiraslik ve arazi kullanimi konusunda uzmanlasmistir."
+
+ leader_trait_life_support_systems_hive:0 "Yasam Destek Sistemleri"
+ leader_trait_life_support_systems_hive_desc:1 "Bu [owner.GetIndividualName] yabanci dunyalarda karmasik yasam destek sistemlerini uygular ve yonetir."
+
+ leader_trait_forge_focus_hive:0 "Odaklanmayi Olustur"
+ leader_trait_forge_focus_hive_desc:1 "Bu [owner.GetIndividualName] alasim isleme teknikleri konusunda uzmandir."
+ leader_trait_forge_focus_machine:0 "Odaklanmayi Olustur"
+ leader_trait_forge_focus_machine_desc:1 "Bu birim alasim isleme teknikleri konusunda programlanmis uzmanliga sahiptir."
+
+ leader_trait_forge_focus_2_hive:0 "$leader_trait_forge_focus_hive$ II"
+ leader_trait_forge_focus_2_hive_desc:0 "$leader_trait_forge_focus_hive_desc$"
+ leader_trait_forge_focus_2_machine:0 "$leader_trait_forge_focus_machine$ II"
+ leader_trait_forge_focus_2_machine_desc:0 "$leader_trait_forge_focus_machine_desc$"
+
+ leader_trait_refinement_focus_hive:0 "Iyilestirme Odagi"
+ leader_trait_refinement_focus_hive_desc:1 "Bu [owner.GetIndividualName], nadir gezegen kaynaklarinin cikarilmasi ve islenmesi konusunda uzmandir."
+ leader_trait_refinement_focus_machine:0 "Iyilestirme Odagi"
+ leader_trait_refinement_focus_machine_desc:1 "Bu birim, nadir gezegen kaynaklarini cikarmak ve islemek icin programlandi."
+
+ leader_trait_refinement_focus_2_hive:0 "$leader_trait_refinement_focus_hive$ II"
+ leader_trait_refinement_focus_2_hive_desc:0 "$leader_trait_refinement_focus_hive_desc$"
+ leader_trait_refinement_focus_2_machine:0 "$leader_trait_refinement_focus_machine$ II"
+ leader_trait_refinement_focus_2_machine_desc:0 "$leader_trait_refinement_focus_machine_desc$"
+
+ leader_trait_urbanist_hive:0 "Sehirci"
+ leader_trait_urbanist_hive_desc:1 "Bu [owner.GetIndividualName] kentsel gelisim ve bolge yonetimi konusunda uzmanlasmistir."
+ leader_trait_urbanist_machine:0 "Sehirci"
+ leader_trait_urbanist_machine_desc:1 "Bu birim kentsel gelisim ve bolge yonetimi konusunda uzmanlasmistir."
+
+
+ leader_trait_trickster_machine_desc:1 "Bu birimin gelismis yanlis yonlendirme savas protokolleri, ona benzersiz savas avantajlari saglar."
+ leader_trait_trickster_hive_desc:1 "Bu [owner.GetIndividualName]'nin yanlis yonlendirmeye yonelik savas teknikleri ona benzersiz savas avantajlari saglar."
+
+ leader_trait_urbanist_2_hive:0 "$leader_trait_urbanist_hive$ II"
+ leader_trait_urbanist_2_hive_desc:0 "$leader_trait_urbanist_hive_desc$"
+ leader_trait_urbanist_2_machine:0 "$leader_trait_urbanist_machine$ II"
+ leader_trait_urbanist_2_machine_desc:0 "$leader_trait_urbanist_machine_desc$"
+
+ leader_trait_adventurous_spirit_hive:1 "Otonom [owner.GetIndividualNameCap]"
+ leader_trait_adventurous_spirit_hive_desc:1 "Alisilmadik derecede yuksek derecede ozerklige sahip olan bu [owner.GetIndividualName], kendiliginden ve bagimsiz kararlar verme yetenegine sahiptir."
+
+ leader_trait_adventurous_spirit_machine:0 "Sinirlanmamis Birim"
+ leader_trait_adventurous_spirit_machine_desc:1 "Bu birim ozel bir ozerklik derecesi ile programlanmistir."
+
+ leader_trait_resilient_hive: "Dayanikli"
+ leader_trait_resilient_hive_desc:1 "Bu [owner.GetIndividualName] oldukca dayaniklidir."
+ leader_trait_resilient_machine: "Dayanikli"
+ leader_trait_resilient_machine_desc:1 "Bu unite dayanikli olacak sekilde tasarlandi."
+
+ leader_trait_resilient_2_hive:1 "$leader_trait_resilient_hive$ II"
+ leader_trait_resilient_2_hive_desc:1 "$leader_trait_resilient_hive_desc$"
+ leader_trait_resilient_2_machine:1 "$leader_trait_resilient_machine$ II"
+ leader_trait_resilient_2_machine_desc:1 "$leader_trait_resilient_machine_desc$"
+
+ leader_trait_adaptable_machine:0 "Esnek Programlama"
+ leader_trait_adaptable_machine_desc:1 "Bu birim yeni yontem ve fikirleri deneme konusunda hizlidir."
+ leader_trait_adaptable_hive_desc:1 "Bu [owner.GetIndividualName] yeni yontem ve fikirleri deneme konusunda hizlidir."
+
+ leader_trait_adaptable_2_hive:0 "$leader_trait_adaptable$ II"
+ leader_trait_adaptable_2_hive_desc:0 "$leader_trait_adaptable_hive_desc$"
+
+ leader_trait_adaptable_2_machine:0 "$leader_trait_adaptable_machine$ II"
+ leader_trait_adaptable_2_machine_desc:0 "$leader_trait_adaptable_machine_desc$"
+
+ leader_trait_politician_hive:0 "Dugum Gelistirici"
+ leader_trait_politician_hive_desc:1 "Bu [owner.GetIndividualName] kolektif uyumu artirmak icin secici olarak yetistirildi."
+ leader_trait_politician_machine:0 "Dugum Arttirici"
+ leader_trait_politician_machine_desc:1 "Bu birimin programlamasi, birim uyumunu artiran gelismis algoritmalara sahiptir."
+
+
+ leader_trait_politician_2_hive:0 "$leader_trait_politician_hive$ II"
+ leader_trait_politician_2_hive_desc:0 "$leader_trait_politician_hive_desc$"
+ leader_trait_politician_2_machine:0 "$leader_trait_politician_machine$ II"
+ leader_trait_politician_2_machine_desc:0 "$leader_trait_politician_machine_desc$"
+
+ leader_trait_capitalist_hive:0 "Guc Alt Tedarikcisi"
+ leader_trait_capitalist_hive_desc:1 "Bu [owner.GetIndividualName] merkezi olmayan guc sistemlerini korur."
+ leader_trait_capitalist_machine:0 "Sunucu Sorumlusu"
+ leader_trait_capitalist_machine_desc:1 "Bu unite merkezi olmayan guc sistemlerini surdurmek uzere programlanmistir."
+
+
+ leader_trait_capitalist_2_hive:0 "$leader_trait_capitalist_hive$ II"
+ leader_trait_capitalist_2_hive_desc:0 "$leader_trait_capitalist_hive_desc$"
+ leader_trait_capitalist_2_machine:0 "$leader_trait_capitalist_machine$ II"
+ leader_trait_capitalist_2_machine_desc:0 "$leader_trait_capitalist_machine_desc$"
+
+ leader_trait_private_mines_hive:0 "Subsinaptik Maden Somurusu"
+ leader_trait_private_mines_hive_desc:1 "Bu [owner.GetIndividualName] merkezi olmayan mineral kaynaklarini korur."
+ leader_trait_private_mines_machine:1 "Maden Cikarma Alt Programi"
+ leader_trait_private_mines_machine_desc:1 "Bu birim merkezi olmayan maden stoklarini surdurmek uzere programlanmistir."
+
+
+ leader_trait_private_mines_2_hive:0 "$leader_trait_private_mines_hive$ II"
+ leader_trait_private_mines_2_hive_desc:0 "$leader_trait_private_mines_hive_desc$"
+ leader_trait_private_mines_2_machine:0 "$leader_trait_private_mines_machine$ II"
+ leader_trait_private_mines_2_machine_desc:0 "$leader_trait_private_mines_machine_desc$"
+
+ leader_trait_homesteader_hive:1 "Tarimsal [owner.GetIndividualNameCap]"
+ leader_trait_homesteader_hive_desc:1 "Bu [owner.GetIndividualName] gida uretimi icin arazi parcalari bulunduruyor."
+ leader_trait_homesteader_machine:0 "Organik Destek Birimi"
+ leader_trait_homesteader_machine_desc:1 "Bu birim gida uretimi icin araziyi korumak uzere programlanmistir."
+
+
+ leader_trait_homesteader_2_hive:0 "$leader_trait_homesteader_hive$ II"
+ leader_trait_homesteader_2_hive_desc:0 "$leader_trait_homesteader_hive_desc$"
+ leader_trait_homesteader_2_machine:0 "$leader_trait_homesteader_machine$ II"
+ leader_trait_homesteader_2_machine_desc:0 "$leader_trait_homesteader_machine_desc$"
+
+ leader_trait_scrapper_hive:0 "Copcu [owner.GetIndividualNamePluralCap]"
+ leader_trait_scrapper_hive_desc:1 "Bu [owner.GetIndividualName] temizleme filolarini calistiriyor."
+ leader_trait_scrapper_machine:0 "Islah Unitesi"
+ leader_trait_scrapper_machine_desc:1 "Bu birim temizleme filolarini calistiriyor."
+
+ leader_trait_scrapper_2_hive:0 "$leader_trait_scrapper_hive$ II"
+ leader_trait_scrapper_2_hive_desc:0 "$leader_trait_scrapper_hive_desc$"
+ leader_trait_scrapper_2_machine:0 "$leader_trait_scrapper_machine$ II"
+ leader_trait_scrapper_2_machine_desc:0 "$leader_trait_scrapper_machine_desc$"
+
+ leader_trait_venerated_hive:0 "Toplu Boru"
+ leader_trait_venerated_hive_desc:1 "Bu [owner.GetIndividualName] kolektif uyumu artiran birlestirici bir etkiye sahiptir."
+ leader_trait_venerated_machine:0 "Ag Rolesi"
+ leader_trait_venerated_machine_desc:1 "Bu unite tum makine agi icin role gorevi gorur."
+
+ leader_trait_venerated_2_hive:0 "$leader_trait_venerated_hive$ II"
+ leader_trait_venerated_2_hive_desc:0 "$leader_trait_venerated_hive_desc$"
+ leader_trait_venerated_2_machine:0 "$leader_trait_venerated_machine$ II"
+ leader_trait_venerated_2_machine_desc:0 "$leader_trait_venerated_machine_desc$"
+
+ leader_trait_melancholic_hive:0 "Kimyasal Olarak Yanlis Hizalanmis"
+ leader_trait_melancholic_hive_desc:1 "Bu [owner.GetIndividualName] zayiflatici ic gozlem nobetleri nedeniyle engelleniyor."
+ leader_trait_melancholic_machine:0 "aksaklik"
+ leader_trait_melancholic_machine_desc:1 "Bu unite bircok yavas, ayrinti odakli kendi kendine teshis gerceklestirir."
+
+ leader_trait_reclusive_hive:0 "Icgudusel Yalnizlik"
+ leader_trait_reclusive_hive_desc:1 "Bu dugum, veri islemede yetersizdir ve yabanci turlerle ugrasirken yararli bilgiler saglamakta zorlanir."
+ leader_trait_reclusive_machine:0 "Arizali Diplomasi Protokolu"
+ leader_trait_reclusive_machine_desc:1 "Bu birim veri islemede verimsizdir ve diplomatik icgoru saglamaya calisirken siklikla coker."
+
+ leader_trait_intolerant_hive: "Hosgorusuz"
+ leader_trait_intolerant_hive_desc:1 "Bu dugum dogal olarak suphelidir ve uzaylilara olan guvensizligini diger [owner.GetIndividualNamePlural] arasinda yayar."
+ leader_trait_intolerant_machine: "Hosgorusuz"
+ leader_trait_intolerant_machine_desc:1 "Bu birim, supheciligin artmasina neden olan hatali guven protokolleri iceriyor."
+
+ leader_trait_volatile_hive:0 "Icgudusel Siddet"
+ leader_trait_volatile_hive_desc:1 "Bu dugumun saldirganliga ve siddete karsi genetik bir yatkinligi vardir."
+ leader_trait_volatile_machine:0 "Sonsuz Saldirganlik Dongusu"
+ leader_trait_volatile_machine_desc:1 "Bu birim huysuzdur ve dalgalanmalara egilimlidir."
+
+ leader_trait_passive_hive: "Pasif"
+ leader_trait_passive_hive_desc:1 "Bu dugum proaktif olarak hareket etme konusunda isteksizlik gosterir."
+ leader_trait_passive_machine: "Pasif"
+ leader_trait_passive_machine_desc:1 "Bu birim proaktif olarak yanit verememektedir."
+
+ leader_trait_emotional_support_pet_hive:0 "Duygusal Destek Symbiont"
+ leader_trait_emotional_support_pet_hive_desc:1 "Karsilikli bir ortakyasamin kimyasal salgilari araciligiyla, bu dugum [owner.GetGestaltEntityName] icindeki refahi destekler."
+
+ subclass_official_pioneer_hive:0 "Oncu"
+ subclass_official_pioneer_hive_desc:1 "[owner.GetGestaltEntityName] icin yeni dunyalar hazirlamak tehlikeli ve maliyetlidir. Bu [owner.GetIndividualName] bu risklerin nasil azaltilacagini biliyor."
+ subclass_official_pioneer_machine:0 "Oncu Birim"
+ subclass_official_pioneer_machine_desc:1 "Yeni dunyalari aga entegre etmek tehlikeli ve maliyetlidir. Bu birim bu tur riskleri azaltmak uzere programlanmistir."
+
+ subclass_official_industrialist_hive:0 "Uretim Gozetimi"
+ subclass_official_industrialist_hive_desc:1 "Bu [owner.GetIndividualName], uretim surecinde yardima ihtiyac duyanlara rehberlik etmek icin secici olarak yetistirildi."
+ subclass_official_industrialist_machine:0 "Verimlilik Dongusu"
+ subclass_official_industrialist_machine_desc:1 "Bu unite verimsiz uretim modellerini izole edecek ve silebilecek donanima sahiptir."
+
+ leader_trait_agrarian_upbringing_2_hive:0 "$leader_trait_agrarian_upbringing_hive$ II"
+ leader_trait_agrarian_upbringing_2_hive_desc:0 "$leader_trait_agrarian_upbringing_hive_desc$"
+
+ leader_trait_intellectual_hive:0 "Gorev Yoneticisi"
+ leader_trait_intellectual_hive_desc:1 "Bu [owner.GetIndividualName] ayni anda birden fazla zorlu gorevi yonetmek icin uygundur."
+ leader_trait_intellectual_machine:0 "Bilissel Destek Denklemleri"
+ leader_trait_intellectual_machine_desc:1 "Arastirma birimleri, bu birimin destek denklemleri sayesinde cok daha hizli calisir."
+
+ leader_trait_bureaucrat_2_hive:0 "$leader_trait_bureaucrat_hive$ II"
+ leader_trait_bureaucrat_2_hive_desc:0 "$leader_trait_bureaucrat_hive_desc$"
+ leader_trait_bureaucrat_2_machine:0 "$leader_trait_bureaucrat_machine$ II"
+ leader_trait_bureaucrat_2_machine_desc:0 "$leader_trait_bureaucrat_machine_desc$"
+
+ leader_trait_courtroom_training_hive:0 "Sozcu dugumu"
+ leader_trait_courtroom_training_hive_desc:0 "Bu dugum, diyalektik belagati ile zeki varliklari buyuleme konusunda inanilmaz derecede beceriklidir."
+ leader_trait_courtroom_training_machine:0 "Mekanik Retorik"
+ leader_trait_courtroom_training_machine_desc:1 "Ozlu ve dusunceli, organik iletisim tarzlarina sahip bu birim, diplomatik toplantilarda basarilidir."
+
+ leader_trait_principled_hive:0 "Kararliligin Ugultusu"
+ leader_trait_principled_hive_desc:1 "Bu dugum, arkadasi [owner.GetIndividualNamePlural]'da dogru sinaps gelisimini guclendiren surekli bir kimyasal sinyal yayar."
+ leader_trait_principled_machine:0 "Korumali"
+ leader_trait_principled_machine_desc:0 "Bu dugumun rehberliginde bozuk dosyalar, veri kaybi ve benzer kod arizalarinin meydana gelme olasiligi daha dusuktur."
+
+ leader_trait_principled_2_hive:0 "$leader_trait_principled_hive$ II"
+ leader_trait_principled_2_hive_desc:0 "$leader_trait_principled_hive_desc$"
+ leader_trait_principled_2_machine:0 "$leader_trait_principled_machine$ II"
+ leader_trait_principled_2_machine_desc:0 "$leader_trait_principled_machine_desc$"
+
+ leader_trait_assembler_hive: "besleyici"
+ leader_trait_assembler_hive_desc:0 "Bu [owner.GetIndividualName] ozellikle yavrulari beslemeye meraklidir."
+ leader_trait_assembler_machine:0 "Montaj Kodu"
+ leader_trait_assembler_machine_desc:1 "Dogru yerde dogru kodla yeni makinelerin uretimi optimize edilebilir."
+
+ leader_trait_geologist_hive:0 "Sikici [owner.GetIndividualNameCap]"
+ leader_trait_geologist_hive_desc:1 "Ozellesmis fosil uzuvlari sayesinde bu [owner.GetIndividualName] yer alti gezegen kaynaklarina kolaylikla erisebilir."
+ leader_trait_geologist_machine:0 "Derin Matkap Kazma"
+ leader_trait_geologist_machine_desc:1 "Gelismis elektrikli matkaplarla donatilan bu birim, yer alti gezegen kaynaklarina kolaylikla erisebilir."
+
+ leader_trait_naturalist_hive:0 "Uyum"
+ leader_trait_naturalist_hive_desc:1 "Uyarlanabilirlige oncelik vererek, dusmanca ortamlar [owner.GetGestaltEntityName] icin faydali hale gelebilir."
+ leader_trait_naturalist_machine:0 "Koruma Kodu"
+ leader_trait_naturalist_machine_desc:0 "Mevcut biyomlarin korunmasi surdurulebilir kullanima olanak tanir."
+
+ leader_trait_cultural_focus_hive:0 "Birlestirme Odagi"
+ leader_trait_cultural_focus_hive_desc:1 "Bu [owner.GetIndividualName] yabanci kulturlere karsi uyumlu ve anlayisli olacak sekilde secici olarak yetistirildi."
+ leader_trait_cultural_focus_machine:0 "Birlestirme Odagi"
+ leader_trait_cultural_focus_machine_desc:1 "Bu birim, birlestirme sureclerini destekleme ve olumlu iletisimleri surdurme konusunda uzmanlasmistir."
+
+
+ leader_trait_cultural_focus_2_hive:0 "$leader_trait_cultural_focus_hive$ II"
+ leader_trait_cultural_focus_2_hive_desc:0 "$leader_trait_cultural_focus_hive_desc$"
+ leader_trait_cultural_focus_2_machine:0 "$leader_trait_cultural_focus_machine$ II"
+ leader_trait_cultural_focus_2_machine_desc:0 "$leader_trait_cultural_focus_machine_desc$"
+
+ leader_trait_expertise_materials_hive:0 "Uzmanlik: Malzemeler"
+ leader_trait_expertise_materials_hive_desc:0 "Bu dugum Malzeme alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_propulsion_hive:0 "Uzmanlik: Tahrik"
+ leader_trait_expertise_propulsion_hive_desc:0 "Bu baglanti noktasi Tahrik alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_voidcraft_hive:0 "Uzmanlik: Voidcraft"
+ leader_trait_expertise_voidcraft_hive_desc:0 "Bu dugum, Voidcraft alanindaki yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_industry_hive:0 "Uzmanlik: Endustri"
+ leader_trait_expertise_industry_hive_desc:0 "Bu dugum Endustri alanindaki yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_field_manipulation_hive:0 "Uzmanlik: Saha Manipulasyonu"
+ leader_trait_expertise_field_manipulation_hive_desc:0 "Bu dugum, Saha Manipulasyonu alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_particles_hive:0 "Uzmanlik: Parcaciklar"
+ leader_trait_expertise_particles_hive_desc:0 "Bu dugum, Parcaciklar alanindaki yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_metaphysics_hive:0 "Uzmanlik: Metafizik"
+ leader_trait_expertise_metaphysics_hive_desc:0 "Bu dugum Metafizik alanindaki kesiflere odaklanmistir."
+ leader_trait_expertise_psionics_hive:0 "Uzmanlik: Psiyonikler"
+ leader_trait_expertise_psionics_hive_desc:0 "Bu dugum, Psionics alanindaki yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_computing_hive:0 "Uzmanlik: Bilgisayar"
+ leader_trait_expertise_computing_hive_desc:0 "Bu dugum Bilgisayar alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_new_worlds_hive:0 "Uzmanlik: Yeni Dunyalar"
+ leader_trait_expertise_new_worlds_hive_desc:1 "Bu baglanti noktasi Yeni Dunyalara yerlesmek icin yeni teknolojiler kesfetmeye odaklanmistir."
+ leader_trait_expertise_statecraft_hive:0 "Uzmanlik: Devlet Idaresi"
+ leader_trait_expertise_statecraft_hive_desc:0 "Bu dugum, Statecraft alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_biology_hive:0 "Uzmanlik: Biyoloji"
+ leader_trait_expertise_biology_hive_desc:0 "Bu dugum Biyoloji alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_military_theory_hive:0 "Uzmanlik: Askeri Teori"
+ leader_trait_expertise_military_theory_hive_desc:0 "Bu dugum Askeri Teori alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+
+ leader_trait_expertise_materials_machine:0 "Uzmanlik: Malzemeler"
+ leader_trait_expertise_materials_machine_desc:0 "Bu birim Malzeme alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_propulsion_machine:0 "Uzmanlik: Tahrik"
+ leader_trait_expertise_propulsion_machine_desc:0 "Bu birim, Tahrik alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_voidcraft_machine:0 "Uzmanlik: Voidcraft"
+ leader_trait_expertise_voidcraft_machine_desc:0 "Bu birim Voidcraft alanindaki yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_industry_machine:0 "Uzmanlik: Endustri"
+ leader_trait_expertise_industry_machine_desc:0 "Bu birim, Sanayi alanindaki yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_field_manipulation_machine:0 "Uzmanlik: Saha Manipulasyonu"
+ leader_trait_expertise_field_manipulation_machine_desc:0 "Bu birim Saha Manipulasyonu alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_particles_machine:0 "Uzmanlik: Parcaciklar"
+ leader_trait_expertise_particles_machine_desc:1 "Bu birim Parcaciklar alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_metaphysics_machine:0 "Uzmanlik: Metafizik"
+ leader_trait_expertise_metaphysics_machine_desc:0 "Bu unite Metafizik alanindaki yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_psionics_machine:0 "Uzmanlik: Psiyonikler"
+ leader_trait_expertise_psionics_machine_desc:0 "Bu birim, Psiyonik alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_computing_machine:0 "Uzmanlik: Bilgisayar"
+ leader_trait_expertise_computing_machine_desc:0 "Bu birim Bilgisayar alaninda yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_new_worlds_machine:0 "Uzmanlik: Yeni Dunyalar"
+ leader_trait_expertise_new_worlds_machine_desc:1 "Bu birim Yeni Dunyalara yerlesmek icin yeni teknolojiler kesfetmeye odaklanmistir."
+ leader_trait_expertise_statecraft_machine:0 "Uzmanlik: Devlet Idaresi"
+ leader_trait_expertise_statecraft_machine_desc:0 "Bu birim Devlet Idaresi alanindaki kesiflere odaklanmistir."
+ leader_trait_expertise_biology_machine:0 "Uzmanlik: Biyoloji"
+ leader_trait_expertise_biology_machine_desc:0 "Bu unite Biyoloji alanindaki yeni teknolojileri kesfetmeye odaklanmistir."
+ leader_trait_expertise_military_theory_machine:0 "Uzmanlik: Askeri Teori"
+ leader_trait_expertise_military_theory_machine_desc:1 "Bu unite Askeri Teori alanindaki kesiflere odaklanmistir."
+
+ leader_trait_polluter_hive:0 "Kirleten"
+ leader_trait_polluter_hive_desc:1 "Bu [owner.GetIndividualName], denetledigi sektorlerden kaynaklanan tehlikeli yan urunlerin birikmesini goz ardi eder."
+
+ leader_trait_sadistic_hive:0 "Agri Bagimliligi"
+ leader_trait_sadistic_hive_desc:1 "Bu [owner.GetIndividualName], tatmin araci olarak fiziksel olarak agri reseptorunun uyarilmasina baglidir."
+ leader_trait_sadistic_machine:1 "Mazosist Makineler"
+ leader_trait_sadistic_machine_desc:1 "Bu unite islevsel olarak sik sik hasar sensoru uyarisina bagimlidir."
+
+ leader_trait_irenic_hive: "Catismadan Kacinma"
+ leader_trait_irenic_hive_desc:1 "Catismaya karsi dogal bir isteksizlik, bu [owner.GetIndividualName]'yi olasi bir askeri tirmanistan kacinmaya itiyor."
+ leader_trait_irenic_machine:0 "Baris Protokolleri"
+ leader_trait_irenic_machine_desc:0 "Bu birim barisi tesvik eder ve savasa hazirligi arttirmaya yonelik tum girisimleri reddetmeye calisacaktir."
+
+ leader_trait_physics_focus_hive:0 "Fizik Odakliligi"
+ leader_trait_physics_focus_hive_desc:0 "Bu dugum Fizik arastirmalarina odaklanir."
+ leader_trait_physics_focus_machine:0 "Fizik Odakliligi"
+ leader_trait_physics_focus_machine_desc:0 "Bu unite Fizik arastirmalarina odaklanmaktadir."
+
+ leader_trait_physics_focus_2_hive:0 "$leader_trait_physics_focus_hive$ II"
+ leader_trait_physics_focus_2_hive_desc:0 "$leader_trait_physics_focus_hive_desc$"
+ leader_trait_physics_focus_2_machine:0 "$leader_trait_physics_focus_machine$ II"
+ leader_trait_physics_focus_2_machine_desc:0 "$leader_trait_physics_focus_machine_desc$"
+
+ leader_trait_society_focus_hive:0 "Toplum Odagi"
+ leader_trait_society_focus_hive_desc:0 "Bu dugum Toplum arastirmasina odaklanir."
+ leader_trait_society_focus_machine:0 "Toplum Odagi"
+ leader_trait_society_focus_machine_desc:0 "Bu birim Toplum arastirmalarina odaklanmaktadir."
+
+ leader_trait_society_focus_2_hive:0 "$leader_trait_society_focus_hive$ II"
+ leader_trait_society_focus_2_hive_desc:0 "$leader_trait_society_focus_hive_desc$"
+ leader_trait_society_focus_2_machine:0 "$leader_trait_society_focus_machine$ II"
+ leader_trait_society_focus_2_machine_desc:0 "$leader_trait_society_focus_machine_desc$"
+
+ leader_trait_archaeologist_hive:0 "Arkeolog [owner.GetIndividualNameCap]"
+ leader_trait_archaeologist_hive_desc:0 "Bu [owner.GetIndividualName] arkeolojik gorevlere odaklaniyor."
+ leader_trait_archaeologist_machine:0 "Arkeolog Birimi"
+ leader_trait_archaeologist_machine_desc:0 "Bu birim arkeolojik gorevlere odaklanmaktadir."
+
+ leader_trait_archaeologist_2_hive:0 "$leader_trait_archaeologist_hive$ II"
+ leader_trait_archaeologist_2_hive_desc:0 "$leader_trait_archaeologist_hive_desc$"
+ leader_trait_archaeologist_2_machine:0 "$leader_trait_archaeologist_machine$ II"
+ leader_trait_archaeologist_2_machine_desc:0 "$leader_trait_archaeologist_machine_desc$"
+
+ leader_trait_archaeologist_3_hive:0 "$leader_trait_archaeologist_hive$ III"
+ leader_trait_archaeologist_3_hive_desc:0 "$leader_trait_archaeologist_hive_desc$"
+ leader_trait_archaeologist_3_machine:0 "$leader_trait_archaeologist_machine$ III"
+ leader_trait_archaeologist_3_machine_desc:0 "$leader_trait_archaeologist_machine_desc$"
+
+ leader_trait_prospector_hive:0 "Arayici"
+ leader_trait_prospector_hive_desc:0 "Bu [owner.GetIndividualName], arastirma sirasinda en derin birikintileri bile bulmasi icin ekstra guclu tarayicilarla donatilmistir."
+ leader_trait_prospector_machine:0 "Arayici"
+ leader_trait_prospector_machine_desc:0 "Bu unite, arastirma sirasinda en derin birikintileri bile bulabilecek dahili tarayicilara sahiptir."
+
+ leader_trait_prospector_2_hive:0 "$leader_trait_prospector_hive$ II"
+ leader_trait_prospector_2_hive_desc:0 "$leader_trait_prospector_hive_desc$"
+ leader_trait_prospector_2_machine:0 "$leader_trait_prospector_machine$ II"
+ leader_trait_prospector_2_machine_desc:0 "$leader_trait_prospector_machine_desc$"
+
+ leader_trait_collective_wisdom_hive:0 "Kolektif Icgudu"
+ leader_trait_collective_wisdom_hive_desc:1 "Bu [owner.GetIndividualName]'nin akranlariyla derin bir baglantisi var; sanki tek bir varlikmis gibi birlikte hareket ederler."
+ leader_trait_collective_wisdom_machine:0 "Toplu Veritabani"
+ leader_trait_collective_wisdom_machine_desc:1 "Bu birim, destek birimleriyle ozel bir ag olusturarak bunlarin birlesik islevlerini gelistirir."
+
+ leader_trait_collective_wisdom_2_hive:0 "$leader_trait_collective_wisdom_hive$ II"
+ leader_trait_collective_wisdom_2_hive_desc:0 "$leader_trait_collective_wisdom_hive_desc$"
+ leader_trait_collective_wisdom_2_machine:0 "$leader_trait_collective_wisdom_machine$ II"
+ leader_trait_collective_wisdom_2_machine_desc:0 "$leader_trait_collective_wisdom_machine_desc$"
+
+ subclass_commander_aggressor_hive:0 "Saldirgan"
+ subclass_commander_aggressor_hive_desc:1 "Hucum en iyi savunmadir. Saldirganlar, amansiz saldirilariyla taninirlar; dusman filolarini karsi koyamadan yok ederler."
+ subclass_commander_aggressor_machine:0 "Saldirgan"
+ subclass_commander_aggressor_machine_desc:0 "$subclass_commander_aggressor_hive_desc$"
+
+ subclass_commander_tactician_hive:0 "Taktisyen"
+ subclass_commander_tactician_hive_desc:0 "Bu [owner.GetIndividualName] ozellikle kurnazdir. Taktikleri dusmanin gucunu azaltmak ve komutanlarini alt etmek icin tasarlandi."
+ subclass_commander_tactician_machine:0 "Taktisyen"
+ subclass_commander_tactician_machine_desc:0 "$subclass_commander_tactician_hive_desc$"
+
+ subclass_commander_strategist_hive:0 "Stratejist"
+ subclass_commander_strategist_hive_desc:0 "Stratejistler buyuk resme odaklanirlar. Muharebeyi onden yonetmek yerine ordudaki uyumu korumayi ve galaksiyi kapsayan savas planlari cizmeyi tercih ediyorlar."
+ subclass_commander_strategist_machine:0 "Stratejist"
+ subclass_commander_strategist_machine_desc:0 "$subclass_commander_strategist_hive_desc$"
+
+ leader_trait_cautious_hive: "Dikkatli"
+ leader_trait_cautious_hive_desc:0 "Bu [owner.GetIndividualName] son derece dikkatli davranislar sergiliyor."
+ leader_trait_cautious_machine: "Dikkatli"
+ leader_trait_cautious_machine_desc:0 "Bu birim tedbiri on planda tutacak sekilde programlandi."
+
+ leader_trait_cautious_2_hive:0 "$leader_trait_cautious_hive$ II"
+ leader_trait_cautious_2_hive_desc:0 "$leader_trait_cautious_hive_desc$"
+ leader_trait_cautious_2_machine:0 "$leader_trait_cautious_machine$ II"
+ leader_trait_cautious_2_machine_desc:0 "$leader_trait_cautious_machine_desc$"
+
+ leader_trait_watchdog_hive:0 "Yuva Koruyucu"
+ leader_trait_watchdog_hive_desc:1 "Bu [owner.GetIndividualName] kendi topraklarini savunma konusunda amansiz bir arzuya sahip."
+ leader_trait_watchdog_machine:0 "uyanik"
+ leader_trait_watchdog_machine_desc:1 "Bu birim, hak iddia edilen bolge icin tetikte bir koruyucu olarak hizmet ediyor."
+
+ leader_trait_unyielding_hive: "Boyun egmez"
+ leader_trait_unyielding_hive_desc:1 "Bu [owner.GetIndividualName] teslim olamaz."
+ leader_trait_unyielding_machine: "Boyun egmez"
+ leader_trait_unyielding_machine_desc:1 "Bu birimin bir teslim protokolu yok."
+
+ leader_trait_unyielding_2_hive:0 "$leader_trait_unyielding_hive$ II"
+ leader_trait_unyielding_2_hive_desc:0 "$leader_trait_unyielding_hive_desc$"
+ leader_trait_unyielding_2_machine:0 "$leader_trait_unyielding_machine$ II"
+ leader_trait_unyielding_2_machine_desc:0 "$leader_trait_unyielding_machine_desc$"
+
+ leader_trait_fleet_logistician_hive:0 "Lojistikci"
+ leader_trait_fleet_logistician_hive_desc:0 "Bu [owner.GetIndividualName] tum filolarin lojistik ihtiyaclarini kavramsallastirma konusunda essiz bir yetenege sahiptir."
+ leader_trait_fleet_logistician_machine:0 "Lojistik Formulu"
+ leader_trait_fleet_logistician_machine_desc:0 "Bu unite tum filolarin lojistik ihtiyaclarini karsilayabilecek kapasitededir."
+
+ leader_trait_fleet_logistician_2_hive:0 "$leader_trait_fleet_logistician_hive$ II"
+ leader_trait_fleet_logistician_2_hive_desc:0 "$leader_trait_fleet_logistician_hive_desc$"
+ leader_trait_fleet_logistician_2_machine:0 "$leader_trait_fleet_logistician_machine$ II"
+ leader_trait_fleet_logistician_2_machine_desc:0 "$leader_trait_fleet_logistician_machine_desc$"
+
+ leader_trait_wrecker_hive:0 "Yikici"
+ leader_trait_wrecker_hive_desc:1 "Nesiller boyu suren dikkatli gen secimi, belirli bir hedefe buyuk hasar verebilecek bir [owner.GetIndividualName] uretti."
+ leader_trait_wrecker_machine:0 "Yikici"
+ leader_trait_wrecker_machine_desc:0 "Bu birim, guvenlik protokollerini asarak silah verimliligini buyuk olcude artirabilir."
+
+ leader_trait_intimidator_hive:0 "Savasci Varlik"
+ leader_trait_intimidator_hive_desc:0 "Guc gosterileri ve iyi zamanlanmis yari-saldiri eylemleri bu [owner.GetIndividualName]'nin taktiklerinin tipik ornekleridir."
+ leader_trait_intimidator_machine:0 "Tehdit Gostergesi"
+ leader_trait_intimidator_machine_desc:1 "Mukemmel hesaplanmis siddet tehditleri bu birimin katilim stratejisinin temelini olusturur."
+
+ leader_trait_overseer_hive:0 "Kolektifin Gozu"
+ leader_trait_overseer_hive_desc:0 "Bu [owner.GetIndividualName] kolektif otoritenin fiziksel vucut bulmus halidir."
+ leader_trait_overseer_machine:0 "Mekanik Kontrolor"
+ leader_trait_overseer_machine_desc:0 "Bu birimin operasyonel protokolleri, en yuksek performansin surekli bir ornegi olarak hizmet eder."
+
+ leader_trait_overseer_2_hive:0 "$leader_trait_overseer_hive$ II"
+ leader_trait_overseer_2_hive_desc:0 "$leader_trait_overseer_hive_desc$"
+ leader_trait_overseer_2_machine:0 "$leader_trait_overseer_machine$ II"
+ leader_trait_overseer_2_machine_desc:0 "$leader_trait_overseer_machine_desc$"
+
+ leader_trait_consul_general_hive:0 "[owner.GetIndividualNameCap]-Konsolos"
+ leader_trait_consul_general_hive_desc:1 "Bu [owner.GetIndividualName] icin diplomasi diger catisma turleri kadar onemlidir."
+ leader_trait_consul_general_machine:0 "Diplomatik Harp Birimi"
+ leader_trait_consul_general_machine_desc:0 "En etkili zaferler siddet olmadan kazanilir."
+
+ leader_trait_consul_general_2_hive:0 "$leader_trait_consul_general$ II"
+ leader_trait_consul_general_2_hive_desc:0 "$leader_trait_consul_general_hive_desc$"
+ leader_trait_consul_general_2_machine:0 "$leader_trait_consul_general$ II"
+ leader_trait_consul_general_2_machine_desc:0 "$leader_trait_consul_general_machine_desc$"
+
+ leader_trait_uninspiring_hive:0 "Acimasiz [owner.GetIndividualNameCap]"
+ leader_trait_uninspiring_hive_desc:1 "Bu [owner.GetIndividualName]'nin komutasi altindakilere saygisi yok."
+ leader_trait_uninspiring_machine:0 "Duygusuz Makine"
+ leader_trait_uninspiring_machine_desc:0 "Bu birimin hesaplamalari, komuta ettigi birimlerin refahini icermemektedir."
+
+ leader_trait_lawless_hive:0 "Bozuk Duzenleme"
+ leader_trait_lawless_hive_desc:1 "Bu [owner.GetIndividualName], bireysel kullanimi icin malzemeleri [owner.GetGestaltEntityName]'den alir."
+ leader_trait_lawless_machine:0 "Kotu Amacli Kod"
+ leader_trait_lawless_machine_desc:1 "Bu birimin hatali kodu sapkin davranislara yol aciyor."
+
+ leader_trait_corrupt_hive:0 "Bozuk [owner.GetIndividualNameCap]"
+ leader_trait_corrupt_machine:0 "Bozuk Birim"
+ leader_trait_corrupt_hive_desc:1 "Bu [owner.GetIndividualName] sapkinligini baskalarina yayar."
+ leader_trait_corrupt_machine_desc:1 "Bu birim sapkinligini baskalarina yayar."
+
+ leader_trait_shadow_broker_hive:0 "Bilgi Kumesi"
+ leader_trait_shadow_broker_hive_desc:0 "Bu dugum, sizma kapasitemizi artiracak cesitli araclara sahiptir."
+ leader_trait_shadow_broker_machine:0 "Mudahaleci Araclar"
+ leader_trait_shadow_broker_machine_desc:0 "Bu birim sizma kapasitemizi artiracak cesitli araclara sahiptir."

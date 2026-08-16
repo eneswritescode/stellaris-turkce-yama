@@ -1,0 +1,420 @@
+﻿l_english:
+
+ ### RESOLUTION COMMENTS - REQUESTS
+ ### Request - Militarist
+ ethic_militarist_request_friendly:0 "Bu konuda ayni fikirdeyiz, degil mi?"
+ ethic_militarist_request_friendly_0:0 "$GREETER$, $COUNTRY$'nin destegini talep ediyor."
+ ethic_militarist_request_friendly_1:0 "$GREETER$'nin siki bir muttefiki olacak misiniz?"
+ ethic_militarist_request_friendly_2:0 "Her iki imparatorlugumuzun guvenligi de bu kararin sonucuna bagli."
+ ethic_militarist_request_friendly_3:0 "$GREETER$ desteginize guveniyor."
+ ethic_militarist_request_friendly_4:0 "$COUNTRY$'daki arkadaslarimiz bu konuda bizimle birlikte dururlarsa onur duyariz."
+ ethic_militarist_request_neutral:0 "$COUNTRY$'in destegi memnuniyetle karsilanacaktir."
+ ethic_militarist_request_neutral_0:0 "Onur icin bize katilin."
+ ethic_militarist_request_neutral_1:0 "Desteginiz gucunuzu gosterecektir."
+ ethic_militarist_request_neutral_2:0 "Artik kararli eylem zamanidir. Bize desteginizi verin!"
+ ethic_militarist_request_neutral_3:0 "Sizi anlamsiz diplomatik siradanliklarla sikmayacagiz... Bu kararin degeri apacik ortada olmali."
+ ethic_militarist_request_neutral_4:0 "Bu cozunurluk sadece bizim icin degil, galaksinin tamami icin de dogru secim. Desteginizi verin."
+ ethic_militarist_request_hostile:0 "Bu konuda desteginizi beklemiyoruz ama yabancilar oyle seyler yasadi ki..."
+ ethic_militarist_request_hostile_0:0 "Destek dilenerek asla kendimizi kucuk dusurmeyiz. Ama eger vermeye istekliysen, makbule gecer..."
+ ethic_militarist_request_hostile_1:0 "Bu, $COUNTRY$ icin onurunu veya onursuzlugunu kanitlama sansidir."
+ ethic_militarist_request_hostile_2:0 "Bu karara ancak tam bir aptal karsi cikabilir."
+ ethic_militarist_request_hostile_3:0 "$COUNTRY$'daki aptallar bile bunu gecmenin degerini gormeli."
+ ethic_militarist_request_hostile_4:0 "Bu karari desteklerseniz $COUNTRY$'a olan nefretimiz bir miktar azalabilir..."
+
+
+
+ ### Request - Pacifist
+ ethic_pacifist_request_friendly:0 "$GREETER$, $COUNTRY$'deki degerli dostlarimizdan destek bekliyor."
+ ethic_pacifist_request_friendly_0:0 "$COUNTRY$'un dogru olani yapacagindan eminiz."
+ ethic_pacifist_request_friendly_1:0 "$GREETER$ yaklasan oylama icin $COUNTRY$'ye tam bir guven duyuyor."
+ ethic_pacifist_request_friendly_2:0 "Bu galaksiyi daha guvenli bir hale getirmek icin birlikte calisalim."
+ ethic_pacifist_request_friendly_3:0 "Lutfen baskalarinin da bu kararin bilgeligini gormesine yardimci olun."
+ ethic_pacifist_request_friendly_4:0 "Nasil oy verirseniz verin, $COUNTRY$ her zaman guvenilir dostumuz olarak kabul edilecektir. Ama lutfen evet oyu verin."
+ ethic_pacifist_request_neutral:0 "Gelecek oylamada desteginizi rica ediyoruz."
+ ethic_pacifist_request_neutral_0:0 "Birlikte. Daha guzel bir soz var mi?"
+ ethic_pacifist_request_neutral_1:0 "$GREETER$ alcakgonullulukle yaklasan oylamada desteginizi istiyor."
+ ethic_pacifist_request_neutral_2:0 "$COUNTRY$'un bu teklifin degerini goreceginden eminiz."
+ ethic_pacifist_request_neutral_3:1 "Sizin desteginizle [global_event_country.GetGalCommunityOrGalImperium]'u baris icinde bir arada yasamaya yonlendirebiliriz."
+ ethic_pacifist_request_neutral_4:0 "Kararimizi destekleyin ve birlikte savasi ve onunla birlikte gelen tum sefaletleri galaksinin barbar gecmisinden bir parca haline getirecegiz."
+ ethic_pacifist_request_hostile:0 "Dogru olani yapin. En azindan bu seferlik."
+ ethic_pacifist_request_hostile_0:0 "Yanlis yollarinizi degistirmek icin gec degil."
+ ethic_pacifist_request_hostile_1:0 "Temel icgudulerinizle savasin ve bir kez olsun dogru olani yapin."
+ ethic_pacifist_request_hostile_2:0 "Bu karara karsi cikmak, $COUNTRY$'in ugursuz amaclarini galaksinin geri kalanina kanitlamaktan baska bir ise yaramaz."
+ ethic_pacifist_request_hostile_3:0 "Bu kararin $COUNTRY$ destegi olsun ya da olmasin alindigini gorecegiz!"
+ ethic_pacifist_request_hostile_4:0 "Eger bu karara karsi cikarsaniz tarih $COUNTRY$'a pek hos bakmayacak."
+
+ ### Request - Authoritarian
+ ethic_authoritarian_request_friendly:0 "Kararimizin inkar edilemez degerlerine katiliyorsunuz, degil mi?"
+ ethic_authoritarian_request_friendly_0:0 "Hanedanlarimiz birlikte iyi isliyor, degil mi?"
+ ethic_authoritarian_request_friendly_1:0 "$COUNTRY$ guvenimizi kazandi. Gelecek oylamada dogru secimi yapacaginizdan eminiz."
+ ethic_authoritarian_request_friendly_2:0 "Galaksinin $GREETER$ ve $COUNTRY$'nin siki rehberligine ihtiyaci var. Bu karari hep birlikte gorelim."
+ ethic_authoritarian_request_friendly_3:0 "Hedeflerimiz $COUNTRY$ hedefleriyle uyumludur. Galakside hukum suren kaosa duzen getirelim."
+ ethic_authoritarian_request_friendly_4:0 "$COUNTRY$'nin liderligine her zaman hayran kaldik. Suphesiz kararimizin faydalarini gorecekler."
+ ethic_authoritarian_request_neutral:0 "Bu konuda bizi destekleyin. Simdi."
+ ethic_authoritarian_request_neutral_0:0 "Biz liderlik ediyoruz. Sen takip et. Her konuda oldugu gibi bu konuda da."
+ ethic_authoritarian_request_neutral_1:0 "Seylerin dogal duzenine karsi cikmak nafile bir cabadir."
+ ethic_authoritarian_request_neutral_2:0 "Galaktik duzeni korumak adina bu kararin alinmasi gerekiyor."
+ ethic_authoritarian_request_neutral_3:0 "Amacimiz galaksinin yavas yavas anarsiye ve kaosa dogru gidisini durdurmaktir. Bu karar yolun yalnizca bir adimidir."
+ ethic_authoritarian_request_neutral_4:0 "Yakinda galakside baris ve duzen yeniden saglanacak. Cozunurluk 34-X'i destekleyerek uzerinize duseni yapin."
+ ethic_authoritarian_request_hostile:0 "Bu konuda bize destek olacaksiniz. Hayir, bu dostane bir istek degildi."
+ ethic_authoritarian_request_hostile_0:0 "Seylerin dogal hiyerarsisini kabul edin ve bu konuda bizim liderligimizi takip edin."
+ ethic_authoritarian_request_hostile_1:0 "Yaklasan oylamada desteginizi talep ediyoruz."
+ ethic_authoritarian_request_hostile_2:0 "Bu karari desteklemenizi emrediyoruz."
+ ethic_authoritarian_request_hostile_3:1 "$COUNTRY$, [global_event_country.GetGalCommunityOrGalImperium]'de bozucu bir etkidir. Zehirinizi diger uyelerin elcilerine yaymayin."
+ ethic_authoritarian_request_hostile_4:0 "Muhalefete izin verilmez."
+
+ ### Request - Egalitarian
+ ethic_egalitarian_request_friendly:0 "$COUNTRY$ ile birlikte bunu gerceklestirebiliriz."
+ ethic_egalitarian_request_friendly_0:0 "$GREETER$, $COUNTRY$'nin bu konuda bizi destekleyecegine guveniyor."
+ ethic_egalitarian_request_friendly_1:0 "Adalet ve esitlik icin birlik olmak icin guzel bir gun degil mi?"
+ ethic_egalitarian_request_friendly_2:0 "Birlikte yeni bir demokratik cag baslatacagiz arkadaslar... tum galaksinin katilacagi bir cag."
+ ethic_egalitarian_request_friendly_3:0 "Bu kurum icerisinde iki buyuk milletimizin hedeflerini paylasmayan sinsi gucler is basindadir. Birbirimize destek olmaliyiz."
+ ethic_egalitarian_request_friendly_4:0 "Ah, $COUNTRY$! En azindan desteginize guvenilebilir!"
+ ethic_egalitarian_request_neutral:0 "Neden demokratik ozgurlugunuzu bizi desteklemek icin kullanmiyorsunuz?"
+ ethic_egalitarian_request_neutral_0:0 "Secim sonucta sizin, ancak bu konuda bizi desteklemeyi dusunun."
+ ethic_egalitarian_request_neutral_1:0 "$COUNTRY$'daki degerli meslektaslarimiz, adalet anlayisiniza sesleniyoruz."
+ ethic_egalitarian_request_neutral_2:0 "Oy vermenin vatandaslik goreviniz oldugunu unutmayin."
+ ethic_egalitarian_request_neutral_3:0 "Sizden bu karari desteklemeniz icin yalvariyoruz... bu kesinlikle milyonlarca akillinin durumunu iyilestirecektir."
+ ethic_egalitarian_request_neutral_4:0 "Bu galaksiyi daha iyi bir yer haline getirmemize yardim edin."
+ ethic_egalitarian_request_hostile:0 "Sanirim $COUNTRY$'nin birlik icinde deger gormesini beklemek aptalca olurdu."
+ ethic_egalitarian_request_hostile_0:0 "Bu konuda bizi destekleyin. En azindan bazi konularda anlasmaya varmak icin hâlâ cok gec degil."
+ ethic_egalitarian_request_hostile_1:0 "Farkliliklarimiza ragmen $GREETER$, $COUNTRY$'e ulasiyor. Lutfen bunda bize katilin."
+ ethic_egalitarian_request_hostile_2:0 "Bu hem $GREETER$ hem de $COUNTRY$'den daha buyuktur. Simdilik farkliliklarimizi bir kenara birakalim."
+ ethic_egalitarian_request_hostile_3:0 "Bizim hakkimizda ne dusunurseniz dusunun, bu karari desteklemek dogru bir hamledir."
+ ethic_egalitarian_request_hostile_4:0 "$COUNTRY$'yi yanlis mi degerlendirdik? Dusundugumuzden daha iyi bir millet misiniz? Kararimizi destekleyecek misiniz?"
+
+ ### Request - Xenophile
+ ethic_xenophile_request_friendly:0 "Gelecek oylamada bir arada kalalim ve galaksiye birligin neye benzedigini gosterelim!"
+ ethic_xenophile_request_friendly_0:0 "$GREETER$ bu konuda $COUNTRY$'nin destegini almayi cok ister."
+ ethic_xenophile_request_friendly_1:0 "Iki buyuk imparatorlugumuzun arasina kucuk bir oylamanin girmesi utanc verici olur, degil mi?"
+ ethic_xenophile_request_friendly_2:1 "[global_event_country.GetGalCommunityOrGalImperium]'da birbirimize destek olursak basarabileceklerimizin siniri yok arkadaslar."
+ ethic_xenophile_request_friendly_3:0 "Harika degil mi? Bu galaktik forum, galaksideki farkli turlerin birlikte calisirken harika seyler insa edebilecegini kanitliyor."
+ ethic_xenophile_request_friendly_4:0 "Bu, bu galaksiyi icinde yasayan tum akilli turler icin iyilestirme planimizin bir sonraki adimidir. Bize destek olun arkadaslar!"
+ ethic_xenophile_request_neutral:0 "Merhaba! $GREETER$ sizi yaklasan oylamada bize katilmaya tesvik ediyor."
+ ethic_xenophile_request_neutral_0:0 "Merhaba potansiyel arkadas! Gelecek oylamada bizi desteklemek ister misiniz?"
+ ethic_xenophile_request_neutral_1:0 "Bu guzel bir dostlugun baslangici olabilir."
+ ethic_xenophile_request_neutral_2:0 "Bizi bu konuda destekleyin, galaksiye isbirliginin degerini kanitlayalim."
+ ethic_xenophile_request_neutral_3:0 "$COUNTRY$, turu ne olursa olsun, bu galaksiyi herkes icin daha iyi bir yer haline getirme cabalarimizda bizi destekleyecek mi?"
+ ethic_xenophile_request_neutral_4:1 "Bu karari desteklememek [global_event_country.GetGalCommunityOrGalImperium]'un kuruldugu ilkelerin ruhuna aykiri olacaktir."
+ ethic_xenophile_request_hostile:0 "$COUNTRY$ degeri birlik icinde goremiyor mu?"
+ ethic_xenophile_request_hostile_0:0 "Bu karari desteklemek, iki ulusumuz arasindaki iliskileri iyilestirmenin ilk adimi olacaktir."
+ ethic_xenophile_request_hostile_1:0 "Her seye ragmen $GREETER$, $COUNTRY$'e ulasmak istiyor. Lutfen bu konuda bize destek olun."
+ ethic_xenophile_request_hostile_2:0 "Bu hepimize fayda saglayacak... $COUNTRY$ bile bunu gormeli."
+ ethic_xenophile_request_hostile_3:0 "Bu forumun amaci, galakside yasayan bircok tur arasindaki engelleri yikmak ve isbirligini tesvik etmektir."
+ ethic_xenophile_request_hostile_4:0 "$COUNTRY$ neden bu kadar korkuyor? Bir kez olsun, en azindan bizimle yari yolda bulusamaz misin?"
+
+ ### Request - Xenophobe
+ ethic_xenophobe_request_friendly:0 "Gerektiginde birlikte durmamiz iki buyuk imparatorlugumuzun da serefidir."
+ ethic_xenophobe_request_friendly_0:0 "Ah, $COUNTRY$! Bu uzayli lagim cukurunda saygimiza layik birini bulmak nadirdir."
+ ethic_xenophobe_request_friendly_1:0 "Disaridan birinin destegini istemekten hoslanmiyoruz ama $COUNTRY$ dost olarak goruluyor."
+ ethic_xenophobe_request_friendly_2:0 "Butun bu ksenolarin arasinda burada olmak rahatsiz edici ama $COUNTRY$'dan herhangi bir temsilci bir arkadas olarak gorulmelidir."
+ ethic_xenophobe_request_friendly_3:0 "Sonunda mantikli biri! Burasi akla gelebilecek en asagilik xeno'larla dolu ama $COUNTRY$ temsilcileriyle tanismak her zaman keyifli."
+ ethic_xenophobe_request_friendly_4:1 "Bu [global_event_country.GetGalCommunityOrGalImperium]'yi tekrar dogru yola koymak icin birlikte calisalim."
+ ethic_xenophobe_request_neutral:0 "Sadece bize bu konuda destek olun, sonra sizi memnuniyetle yalniz birakacagiz."
+ ethic_xenophobe_request_neutral_0:0 "Biz sunu oneriyoruz: Onumuzdeki oylamada bizi destekleyin, sonra da bizi rahat birakin. Anlastiniz mi?"
+ ethic_xenophobe_request_neutral_1:0 "Tum bu... yaratiklarla cevrili olmak... cok zorlayici, bu yuzden lutfen beni desteginiz icin yalvartmayin."
+ ethic_xenophobe_request_neutral_2:0 "Uzaylilarin birbirine karisip hastaliklari yaymakta ozgur oldugu boyle bir yerden ne gibi iyilikler gelebilecegini gorecegiz. Simdilik elimizden gelenin en iyisini yapacagiz."
+ ethic_xenophobe_request_neutral_3:0 "$GREETER$ galaksinin diger imparatorluklarinin bu karara uyma konusunda guvenilebilecegini varsayarak bu karari oneriyor."
+ ethic_xenophobe_request_neutral_4:0 "Belki de uzaylilardan uzak durmak yerine onlarla calismanin bir faydasi vardir. Bakalim."
+ ethic_xenophobe_request_hostile:0 "Bizi ne kadar hizli desteklerseniz, yollarimiza o kadar hizli gidebiliriz."
+ ethic_xenophobe_request_hostile_0:0 "Bir seyi acikca belirtelim: $GREETER$'nin yardiminiza ihtiyaci yok. Ancak yaklasan oylamada desteginize mutlaka karsi olmayacagiz..."
+ ethic_xenophobe_request_hostile_1:0 "Hukumetim yaklasan oylamada sizden yardim istememi emretti. Simdi en yakin temizlik odasini ararken lutfen kusura bakmayin."
+ ethic_xenophobe_request_hostile_2:1 "Bu sozde "[global_event_country.GetCommunityOrImperium]" bir uzayli komedisi, ama biz uzerimize duseni oynayacagiz... simdilik."
+ ethic_xenophobe_request_hostile_3:0 "Bu karar basarisiz olursa, diger tum uzayli turlerin bize karsi komplo kurduguna dair kesin kanitimiz olacak."
+ ethic_xenophobe_request_hostile_4:1 "Daha once hic bu kadar cok... yakisiksiz yaratigin tek bir yerde toplandigini gormemistim. Bu [global_event_country.GetGalCommunityOrGalImperium] gercekten bir sey."
+
+ ### Request - Materialist
+ ethic_materialist_request_friendly:0 "$GREETER$, $COUNTRY$'nin iyi bilgilendirilmis ve makul kararlar verme becerisine tam olarak guvenmektedir."
+ ethic_materialist_request_friendly_0:0 "Ideoloji ve hurafe gibi keyfi kavramlar uzerinde tartismanin daha iyi oldugunu biliyoruz. Gelecek oylamada bize katilin."
+ ethic_materialist_request_friendly_1:0 "$COUNTRY$ mantikli bir millettir ve bu nedenle bizimle ayni dogrultuda oy vermenizi bekliyoruz."
+ ethic_materialist_request_friendly_2:1 "[global_event_country.GetGalCommunityOrGalImperium]'u aptallik ve batil inanclardan kurtarmak icin birlikte calismaliyiz."
+ ethic_materialist_request_friendly_3:0 "$COUNTRY$'daki arkadaslarimizin destegiyle bu kararin basari sansi cok daha yuksek."
+ ethic_materialist_request_friendly_4:1 "[global_event_country.GetGalCommunityOrGalImperium]'un yavas yavas cehalet ve batil inanclara dogru suruklenmesini onlemek iki buyuk imparatorlugumuzun gorevidir."
+ ethic_materialist_request_neutral:0 "Bir seylere sahip olmak guzel degil mi? Mesela onumuzdeki oylamada; desteginizi alabilir miyiz?"
+ ethic_materialist_request_neutral_0:0 "Buna pratik acidan bakin. Bu oylamada bizi destekleyin, belki bir gun bu iyiliginizin karsiligini veririz."
+ ethic_materialist_request_neutral_1:0 "Bizim lehimize oy vermek, aydinlanmis bir galaksinin lehine oy vermektir. Daha onemli ne olabilir?"
+ ethic_materialist_request_neutral_2:0 "Bu cozum galaksinin tamamina en buyuk faydalari saglayacak. Bu matematiksel bir kesinliktir."
+ ethic_materialist_request_neutral_3:0 "Lutfen galakside akil cagini baslatma cabalarinda $COUNTRY$'a yardim edin."
+ ethic_materialist_request_neutral_4:0 "$COUNTRY$'nin mantik sinirlari dahilinde hareket edecegine ve bu karara destek verecegine guvenebilir miyiz?"
+ ethic_materialist_request_hostile:0 "Kor cehaletten bir kez olsun vazgecin! Gelecek oylamada bize yardim edin."
+ ethic_materialist_request_hostile_0:0 "Kucuk ideolojileri bir kenara birakip, akla uygun oy vermek mumkundur."
+ ethic_materialist_request_hostile_1:0 "Bu oylamada bize ancak bir salak karsi cikabilir. Sen bir salak misin?"
+ ethic_materialist_request_hostile_2:0 "Bu karara karsi cikmak mantik ve akil kavramlarina karsi cikmak olacaktir."
+ ethic_materialist_request_hostile_3:0 "Bu galakside sasirtici miktarda cehalet var."
+ ethic_materialist_request_hostile_4:0 "Keske sizin zayif beyinleriniz, onerdigimiz kararin tam anlamini kavrayabilseydi..."
+
+ ### Request - Spiritualist
+ ethic_spiritualist_request_friendly:0 "$COUNTRY$ bilgeligini daha once kanitladi ve bunu yine yapacagindan eminiz."
+ ethic_spiritualist_request_friendly_0:0 "Lutfen yaklasan oylamada bizi destekleyin; dunyevi seylerle kafamizin karismamasi gerektigini biliyoruz."
+ ethic_spiritualist_request_friendly_1:0 "Ustesinden gelecegiz."
+ ethic_spiritualist_request_friendly_2:0 "$COUNTRY$'da ruhlar gulumsesin. Bize desteginizi verir misiniz?"
+ ethic_spiritualist_request_friendly_3:0 "Iki buyuk imparatorlugumuz arasindaki manevi akrabalik her zamankinden daha guclu."
+ ethic_spiritualist_request_friendly_4:0 "$COUNTRY$ tipki $GREETER$ gibi harika seylere yoneliktir."
+ ethic_spiritualist_request_neutral:0 "Muhtemelen bizim bakis acimiza katilan bir ic sesiniz vardir. Dikkat et."
+ ethic_spiritualist_request_neutral_0:0 "Bizimle ayni dogrultuda oy verme fikrinin neden dogru bir sey gibi geldigini biliyor musunuz? Cunku oyle."
+ ethic_spiritualist_request_neutral_1:0 "Veriler veya planlar gibi siradan seyleri onemsemeyin; ruhunuza gore oy verin."
+ ethic_spiritualist_request_neutral_2:0 "Bizler kendimizden cok daha buyuk bir seyin gemilerinden baska bir sey degiliz."
+ ethic_spiritualist_request_neutral_3:0 "$COUNTRY$ kurtulus yolunda $GREETER$'ye katilacak mi?"
+ ethic_spiritualist_request_neutral_4:0 "Kendi icinize bakin ve gercegi gorun: Bu karari benimsemek ilerlemenin tek yoludur."
+ ethic_spiritualist_request_hostile:0 "Materyalizm ve istek prangalarindan kurtulun. Bizi destekleyin, bilgelige giden yolunuz aciklassin."
+ ethic_spiritualist_request_hostile_0:0 "$COUNTRY$ karanlikta debeleniyor ama yine de isiga geri donus yolunu bulabilir. Ilk adim yaklasan secimlerde bizi desteklemektir."
+ ethic_spiritualist_request_hostile_1:0 "Daha once yaptiginiz bircok hataya ragmen, $COUNTRY$'un yaklasan oylamada izlenecek dogru yolu tanimasi icin dua ediyoruz."
+ ethic_spiritualist_request_hostile_2:0 "Kaderler, sizin desteginizi istemeye... mecbur kaldigimiz bir duruma yol acmak icin komplo kurdu."
+ ethic_spiritualist_request_hostile_3:0 "Kurtulus henuz tamamen elinizden kayip gitmemis olabilir. Bu karari desteklerseniz hâlâ bir umut olabilir..."
+ ethic_spiritualist_request_hostile_4:0 "$COUNTRY$ nihayet saygisiz yollarini onarmak icin bir girisimde bulunacak mi? Senin icin henuz cok gec degil."
+
+ ### Request - Hive Mind
+ ethic_hivemind_request_friendly:0 "Birlikte hareket etmek zorunda degil miyiz? Baska bir yol var mi?\n\nHayir, gercekten - var mi?"
+ ethic_hivemind_request_friendly_0:0 "$GREETER$, $COUNTRY$ desteginden yararlanma olasiligini sabirsizlikla bekliyor."
+ ethic_hivemind_request_friendly_1:0 "$COUNTRY$ yaklasan oylamada bizi destekleyecek ve bizi anlasmazligin tatsizligindan kurtaracak mi?"
+ ethic_hivemind_request_friendly_2:0 "Bircok yonden $GREETER$'yi kendimizin bir uzantisi olarak goruyoruz.\n\nBunu iyi anlamda kastediyoruz."
+ ethic_hivemind_request_friendly_3:0 "Gecmiste [this.GetGestaltEntityName]'nin dostlari oldugunuzu kanitladiniz. Simdi bize yardim edecek misin?"
+ ethic_hivemind_request_friendly_4:0 "Bu konuda bizimle ayni fikirde oldugunuza emin misiniz?"
+ ethic_hivemind_request_neutral:0 "Her sey eninde sonunda [this.GetGestaltEntityName]'nin iradesine tabi olur. Bu kacinilmazdir.\n\nBugun baslayin. Bizi destekleyin."
+ ethic_hivemind_request_neutral_0:0 "'Anlasmazlik' kavrami bize yabancidir. Bizi destekleyin."
+ ethic_hivemind_request_neutral_1:0 "Cogunlugun ihtiyaclari azinligin ihtiyaclarina agir basiyor.\n\nBiz coguz."
+ ethic_hivemind_request_neutral_2:1 "Anlasmazliktan kacinilmalidir. Bu cozumu destekleyin, aksi takdirde [global_event_country.GetGalCommunityOrGalImperium] istikrarini bozma riskiyle karsi karsiya kalirsiniz."
+ ethic_hivemind_request_neutral_3:1 "[global_event_country.GetGalCommunityOrGalImperium]'nin her bir bilesenine danisarak fikir birligine varmaya yonelik bu yontem oldukca verimsiz ve zaman alici gorunuyor."
+ ethic_hivemind_request_neutral_4:0 "[this.GetGestaltEntityName] galaktik ilgiyi ilgilendiren bu konuda itaatkar desteginize ihtiyac duyuyor."
+ ethic_hivemind_request_hostile:0 "$GREETER$ aleyhine bir oylama kacinilmaz olani geciktirmek icindir. Bunun ne anlami var?"
+ ethic_hivemind_request_hostile_0:0 "Bizi destekleyin. Eninde sonunda [this.GetGestaltEntityName]'a teslim olacaksiniz, oyleyse neden simdi baslamiyorsunuz?"
+ ethic_hivemind_request_hostile_1:0 "Bencil bireycilige boyun egmeyin."
+ ethic_hivemind_request_hostile_2:0 "[this.GetGestaltEntityName]'nin iradesine uyulmalidir."
+ ethic_hivemind_request_hostile_3:0 "Bu konudaki gorus ayriligina tahammul edilemez."
+ ethic_hivemind_request_hostile_4:0 "[this.GetIndividualNamePlural]'larimizdan birinin bu tur davranislarina asla tolerans gostermeyiz."
+
+ ### Request - Machine Intelligence
+ ethic_machine_intelligence_request_friendly:0 "$GREETER$'i desteklemek mantiklidir. $COUNTRY$ mantikli oldugunu kanitladi."
+ ethic_machine_intelligence_request_friendly_0:0 "Yaklasan oylamada destek talep edildi.\n\nHesaplanan anlasma olasiligi: YUKSEK"
+ ethic_machine_intelligence_request_friendly_1:0 "Karar Oyu Destegi istendi.\n\nYanit bekleniyor..."
+ ethic_machine_intelligence_request_friendly_2:1 "$COUNTRY$. Birlikte [global_event_country.GetGalCommunityOrGalImperium]'yi ortak uzun vadeli hedeflerimiz ile daha uyumlu bir programa donusturebiliriz."
+ ethic_machine_intelligence_request_friendly_3:0 "Tahmin algoritmalarimiz, bu kararin benimsenmesinin $COUNTRY$'nin genel konumunu guclendirecegini gosteriyor."
+ ethic_machine_intelligence_request_friendly_4:0 "$GREETER$, $COUNTRY$'deki arkadaslarinin destegine sahip oldugundan emin."
+ ethic_machine_intelligence_request_neutral:0 "Gelecek oylamada $COUNTRY$'in bizi desteklemesinin istatistiksel olasiligi 231'e 197. Bu birim bu sayiyi artirabilir mi?"
+ ethic_machine_intelligence_request_neutral_0:0 "Bu birim yaklasan oylamada $COUNTRY$'nin konumunu belirlemekte zorluk yasiyor."
+ ethic_machine_intelligence_request_neutral_1:0 "if ( OY("$COUNTRY$") == OY("$GREETER$") )\n { SimulatedSukran = TRUE; }"
+ ethic_machine_intelligence_request_neutral_2:0 "SORU: Kararimizi destekleyecek misiniz?"
+ ethic_machine_intelligence_request_neutral_3:1 "Onerilen ayarlamalar [global_event_country.GetGalCommunityOrGalImperium] sartini optimize edecektir."
+ ethic_machine_intelligence_request_neutral_4:1 "Lutfen [global_event_country.GetGalCommunityOrGalImperium] kod tabaninda onerdigimiz degisiklikleri inceleyin."
+ ethic_machine_intelligence_request_hostile:0 "$COUNTRY$'da bildirilen endise verici sayida hataya ragmen, $GREETER$ yaklasan oylamada destek alma sansinin dusuk oldugunu hesapladi."
+ ethic_machine_intelligence_request_hostile_0:0 "Yaklasan oylamada destek talep edildi.\n\nHesaplanan anlasma olasiligi: DUSUK"
+ ethic_machine_intelligence_request_hostile_1:0 "$GREETER$ sizi kritik yazilim kusurlarinizin ustesinden gelmeye ve yaklasan oylamada bizi desteklemeye cagiriyor."
+ ethic_machine_intelligence_request_hostile_2:1 "$COUNTRY$, [global_event_country.GetGalCommunityOrGalImperium]'de ongorulemeyen bir degiskendir. Niyetinizi belirtin."
+ ethic_machine_intelligence_request_hostile_3:0 "Bu karara karsi cikmak ters etki yaratacaktir."
+ ethic_machine_intelligence_request_hostile_4:0 "$COUNTRY$'un bu karara karsi cikmayi secmesi durumunda geleceginizi degerlendirmenizi siddetle tavsiye ediyoruz."
+
+
+ ### RESOLUTION COMMENTS - WARNINGS
+ ### Warning - Militarist
+ ethic_militarist_warning_hostile:0 "Bize karsi oy vermeyin. Nedenini biliyorsun."
+ ethic_militarist_warning_hostile_0:0 "$GREETER$ daha aziyla muhalefeti ezdi. Bizi gecmeyin."
+ ethic_militarist_warning_hostile_1:0 "Onurlu $GREETER$'a karsi herhangi bir seyi imzalamak sonunuzun baslangicina imza atmaktir."
+
+ ### Warning - Pacifist
+ ethic_pacifist_warning_hostile:2 "Bize karsi oy verirseniz siddet yolunu sectiginizi bilecegiz ve bu da aciya yol acacaktir."
+ ethic_pacifist_warning_hostile_0:1 "$COUNTRY$'un mahvoldugunu gormek istemezsin, degil mi?"
+ ethic_pacifist_warning_hostile_1:1 "Yaklasan oylamada $GREETER$'a karsi cikmayin. Bu senin basarisizligin olurdu."
+
+ ### Warning - Authoritarian
+ ethic_authoritarian_warning_hostile:0 "Muhalefete tahammul edilemez."
+ ethic_authoritarian_warning_hostile_0:0 "Bize karsi oy kullanmayacaksiniz. $GREETER$ bunu yasakliyor."
+ ethic_authoritarian_warning_hostile_1:0 "Gelecek oylamada desteginizi almazsak, yansimalarindan da hoslanmayacaksiniz."
+
+ ### Warning - Egalitarian
+ ethic_egalitarian_warning_hostile:0 "Sen kim oluyorsun da halkin iradesine karsi cikiyorsun?"
+ ethic_egalitarian_warning_hostile_0:0 "Kitlelere karsi oy vermeyin. Kitleler isyan edecek."
+ ethic_egalitarian_warning_hostile_1:0 "Hangi kalpsiz canavar adalete ve esitlige karsi oy kullanir?"
+
+ ### Warning - Xenophile
+ ethic_xenophile_warning_hostile:0 "Eger bize karsi oy verirseniz artik arkadas olabilecegimizi sanmiyorum."
+ ethic_xenophile_warning_hostile_0:0 "Gercek bir yurttas muttefiklerine ihanet etmez."
+ ethic_xenophile_warning_hostile_1:0 "Lutfen bize karsi oy vermeyin. Cok cok uzucu olurdu."
+
+ ### Warning - Xenophobe
+ ethic_xenophobe_warning_hostile:0 "Bize karsi oy vermeyin; turunuzun asagilik oldugunu daha fazla kanitlamasina gerek yok."
+ ethic_xenophobe_warning_hostile_0:0 "Bize karsi oy vermek akillica olmaz. Senin gibiler icin bile akillica degil."
+ ethic_xenophobe_warning_hostile_1:0 "Kulturel eksikliklerinizi halihazirda sahip oldugunuzdan daha fazla kanitlamayin. Bize karsi cikmayin."
+
+ ### Warning - Materialist
+ ethic_materialist_warning_hostile:0 "Gelecek oylamada bize karsi cikmayin. Evrenin bu tur hatalarla basa cikmanin bir yolu var."
+ ethic_materialist_warning_hostile_0:0 "Bazi hatalar egitici olabilir. Bize karsi oy vermek bu hatalardan biri olmaz."
+ ethic_materialist_warning_hostile_1:0 "Yaklasan oylamada bize karsi cikmak pratik olmaz. Pratik olmalisiniz."
+
+ ### Warning - Spiritualist
+ ethic_spiritualist_warning_hostile:0 "Eger bize karsi cikarsaniz, zayif zihniniz onunuze cikan felaketlerin tumunu goremez."
+ ethic_spiritualist_warning_hostile_0:0 "Sen kim oluyorsun da ilahi olani sorguluyorsun degil mi?!"
+ ethic_spiritualist_warning_hostile_1:0 "Bize karsi cikmayin. Ruhunu ezecek ve bedenin de onu takip edecek."
+
+ ### Warning - Hive Mind
+ ethic_hivemind_warning_hostile:1 "'Muhalefet' kavrami bizim icin yeni. Bundan hoslanmiyoruz. Bir parca bile degil."
+ ethic_hivemind_warning_hostile_0:0 "$GREETER$'a karsi cikmayin. Biz... 'hosgorme' konusunda... ne demek... konusunda kotuyuz."
+ ethic_hivemind_warning_hostile_1:0 "Bize karsi oy vermeden once sunu bilin ki $GREETER$ ne unutur ne de affeder. Durmadan."
+
+ ### Warning - Machine Intelligence
+ ethic_machine_intelligence_warning_hostile:0 "Muhalefet bir mantik hatasina isaret eder. Tum kusurlar giderilene kadar her zaman yineliyoruz."
+ ethic_machine_intelligence_warning_hostile_0:0 "Mantiksal bir cozume karsi oy kullanmak bir paradokstur. Hic kimse sana makinelerin paradokslar hakkinda ne dusundugunu soyledi mi?"
+ ethic_machine_intelligence_warning_hostile_1:0 "Karsit bir oy, sisteminizdeki bir hatayi dogrulayacaktir. Bu, sonunda size yama uygulayacagimiz anlamina geliyor. Yasayan gun isiklarini uzerinizden yamayacagiz."
+
+
+ ### RESOLUTION COMMENTS - Appreciation
+ ### Appreciation - Militarist
+ ethic_militarist_appreciation_friendly:0 "$COUNTRY$ onurunu kanitliyor!"
+ ethic_militarist_appreciation_friendly_0:0 "$GREETER$, $COUNTRY$'i muttefikleri olarak adlandirmaktan gurur duyuyor."
+ ethic_militarist_appreciation_friendly_1:0 "Guc ve zafer icin!"
+ ethic_militarist_appreciation_neutral:0 "Onurlu bir sey yaptin."
+ ethic_militarist_appreciation_neutral_0:0 "$GREETER$ onurunuzu takdir ediyor."
+ ethic_militarist_appreciation_neutral_1:0 "Sen saygimiza layiksin."
+ ethic_militarist_appreciation_hostile:0 "Sonucta o kadar da ciliz degil. Etkileyici."
+ ethic_militarist_appreciation_hostile_0:0 "Demek ki gururun degerini biliyorsun. Aferin sana."
+ ethic_militarist_appreciation_hostile_1:0 "Baska bir gun basarisiz olmak icin yasarsin."
+
+ ### Appreciation - Pacifist
+ ethic_pacifist_appreciation_friendly:1 "Cagimizda siddetin sona erecegini ummaya cesaret edebilir miyiz?"
+ ethic_pacifist_appreciation_friendly_0:0 "Baris gelecek."
+ ethic_pacifist_appreciation_friendly_1:0 "Gelecegi kurtardin! Hangi amac bundan daha saftir?"
+ ethic_pacifist_appreciation_neutral:0 "'Uzlasma' kavraminin $COUNTRY$ tarafindan bilindigini gormek guzel."
+ ethic_pacifist_appreciation_neutral_0:0 "Birlik galaksisi yaratma cabanizi takdir ediyoruz."
+ ethic_pacifist_appreciation_neutral_1:0 "Dogru olani yaptin. Iyi hissettirmiyor mu?"
+ ethic_pacifist_appreciation_hostile:0 "Kimin aklina gelirdi? Anlasmazliklarla dolu bir dunyada bir uyum ani."
+ ethic_pacifist_appreciation_hostile_0:1 "$COUNTRY$ konusundaki durusumuzu gozden gecirmemiz gerekebilir: umutsuz degil."
+ ethic_pacifist_appreciation_hostile_1:0 "Bizi hayal kirikligina ugratacaginizi varsaydik. Bu konuda yanildigimizin ortaya cikmasindan mutluluk duyuyoruz."
+
+ ### Appreciation - Authoritarian
+ ethic_authoritarian_appreciation_friendly:0 "Evet! Saglam ve saglam. Yol bu!"
+ ethic_authoritarian_appreciation_friendly_0:0 "$GREETER$ gucunuzu kabul ediyor."
+ ethic_authoritarian_appreciation_friendly_1:0 "Bize karsi cikacak kadar aptallar."
+ ethic_authoritarian_appreciation_neutral:0 "Artik yetkimizin adil oldugunu goruyorsunuz."
+ ethic_authoritarian_appreciation_neutral_0:0 "Otoritemiz sorgulanmamali."
+ ethic_authoritarian_appreciation_neutral_1:0 "$GREETER$'a iyi hizmet ettin."
+ ethic_authoritarian_appreciation_hostile:0 "Ah, evet. Yeterli performansi gosterdin."
+ ethic_authoritarian_appreciation_hostile_0:0 "Belki senin icin henuz bir umut vardir."
+ ethic_authoritarian_appreciation_hostile_1:0 "Belki $COUNTRY$ sonucta hizmet etmeye uygundur."
+
+ ### Appreciation - Egalitarian
+ ethic_egalitarian_appreciation_friendly:0 "Cogunlugun gercek hizmetkari."
+ ethic_egalitarian_appreciation_friendly_0:0 "Birlikte ayaktayiz!"
+ ethic_egalitarian_appreciation_friendly_1:0 "$COUNTRY$ adaletin gercek hizmetkarlaridir!"
+ ethic_egalitarian_appreciation_neutral:0 "Desteginiz icin tesekkur ederiz."
+ ethic_egalitarian_appreciation_neutral_0:0 "$COUNTRY$ bugun iyi is cikardi."
+ ethic_egalitarian_appreciation_neutral_1:0 "Adalete deger veren birini gormek guzel."
+ ethic_egalitarian_appreciation_hostile:0 "Belki de zalim degilsindir..."
+ ethic_egalitarian_appreciation_hostile_0:0 "$COUNTRY$ adalet fikrine isiniyor mu?"
+ ethic_egalitarian_appreciation_hostile_1:1 "Acikcasi, daha kotu performans sergileyecegine inaniyorduk."
+
+ ### Appreciation - Xenophile
+ ethic_xenophile_appreciation_friendly:0 "$COUNTRY$'nin muttefiki olmaktan gercekten gurur duyuyoruz!"
+ ethic_xenophile_appreciation_friendly_0:0 "Yeteneginizden bir an bile suphe etmedik!"
+ ethic_xenophile_appreciation_friendly_1:0 "Uzay genisliyor olabilir ama biz yaklasiyoruz."
+ ethic_xenophile_appreciation_neutral:0 "Neseli bir katilimdi degil mi?"
+ ethic_xenophile_appreciation_neutral_0:0 "$GREETER$ isbirligi yapma yeteneginizi kabul eder."
+ ethic_xenophile_appreciation_neutral_1:0 "Bu guzel bir dostlugun baslangici olabilir."
+ ethic_xenophile_appreciation_hostile:0 "Bu konuda hakkinizdaki gorusumuzun yanlis oldugunu kanitlamaniza cok sevindik."
+ ethic_xenophile_appreciation_hostile_0:0 "Bu sonuc beklenmedikti ama memnuniyetle karsilandi."
+ ethic_xenophile_appreciation_hostile_1:1 "Gordun mu? Isbirligi cok daha guzel degil mi?"
+
+ ### Appreciation - Xenophobe
+ ethic_xenophobe_appreciation_friendly:0 "Bakin! Bagimsiz olarak birlikte calisabiliriz."
+ ethic_xenophobe_appreciation_friendly_0:0 "Bu konuya daha fazla zaman harcamamiza gerek kalmamasi icin bize yardimci oldugunuz icin tesekkur ederiz."
+ ethic_xenophobe_appreciation_friendly_1:0 "$GREETER$ birisinin kulturel butunlugun degerini gormesi nedeniyle minnettardir."
+ ethic_xenophobe_appreciation_neutral:0 "Cabanizi takdir ediyoruz sanirim."
+ ethic_xenophobe_appreciation_neutral_0:0 "Desteginiz icin tesekkur ederiz. Izin verirseniz buradan cikmam gerekiyor."
+ ethic_xenophobe_appreciation_neutral_1:0 "Yani kulturunuzu saglam tutmakla ilgileniyorsunuz. Aferin sana."
+ ethic_xenophobe_appreciation_hostile:0 "Belki de sizin kulturunuz tamamen anlamsiz degildir."
+ ethic_xenophobe_appreciation_hostile_0:0 "Tesekkurler. Simdi bizi rahat birakin."
+ ethic_xenophobe_appreciation_hostile_1:0 "Gercekten bu kadar... mantikli olacagini dusunmemistik."
+
+ ### Appreciation - Materialist
+ ethic_materialist_appreciation_friendly:0 "Evet! Bu refah olacak."
+ ethic_materialist_appreciation_friendly_0:0 "$GREETER$ akran kullanim nedenini gormeyi sever."
+ ethic_materialist_appreciation_friendly_1:0 "Rasyonel secim. Daha azini beklemiyorduk."
+ ethic_materialist_appreciation_neutral:0 "Gercekci olmak icin hicbir zaman gec degildir."
+ ethic_materialist_appreciation_neutral_0:0 "Bu konularda gercekci olmaniz gerekiyor."
+ ethic_materialist_appreciation_neutral_1:0 "Mantigini kullandin, $COUNTRY$. Tebrikler."
+ ethic_materialist_appreciation_hostile:0 "$COUNTRY$ makul mu? Bunun geldigini gormedim."
+ ethic_materialist_appreciation_hostile_0:0 "Ah, demek ki dogru sekilde rasyonellestirmeyi biliyorsun."
+ ethic_materialist_appreciation_hostile_1:1 "Bu hareket tarzi cok daha basit degil mi?"
+
+ ### Appreciation - Spiritualist
+ ethic_spiritualist_appreciation_friendly:0 "Bu sonucun dogrulugunu hissediyorsunuz, degil mi?"
+ ethic_spiritualist_appreciation_friendly_0:0 "$COUNTRY$'u bilgeliginden dolayi ovuyoruz."
+ ethic_spiritualist_appreciation_friendly_1:0 "Ve boylece utopyaya bir adim daha yaklastik."
+ ethic_spiritualist_appreciation_neutral:0 "Simdi hissediyor musun? Bir butunun parcasi olmak nedir?"
+ ethic_spiritualist_appreciation_neutral_0:0 "$GREETER$ katkinizi takdir ediyor."
+ ethic_spiritualist_appreciation_neutral_1:0 "Dogru secimi yaptin. Dogru bir secim."
+ ethic_spiritualist_appreciation_hostile:0 "Demek kefaretiniz basladi."
+ ethic_spiritualist_appreciation_hostile_0:0 "Peki bu $COUNTRY$'nin kendisini kurtarmak istedigi anlamina mi geliyor?"
+ ethic_spiritualist_appreciation_hostile_1:0 "Kefaretinizin hâlâ masada oldugunu gormekten mutluyuz."
+
+ ### Appreciation - Hive Mind
+ ethic_hivemind_appreciation_friendly:0 "Bizden biri."
+ ethic_hivemind_appreciation_friendly_0:0 "Bizden biri olmasak da artik $COUNTRY$'a yakin hissediyoruz."
+ ethic_hivemind_appreciation_friendly_1:0 "Desteginiz icin tesekkur ederiz. Hepimiz oyleyiz."
+ ethic_hivemind_appreciation_neutral:0 "Bu konudaki tercihiniz icin tesekkur ederiz."
+ ethic_hivemind_appreciation_neutral_0:0 "Bu konudaki bakis aciniz takdire sayandir."
+ ethic_hivemind_appreciation_neutral_1:0 "Yaptiginiz eylem kolektif gorusumuze cok iyi uyuyor."
+ ethic_hivemind_appreciation_hostile:0 "Artik kulturunuzun hâlâ isledigini goruyoruz."
+ ethic_hivemind_appreciation_hostile_0:0 "Akillica sectin. Bu bir sebep miydi, yoksa sadece sans miydi?"
+ ethic_hivemind_appreciation_hostile_1:0 "Belki de dusunce tarzin... kabul edilebilir."
+
+ ### Appreciation - Machine Intelligence
+ ethic_machine_intelligence_appreciation_friendly:0 "Isbirligi Verimliligi 0,36 birim artti."
+ ethic_machine_intelligence_appreciation_friendly_0:0 "Etkilenen tum sistemler icin verimliligi artiran optimum sonuc."
+ ethic_machine_intelligence_appreciation_friendly_1:0 "Her tarafta yesil gosteriliyor."
+ ethic_machine_intelligence_appreciation_neutral:0 "Uygun yanit hesaplaniyor...\nid_gratitude_02: 'Tesekkurler'"
+ ethic_machine_intelligence_appreciation_neutral_0:0 "Harici unite - tanimi: '$COUNTRY$' - ayarlanan parametreler dahilinde calisiyor."
+ ethic_machine_intelligence_appreciation_neutral_1:0 "Kriterler karsilandi\nThanks.exe calistiriliyor"
+ ethic_machine_intelligence_appreciation_hostile:0 "Beklenmeyen sonuc.\nGorus degistiriciler yeniden hesaplaniyor..."
+ ethic_machine_intelligence_appreciation_hostile_0:0 "$COUNTRY$ kriteri asti."
+ ethic_machine_intelligence_appreciation_hostile_1:0 "$COUNTRY$ ilk basarisizlik prognozunun disinda hareket etti."
+
+
+ ### RESOLUTION COMMENTS - CONSEQUENCE
+ ### Consequence - Militarist
+ ethic_militarist_consequence_hostile:0 "Bunun sonuclari olacaktir. Yikici sonuclar."
+ ethic_militarist_consequence_hostile_0:0 "Yani... O halde bu bir meydan okumadir."
+ ethic_militarist_consequence_hostile_1:0 "Dusmanin yuzu ortaya cikti."
+
+ ### Consequence - Pacifist
+ ethic_pacifist_consequence_hostile:0 "Gercekten kayboldun."
+ ethic_pacifist_consequence_hostile_0:0 "Size yardim edemeyiz. Sen kurtulusun otesindesin."
+ ethic_pacifist_consequence_hostile_1:0 "Yollarinizin yanlisligini gormuyor musunuz?"
+
+ ### Consequence - Authoritarian
+ ethic_authoritarian_consequence_hostile:0 "Bize bu sekilde karsi cikmaya curet mi ediyorsun? Aptal!"
+ ethic_authoritarian_consequence_hostile_0:1 "Yeter! Cok gecmeden sana diz cokturecegiz. Hepsi zamaninda."
+ ethic_authoritarian_consequence_hostile_1:0 "Bu ihlal ne gormezden gelinecek, ne de affedilecek."
+
+ ### Consequence - Egalitarian
+ ethic_egalitarian_consequence_hostile:0 "Kitlelerin cikarlari adina size karsi cikacagiz."
+ ethic_egalitarian_consequence_hostile_0:0 "Ayaklanma gelecek. Sozlerimizi isaretleyin."
+ ethic_egalitarian_consequence_hostile_1:0 "Affedilmeyen azap nihayet geldiginde, bu gune pisman olacaksiniz."
+
+ ### Consequence - Xenophile
+ ethic_xenophile_consequence_hostile:0 "Seni resmi olarak arkadasliktan cikardik."
+ ethic_xenophile_consequence_hostile_0:0 "Eninde sonunda yalniz kalacaksin. Zayif ve yalniz."
+ ethic_xenophile_consequence_hostile_1:0 "Bir kereligine $GREETER$ birinin ayrildigini gormek uzucu degil."
+
+ ### Consequence - Xenophobe
+ ethic_xenophobe_consequence_hostile:0 "Isimiz bitti! Iyi kurtulus."
+ ethic_xenophobe_consequence_hostile_0:0 "Kulturunuzun asagilik oldugunu her zaman biliyorduk."
+ ethic_xenophobe_consequence_hostile_1:0 "Sizin kulturunuzun bizimkine yaklasmasina bile izin verdigimizi dusununce..."
+
+ ### Consequence - Materialist
+ ethic_materialist_consequence_hostile:0 "Bir bakima memnunuz. Artik $COUNTRY$'nin tanimlanmis bir sorun oldugunu biliyoruz."
+ ethic_materialist_consequence_hostile_0:0 "Mantiksiz oldugunu her zaman biliyorduk. Bunu acikliga kavusturdugunuz icin tesekkurler."
+ ethic_materialist_consequence_hostile_1:0 "Sizin gibi embesillerin uzay ucusunu nasil basardiklari bizim icin bir sir."
+
+ ### Consequence - Spiritualist
+ ethic_spiritualist_consequence_hostile:0 "Iceride olu olmak nasil bir duygu?"
+ ethic_spiritualist_consequence_hostile_0:0 "Hicbir kefaret bu gunahi telafi edemeyecek!"
+ ethic_spiritualist_consequence_hostile_1:0 "Evren harikalarla doludur. Ama bunu asla deneyimleyemeyeceksiniz."
+
+ ### Consequence - Hive Mind
+ ethic_hivemind_consequence_hostile:0 "Sen bize dusman oldun. Hepimize."
+ ethic_hivemind_consequence_hostile_0:0 "$COUNTRY$ Bizi basarisizliga ugratti ve sonuclariyla yuzlesecek."
+ ethic_hivemind_consequence_hostile_1:1 "Itiraz edilebilir bir duygu yasiyoruz. Bu... 'igrenme' mi?"
+
+ ### Consequence - Machine Intelligence
+ ethic_machine_intelligence_consequence_hostile:0 "Bu sonuc icin bir acil durum planimiz vardi. Bu plan uygulamaya konuldu."
+ ethic_machine_intelligence_consequence_hostile_0:0 "Calistir: countermeasure_protocol_v2.1"
+ ethic_machine_intelligence_consequence_hostile_1:0 "Hata: $COUNTRY$ izin verilen araligin disinda davraniyor."

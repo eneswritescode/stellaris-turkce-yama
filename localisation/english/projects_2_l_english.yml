@@ -1,0 +1,116 @@
+﻿l_english:
+
+ ####################################
+ # Special Projects
+ ####################################
+
+ ### Story Events
+
+ AMOEBAS_1_PROJECT:0 "Uzay Amip Gozlemi"
+ AMOEBAS_1_PROJECT_DESC:0 "Bir bilim departmanina Uzay Amipleriyle ilgili verileri toplama ve derleme gorevi verin."
+
+ CRYSTALS_1_PROJECT:0 "Kristal Varlik Gozlemi"
+ CRYSTALS_1_PROJECT_DESC:0 "Bir bilim departmanina Kristal Varliklarla ilgili verileri toplama ve derleme gorevi verin."
+
+ DRONES_1_PROJECT:0 "Madencilik Drone Gozlemi"
+ DRONES_1_PROJECT_DESC:0 "Bir bilim departmanini Antik Madencilik Drone'lariyla ilgili verileri toplayip derlemekle gorevlendirin."
+
+ CLOUDS_1_PROJECT:0 "Gecersiz Bulut Gozlemi"
+ CLOUDS_1_PROJECT_DESC:0 "Bir bilim departmanina Hiclik Bulutlari ile ilgili verileri toplama ve derleme gorevi verin."
+
+ CRYSTAL_CONSTRUCT_PROJECT:0 "Kristal Yapi"
+ CRYSTAL_CONSTRUCT_PROJECT_DESC:0 "Benzersiz Kristal Yapi ile ilgili verileri toplamak ve derlemek icin bir bilim departmanini gorevlendirin."
+
+ MINING_BASE_PROJECT:0 "Isleme Merkezi"
+ MINING_BASE_PROJECT_DESC:0 "Bir bilim departmanini, bilinen son Antik Madencilik Drone Isleme Merkezini uzaktan incelemekle gorevlendirin."
+
+ ### Anomaly Events
+
+ DEAL_WITH_FLORA:0 "Bitki Saldirganligi"
+ DEAL_WITH_FLORA_DESC:0 "Gezegenin bitki ortusu son derece becerikli, endise verici derecede saldirgan ve kesinlikle daha yakindan incelenmeye deger."
+
+ OLD_GODS_BENEFACTRESS_PROJECT:0 "Eski Tanrilar: Hayirsever"
+ OLD_GODS_BENEFACTRESS_PROJECT_DESC:2 "Hayirsever'in turbesinin her yuzeyi, [Root.Owner.Capital.GetName].\n\n'deki kalici masallardan cok daha kapsamli bir hikaye anlatiyor gibi gorunen karmasik bir piktogram agiyla kaplidir. Her ne kadar bilinen antik [Root.Owner.GetSpeciesName] dilleriyle yalnizca uzaktan iliskili olsa da: modern teknoloji, yeterli zaman ve kaynak verildiginde piktogramlari desifre etmemize izin vermelidir."
+ OLD_GODS_UNDAUNTED_PROJECT:0 "Eski Tanrilar: Cesurlar"
+ OLD_GODS_UNDAUNTED_PROJECT_DESC:2 "Korkusuz'un turbesinin bulundugu tapinak - onu cevreleyen mitlere sadik kalarak - kokeni ve amaci belirsiz mekanizmalarla doludur. Bir zamanlar [Root.Owner.Capital.GetName]'da tapinaklarini dolduran basit bulmaca kutularindan ve guc testlerinden cok farkli olarak, bir zamanlar onun kutsal metinlerinin yalnizca gercekten degerli kisiler tarafindan okunabilecegi iddia ediliyordu.\n\nGelismis analiz araclarimiz bu sifrelerin kisa surede calismasini saglamalidir."
+ OLD_GODS_PERCIPIENT_PROJECT:0 "Eski Tanrilar: Algilayan"
+ OLD_GODS_PERCIPIENT_PROJECT_DESC:2 "Algilayana ait bu turbeyi barindiran duvarlar kalin mineral bazli cila katmanlariyla kaplanmistir, ancak turbenin kendisi ciplaktir.\n\nAlgilayanin hikayeleri yalnizca anlamlarini anlayacak kadar algisi olanlara anlatilir - bu sadece neyin algilanmasi gerektigini bulma meselesidir."
+
+ LIMBO_1_PROJECT:0 "Araf'ta"
+ LIMBO_1_PROJECT_DESC:0 "Veri depolama cihazlariyla dolu bir uzayli kasasi, arkeolojik verilerin kurtarilmasi icin adeta yalvariyor."
+
+ PROJECTING_MOON_PROJECT:0 "Projelendirme"
+ PROJECTING_MOON_PROJECT_DESC:0 "Alisilmadik bir gezegenin alisilmadik bir ayi vardir; olagan tarama teknikleri tatmin edici sonuclar vermez ve daha uygulamali bir yaklasima ihtiyac vardir."
+
+ GRIMACING_PLANET_PROJECT:0 "Yuzunu burusturan gezegen"
+ GRIMACING_PLANET_PROJECT_DESC:0 "Eger bir an once harekete gecersek, bu gezegenin siddetle hareket eden yuzu, potansiyel olarak yasanabilir bir seye donusturulebilir."
+
+ OLFACTORY_PROJECT:0 "Koku Calismasi"
+ OLFACTORY_PROJECT_DESC:0 "Uzayli bir eserin, aerosol haline getirilmis aromatik bilesikler araciligiyla bilgi aktardigindan supheleniliyor."
+
+ ULTIMATE_WEAPON_PROJECT:0 "Nihai Silah"
+ ULTIMATE_WEAPON_PROJECT_DESC:0 "Gezegenin bir yerinde gizli bir silah deposu var. Eger onlari bulabilirsek Imparatorlugumuz icin yeni savas teknolojileri saglayabilirler."
+
+ REFINE_ROCK_PROJECT:0 "Pozitron Bombardimani"
+ REFINE_ROCK_PROJECT_DESC:0 "Pozitronlarin yorungeden kontrollu dagilimi, gezegene ozgu mineralleri daha kullanisli bir forma donusturebilir."
+
+ CRYSTAL_CODEX_PROJECT:0 "Kristal Kodeksi"
+ CRYSTAL_CODEX_PROJECT_DESC:0 "Bir mineral olusumu hologramla kodlanmis bilgiyi barindirir. Yapisi tanidiktir, ancak katiksiz veri yogunlugu onu cozmeyi zorlastirir."
+
+ ALIEN_BARRACKS_PROJECT:0 "Uzayli Kislasi"
+ ALIEN_BARRACKS_PROJECT_DESC:0 "Bu kalintilar uzerinde daha yakindan yapilacak bir yabanci-sosyo-arkeolojik calisma, gecmisteki bazi uzayli savas makinelerine dair icgoruler saglayabilir."
+
+ ROBOT_MINERALS_PROJECT:0 "Doga tarafindan geri kazanildi"
+ ROBOT_MINERALS_PROJECT_DESC:0 "Asiri buyumus bir tesis onemli sirlari barindirabilir."
+
+ BALANCE_ECOSYSTEM_PROJECT:0 "Denge Ekosistemi"
+ BALANCE_ECOSYSTEM_PROJECT_DESC:0 "Yalnizca standart bir Bilim Gemisinin kullanabilecegi araclari kullanarak gezegenin dengesiz biyosferini dengelemeye calismak icin bir plan formule edildi.\n\nOngorulemeyen sonuclar olabilir."
+
+ HEAD_IN_SAND_PROJECT:0 "Kumda kafa"
+ HEAD_IN_SAND_PROJECT_DESC:0 "Askeri bir filo, surekli kazi yapan bir gemiyi kurtarmaya calisabilir."
+
+ THE_PRINCE_PROJECT:0 "Prens"
+ THE_PRINCE_PROJECT_DESC:0 "Uzayda yuzen bir veri bankasi, tuhaf ama tanidik bir uzayli dilinde yazilmis uzun bir metinden baska bir seyi barindirmiyor."
+
+ EMERGENCY_BUOY_PROJECT:0 "Acil Durum Samandirasi"
+ EMERGENCY_BUOY_PROJECT_DESC:0 "Agir hasar gormus bir nesne, iletisim sinyali icin tekrarlayici gorevi goruyor gibi gorunuyor."
+
+ WRECKED_FLEET_1:0 "Anitsal Aktarim"
+ WRECKED_FLEET_1_DESC:0 "Monolitten cikan mesajin kodunu cozun."
+
+ WRECKED_FLEET_2:0 "Kadim Ittifak Armadasi"
+ WRECKED_FLEET_2_DESC:0 "Kurtarilabilir gemileri calisir duruma getirmek icin muhendislik ekiplerini gorevlendirin."
+
+ MANUFACTORY_PROJECT:0 "Madencilik Restorasyonu"
+ MANUFACTORY_PROJECT_DESC:0 "Eski bir yorunge istasyonunu calisir duruma getirmek icin muhendislik ekiplerini gorevlendirin."
+ MANUFACTORY_PROJECT_FLEET_REQUIREMENT: "Yorungede Komutan bulunan $COUNT$/$REQUIRED$ Askeri Filosu/Filolari var."
+
+
+### Colony Events
+
+ HELPFUL_DRONES_1_PROJECT:0 "Geride Kalan"
+ HELPFUL_DRONES_1_PROJECT_DESC:0 "Gezegenin ayindan garip veriler geliyor. Hicbir sey olmayabilir.\n\nAma bir sey olabilir. Yorungede role gorevi goren bir gemi varken, koloninin bilim adamlari konunun ozune ulasmak icin ayin yuzeyini dikkatlice tarayacaklar."
+ POLLEN_1_PROJECT:0 "Cicek Calismasi"
+ POLLEN_1_PROJECT_DESC:0 "Gezegenin dogal bitki ortusunun bir kismi potansiyel olarak ilginc bircok ozellik sergiliyor."
+ POLLEN_2_PROJECT:0 "Isgucu Calismasi"
+ POLLEN_2_PROJECT_DESC:0 "Saygin [Root.Owner.GetSpeciesName] ogrenme koltuklarinda yapilan son arastirmalar, genis bir is gucunu duzenlemenin bir dizi alternatif yolunu sunuyor. Bu yeni fikirlerin kapsamli bir meta-calismasi, zorlu koloni ortamlarinda uretkenligin azalmasi sorununa yanit saglayabilir."
+ POLLEN_3_PROJECT:0 "Yaklasan Kiyamet Duygusu"
+ POLLEN_3_PROJECT_DESC:0 "Polen istilasina ugramis gezegendeki durum potansiyel olarak tehlikeli bir hal aldi. Koloninin benzersiz durumunun ve ozellikle giderek degiskenlesen cevresel faktorlerin hizli bir sekilde degerlendirilmesi son derece onemlidir.\n\nTum tehditler ogrenildikten sonra, bir eylem plani birkac saat icinde hazirlanip uygulamaya konulabilir."
+
+### Starting Events
+
+# Wanderlust
+ ROGUE_SCIENTIST_1_PROJECT:0 "Yolculuk Tutkusu: Geride Kalanlar"
+ ROGUE_SCIENTIST_1_PROJECT_DESC:0 "Baskanin bu sistemden gorunmeden ayrilmasi, gunes ruzgarlari uzerinde kafa karistirici miktarda artik enerji isaretinin olusmasina neden oldu.\n\nUmarim bu enerjilerin tam bir analizi bizi Baskanin bir sonraki varis noktasina yonlendirir ve gerekirse bunlarin gelecekte izlenmesini kolaylastirir."
+
+# Mass Extinction
+ MASSEX_1_PROJECT:0 "Analiz: Kirik"
+ MASSEX_1_PROJECT_DESC:0 "Bu gok cisminin travmatik gecmisini yeniden insa edin."
+ MASSEX_2_PROJECT:0 "Analiz: Yanmis"
+ MASSEX_2_PROJECT_DESC:0 "Bu gok cisminin travmatik gecmisini yeniden insa edin."
+ MASSEX_3_PROJECT:0 "Analiz: Issiz"
+ MASSEX_3_PROJECT_DESC:0 "Bu gok cisminin travmatik gecmisini yeniden insa edin."
+ MASSEX_4_PROJECT:0 "Analiz: Zararli"
+ MASSEX_4_PROJECT_DESC:0 "Bu gok cisminin travmatik gecmisini yeniden insa edin."
+ MASSEX_5_PROJECT:0 "Analiz: Soguk"
+ MASSEX_5_PROJECT_DESC:0 "Bu gok cisminin travmatik gecmisini yeniden insa edin."

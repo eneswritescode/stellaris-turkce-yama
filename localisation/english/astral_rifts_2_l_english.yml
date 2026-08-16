@@ -1,0 +1,691 @@
+﻿l_english:
+
+#####################
+# Abandoned Complex #
+#####################
+ astral_rift_research_lab: "Terkedilmis Kompleks"
+
+ astral_rift.2000.name: "Terk Edilmis Tesis"
+ astral_rift.2000.desc: "Terk edilmis bir arastirma tesisinin icindeyiz.\n\nBu odadaki yuzeyler kalin bir toz tabakasiyla kapli, bu da odanin bir suredir kullanilmadigini gosteriyor.\n\nYasayan veya baska bir arastirmaci tespit edemiyoruz. Buranin bekcileri her kim olursa olsun, coktan gittiler.\n\nDuvarlarda agir hizmet raflari siralanmis, her biri buyuk bir yumurta tasiyor. Bircogu cesitli curume asamalarindadir, ancak birkac canli ornek kalmistir.\n\nBu odanin merkezinde soluk, viskoz bir siviyla dolu acik bir kap bulunmaktadir. Sivinin analizi, yuksek miktarda protein ve amino asit icerdigini ortaya koyuyor. Bazi yumurtalarin uzerinde kalan kalintilara bakilirsa bu sivinin arastirmacilar tarafindan enjekte edildigini tahmin ediyoruz."
+ astral_rift.2000.a: "Bakicilari arayin."
+ astral_rift.2000.b: "Bir yumurta ac."
+
+ astral_rift.2010.name: "Kuantum Parazitler"
+ astral_rift.2010.desc: "Yumurtalar arasinda en saglikli gorunen ornegi actik.\n\nIcerideki embriyo yetersiz beslenmis ve yabanci parazitlerle kapli gorunuyordu.\n\nParazitlerin bilinen herhangi bir biyolojik organizmaya ozgu kuantum ozelliklerine sahip olmasi dikkat cekicidir. Yumurtanin kabugunun icinde ve muhtemelen embriyonun icinde rastgele bir sekilde kivrilirlar. Bu laboratuvarda cok az sayida canli yumurta kaldigi goz onune alindiginda, bu ozel ornegin parazitin davranisina karsi ozellikle direncli olmasi gerekir.\n\nHer iki organizmanin astral takibi, parazitlerin farkli ve uzak bir boyuttan kaynaklandigini gosteriyor. Bu parazitin yanlislikla buraya cagrildigina ve bu tesisin amaclanan arastirmasini sekteye ugrattigina inaniyoruz.\n\nOnlarin bu odanin ortasindaki tuhaf sivi dolu ficiya cekildiklerini gorduk. Belki de onlari buraya ceken ilk sey buydu."
+ astral_rift.2010.a: "Siviyi yumurtaya enjekte edin."
+ astral_rift.2010.b: "Kalan yaratiklara otenazi yapin."
+
+ astral_rift.2015.name: "Bekciler"
+ astral_rift.2015.desc: "Buranin bekcilerini bulduk. Daha dogrusu onlardan geriye kalanlari bulduk.\n\nYakindaki bir oda cesetlerle dolu. Uzuvlari bilinmeyen bir guc tarafindan atomik duzeyde temiz bir sekilde ayrilmistir. Karkaslardan bazilari duvarlarin icinde yari kaynasmis.\n\nMerkezi bir muayene masasinin uzerinde cogunlukla parcalanmis yumurtalardan olusan bir grup mevcut. Kalintilardan biri saglam.\n\nBakicilarin kalintilarini uygun bir calisma icin geri almak, burada ne olduguna dair biraz fikir verebilir."
+ astral_rift.2015.a: "Bir yumurta ac."
+ astral_rift.2015.b: "Kalintilarla birlikte geri donun."
+
+ astral_rift.2020.name: "Metabolizasyon"
+ astral_rift.2020.desc: "Acikta kalan embriyoya soluk sivinin enjekte edilmesi bazi ilginc sonuclar dogurdu.\n\nKuantum parazitlerine ragmen, onceden uyusuk olan ornek yeniden canlandi. Aslinda dozu yanlis hesaplamis olabiliriz. Cok kisa bir sure icinde, daha gelismis bir yaratik, yumurtanin duvarlarini itmeye basladi; bunlardan biri ust uste binen zirhli plakalar ve dikenlerden olusan bir kafesle kapliydi.\n\nAncak parazitler de uyarildi. Embriyonun icine ve disina enerjik bir sekilde isinlanirken, yaratigin dokusu zarar goruyor. Bu gidisle muhtemelen yok olacaktir.\n\nAz miktarda astral iplik enjekte etmenin kuantum parazitlerini tatmin edebilecegini ve daha fazla hasari onleyebilecegini dusunuyoruz."
+ astral_rift.2020.a: "Mudahale etmeyin."
+ astral_rift.2020.b: "Astral ipligi enjekte edin."
+
+ astral_rift.2025.name: "Otenazi"
+ astral_rift.2025.desc: "Bu yaratigin iyilesme umudu yoktu. Yumurtasini istila eden parazitler, bu catlagin otesine yayilmasina izin vermeyecek kadar tehlikelidir.\n\nKati anti-kirlenme prosedurlerini takip ederek, civardaki tum orneklere hidroklorik asitle otenazi uyguladik. Daha ileri calismalar icin orneklerle geri donuyoruz."
+ astral_rift.2025.a: "Akillica bir secim."
+ astral_rift.2025.b.evopred: "Yuksek asitlik yemege lezzet katabilir."
+
+ astral_rift.2030.name: "Biyolojik Kararsizlik"
+ astral_rift.2030.desc.end: "Bu ucucu kuantum enfeksiyonu, bu laboratuvarda yapilmasi planlanan deneyleri sekteye ugratmis olmali.\n\nYine de, buradaki gozlemlerimiz son derece istikrarsiz kosullarda biyoloji anlayisimizi ilerletti."
+ astral_rift.2030.desc.default: "Embriyo parcalandi.\n\nBeklendigi gibi, vucudundaki parazitler kisa surede onu rastgele yonlere ayirdi.\n\n$astral_rift.2030.desc.end$"
+ astral_rift.2030.desc.injected: "Embriyo parcalandi.\n\nOrnegi stabilize etme cabalarimiza ragmen, vucudundaki parazitler kisa surede onu rastgele yonlere ayirdi.\n\n$astral_rift.2030.desc.end$"
+ astral_rift.2030.a: "Ilginc."
+ astral_rift.2030.b.evopred: "Karisik bir yemek."
+
+ astral_rift.2035.name: "Biyolojik Silah"
+ astral_rift.2035.desc: "Deney basarili oldu.\n\nEmbriyoya enjekte ettigimiz astral iplik, kuantum parazitlerini stabilize etti.\n\nTam gelismis yavru, saglam bir sekilde ortaya cikti. Inanilmaz derecede itaatkardir ve en temel komutlari ogrenmede hizlidir. Kalin, zirhli derisi ve zehirli dikenlerinin yani sira, buna dayanarak bu canlilarin savas icin yetistirildigini tahmin ediyoruz. \n\nSasirtici bir sekilde, kucuk mesafeleri "carpma" yetenegini kanitladi. Astral iplik, yaratik ve parazitler arasinda essiz bir simbiyotik iliski kurmus gibi gorunuyor.\n\nTamamen cok tehlikeli bir sey yaratmis olabiliriz."
+ astral_rift.2035.desc.exterminator: "$astral_rift.2035.desc$\n\nAcikli galaksimiz, yakinda uzerlerine salacagimiz seye hazirlikli degil."
+ astral_rift.2035.desc.non_pacifist: "$astral_rift.2035.desc$\n\nDaha fazlasini geri getiriyoruz."
+ astral_rift.2035.a: "Etkileyici."
+ astral_rift.2035.a.tooltip: "Artik yeni Taarruz ordulari kurulabilir: §H$warpling_army$§!"
+
+ astral_rift.2040.name: "Kuantum Parazitler"
+ astral_rift.2040.desc: "Arastirmacinin cesetlerinin toplanmasini tamamladik ve onlari daha ileri bir calisma icin geri gonderiyoruz.\n\nOnlar, bilinen herhangi bir biyolojik organizmaya ozgu ozelliklere sahip olan kuantum parazitleriyle kapliydi. Madde icinde tahmin edilemeyecek sekilde 'carpilma' yetenekleri, muhtemelen konakcilarinin olumuyle sonuclandi.\n\nHer iki organizmanin astral takibi, parazitlerin farkli ve uzak bir boyuttan kaynaklandigini gosteriyor. Bu parazitin yanlislikla buraya cagrildigina ve bu tesiste amaclanan arastirmayi yikici bir sekilde kesintiye ugrattigina inaniyoruz.\n\nDaha fazla kirlenmeyi onlemek icin zararlilari hidroklorik asitle ozet olarak etkisiz hale getirdik."
+ astral_rift.2040.a: "Buyuleyici."
+
+ astral_rift.2045.name: "Olumcul Maruziyet"
+ astral_rift.2045.desc: "[From.GetName] olu bulundu. Bunun nedeni [FromFrom.solar_system.GetName]'deki catlagin otesindeki olumcul parazitlere maruz kalmakti. Odalari karantinaya alindi ​​ve tamamen arindirilmayi bekliyor."
+ astral_rift.2045.a.tooltip: "§Y[From.GetName]§! §Rkendiliginden patladi§!"
+
+#################
+# The Mechanism #
+#################
+ astral_rift_clock: "Mekanizma"
+
+ astral_rift.2100.name: "Disliler ve Pinyonlar"
+ astral_rift.2100.desc: "Etrafimiz dev makinelerle cevrili.\n\nDisliler ve pinyonlar her yone donuyor. Saniyenin her onda biri kadar makine bir adim ileri gidiyor. Bu dislilerden birindeki tek bir dis neredeyse bizim §Y$tech_rift_sphere$§!.\n\n'nin genisligi kadardir. Donen yogun gaz ve sis bulutsularinin ortasinda, gorunurde cihazin basi veya sonu yoktur."
+ astral_rift.2100.a: "Sisi kesfedin."
+
+ astral_rift.2105.name: "Boyutlu Makine"
+ astral_rift.2105.desc: "Bu boyutsal makinenin hareketi, en dogru saatlerimiz kadar hassastir.\n\nGuc kaynagini belirleyemesek de, bazi arastirmalar sonucunda bir dizi Astral Yarik'a uzanan saftlar bulduk.\n\nBu yer her ne ise, bir amac goz onunde bulundurularak yapilmistir. Bu makine bircok evrene ulasiyor. \n\nDevasa bilesenlerinin hareketi, yogun atmosferde turbulans yaratarak aletlerimizi sabit tutmayi zorlastiriyor. Basit bir mudahaleyle, saftlardan birini gevsetebilir ve onu bir cift donen disliyi sikistirmak icin kullanabiliriz. Bu, atmosferdeki calkantiyi dindirecek ve bu etkileyici mekanizmanin daha yakindan incelenmesine olanak taniyacak."
+ astral_rift.2105.a: "Mudahale etmek sorumsuzluk olur."
+ astral_rift.2105.b: "Dislileri sikistirin."
+
+ astral_rift.2110.name: "Eger Bozulmadiysa..."
+ astral_rift.2110.desc: "Bu mekanin mimarlari bizim bilgimizin cok otesinde bilgiye sahip. Bu mekanizmalara mudahale etmek son derece ongorulemeyen sonuclara yol acabilir.\n\nSisin neden oldugu kesintilere ragmen, bu devasa makinenin kesin yapisi hakkinda faydali muhendislik bilgileri elde etmek icin yeterince uzun sure oyalandik ve ayrica buyuk miktarda astral malzeme topladik.\n\nBu alani kim koruyorsa gercekten buyuk mimarlar olmali."
+
+ astral_rift.2115.name: "Sikismis"
+ astral_rift.2115.desc: "Disliler sikisti.\n\nBuyuk bir sarsintiyla tum mekanizma durdu. Sabotaj girisimimiz basarili oldu.\n\nGerilim arttikca, ag seklinde plakalardan birinin altinda altin bir cekirdek ortaya cikti. Parildayan ve tertemiz olan bu mekana yalnizca kisa bir sureligine erisilebilecek. Kacinilmaz olarak artan gerilim tikanikligi ortadan kaldiracaktir. Cekirdegin cikarilmasi gibi hassas bir isleme coktan basladik."
+ astral_rift.2115.a: "Dikkatli kullanin."
+
+ astral_rift.2120.name: "Paramparca"
+ astral_rift.2120.desc: "Altin cekirdegi kurtarmaya calisirken, kucuk bir catlak tum yuzeye hizla yayildi. Biz onu geri almayi tamamlayamadan, her yone siddetli bir sekilde patladi.\n\nParcalanirken yogun bir enerji aciga cikardi. Tikanikligimizi asarak etrafimizdaki devasa disliler cilginca kontrolden cikmaya basladi.\n\nBu talihsiz durumdan kurtulmak icin acil durum baglanti kablosunu etkinlestirdik."
+
+ astral_rift.2125.name: "Basari"
+ astral_rift.2125.desc: "Mekanizmalardan birinin altin cekirdegini ele gecirdik.\n\nCevredeki disliler artik garip bir sekilde sessizdi. Cevremizdeki tum gerilim ortadan kalkti.\n\nBu cihaza bagli Astral Yariklar agi, sanki zamanda durmus gibi, ince hareketlerini gozle gorulur sekilde durdurdu. Bunun ne gibi bir sonuc doguracagindan emin olamayiz.\n\nAnkraj kablomuzu guvenli bir sekilde geri cektik ve bu alani terk ettik. Kurtarilan cekirdek, henuz yeni anlamaya basladigimiz olaganustu zamansal ozelliklere sahip."
+
+####################
+# Dimensional Dump #
+####################
+ astral_rift_dimensional_dump: "Boyutsal Dokum"
+
+ astral_rift.2200.name: "Yuzer Govde"
+ astral_rift.2200.desc: "Etrafimiz coplerle cevrili.\n\nZaman zaman cevremizde uzayda yeni yirtiklarin acildigina ve donen yigina daha da fazla cop dokuldugune tanik olduk. Enkazin dogasi geregi bu alan, yildiz gezgini bir medeniyetin hurdaligi olarak degerlendiriliyor. Bilinmeyen makinelerin parcalari ve parcalari, yabanci evlerin gunluk tek kullanimlik esyalari arasinda cope atilmis durumdadir.\n\nGenel olarak, bu esyalar hurdadan daha buyuk bir degere sahip degildir. Ancak sensorlerimiz yasam belirtileri tespit etti.\n\nBir uzay giysisinin icinde, bilinmeyen bir organizmanin bilincsiz bedeni uykuda yatiyor. Burada ne kadar suredir yuzdugu belli degil."
+ astral_rift.2200.a: "Onu gemiye getir ve yardim et."
+ astral_rift.2200.b: "Techizatini kurtarmak icin onu gemiye getirin."
+
+ astral_rift.2205.name: "Yuzer Govde"
+ astral_rift.2205.common.1: "Copte yuzen uzayliyi almak bir hataydi."
+ astral_rift.2205.common.2: "Anlamadigimiz bir dil konusuyorlar ve duzenli olarak Sphere'in kontrollerini isaret ederek ayni cumleyi vurgulayarak tekrarliyorlar."
+ astral_rift.2205.desc.help: "$astral_rift.2205.common.1$\n\nCekirdek isisini geri kazandiktan ve yasamsal organlariyla ilgilendikten sonra uzayli hizla canlandi; kafasi karismis ve alarma gecmisti.\n\nHizla tibbi ekibimizin bir uyesini yakaladi ve su anda botlarindan cikardigi bir silahla onu rehin tutuyor.$astral_rift.2205.common.2$"
+ astral_rift.2205.desc.recover_gear: "$astral_rift.2205.common.1$\n\nUzay giysisi uzayliyi kis uykusunda tuttu. Yaratik cikarildiktan sonra hizla canlandi; kafasi karismisti ve alarma gecmisti.\n\nHizla yakindaki bir kaynak torcunu kapti ve su anda muhendislik ekibimizin bir uyesini rehin tutuyor.$astral_rift.2205.common.2$"
+ astral_rift.2205.a: "Bireyi gonderin."
+ astral_rift.2205.b: "Pazarlik etmeye calisin."
+
+ astral_rift.2210.name: "Yuzer Govde"
+ astral_rift.2210.common.1: "Bu coplukten kurtardigimiz saldirgan yaratigi kisa surede gonderdik."
+ astral_rift.2210.common.2: "Donaniminda bulunan belgeleri analiz edecek zamanimiz oldu. Kimlik bilgilerinin ilk cevirileri onun deneyimli bir cop nakliyecisi oldugunu gosteriyor. Yukuyle birlikte kazara kendisini bu cop yiginina atmis olmali ve bir daha eve donmemek uzere.\n\nYaratigi simdilik gormezden gelerek, mumkun oldugu kadar degerli hurdayi tespit edip kurtarmayi bitirene kadar yarikta kalacagiz."
+ astral_rift.2210.desc.help: "$astral_rift.2210.common.1$\n\nRehinede hafif yanik yaralanmalari olsa da guvenlik gorevlimizin hizli mudahalesi daha fazla hasarin olusmasini onledi.\n\n$astral_rift.2210.common.2$"
+ astral_rift.2210.desc.recover_gear: "$astral_rift.2210.common.1$\n\nTechizattan tamamen arindirilmis oldugundan, onu basit bir plazma mermisiyle etkisiz hale getirmek bizim icin buyuk bir zorluk olmadi.\n\n$astral_rift.2210.common.2$\n\nKurtardigimiz elbise oldukca gelismis bir yapiya sahip ve bunu daha sonraki calismalar icin saklamayi planliyoruz."
+ astral_rift.2210.a: "Onlar icin talihsizlik."
+
+ astral_rift.2215.name: "gerilimi azaltma"
+ astral_rift.2215.desc: "Bariscil niyetimizi gostererek silahlarimizi biraktik. Uzayli [Explorer.GetCrewMember] uzerindeki tutusunu birakti ve karsiliginda silahini dusurdu. Mevcut kosullar altinda beklenecegi gibi son derece duygusal bir durumda gibi gorunuyor.\n\nSakinlesmek icin biraz zaman verildiginde, iletisimlerimize acik hale geldi.\n\nDogru bir konusma yapmanin bir yolunu bulma surecine basladik. Ilerleme yavas oldu, ancak elinde bulunan belgelerin ilk cevirileri uzaylinin yuzlerce yasinda oldugunu gosteriyor."
+ astral_rift.2215.a: "Mukemmel."
+
+ astral_rift.2220.name: "Devam Eden Olumler"
+ astral_rift.2220.desc: "Dusman uzayliyi etkisiz hale getiremeden, rehineyi ve diger birkac kisiyi botlarindan cekilen guclu bir plazma tabancayla gonderdi.\n\nNe yazik ki, [Leader.GetName] kayiplar listesindeydi.\n\nAcil durum demirini cekiyoruz ve yaralilarla birlikte geri donuyoruz.\n\nKurtarilan uzaylinin uzay giysisini analiz etmek icin zaman ayirdik. Yararli oldugu kanitlanmis oldukca gelismis bir alasimdan yapilmistir."
+
+ astral_rift.2225.name: "Kayip Junker"
+ astral_rift.2225.desc: "Uzaylinin adi [astral_rift_dimensional_dump_leader_loc.GetName].\n\nBu boyuta bir suru cop bosaltmak icin yapilan rutin bir tasima sirasinda, [astral_rift_dimensional_dump_leader_loc.GetHeShe] yanlislikla bu geziye gonderildi. [astral_rift_dimensional_dump_leader_loc.GetHisHer] gemisindeki boyutsal surucuyle ilgili teknik bir sorun, manuel onarim gerektirdi ve bunu duzeltebilecek teknik beceriye sahip tek kisi [astral_rift_dimensional_dump_leader_loc.GetHeShe] idi. Bunu yaparken, [astral_rift_dimensional_dump_leader_loc.GetHeShe] yanlislikla uzay-zaman kompresorune girdi ve kayboldu.\n\nGelismis uzay giysisi [astral_rift_dimensional_dump_leader_loc.GetHisHer]'nun yasam destek sistemleri, [astral_rift_dimensional_dump_leader_loc.GetHimHer]'yi iki yuzyildan fazla bir sure kis uykusunda tuttu.\n\n[astral_rift_dimensional_dump_leader_loc.GetName] agir bir sekilde[astral_rift_dimensional_dump_leader_loc.GetEsXX] [astral_rift_dimensional_dump_leader_loc.GetHisHer] ailesini ozledi, ama biliyorum[astral_rift_dimensional_dump_leader_loc.GetSXX] [astral_rift_dimensional_dump_leader_loc.GetHimHer]'yi nereden geri dondurme imkanimiz yok [astral_rift_dimensional_dump_leader_loc.GetHeShe] geldi.\n\nIleri duzey gemilere pilotluk yapma konusunda kayda deger becerilere sahip olan [astral_rift_dimensional_dump_leader_loc.GetHeShe], filo egitim programimiza cok iyi uyum saglayacakti."
+ astral_rift.2225.a: "Yetenekli bir pilot her zaman memnuniyetle karsilanacaktir."
+ astral_rift.2225.a.tt: "[event_target:astral_rift_ Dimensional_dump_leader_loc.GetName] uygun sekilde egitilecek."
+
+ astral_rift.2230.name: "[From.GetName]'nin egitimi tamamlandi"
+ astral_rift.2230.desc: "Kapsamli egitimin ardindan [From.GetName] [From.GetHasHave] mukemmel bir pilot oldugunu kanitladi ve [From.GetHasHave] memurlarimizin guvenini kazandi. [From.GetHeSheCap] mukemmel bir Komutan olacak ve [From.GetHasHave] aktif hizmete terfi ettirilerek atanmayi bekliyor."
+ astral_rift.2230.a: "Degerli bir eklenti."
+
+###########
+# Genesis #
+###########
+ astral_rift_genesis: "Yaratilis"
+ genesis_insight_modifier: "Genesis Icgorusu"
+ genesis_insight_modifier_desc: "Astral planlarda ekstra boyutlu bir zekayla karsilasmamiz bize yeni toplumlarin yaratimi ve gelisimi konusunda ozel bir anlayis kazandirdi."
+
+ astral_rift.2300.name: "Yaratilis"
+ astral_rift.2300.desc: "Bu ortamin bilesimi onemsizdir. Basit bir tarama, tum alanin bilinmeyen bir kaynaktan gelen holografik bir projeksiyon oldugunu ortaya cikardi.\n\nVarisimizin hemen ardindan, kendi dilimizde bir iletisim aldik. Onumuzdeki bosluk tek satirlik bir yaziya donustu.\n\n§E"Seni tanimiyorum."§!\n\nVarligimizi acikladiktan sonra varlik devam etti:\n\n§E"Ne kadar merakli. Peki o zaman. Haydi bir oyun oynayalim. Yaratilis rolunu ustlenecegim."§!\n\nHologram yeni bir boyuta gecti. duzenleme. Issiz bir dunyada, bir [explorer.GetPreFTLLower] turu hayatta kalma mucadelesi veriyor. Bize genc bir medeniyetin baslangici gosteriliyor.\n\n§E"Onlara ne nimet vermeliyiz?"§!"
+ astral_rift.2300.a: "Onlari kudretle silahlandirin."
+ astral_rift.2300.b: "Bilgi tohumlarini ekin."
+ astral_rift.2300.c: "Hicbir oyun oynamiyoruz. Bir E.M.P.'yi etkinlestirin."
+
+ astral_rift.2305.name: "Guc Projeksiyonu"
+ astral_rift.2305.desc: "Holografik uygarlik bir anda yuzyillar boyunca ilerledi.\n\n§E"Halkimiz guclendi."§!\n\nGelisen uygarlik, yeni buldugu gucu dogal dunyaya hukmetmek icin kullandi. Kendilerine [genesis_new_species_base.GetName].\n\n§E diyorlar"Ama bir halk yalnizca gucle gelisemez. Gelecege en iyi nasil hazirlanmali?"§!"
+ astral_rift.2305.a: "Caliskanlik ve siki calisma sayesinde."
+ astral_rift.2305.b: "Yaraticilik ve deneme yoluyla."
+
+ astral_rift.2310.name: "Bilgi Meyvesi"
+ astral_rift.2310.desc: "Bir anda, holografik uygarlik yuzyillar boyunca ilerledi.\n\n§E"Bizim insanlarimiz zekidir."§!\n\nGelisen uygarlik, zekasini dogal dunyayi manipule etmek icin kullandi. Kendilerine [genesis_new_species_base.GetName].\n\n§E diyorlar"Ama yonsuz zekanin anlami yok. Onlara nasil bir yol cizelim?"§!"
+ astral_rift.2310.a: "Caliskanligin yolu."
+ astral_rift.2310.b: "Sezginin yolu."
+
+ astral_rift.2315.name: "Devre disi birakma"
+ astral_rift.2315.desc: "Capa kablomuz araciligiyla holografik ortami cozen guclu bir elektromanyetik darbe yayinladik.\n\n"Genesis" sessizlige burundu. Sonucta varlik, gelismis bir merkezi islem biriminden baska bir sey degildi. Hareketsiz cekirdegini boslukta hareketsiz yuzerken bulduk. Onu gemiye getirdik ve daha fazla arastirma yapmak uzere geri alacagiz.\n\nBurasi her neyse, artik yok."
+
+# Second choice
+ astral_rift.final_choice.intro: "Holografik medeniyetimiz icin bin yil gecti."
+
+ astral_rift.strength_choice_1: "Guc, imkân ve bereket saglamistir;"
+ astral_rift.strength_choice_2: "Her gorevle yuzlesmek ve meydan okumak icin kati hiyerarsik bir toplum ortaya cikti."
+
+ astral_rift.intelligence_choice_1: "Zeka buyumeyi ve yaraticiligi tesvik etti;"
+ astral_rift.intelligence_choice_2: "Bu egitimli toplum, her zorluga mantik ve mantik uygular."
+
+ astral_rift.final_choice.outro: "§E"Artik yildizlara dogru uzaniyorlar. Hangi degerleri tasimalilar?"§!"
+
+ astral_rift.2320.name: "Yildizlara"
+ astral_rift.2320.desc.common: "gerisini gayret ve siki calisma halletti."
+ astral_rift.2320.desc.strength: "$astral_rift.final_choice.intro$\n\n$astral_rift.strength_choice_1$ $astral_rift.2320.desc.common$ $astral_rift.strength_choice_2$\n\n$astral_rift.final_choice.outro$"
+ astral_rift.2320.desc.intelligence: "$astral_rift.final_choice.intro$\n\n$astral_rift.intelligence_choice_1$ $astral_rift.2320.desc.common$ $astral_rift.intelligence_choice_2$\n\n$astral_rift.final_choice.outro$"
+ astral_rift.2320.a: "Eski yontemleri koruyun."
+ astral_rift.2320.b: "Her sinira meydan okuyun."
+
+ astral_rift.2325.name: "$astral_rift.2320.name$"
+ astral_rift.2325.desc.common: "gerisini yaraticilik ve sezgi halleder."
+ astral_rift.2325.desc.strength: "$astral_rift.final_choice.intro$\n\n$astral_rift.strength_choice_1$ $astral_rift.2325.desc.common$ $astral_rift.strength_choice_2$\n\n$astral_rift.final_choice.outro$"
+ astral_rift.2325.desc.intelligence: "$astral_rift.final_choice.intro$\n\n$astral_rift.intelligence_choice_1$ $astral_rift.2325.desc.common$ $astral_rift.intelligence_choice_2$\n\n$astral_rift.final_choice.outro$"
+ astral_rift.2325.a: "$astral_rift.2320.a$"
+ astral_rift.2325.b: "$astral_rift.2320.b$"
+
+# Last choice
+ astral_rift.2330.name: "Yeni Hayat"
+ astral_rift.2330.desc: "§E"Simulasyonumuz tamamlandi. Secimleriniz kaydedildi. Katiliminiz icin tesekkur ederiz."§!\n\n"Genesis" tum iletisimi kesti ve biz zorla kendi boyutumuza geri gonderildik. Bizimle birlikte kesfettigimiz yabancilar daha acil endise kaynagi.\n\nGorunus ve tavir olarak hologramda tanik olanlarla ayni olan bu kisiler bizi sicak bir sekilde karsiladilar. Hizli bir tibbi tarama onlarin biyolojik gercekligini ortaya cikardi; bunlarin canli olduklarina suphe yok. Nasil olustuklari ve Kure'ye nasil tasindiklari bir sir olarak kaliyor.\n\nSimdilik onlari yakindaki bir gezegene, [genesis_new_species_selected_planet.GetName]'e yerlestirecegiz. Orada onlarin gelisimini gozlemlemeye devam edebiliriz."
+
+#########################
+# Entangled Dark Matter #
+#########################
+ foreign_consciousness_modifier: "Yabanci Bilinci"
+ leader_trait_foreign_consciousness: "$foreign_consciousness_modifier$"
+ leader_trait_foreign_consciousness_desc: "Bu lider, psionik, yarik dogumlu bir varlik icin bir kap saglar ve astral duzlemlerdeki tuhaf fizigin daha iyi anlasilmasina olanak tanir."
+
+ astral_rift_entangled_dark_matter: "Dolasmis Karanlik Madde"
+
+ astral_rift.2400.name: "Garip Orgu"
+ astral_rift.2400.desc: "Kendimizi devasa bir agin icinde buluyoruz. Enerji, izgaraya benzeyen duvarlari boyunca ritmik olarak catirdiyor.\n\nBu karisik agin derinliklerinde yogun bir karanlik madde bulutu asili duruyor. Yari saydam dallar, enerji bariyerine dogru disari dogru inceliyor ve geri cekilmeden once temas halinde kivilcim cikariyor. Hayalet parcaciklar sanki desenliymis gibi hareket ediyor. Bu spektral kutle ne olursa olsun varligimiza tepki vermedi."
+ astral_rift.2400.a: "Agi inceleyin."
+ astral_rift.2400.b: "Karanlik madde kutlesine yaklasin."
+
+ astral_rift.2405.name: "Sinirli Akim"
+ astral_rift.2405.desc: "Muazzam bir yuzey alanini kaplayan ag, cevredeki alana tamamen maruz kaliyor. Yapiminda kullanilan teknoloji tanidik degil ancak kati olmayan malzemeleri yakalayip yakalamak icin tasarlandigini varsaymak mantikli.\n\nBiz cevremizi incelerken sekilsiz bulut hafifce hareketlendi. Mesh icindeki diger tek varliktir.\n\nGozlemlerimize devam ettigimizde matriksten uzanan bir mekanizma gozlemlendi. Aga akan akimin genligini sinirliyor gibi gorunuyor."
+ astral_rift.2405.a: "Cihazi cikarin."
+ astral_rift.2405.b: "Esir kitleyi arastirin."
+
+ astral_rift.2410.name: "Telepatik Iletisim"
+ astral_rift.2410.desc.common.default: "Ruhani kutleye yaklastikca zihnimizde bir varlik hissetmeye basladik. Gorunuste rastgele bilgi parcalari tarandi ve eski anilar canlandi. Istilaci varliga ragmen hicbir kotu niyet veya rahatsizlik hissetmedik."
+ astral_rift.2410.desc.common.gestalt: "Eterik kutleye yaklastigimizda, [Explorer.GetNetworkName]'mizde [Leader.GetName]'den kaynaklanan bagimsiz ama iyi huylu bir bilinc tespit edildi. Kolektif bilgimizi ve anilarimizi arastiriyor gibi gorunuyordu."
+ astral_rift.2410.desc.common: "Varlik harekete gecti ve zihnimizde bir mesaj belirdi: §E"Senin turunden daha once hic karsilasmadim. Sen nesin?"§!"
+ astral_rift.2410.desc.default: "$astral_rift.2410.desc.common.default$\n\n$astral_rift.2410.desc.common$"
+ astral_rift.2410.desc.gestalt: "$astral_rift.2410.desc.common.gestalt$\n\n$astral_rift.2410.desc.common$"
+ astral_rift.2410.a: "Biz [Explorer.GetSpeciesNamePlural]'iz."
+ astral_rift.2410.b: "Biz buralara yabanciyiz."
+ astral_rift.2410.c: "Biz baska bir dunyanin kasifleriyiz."
+
+ astral_rift.2411.name: "Iletisim Kuruldu"
+ astral_rift.2411.desc.common: "Varlik hareketlendi ve Sphere'in ic iletisim agi uzerinden bir mesaj yayinlandi: §E"Senin turunden daha once hic karsilasmadim. Sen nesin?"§!"
+ astral_rift.2411.desc.default: "$astral_rift.2410.desc.common.default$\n\n$astral_rift.2411.desc.common$"
+ astral_rift.2411.desc.gestalt: "$astral_rift.2410.desc.common.gestalt$\n\n$astral_rift.2411.desc.common$"
+
+ astral_rift.2415.name: "Ugursuz Bir Teklif"
+ astral_rift.2415.desc.common: "Varlik cevabimizi degerlendirdi. Baska bir mesaj cinladi: §E"Baska bir merakli tur, sizinle tanismak cok etkileyici."\n\n"Benim turum gercekligin yapi taslarini olusturuyor. Bizler ayni zamanda evreni deneyimlemeye buyuk ilgi duyan gezginleriz ve kasifleriz. Ne yazik ki baska bir yasam formu bizi sadece bir madde deposu, yakalanip hasat edilecek gecici bir yakit kaynagi olarak gordu."§!"
+ astral_rift.2415.desc.common.non_gestalt: "§E"[Leader.GetName]'nin bedeninde yasamak istiyorum. Bunu yapmak beni bu hapishaneden kurtaracaktir."§!"
+ astral_rift.2415.desc.common.non_psionic: "§E"Eger bu bedene sahip olmama izin verirseniz, bilgi derinligimi ve psisik yetenegimi halkinizin sonsuza kadarki iradesini gerceklestirmek icin kullanacagim. Ne yazik ki onlarin zihinlerinin benim bilincimle bir arada var olabilecek kadar guclu oldugundan emin degilim."§!"
+ astral_rift.2415.desc.common.psionic: "§E"Birlikte var olacagiz, ortak gucumuzle bilimsel sinirlarimizi yeni boyutlara tasiyacagiz."§!"
+ astral_rift.2415.desc.common.gestalt: "§E"Yardiminizla bu hapishaneden kacabilirim. Sizin turunuz benim niyetlerime uygun, sadece kolektif bilincinize katilmak istiyorum. Zihnimi [Leader.Species.GetBrainJunctionName]'nize dagitacagim ve tum bilimsel cabalarda icgorunuzu gelistirecegim."§!"
+ astral_rift.2415.desc.gestalt_psionic: "$astral_rift.2415.desc.common$\n\n$astral_rift.2415.desc.common.psionic$\n\n$astral_rift.2415.desc.common.gestalt$"
+ astral_rift.2415.desc.gestalt: "$astral_rift.2415.desc.common$\n\n$astral_rift.2415.desc.common.non_psionic$\n\n$astral_rift.2415.desc.common.gestalt$"
+ astral_rift.2415.desc.psionic: "$astral_rift.2415.desc.common$\n\n$astral_rift.2415.desc.common.non_gestalt$\n\n$astral_rift.2415.desc.common.psionic$"
+ astral_rift.2415.desc.default: "$astral_rift.2415.desc.common$\n\n$astral_rift.2415.desc.common.non_gestalt$\n\n$astral_rift.2415.desc.common.non_psionic$"
+ astral_rift.2415.a: "Bu bilim adamini bir arac olarak teklif edin."
+ astral_rift.2415.b: "Bu teklifi reddet."
+ astral_rift.2415.c: "Varligi asimile edin."
+ astral_rift.2415.d: "Asimilasyonu reddedin."
+
+ astral_rift.2420.name: "Bir mahkumun savunmasi"
+ astral_rift.2420.desc.common: "Ruhani yaratik, reddedilmemize siddetle tepki gosterdi ve spektral dallar ve kivilcimlardan olusan ofkeli bir dalgayla orgulu yapiya saldirdi.\n\nBirkac dakika sonra sakinlesti. Bitkin varlik iletisimi yeniden acti. §E"Peki. Eger size katilmami istemiyorsaniz, en azindan bana olumun insafini verin."§!\n\nBiyikla isaret ederek devam etti, §E"Bu mekanizmayi devre disi birakmak bu aga enerji verecek, parcaciklarimi hareketsiz hale getirecek. Hapsedilmis bir hayat, hayat degildir."§!"
+ astral_rift.2420.desc.machine: "Ilkel bir feryat, yerel ic iletisim hatlarindan gecti.\n\n$astral_rift.2420.desc.common$"
+ astral_rift.2420.desc.hive: "Kolektif bilincimizde ilkel bir feryat cinladi.\n\n$astral_rift.2420.desc.common$"
+ astral_rift.2420.desc.default: "Arastirma ekibinin zihninde ilkel bir feryat cinladi.\n\n$astral_rift.2420.desc.common$"
+ astral_rift.2420.a: "Ruhani yaratiga otenazi yapin."
+ astral_rift.2420.b: "Tutsagi calisma icin saklayin."
+ astral_rift.2420.c: "Oldur onu."
+
+ astral_rift.2425.name: "Sinirsiz Akim"
+ astral_rift.2426.name: "Merhametli Bir Surum"
+ astral_rift.2427.name: "Imha"
+ astral_rift.2425.desc.common.1: "Merkezi mekanizmayi devre disi birakarak agin ic kisimlarina yuksek enerji dalgalari gonderdik."
+ astral_rift.2425.desc.common.2: "Karanlik madde enerji yuklu aga dogru yukselip yanarken merkezi kutle soluklasmaya basladi."
+ astral_rift.2425.desc.common.3: "Daha sonra kivilcim patladi ve karanlik madde disari dogru yagarak §Y$tech_rift_sphere$§!'yi ince bir film halinde kapladi."
+ astral_rift.2425.desc: "$astral_rift.2425.desc.common.1$\n\n Spektral buluttan ayrilan dallar caresizce enerji bariyerine dogru ilerliyordu. $astral_rift.2425.desc.common.2$\n\nYapinin merkezinde siddetli bir mavi kivilcim ateslendi ve parcaciklari orijinal boyutlarinin cok kucuk bir kismina kadar yogunlastirdi. $astral_rift.2425.desc.common.3$"
+ astral_rift.2426.desc: "$astral_rift.2425.desc.common.1$\n\nHayalet yaratigin dallari parcalandi ve umutsuzca enerji bariyerine dogru ilerledi. $astral_rift.2425.desc.common.2$\n\nYapinin merkezinde siddetli bir mavi kivilcim ateslendi ve varligi orijinal boyutlarinin cok kucuk bir kismina yogunlastirdi. $astral_rift.2425.desc.common.3$"
+ astral_rift.2427.desc: "$astral_rift.2426.desc$"
+ astral_rift.2425.a: "Etkileyici makine."
+ astral_rift.2425.b: "Huzur icinde yatsin."
+ astral_rift.2427.c: "Iyi kurtulus."
+
+ astral_rift.2430.name: "Emilen Bilinc"
+ astral_rift.2430.desc.common: "Artik tamamen hareketsiz olan spektral kutle, ag boyunca esit sekilde yayildi."
+ astral_rift.2430.desc: "[Leader.GetName] teshis masasina baglandi ve transfer basladi. Yabanci bilinc zihinlerini isgal ederken, kontrolsuz bir sekilde spazm gecirerek rahatsizlik icinde kivrandilar. Hayalet varlik, kararsiz enerjinin calkantili bir girdabi haline geldi. Aniden her sey sessizlesti ve [Leader.GetName] yeni bir tavirla ayaga kalkti.\n\n$astral_rift.2430.desc.common$"
+ astral_rift.2431.desc: "Hayalet varlik, kararsiz enerjinin calkantili bir girdabi haline geldi. [Leader.GetName] rahatsizliktan kivrandi, kontrolsuz bir sekilde spazm gecirdi. Aniden bos ama dusunceli bir ifadeyle ayaga kalktilar. Kisa bir aradan sonra, ekibin geri kalanini [Leader.GetName] isaretiyle kabul ettiler ve Bilim gemisine donmelerini isaret ettiler.\n\n$astral_rift.2430.desc.common$"
+ astral_rift.2430.a: "Fold'a hos geldiniz."
+
+ astral_rift.2435.name: "Talihsiz Komplikasyonlar"
+ astral_rift.2435.desc: "[Leader.GetName] teshis masasina baglandi ve transfer basladi. Yabanci bilinc zihinlerini isgal etmeye calisirken, kontrolsuz bir sekilde spazm gecirerek rahatsizliktan kivrandilar. Ancak [Leader.GetName] onlarin kisitlamalarindan kacmayi ve gizli bir silahi ele gecirmeyi basardi. Daha sonra kendi canlarina kiydilar ve bu surecte hem kendilerini hem de eterik yaratigi oldurduler.\n\nGeri kalan ekip, geri donmeden once, onemli miktarda karanlik madde de dahil olmak uzere, bu alanda mevcut olan diger kaynaklari toplamaya calisti."
+
+ astral_rift.2440.desc.common: "Artik tamamen hareketsiz olan spektral kutle, ag boyunca esit sekilde yayildi."
+ astral_rift.2440.desc.hive: "Biz onun bilincini zihin orgusune cekerken, eterik varlik kendi icinde donup duruyordu. Binlerce yillik bilgi ve gozlemler daha buyuk bilincimize girdi.\n\n$astral_rift.2440.desc.common$"
+ astral_rift.2440.desc.machine: "Veri akisi basladikca ruhani varlik kendi icinde donup duruyordu. Binlerce yillik bilgi ve gozlemler aga girdi. Bu bilgilere dayali optimizasyonlar buna gore uygulandi.\n\n$astral_rift.2440.desc.common$"
+
+ astral_rift.2445.name: "Kafeste Yasam"
+ astral_rift.2445.desc.common: "Karanlik maddenin her bir parcasi merkez kutlesine geri cekildi.\n\nBu cihazin ve tutsaginin capraz yarik gozlemi icin gozetleme dronlari ve veri altyapisini konuslandirdik.\n\nYariktan geri cikisimizdan bu yana gunler gecti ve varlik henuz hareket etmedi."
+ astral_rift.2445.desc.default: "Kararimiz netlestikten sonra eterik yaratik zihinsel baglantiyi aninda kesti. $astral_rift.2445.desc.common$"
+ astral_rift.2445.desc.robotic: "Kararimiz netlestikten sonra ruhani yaratik iletisim hatlarini derhal kesti. $astral_rift.2445.desc.common$"
+ astral_rift.2445.a: "Tuhaf bir ornek."
+
+ astral_rift.2450.name: "Arastirma Denegi Otenazi Edildi"
+ astral_rift.2450.desc: "[From.System.GetName]'da inceledigimiz yarik tarafindaki varlik, kendi boyutunda bilinmeyen bir aktor tarafindan etkisiz hale getirildi. Topladigimiz arastirma verileri sona erdi."
+
+###################
+# Bleached Planet #
+###################
+ leader_trait_black_light_blinded: "Siyah Isik Kor"
+ leader_trait_black_light_blinded_desc: "Astral duzlemlerdeki karanlik gunes yuzunden kor olan bu lider, bilgiye karsi doyumsuz bir aclik kazanmistir."
+
+ astral_rift_bleached_planet: "Agartilmis Gezegen"
+
+ astral_rift.2500.name: "Kul Rengi Ortam"
+ astral_rift.2500.desc: "Kitasal bir dunyanin atmosferine girdik. Gezegen potansiyel olarak yasanabilir gorunuyor, ancak arazide ve bitki ortusunde ciddi renk degisikligi var. Sanki yuzey ve uzerindeki her sey beyaza boyanmis gibi.\n\nBitki ortusunun bariz varligina ragmen, yerlesik sensorler hicbir yasam belirtisi gostermiyor. Gezegenin ekosisteminin kapsamli bir analizi, dogrudan bir biyolojik arastirma gerektirecektir.\n\nPotansiyel bir inis alani belirledik."
+ astral_rift.2500.a: "Araziyi kesfedin."
+
+ astral_rift.2505.name: "Agartilmis Manzara"
+ astral_rift.2505.desc.common.1: "§Y$tech_rift_sphere$§!'den ayrilarak cevreyi arastirmak icin dagildik. Toprak, basinc altinda parcalanan cok sayida kirilgan katmandan olusur."
+ astral_rift.2505.desc.common.2: "Bitki yasami da benzer sekilde kirilgandir; en ufak bir dokunusta bile parcalanir. Yerden cikan filizleri, dallarda tomurcuklarin varligini gozlemledik. Acik yasam isaretleri var ama cihazlarimiz bunu inkar etmeye devam ediyor.\n\nArastirma devam ettikce yeraltinda hareket tespit etmeye basladik. Su anki gidisatina gore, yaklasan her ne ise, bir saatten daha kisa surede yuzeye cikacak."
+ astral_rift.2505.desc.default: "$astral_rift.2505.desc.common.1$\n\nEser miktarda cekirdek mineral var, ancak bu kosullar altinda herhangi bir seyin nasil buyuyebilecegini hayal etmek zor.\n\n$astral_rift.2505.desc.common.2$"
+ astral_rift.2505.desc.plantoid: "$astral_rift.2505.desc.common.1$\n\nBu toprak, birakin filizlenen topragi, bir fideyi dahi zar zor beslemelidir.\n\n$astral_rift.2505.desc.common.2$"
+ astral_rift.2505.a: "§Y$tech_rift_sphere$§!'ye geri cekilin."
+ astral_rift.2505.b: "Temasa hazirlanin."
+
+ astral_rift.2510.name: "Kaya Yaratiklari"
+ astral_rift.2510.desc: "Yeralti hareketi guclendikce, kirilgan arazinin kucuk deliklerden olusan bir matris halinde patlamasini yukaridan izledik.\n\nBunlarin her birinden kucuk, tastan bir yasam formu firladi. Kabaca yontulmus formlari, onceki inis alanimiz da dahil olmak uzere, ufuktan ufka kadar araziyi kapliyordu. Engebeli dis gorunuslerine ragmen yaratiklar, hassas bitki yasamina zarar vermemeye dikkat ederek aluvyonlu yuzeyde zarif bir sekilde hareket ediyorlardi. Dikkat cekici bir sekilde, yerlesik sensorler hâlâ herhangi bir yasam belirtisi tespit edemiyor.\n\nYaratiklar tek vucut halinde durup ufka dogru baktilar. Henuz varligimiza tepki vermediler.\n\nBir beklenti var ama ne icin?"
+ astral_rift.2510.a: "Uzak ufka dogru ucun."
+ astral_rift.2510.b: "Yaratiklarin yaninda bekleyin."
+
+ astral_rift.2515.name: "$astral_rift.2510.name$"
+ astral_rift.2515.desc: "Yeralti hareketi guclendikce, cevremizdeki kirilgan arazinin kucuk deliklerden olusan bir matris halinde patladigini izledik.\n\nBunlarin her birinden kucuk, tastan bir yasam formu firladi. Kabaca yontulmus formlari, kampimizi cevreleyen araziyi ufuktan ufka kapliyordu. Kaba gorunusleri, zarif hareketlerini gizliyordu; Yaratiklar, ekipmanlarimizin ve yerel bitki yasaminin etrafinda dikkatlice manevra yaparak arazide suzuluyordu. Bu canlilarin hicbiri bizden kacinmanin yani sira, gezegenlerindeki varligimiza da tepki vermedi.\n\nYaratiklar birdenbire ufka donuk durdular. Kesin bir beklenti duygusu var, ama ne icin?"
+ astral_rift.2515.a: "Bir kaya yaratigini inceleyin."
+ astral_rift.2515.b: "$astral_rift.2510.b$"
+
+ astral_rift.2520.name: "En Karanlik Safak"
+ astral_rift.2520.desc.common: "§Y$tech_rift_sphere$§! yaratiklarin ufka dogru bakislarini takip ederek gezegenin atmosferini gecmeye basladi. Cok gecmeden gezegenin kul rengi yuzeyini bir pus kaplamaya basladi. Gokyuzunde karanlik bir yildiz yukseliyordu."
+ astral_rift.2520.desc.non_gestalt: "Buyuleyici parlakligi coktan uzerimizdeydi ve parlarken guzelligi ve gizemi karsisinda buyulendik. Bu muhtesem karanlikta yildiza baktikca amacimiz daha da netlesti."
+ astral_rift.2520.desc.gestalt: "$astral_rift.2520.desc.common$\n\nYildizin kendine ozgu radyasyonu, [explorer.GetIndividualNamePlural]'un zihinleri uzerinde anormal bir etkiye sahipti. Ayrildilar, ancak simdilik zayif bir sekilde bagli kaliyorlar."
+ astral_rift.2520.desc.organic_non_gestalt: "$astral_rift.2520.desc.common$\n\n$astral_rift.2520.desc.non_gestalt$ Bu karanlik yildizin isinlari vucudumuza beklenti urpertileri gonderdi."
+ astral_rift.2520.desc.default: "$astral_rift.2520.desc.common$\n\n$astral_rift.2520.desc.non_gestalt$"
+ astral_rift.2520.a: "Gozlemlerinize devam edin."
+ astral_rift.2520.b: "Geri cekil!"
+
+ astral_rift.2525.name: "Biyo-Jeoloji"
+ astral_rift.2525.desc.common: "Inceledigimiz litoid yaratik, parlaklasan ufkun yonunden baska yone cevrildiginde tedirgin oluyordu, ancak aksi takdirde tamamen uyumluydu.\n\nYasam formu kabaca yarim metre uzunlugunda ve son derece yogun olup, on tarafi arka kismina gore cok daha acik bir gri tonuna sahiptir. Beyazlasmis iki gozu yuvalarina gomulmus ve dis kismi dokunulamayacak kadar sicak. Gorunur agizlari yoktur ve beslenmelerini baska yollarla almalari gerekir."
+ astral_rift.2525.desc.default: "$astral_rift.2525.desc.common$"
+ astral_rift.2525.desc.lithoid: "$astral_rift.2525.desc.common$\n\nIlkel bir tur, ancak ilginc karaktere ve hos bir kokuya sahip. Mukemmel bir evcil hayvan olur."
+ astral_rift.2525.desc.unfriendly_nonlithoid: "$astral_rift.2525.desc.common$\n\nBir deney olarak, ornegi digerlerinin gorebilecegi sekilde yuzlerce kucuk parcaya ayirdik. Gozle gorulur bir tepki yoktu."
+ astral_rift.2525.a: "§Y$tech_rift_sphere$§!'ye geri cekilin."
+ astral_rift.2525.b: "Temasa hazirlanin."
+
+ astral_rift.2530.name: "Safaktan Onceki En Karanlik"
+ astral_rift.2530.desc.common: "Gokyuzu derinlestikce litoid yaratiklar yerlerini karistirmaya basladi. Siyah isik ufukta parcalandi."
+ astral_rift.2530.desc.default: "$astral_rift.2530.desc.common$\n\nKampimiza ani bir soguk coktu. Karanlik yildizin isiginda yikanirken, sanki enerjimiz cekilip gidiyormus gibi bir tur bosluk hissettik. Gunes dogmadan once §Y$tech_rift_sphere$§!'ye donmek icin yeterli zamanimiz var, ancak ekip arasinda bu olgunun bize bilimsel olarak neler sunabilecegine dair hastalikli bir merak var."
+ astral_rift.2530.desc.gestalt: "$astral_rift.2530.desc.common$\n\nGuclu bir gunes patlamasi nedeniyle dahili iletisim hatlari kisa sureligine kesildi. Bu anormal gok cismi bizim [explorer.GetIndividualNamePlural]'den enerji cekiyor! Ilk degerlendirme belirsizdir, ancak boyle benzersiz bir guc kaynagi daha fazla calismayi garanti eder."
+ astral_rift.2530.a: "Karanlik yildizi gozlemleyin."
+ astral_rift.2530.b: "Geri cekilin."
+
+ astral_rift.2535.name: "Siyah Isik Kor"
+ astral_rift.2535.desc.common.ordered_turn_away_gestalt: "Bizim [explorer.GetIndividualNamePlural] bizim direktifimizi gormezden geldi ve yildiza bakmaya devam etti."
+ astral_rift.2535.desc.default: "Sonsuz parlakligindaki yildiza baktik. Isigi aklimizi ve ruhumuzu susledi, dokundugu her seyi aydinlatti ve tuketti. Karanlik Yildiz icimizi gordu, sefkatle bizden aldi ve bizi cehaletten kurtardi. Gorusumuz alindi ​​ve karsiliginda bize amac ve hakikat bahsedildi. Onumuzdeki yol acik ve bilgiye olan susuzlugumuz yeniden canlandi."
+ astral_rift.2535.desc.machine: "Karanlik yildiz bir mesaj iletti.\n\nBir kod, bir inanc, birlestirici bir prensip: bunu kabul ederek [Leader.GetName] tamamen yeniden programlandi. Sonuc olarak kolektifin kendisi degisti. Bu iyi huylu mudahale yalnizca ilerlememizi destekleyecektir."
+ astral_rift.2535.desc.hive: "Karanlik yildiz bir mesaj iletti.\n\nBir kural, bir inanc, karsi konulmaz bir dusunce: bunu kabul eden [Leader.GetName] kalici olarak degistirildi. Sonuc olarak kolektif zihnin kendisi degisti. Bu iyi huylu mudahale yalnizca ilerlememizi destekleyecektir."
+ astral_rift.2535.desc.ordered_turn_away_default: "Bu siyah yildizin gorkemli isigindan uzaklasmaya cesaret edemiyoruz.\n\n$astral_rift.2535.desc.default$"
+ astral_rift.2535.desc.ordered_turn_away_machine: "$astral_rift.2535.desc.common.ordered_turn_away_gestalt$\n\n$astral_rift.2535.desc.machine$"
+ astral_rift.2535.desc.ordered_turn_away_hive: "$astral_rift.2535.desc.common.ordered_turn_away_gestalt$\n\n$astral_rift.2535.desc.hive$"
+
+ astral_rift.2540.name: "Ilave Gozlem"
+ astral_rift.2540.desc.common: "Gezegenin yuzeyine gozlem cihazlari yerlestirildi. Onlarin okumalari karanlik yildizi ve onun zaman icindeki etkilerini daha guvenli bir sekilde incelememize olanak saglayacak."
+ astral_rift.2540.desc.default: "Karanlik yildizin isigi neredeyse kotu niyetlidir. Geri cekilmemiz sirasinda bile isinlarinin dokunusu §Y$tech_rift_sphere$§! govdesinden hissedilebiliyordu ve sinsi bir zehir gibi vucudumuzun enerjisini tuketiyordu.\n\n$astral_rift.2530.desc.common$"
+ astral_rift.2540.desc.gestalt: "Bu anormal gok cisminin isigi son derece gucluydu. Karanlik isinlari §Y$tech_rift_sphere$§!'nin govdesine nufuz ederek [explorer.GetIndividualNamePlural].\n\n$astral_rift.2530.desc.common$ aracimiza kucuk ic hasar verdi."
+
+#######################
+# Colonization Drones #
+#######################
+ astral_rift_cleaning_drones: "Kimyasal Coraklik"
+
+ edict_automated_disinfection: "Otomatik Dezenfeksiyon"
+ edict_automated_disinfection_desc: "Astral Rift'in otesine yaptigimiz ziyaretlerden birinde kesfettigimiz temizlik drone'lari, otonom robot filolarini iceren daha verimli temizlik yontemleri konusunda bizi aydinlatti.\n"
+
+ colonization_drones_modifier: "Kolonizasyon Drone'lari"
+ colonization_drones_tt: "Kolonizasyon dronlari, dunyalarimizdaki flora ve faunayi tanimlayip siniflandirarak derinlemesine biyolojik bilgi saglar.\n\nAsagidaki engelleyicileri temizlerken ek £society_research£ §Y$society_research$§! kazanin:\n - $d_dangerous_wildlife_blocker$\n - $d_dense_jungle$\n - $d_noxious_swamp$\n - $d_toxic_kelp$\n - - $d_poisonous_algae$\n - $d_venomous_insects$"
+ colonization_drones_modifier_wilderness: "$colonization_drones_modifier$"
+
+ leader_trait_sanitary_drone: "Sihhi Drone Asistani"
+ leader_trait_sanitary_drone_desc: "Bu lider nasil iyi temizlik yapilacagini ogrendi."
+
+
+ astral_rift.2600.name: "Kimyasal Olarak Temizlenmis"
+ astral_rift.2600.desc: "Bu gezegenin atmosferi sasirtici miktarda antibakteriyel madde iceriyor.\n\nSensorler yakin cevrede sifir organik yasam belirtisi gosteriyor. Mikroskobik seviyede bile kimyasal olarak uzaklastirilmistir. Uzak bir magaradan zayif bir biyolojik okuma geliyor, ancak bu araliktan bunu nitelendirmek imkansiz.\n\nBircok robot kumesinin gokyuzunde devriye gezdigine tanik olundu. Henuz varligimiza tepki vermediler."
+ astral_rift.2600.a: "Robotlari arastirin."
+ astral_rift.2600.b: "Magarayi kesfedin."
+
+ astral_rift.2605.name: "Drone Karsilasmasi"
+ astral_rift.2605.desc: "Gokyuzunde devriye gezen kucuk bir drone grubunu arastirdik. Bu isiltili metalik toplar, one bakan bir holografik projektore ve hizlarini ve yuksekliklerini korumak icin yonsel iticilerden olusan bir sisteme sahip.\n\nYaklasirken dikkatli bir mesafeyi koruduk, ancak dronlar varligimiza aldiris etmeden tepki verdi. Dordu gruptan ayrildi ve oldukca yavas da olsa bizimle bulusmak icin rotalarini degistirdiler. Bir alarmi tetiklemedik ancak yaklasan insansiz hava araclarinin yetenekleri bilinmiyor."
+ astral_rift.2605.a: "Drone'larin yaklasmasina izin verin."
+ astral_rift.2605.b: "Onlari devre disi birakin."
+
+ astral_rift.2610.name: "Yasam Belirtileri"
+ astral_rift.2610.desc: "Magara, gezegenin geri kalanindan oldukca farkli bir atmosfere sahiptir. Ic duvarlar yosunla kapli, toprak ise nemli ve organik madde acisindan zengin. Bir kus yaratiginin kurumus kalintilari tenha bir oyukta yatiyor. Kiyafetine ve esyalarina bakilirsa yaratigin zeki oldugunu varsayiyoruz. Gezegenin geri kalaninin canli veya olu biyolojik materyalden yoksun oldugu goz onune alindiginda, bu ceset ve cevresindeki bitki yasami bir anormallik olarak one cikiyor.\n\nBir sarkit uzerinde carpik bir sekilde bir drone kesfettik. Hala calisir durumdayken hareket edemiyor. Drone acikca bilinmeyen bir kimyasal cozeltiyi buyuk miktarlarda dagitmak icin tasarlandi. Makinenin dahili bilesenlerinin cogu saglam kalir ve kolayca onarilabilir."
+ astral_rift.2610.a: "Kus cesedine otopsi yapin."
+ astral_rift.2610.b: "Drone'u yeniden etkinlestirin."
+
+ astral_rift.2615.name: "Temiz Atis"
+ astral_rift.2615.desc: "Dort dron yavasca §Y$tech_rift_sphere$§!'ye yaklasti ve yuzeyini inceledi. Drone'lardan biri sag namlusunu hazirlayarak ates etmeye hazirlandi.\n\nBiz tepki veremeden, drone Kure'nin bir bolumune sikistirilmis kopuk fiskirtti. Sol namlusundan yumusak ama dayanikli bir eklentiye sahip bir uzuv ortaya cikardi ve govdemizdeki enkaz ve tozu temizlemeye basladi. Diger dronlar da kisa sure sonra ayni seyi yapti.\n\nTemizlik ilerledikce dronlardan biri durdu ve eklentisini hassas bir cubukla degistirdi. Yuksek bir bip sesiyle bir ornek topladi ve geri dondu. Biraz daha temizlendikten sonra geri kalan uc dron ayni yone dogru yola cikti."
+ astral_rift.2615.a: "Drone'lari takip edin."
+
+ astral_rift.2620.name: "Engelli Drone'lar"
+ astral_rift.2620.desc: "Guvenlik onlemi olarak devriye gezen drone'larin yakinina kisa menzilli elektromanyetik darbe gonderdik. Hemen etkisiz hale gelerek gokten asagiya dustuler ve asagidaki corak zemine dustuler.\n\nEnkazlarindan guclu kimyasal cozeltiler sizdi ve bir imdat sinyali yayinlanmaya basladi. Guvende oldugumuza inanirsak, tehlike sinyalini amaclanan hedefe dogru takip edebiliriz."
+ astral_rift.2620.a: "Tehlike sinyalini takip edin."
+ astral_rift.2620.b: "Potansiyel takviye birlikleri gelmeden once kacin."
+
+ astral_rift.2625.name: "Kus Otopsisi"
+ astral_rift.2625.desc: "Otopsi sonucunda ciddi bir ic veya dis yaranin olmadigi ortaya cikti. Yaratik, bir kus turunun tum tipik ozelliklerine sahipti: ici bos kemikler, keratin kapli penceler ve dolgun tuylerin varligi. En olasi olum nedeni yetersiz beslenmeydi.\n\nDNA analizi, bu turun dogal olarak zayif bir bagisiklik sistemine sahip oldugunu (veya zayif oldugunu) gosterdi. Tuhaf bir sekilde, vucutta sikisip kalmis antibakteriyel solusyon birikintileri de vardi."
+ astral_rift.2625.a: "Drone'u yeniden etkinlestirin."
+ astral_rift.2625.b: "Burada ne oldu?"
+ astral_rift.2625.b.evopred: "Kusu alin ve burada ne oldugunu belirleyin."
+
+ astral_rift.2630.name: "Drone Onarimi"
+ astral_rift.2630.desc: "Arastirma ekibi silahlanmis ve hazir haldeyken drone'u sarkittan kurtardik. Yonlendirilmis iticilerden olusan kompakt bir sistem kullanarak hizli bir sekilde yerinde durmaya basladi. Drone guclu bir darbeyle tum ekibin uzerine sikistirilmis kopuk fiskirtti. Sol namlusundan yumusak ama dayanikli bir eklenti ortaya cikardi ve bizi temizlemeye basladi. Drone'un kesinlikle zarar verme niyetinde olmadigi icin ekip buna izin verdi.\n\nBirden drone durdu. Temizleme aparatinin yerini, kir ornegi toplamak icin kullandigi hassas bir cubuk aldi. Holografik projektoru basit bir gorsel arayuz sergiliyordu.\n\nKir, drone tarafindan analiz edildi ve temizlik icin yeni bir hedef olarak kategorize edildi. Gorunuse gore cevresine yabanci bir madde soktuk."
+ astral_rift.2630.a: "Kus cesedini inceleyin."
+ astral_rift.2630.b: "Burada ne oldu?"
+
+ astral_rift.2635.name: "Yapimcilarin Isaretleri"
+ astral_rift.2635.desc: "Drone'larin rotasini gelismis bir tesise kadar takip ettik. Steril manzara karsisinda dimdik duran bina, her biri gorevlerini tamamlamak icin cesitli bolgeler arasinda vizildayan dronlarla cevrelenmisti.\n\nTesisin kalbinde bilimsel ekipman ve arastirma terminallerinden olusan bir baglanti noktasi vardi. Tuhaf bir sekilde, operasyonlarin cogu tamamen otomatiklestirilmis olsa da, bu alan manuel arastirmalar icin tasarlanmis gibi gorunuyordu; Dronlarin aksine duyarli yasam tarafindan tamamlanacak gorevler."
+ astral_rift.2635.a: "Laboratuvari kesfedin."
+
+ astral_rift.2640.name: "Hijyenik Hipotez"
+ astral_rift.2640.desc: "Tek bir sonuc var: Bu kuslar, uzun vadeli bir asiri temizlik kampanyasi nedeniyle kazara kendilerini yok olmaya suruklediler. Dogal olarak zayif bir bagisiklik sistemine sahip bir tur olarak, hastaligin yayilmasini azaltmak amaciyla kamusal ve ozel alanlari dezenfekte etmek icin temizlik dronlari yarattilar.\n\nAncak, gezegenin peyzaj durumu goz onune alindiginda, temizlik dronlarinin yerli yasami yok etmede cok ileri gittigini ve bunun da gezegendeki organik biyolojik cesitliligin yok olmasina yol actigini varsayabiliriz. Basitce soylemek gerekirse, nufus acliktan oldu. Cesetler cururken dronlar onlarin varligina dair tum izleri temizledi.\n\nMagaradaki kalintilara gelince, bolgede islevsel bir dron bulunmasi muhtemelen digerlerini verimlilik ugruna baska yone yonlendirdi ve bitki yasamini bozulmadan birakti. Kus yaratigi burada hayatta kalabilmek icin bu programlama islevinden yararlanmis olmali. Ne yazik ki magaranin yetersiz bitki yasami onu sonsuza kadar surduremedi."
+ astral_rift.2640.a: "Drone'un teknolojisini yeniden kullanin."
+ astral_rift.2640.b: "Temizlik agini devre disi birakmak icin bir virus tasarlayin."
+ astral_rift.2640.c: "Bu drone'u kisisel arastirma asistaniniz olarak tutun."
+
+ astral_rift.2645.name: "Temizlenmis Gecmis"
+ astral_rift.2645.desc.common_1: "Bu laboratuvara yillardir dokunulmadi. Gezegenin geri kalanindan farkli olarak toz ve kirle kapli. Aydinlatmali ekranlardan elde edilen bilgiler, drone'larin tamamen otonom temizleme cihazlari oldugunu dogruluyor. Belirlenmis bir alanda devriye gezmek, burayi sterilize etmek ve guc veya kimyasallar azaldiginda tesise geri donmekle gorevlendirilirler. Cesitli yenilenebilir enerji kaynaklariyla desteklenen temizleme sivisi, havadaki buhar ve yer alti suyundan geri donusturulerek neredeyse sonsuza kadar calisabilen, kendi kendini idame ettiren bir ag olusturuyor."
+ astral_rift.2645.desc.common_2: "Otonom temizlik dronlarinin yaraticilarinin ya gezegeni terk ettigini ya da neslinin tukendigini varsayiyoruz. Varliklarina dair tum biyolojik izler temizlendi."
+ astral_rift.2645.desc: "$astral_rift.2645.desc.common_1$\n\n$astral_rift.2645.desc.common_2$"
+ astral_rift.2645.desc.clean: "$astral_rift.2645.desc.common_1$\n\nGovdemizden ornek alan drone, holografik projektoru aydinlatilmis halde laboratuvarda tek basina havada asili duruyor ve basit bir gorsel arayuz sergiliyor. §Y$tech_rift_sphere$§!'den cikardigi madde zaten analiz edilmis ve yeni bir temizleme hedefi olarak kategorize edilmistir.\n\n$astral_rift.2645.desc.common_2$"
+ astral_rift.2645.a: "Sihhi altyapiyi belgeleyin ve inceleyin."
+ astral_rift.2645.b: "Tesisi kapatin."
+
+ astral_rift.2650.name: "Otomatik Dezenfeksiyon"
+ astral_rift.2650.desc: "Kendi gezegenlerimize gelismis sanitasyon ve drone yonetimi getirme niyetiyle, otomatik tesisin cesitli guclu yonlerine ve teknolojik yeniliklerine dikkat cektik.\n\nBenzer bir temizlik rejimini uygulamak icin mevcut ustun altyapimizi kullanabilecegiz."
+ astral_rift.2650.desc.default: "$astral_rift.2650.desc$"
+ astral_rift.2650.desc.gestalt: "$astral_rift.2650.desc$\n\nAyrica, bu turun dunya capindaki cabalarini incelemek, bireysel zihinlerin nasil etkili bir sekilde isbirligi yapabilecegine dair anlayisimizi gelistirdi."
+ astral_rift.2650.tooltip: "§Y$edict_automated_disinfection$§! Imparatorluk Fermanina erisim saglar."
+
+ astral_rift.2655.name: "Tesisi Kapatin"
+ astral_rift.2655.desc.common_1: "Otomatik temizleme tesisini guvenli bir sekilde kapatmayi ve icindeki tum dronlari geri cagirmayi basardik. Yerli sakinlerin geri donmesi durumunda her sey tam calisir durumda birakildi."
+ astral_rift.2655.desc.common_2: "Ancak tesisin enerji depolarindan onemli miktarda enerji elde etmeyi basardik."
+ astral_rift.2655.desc.default: "$astral_rift.2655.desc.common_1$\n\n$astral_rift.2655.desc.common_2$"
+ astral_rift.2655.desc.xenophile: "$astral_rift.2655.desc.common_1$ Aksi taktirde arkeologlarin yararina.\n\n$astral_rift.2655.desc.common_2$"
+ astral_rift.2655.desc.unfriendly: "Otomatik temizleme tesisindeki sistemleri, dron agi devre disi birakilincaya kadar gelisiguzel kapattik. Onemli miktarda enerji toplayarak jeneratoru, guc deposunu ve yardimci akuyu bosalttik."
+
+ astral_rift.2660.name: "Temiz Bir Kacis"
+ astral_rift.2660.desc: "Bu otonom dronlarin cok sayida uzerimize akin etmesi riskiyle karsi karsiya kaldigimiz icin, tehlikenin tirmanma ihtimalinden kacinmaya karar verdik. Dahasi, kisir gezegen arastirma olanaklari acisindan cok az sey sunuyor gibi gorunuyordu. Ayrilirken yok edilen dronlardan bazi kaynaklari toplamayi basardik."
+
+ astral_rift.2665.name: "Drone'un Yeniden Kullanilmasi"
+ astral_rift.2665.desc: "Kurtardigimiz temizlik drone'u kolonizasyon cabalarimiza yardimci olmasi icin tersine muhendislikle kullanilabilir. Somurgecilerimizin yeni sinirlarin topraklarina alismalarina yardimci olmak icin yerli flora ve faunanin ayrintilarini kataloglamak uzere yeniden kullanilabilir."
+
+ astral_rift.2670.name: "Viral Ironi"
+ astral_rift.2670.desc: "Guclu bir bilgisayar virusu tasarladik ve onu onarilan temizlik drone'unun agina yukledik. Virus ana ussune dondugunde yayilmali ve sonunda temizlik altyapisini etkisiz hale getirmelidir.\n\nBelki de bu gezegen eninde sonunda kimyasal sterilizasyondan kurtulacak ve bu izole magaradan yeni yasam gelisecek."
+
+ astral_rift.2675.name: "Drone ile Asla Yalniz Degiliz"
+ astral_rift.2675.desc: "Bazi kucuk ayarlamalardan sonra, bu yenilenmis sanitasyon drone'u mukemmel bir arastirma asistani olacak. Biyolojik numune toplama, yuksek el becerisi gerektiren gorevleri yerine getirme ve bagimsiz ucus gucu ile arastirma ekibimizin bir parcasi olarak buyuk bir potansiyele sahiptir.\n\nDrone'un sanitasyon agindan baglantisini kestik ve mevcut yeteneklerini tamamlayacak yeni ozellikler kurduk. [explorer.GetName] ile birlikte calistigi icin performansini takip etmeye devam edecegiz."
+
+####################
+# Windswept Planet #
+####################
+ astral_rift_windswept_planet: "Ruzgârli Gezegen"
+
+ extra_dimensional_spores_modifier: "Ekstra Boyutlu Sporlar"
+ reconverted_leader_modifier: "Yeniden Donusturulmus Lider"
+ reconverted_leader_modifier_desc: "Bilim adamlarimizdan biri diplomasi konusunda alisilmadik bir yetenege sahip ve onceki ugraslarini geride birakarak §YElci§!.\n\nYeni bulduklari becerilerin daha iyi kullanilmasini saglayacagiz."
+
+ decision_incubate_wind_creatures: "Ruzgar Yaratiklarini Kuluckalayin"
+ decision_incubate_wind_creatures_desc: "Bu gezegenin atmosferine faydali ruzgar yaratiklarindan olusan bir tur ekleyin."
+ d_forceful_winds: "$decision_incubate_wind_creatures$"
+ d_forceful_winds_desc: "$decision_incubate_wind_creatures_desc$"
+ can_incubate_wind_creatures_tt: "Uc §Y$decision_incubate_wind_creatures$§! Koloni Kararinin kilidini acar."
+
+ forceful_winds: "Kuvvetli Ruzgarlar"
+ forceful_winds_desc: "Bu dunyanin atmosferi bizimle uyum icinde yasayan duyarli ruzgar yaratiklariyla doludur."
+
+ astral_rift.2700.name: "Ruzgârli Gezegen"
+ astral_rift.2700.desc: "Siddetli, yuksek hizli ruzgarlarin hirpaladigi bir gezegene geldik. Yuzey neredeyse ciplak, kayaliklari ve kayalari elementler tarafindan duzlestirilmis.\n\nYukaridaki gokyuzu karanlik, siddetli bulutlar var ve etrafimizdaki yere yildirim dustugunde parlak gaz bulutlari siddetli bir sekilde patliyor.\n\nYakinda toplanan firtinadan korunmak icin siginak aramaliyiz. Meteorolojik sensorler, tehlikeli elektrik bosalmalarini onleyebilecegimiz yuksek stratosferde daha hafif hava akimlarini gosteriyor. Alternatif olarak yakinlarda siginak saglayabilecek buyuk bir magara bulunmaktadir."
+ astral_rift.2700.a: "Firtinanin uzerine cikin."
+ astral_rift.2700.b: "Asagidaki magarada barinak."
+
+ astral_rift.2705.name: "Stratosferin Otesinde"
+ astral_rift.2705.desc: "Bulut katmanini delip gecerken masmavi bir gokyuzu gozlemledik. Ruzgâr, her ruzgârla guclenerek govdemize carpmaya devam etti.\n\nTuhaf bir hava durumu duzeninin otesinde, bu akintilar dogal olmayan bir hassasiyetle hareket ediyor. Dahasi, donen havada hormon benzeri bir bilesik tespit ettik. Daha sonraki analizler bunun, saldiri altindaki bir bitkinin verdigi biyolojik tepkiye carpici bicimde benzedigini ortaya cikardi."
+ astral_rift.2705.a: "Ruzgardan bir ornek alin."
+
+ astral_rift.2710.name: "Mantar Magarasi"
+ astral_rift.2710.desc: "Durmak bilmez ruzgar saganagindan alcalarak, hava kosullarina dayanikli bir magaraya girene kadar kalin, kukurtlu spor bulutlarinin arasindan manevra yaptik.\n\nDar gecitlerden gectikten sonra yuksek tavanli devasa bir odaya girdik. Kalin sarkitlar, sari mantarlarla dolu sarilikli topraga bulanik bir sivi damlatiyordu. Mantar kumelerinin arasinda bocek kolonileri nemli arazide hizla suzuluyor ve karanlikta soluk bitki ortusu buyuyordu. Dik duvarlar yosunla kapliydi ve durgun havada yogun bir spor bulutu asiliydi.\n\nMagaranin icinde zayif bir elektrik alani tespit ettik; Gorunuse gore cesitli mantar kumelerini birbirine baglayan bir durtu ve sinaps agi. Belki bu aga girip mantarlarla iletisim kurabiliriz."
+ astral_rift.2710.a: "Iletisim kurmaya calisin."
+
+ astral_rift.2715.name: "Yasayan Ruzgar"
+ astral_rift.2715.desc: "Ornegimiz ruzgarda mikroorganizmalarin varligini dogruladi.\n\nBir deney olarak benzer bir hormonu sentezledik ve onu cevredeki atmosfere saldik. Aniden sert ruzgarlar cok daha yumusak bir akintiya donustu.\n\nOrnek uzerinde yapilan ileri analizler, yeterince buyuk kumelerde bu mikroorganizmalarin tek bir zihin olusturdugunu gosterdi. Birlikte calisarak "canli" ruzgarlar uretebilirler.\n\nBu akimlardan bazilari sac benzeri genetik materyal seritleri tasir. Ayni akintiya kapilip, firtinanin dindigi yuzeye dogru geri itildik."
+ astral_rift.2715.a: "Yasayan ruzgari takip edin."
+
+ astral_rift.2720.name: "Mantarlar Arasinda"
+ astral_rift.2720.desc: "Agin misel sinapslarindan yararlanarak kisa bir akim verdik; Her mantar sapkasi aniden sertlesti, belli ki ic aglarindaki yeni bir aktor karsisinda saskina donmustu. Yanit olarak cok sayida sinyal aldik, ancak sonunda mantarin aktarimini cozmeyi basardik.\n\nOrganizma, kendisini gezegenin yerli turlerinin koruyucusu olarak goren bir kovan zihnidir. Yuzeyin altinda her turlu flora ve fauna misel kumeleri tarafindan korunur ve korunur. Bunun karsiliginda mantar, besin olarak atiklarini tuketir.\n\nAncak, bu simbiyotik iliskiye ve mantarin devam eden hayatta kalmasina yonelik bir tehdit mevcuttur."
+ astral_rift.2720.a: "Mantar yazismalarini koruyun."
+
+ astral_rift.2725.name: "Mantar Tehdidi"
+ astral_rift.2725.desc: "Uzerinde kalin bir sari bulut tabakasinin gezindigi gezegenin yuzeyine ulastik. Manzara duz ve cogunlukla ciplak olmasina ragmen, her gizli bosluk ve yarik, spor yayan mantar kumelerini barindiriyordu.\n\nBurada takip ettigimiz hava akimlari, tuylu, havayla tasinan yumurta demetlerini serbest birakarak arazinin uzerinden akiyordu. Bunlar yuzeye dogru suzuldu ve burada cogu mantar sporlari ortusu tarafindan hizla parcalandi.\n\nHayatta kalan kucuk yumurtalar ciplak araziye baglandi ve konik bir polip olusturarak ruzgarla tasinan mikroorganizmalarin guvenli bir sekilde olgunlasmasi icin korumali bir ortam sagladi.\n\nAcikcasi, mantar sporlari ruzgar canlilarinin uremesini engelliyor. Buna karsilik, ruzgar yaratiklari gezegenin yuzeyini duzlestirerek mantarlari en korunakli ortamlara cekilmeye zorladi."
+ astral_rift.2725.a: "Mantari yok etmenin bir yolunu bulun."
+ astral_rift.2725.b: "Mantari arastirin."
+
+ astral_rift.2730.name: "Etobur Ruzgarlar"
+ astral_rift.2730.desc: "Mantar bizi firtinanin dindigi magara girisine geri goturdu. Kucuk, surungen bir yaratik, acik araziye gecmeden once esikte tereddut etti. Neredeyse aninda, keskin bir ruzgar akimi surungeni havaya firlatti.\n\nBiz onun havadaki enzimler tarafindan sindirilmek uzere giderek daha kucuk parcalara ayrilmasini izlemekten baska bir sey yapamadik.\n\nMantarin korudugu siginagin disinda, yuzeydeki yasam etobur ruzgarin insafina kalmistir. Acimasiz dogrulugu ve tepki verme yetenegi goz onune alindiginda, ruzgarin en azindan bir miktar duyarli oldugunu varsaymak yanlis olmaz.\n\nVe ac."
+ astral_rift.2730.a: "Ekosistemi ruzgara karsi koruyun."
+ astral_rift.2730.b: "Ruzgari inceleyin."
+
+ astral_rift.2735.name: "Mantar Bulasmasi"
+ astral_rift.2735.desc: "Gezegenin yuzeyi boyunca ilerleyerek spor yayan bir mantar kumesine yaklastik. Bir doku ornegi bunun son derece karmasik bir kovan zihni oldugunu ortaya cikardi. Dugumler arasinda hizli elektriksel darbeler ileterek karmasik bir ag uzerinden iletisim kurar.\n\nAgin misel sinapslarina dokunarak kisa bir akim verdik; Her mantar sapkasi aniden sertlesti, belli ki ic aglarindaki yeni bir aktor karsisinda saskina donmustu. Yanit olarak, anlami belirsizligini koruyan bir dizi sinyal aldik."
+ astral_rift.2735.a: "Mantar gecisini desifre edin."
+
+ astral_rift.2740.name: "Guncel Etkinlikler"
+ astral_rift.2740.desc: "Magaradan ciktiktan sonra teknemizin etrafinda donen kuvvetli ruzgari olctuk. Cevredeki havada hormon benzeri bir bilesik tespit ettik ve analiz ettik.\n\nHormonlar, tehdit altindaki bazi bitkilerin salgiladigi hormonlara benzer. Ruzgari kontrol ettigini varsaydigimiz bir mikroorganizma turunun varligini da dogruladik. Deney olarak benzer bir hormonu sentezleyip atmosfere saldik."
+ astral_rift.2740.a: "Sorusturmaya devam edin."
+
+ astral_rift.2745.name: "Mantar Vakasi"
+ astral_rift.2745.desc.common: "Mantarin bulasmasinin desifre edilmesinin ardindan ruzgar canlilarinin gezegenin ekosistemini yok ettigi artik acik. Canli ruzgar yiyecek bulmak icin yuzeyi taradikca, mantarin hayatta kalmak icin ihtiyac duydugu biyolojik cesitliligi yok eder.\n\nMantar bizi yuzlerce bitki, hayvan ve bocek turunun guclu ruzgarlardan korundugu bir yer alti magarasina yonlendirdi."
+ astral_rift.2745.desc.common.friendly: "Bu mucadelenin iki tarafi da bir cikmazda; bu cikmazin ustesinden gelme yetenegimiz var."
+ astral_rift.2745.desc.common.unfriendly: "Belki bu basit yasam formlarindan faydalanabilir ve bu surecte aralarindaki catismalari cozebiliriz."
+ astral_rift.2745.desc.default: "$astral_rift.2745.desc.common$\n\n$astral_rift.2745.desc.common.friendly$"
+ astral_rift.2745.desc.unfriendly: "$astral_rift.2745.desc.common$\n\n$astral_rift.2745.desc.common.unfriendly$"
+ astral_rift.2745.a: "Ruzgari guclendirin."
+ astral_rift.2745.b: "Mantari besleyin."
+ astral_rift.2745.c: "Bir uzlasma icin pazarlik yapin."
+ astral_rift.2745.d: "Her iki turu de yok edin."
+
+ astral_rift.2750.name: "Ruzgar Davasi"
+ astral_rift.2750.desc.common: "Hormonu salmamizin ardindan sert ruzgarlar kisa sure sonra azaldi.\n\nGemimizin uzerinden hafif bir esinti gecti ve bir yigin killi, havada ucusan yumurtayi serbest birakti. Bunlar yuzeye dogru suzuldu ve cogu mantar sporlari ortusu tarafindan hizla parcalandi.\n\nHayatta kalan yumurta yere ulastiginda, kendisini ciplak araziye bagladi ve konik bir polip olusturarak ruzgarla tasinan mikroorganizmalarin guvenli bir sekilde olgunlasmasi icin korumali bir ortam sagladi.\n\nRuzgarin, mantarin ureme sureclerini nasil engellemeye calistigini gosterdigi sonucuna vardik."
+ astral_rift.2750.desc.default: "$astral_rift.2750.desc.common$\n\n$astral_rift.2745.desc.common.friendly$"
+ astral_rift.2750.desc.unfriendly: "$astral_rift.2750.desc.common$\n\n$astral_rift.2745.desc.common.unfriendly$"
+ astral_rift.2750.a: "$astral_rift.2745.b$"
+ astral_rift.2750.b: "$astral_rift.2745.a$"
+ astral_rift.2750.c: "$astral_rift.2745.c$"
+ astral_rift.2750.d: "$astral_rift.2745.d$"
+
+ astral_rift.2755.name: "Kesici Ruzgarlar"
+ astral_rift.2755.desc: "Ruzgar yaratiklarina buyuk miktarda alasimli metal talasi sagladik. Bu asindiricilar tek tek akintilar boyunca suruklenebilecek kadar hafifti ama cogu minerali kisa surede asindiracak kadar gucluydu.\n\nBir grup hava akimi, yakindaki bir yariga siginan sari mantar kumesini parcalamak icin bu talaslari hizla kullandi.\n\nRuzgar yaratiklari metal talaslarini kendi aralarinda daha genis bir sekilde dagitmaya devam etti. Keskin ruzgarlar gezegenin yuzeyine carpmaya basladi ve koordineli bir bombardimanla spor yayan mantari hedef aldi.\n\nBelki de bir minnettarlik gostergesi olarak, hafif bir esinti bize onun tuylu, yuzen yumurtalarindan bir demet teslim etti. Bunlarla kendi "yasayan ruzgarlarimizi" gelistirebilir, kolonilerimizin secilmis bir grubuna yuksek hizli hava akimlari getirebiliriz."
+ astral_rift.2755.b.evopred: "Mantar malzemesiyle birlikte geri donun."
+
+ astral_rift.2760.name: "Mantar Cicegi"
+ astral_rift.2760.desc: "Gezegenin yuzeyine buyuk miktarda mineral besin dagittik ve yeniden canlanan topraga ruzgara dayanikli yeni bitki yasami kazandirdik. Mantar daha sonra yeni verimli topraklara buyuk miktarda spor yaymayi basardi.\n\nMevcut mantar kumelerinin boyutu ve dayanikliligi simdiden artiyor. Zamanla, mantar gezegenin tum yuzeyi boyunca surunerek ruzgarin yayilimini engelleyecektir.\n\nDugumleri yeni buldugu bir gucle patlayan mantar, misel agi boyunca bir sukran mesaji iletti.\n\nDaha once kesfedilmemis bir mantar ornegi daha sonra bulundugumuz yerin yakinindaki topraktan filizlendi. Soganli bosluklari yuksek konsantrasyonda egzotik gazlarla sismisti. Bu "puf toplarini" yetistirmenin bu degerli kaynagin uretiminde bize yardimci olacagindan eminiz."
+ astral_rift.2760.b.evopred: "Kus malzemesiyle birlikte geri donun."
+
+ astral_rift.2765.name: "Zor Bir Uzlasma"
+ astral_rift.2765.desc: "Mantarlarla ruzgar canlilari arasindaki iletisimdeki asiri farkliliklar zorlu ve karmasik bir tartismaya yol acti. Ancak iki tur arasinda bir anlasmaya aracilik ettik.\n\nMevcut spor kumelerini rahatsiz etmedikleri surece ruzgar canlilari, gezegen yuzeyinin belirlenen kisimlarinda avlanma ve ureme hakkina sahip olacak. Bu arada, mantar kovani zihnine, sporlarini korkusuzca yayabilecekleri ve koruyucu aglari altinda sayisiz baska ture ev sahipligi yapabilecekleri peyzajin esit bir kismi bahsedilmistir.\n\nBu duzenleme altinda, gezegenin benzersiz ekosistemi gelismek icin yeni bir firsata sahip. Yarik otesinden ilerlemesini takip etmek icin gozlem uydulari kurduk."
+ astral_rift.2765.b.evopred: "Bu ekosistemin bir ornegini toplayin."
+
+ astral_rift.2770.name: "Biyolojik Eradikasyon"
+ astral_rift.2770.desc: "Bu [Explorer.GetPreFTLLower] turleri arasindaki cekisme artik yorucu hale geldi.\n\nGuclu bir asit sentezledik ve onu gezegenin atmosferinde aerosol haline getirdik. Yakici madde yayildikca ruzgar yaratiklari toz haline geldi ve mantarlar buzusup karardi. Bu etkiyi tum dunyaya yaymak icin gezegenin atmosferindeki mevcut bilesiklerden faydalanmayi basardik.\n\nGezegenin tamamen otenazi yapildigini dogruladiktan sonra, onu tum yararli materyallerden arindirdik."
+ astral_rift.2770.a: "Aferin."
+ astral_rift.2770.b.evopred: "Harika bir hasat."
+
+ astral_rift.2790.name: "Ozel Bir Talep"
+ astral_rift.2790.desc: "Yakin zamanda [from.solar_system.GetName]'de inceledigimiz catlagin diger tarafinda karmasik bir anlasmaya aracilik eden [this.GetName], [this.GetHasHave] gorev degisikligi talep etti. [this.GetHeShe] [this.GetHasHave], boylesine zorlu bir tahkim surecinden gectikten sonra muzakere konusunda yeni bir tutku kesfetti. Eger izin verirsek [this.GetHeShe] bilim dunyasini geride birakarak mevcut diplomatik altyapimizin daimi elcisi haline gelecek."
+ astral_rift.2790.a: "Cok iyi."
+ astral_rift.2790.a.tt: "[This.GetName], §HBilim Adami§! olmaktan §HElci§! olmaya gider."
+ astral_rift.2790.b: "Bir bilim insaninin degeri daha fazladir."
+
+###############
+# Tiny Planet #
+###############
+ astral_rift_tiny_planet: "Minik Gezegen"
+
+ decision_tidal_lock_planet: "Kasitli Gelgit Kilitleme"
+ decision_tidal_lock_planet_desc: "Gezegenin kendi ekseni uzerindeki donusunu durdurmak icin yerel yorunge cisimlerini yonlendirir."
+ decision_tidal_lock_planet_tt: "§HKararin Kilidini Acar:§! §Y$d_dayside_farm$§! bu [this.GetPlanetMoon] ile ilgili."
+
+ decision_display_microplanet_husk: "Microplanet Kabugu'nu goster"
+ decision_display_microplanet_husk_desc: "Yerel halk arasinda duzen ve itaate ilham vermek icin komurlesmis bir mikro gezegenin kabugunu sergileyin."
+ d_microplanet_memorial: "Mikro Gezegen Aniti"
+ d_microplanet_memorial_desc: "Bu korkunc anit, halka, muhalefet karsisinda zalimlik yapma kapasitemizin bir hatirlaticisidir."
+
+ astral_rift.2800.name: "Burasi Kucuk Bir Dunya"
+ astral_rift.2800.desc: "Tuhaf yercekimi ozelliklerine sahip bir yildiz sistemine ulastik. Bu uzayda seyahat eden bireysel cisimler, boyutlarina gore bizim boyutumuza gore cok daha guclu bir cekim kuvvetine sahiptir.\n\nSensorler, bu sistemde, biri [explorer.GetPreFTLLower] toplumu tarafindan doldurulan, son derece kucuk dort gok cismi tespit ediyor. Yari suda yasayan amfibi turlerinin yasadigi kitasal bir dunya, tum gezegenin kabaca bizim §Y$tech_rift_sphere$§!.\n\n boyutunda olmasi disinda tamamen tipik bir durum. Bu son derece kucuk zeki turler ve onlarin ana dunyalari, cesitli potansiyel arastirma firsatlari sunuyor."
+ astral_rift.2800.a: "Kucuk gezegene yaklasin."
+
+ astral_rift.2805.name: "Ay Etkisi"
+ astral_rift.2805.desc: "Minik gezegenin bizim gemimize benzer buyuklukte oldugu goz onune alindiginda, cekim gucumuzun onu etkileyebilecegi endisesiyle ona cok fazla yaklasmamaya dikkat ettik.\n\nAncak, gezegenin ayinin yorungesini tam olarak hesaba katmadik. Birkac dakika icinde bir carpisma meydana geldi ve ay, uzayin daha da derinlerine firlatildi.\n\nDogal bir uydunun bir gezegenin ekosistemi uzerindeki etkisi goz onune alindiginda, [explorer.GetPreFTLLower] turu icin ciddi yansimalar bekliyoruz."
+ astral_rift.2805.a: "Pahali bir yanlis hesaplama."
+
+ astral_rift.2810.name: "Kucuk Bir Sorun"
+ astral_rift.2810.desc.common.1: "Minik gezegendeki [explorer.GetPreFTLLower] turu varligimizi fark etti. Gemimizin goreceli buyuklugu goz onune alindiginda, onlarin ufuklarinin cogundan gelen manzaraya hakim olmaliyiz.\n\nYerel radyo sinyallerine gore, onlar da aylarinin yorungesinin disariya dogru kaydigini ve bunun yaygin bir panige neden oldugunu fark ettiler. Tehlikeli gelgit dalgalari [explorer.GetPreFTLLower] turleri arasinda onemli miktarda can kaybina neden oldu."
+ astral_rift.2810.desc.common.2: "Aksi takdirde medeniyetlerini daha fazla bozmamak icin uzaktan gozlemlemeye devam edebiliriz."
+ astral_rift.2810.desc.common.3: "Aksi takdirde yikimi uzaktan gozlemlemeye ve felaketi gelecek nesillere kaydetmeye devam edebiliriz."
+ astral_rift.2810.desc.default: "$astral_rift.2810.desc.common.1$\n\nUygun gorulmesi halinde bu toplumla iletisim kurmaya calisabiliriz.\n\n$astral_rift.2810.desc.common.2$"
+ astral_rift.2810.desc.barbaric_despoilers: "$astral_rift.2810.desc.common.1$\n\nBu toplumla iletisim kurmak fidye talep etme firsati saglayabilir.\n\n$astral_rift.2810.desc.common.3$"
+ astral_rift.2810.desc.homicidal: "$astral_rift.2810.desc.common.1$\n\nBiz onlarin iletisimlerini dinleyebilir ve istedigimiz iletisimi gonderebiliriz.\n\n$astral_rift.2810.desc.common.3$"
+ astral_rift.2810.a: "Iletisim kurun."
+ astral_rift.2810.b: "Pasif olarak gozlemleyin."
+ astral_rift.2810.c: "Fidye iste."
+ astral_rift.2810.d: "Onlara azaplarinin geldigini haber ver."
+ astral_rift.2810.e: "Yikimin ortaya cikisini izleyin."
+
+ astral_rift.2815.name: "Iletisim Kuruldu"
+ astral_rift.2815.desc.common: "Sinirli ceviri kapasitemizi kullanan [explorer.GetPreFTLLower] turuyle yetersiz bir konusmanin ardindan, onlarin liderlerinin de bizim varligimizdan ayni derecede dehsete dustugunu ve hayrete dustugunu biliyoruz. Hos karsilanmis gibi gorunmuyoruz."
+ astral_rift.2815.desc.outro: "Dil engeli karmasik bir diplomatik yolun ilerlemesini engelliyor, ancak uygun bir hareket tarzi secmeliyiz."
+ astral_rift.2815.desc.default: "$astral_rift.2815.desc.common$\n\nBu uzaylilarin ofkesi... Belki de onlarin korkularini hakli cikaracak bir seyler yapmaliyiz."
+ astral_rift.2815.desc.xenophile: "$astral_rift.2815.desc.common$\n\nSu anki durumlarinin nedeninin bizim oldugumuzun farkinda olmasalar da, hatamizi telafi etmek icin yapabilecegimiz bir sey olmali.\n\n$astral_rift.2815.desc.outro$"
+ astral_rift.2815.desc.pacifist: "$astral_rift.2815.desc.common$\n\n$astral_rift.2815.desc.outro$"
+ astral_rift.2815.desc.barbaric_despoilers: "$astral_rift.2815.desc.common$\n\nFidye taleplerimiz dusmanlikla karsilandi ve sunacak hicbir degeri yok gibi gorunuyor."
+ astral_rift.2815.desc.homicidal: "Sinirli ceviri kapasitemizi kullanarak [explorer.GetPreFTLLower] turu icin bir mesaj hazirladik ve bunu tum iletisim kanallarinda yayinladik.\n\n§E"Sonunuza bakin. Bildiginiz ve bildiginiz her sey yakinda zamanla kaybolacak. Var olmaya devam ettiginiz bir gelecek yok. Size unutulmayi getiriyoruz."§!\n\nHicbir yanit gelmedi."
+ astral_rift.2815.a: "Ayin yorungesini duzeltmeye calisin."
+ astral_rift.2815.b: "Ayi yok et."
+ astral_rift.2815.c: "Iletisimi kesin. Pasif olarak gozlemleyin."
+ astral_rift.2815.d: "Iletisimi kesin. Yikimin ortaya cikisini izleyin."
+
+ astral_rift.2820.name: "Yorungeye geri don"
+ astral_rift.2820.desc: "Pek cok hesaplama, simulasyon ve denemeden sonra, kucuk gezegenin uydusunu hassas bir sekilde orijinal yorunge yorungesine dondurmeyi basardik. Bu, gelgit degisimlerinin neden oldugu hasari ve can kaybini geri almayacak, ancak elimizden gelenin en iyisini yaptik.\n\n[explorer.GetPreFTLLower] liderleriyle iletisim artik acik. Cabalarimiza minnettar gorunuyorlar."
+
+ astral_rift.2825.name: "Artik Ay Yok"
+ astral_rift.2825.desc.common: "Bize sunulan essiz arastirma firsatindan yararlanarak bu kucucuk dunyanin yorungesinde donen ayi yok ettik. Geri alma kolumuzun ceneleri arasinda ezilecek kadar kolaydi ve ince tozunun yavas yavas gezegenin etrafinda ince bir halka olusturdugunu gozlemledik.\n\nBu, kutuptan direge cesitli asiri hava kosullarina neden oldu. Gezegenin amfibi sakinleri o zamandan beri cilginca bizimle iletisim kurmaya calisiyor."
+ astral_rift.2825.desc.default: "$astral_rift.2825.desc.common$\n\nOnlari tamamen ortadan kaldirmak en merhametli secenek olabilir; Rift Kuremizden kucuk bir miktar kut kuvvetten fazlasini almazdi. Ancak daha ileri arastirma firsatlari hala devam etmektedir."
+ astral_rift.2825.desc.unfriendly: "$astral_rift.2825.desc.common$\n\nFirtinalar gezegenlerini kasip kavururken caresiz durumdalar. Kaderleri muhurlendi."
+ astral_rift.2825.a: "Onlari sefaletlerinden kurtar."
+ astral_rift.2825.b: "Uzaktan arastirma cihazlarini konuslandirin."
+
+ astral_rift.2830.name: "Uzaktan gozlemlendi"
+ astral_rift.2830.desc.default: "Durum gelistikce bu kucuk gezegeni ve [explorer.GetPreFTLLower] turunu incelemeye devam etmek icin minyatur yildiz sisteminin icine gozetleme ekipmani yerlestirdik. Ay carpismamizin cevresel etkilerini ve turlerin, cok siddetli hale gelmeden etkilerini ortadan kaldiracak bir yol gelistirip gelistiremeyeceklerini merak ediyoruz."
+ astral_rift.2830.desc.communications: "[explorer.GetPreFTLLower] liderleriyle iletisimi kestik ve pasif gozlemlere yeniden basladik.\n\n$astral_rift.2830.desc.default$"
+ astral_rift.2830.desc.unfriendly.common: "Her durumda, yikimin devamini izlemek biraz eglence saglayacaktir."
+ astral_rift.2830.desc.unfriendly: "$astral_rift.2830.desc.default$\n\n$astral_rift.2830.desc.unfriendly.common$"
+ astral_rift.2830.desc.unfriendly.communications: "$astral_rift.2830.desc.communications$\n\n$astral_rift.2830.desc.unfriendly.common$"
+
+ astral_rift.2835.name: "Gelgit Kilitlenmesinde Atilim"
+ astral_rift.2835.desc: "Bu gezegenin ayiyla yaptigimiz deneysel manipulasyonlar sonucunda, gok cisimlerinin yorungesinde donen uydularin genel davranislari hakkindaki anlayisimizi derinlestirdik. Artik bu bilgiyi kendi sistemlerimizdeki gezegenleri daha hassas bir sekilde hizalamak icin uygulayabiliriz.\n\nAltimizdaki minik gezegen su anda bizim onurumuza kutlamalar duzenliyor."
+ astral_rift.2835.tt: "Artik §YGelgit Kilidi§! uydusu olan herhangi bir gezegeni gezegen karari olarak alabilirsiniz.\n§YGunduz Tarafi Gunes Enerjisi Ciftlikleri§! iki kat daha etkilidir."
+
+ astral_rift.2840.name: "Sig Etki"
+ astral_rift.2840.desc: "Kalkanlarimizi maksimuma cikardik, iticilerimizi doldurduk ve kucuk gezegene carpmaya hazirlandik.\n\nCarpisma aninda kitasal dunyanin atmosferini sikistirdik ve dunyanin dort bir yanina asiri basincta bir sok dalgasi gonderdik. Ortaya cikan surtunme havayi asiri isitti, bu da gezegenin okyanuslarini buharlastirdi ve tum yasami yok etti.\n\nBir zamanlar gelisen dunyadan geriye kalanlar bizim icin sergilenecek korkutucu bir biblo olacak."
+ astral_rift.2840.tt: "Mikro Gezegen Kabugu'nu gezegensel bir karar olarak goruntuleyebilirsiniz. Yalnizca bir kez yapilabilir."
+
+ astral_rift.2845.name: "Modeli Gezegen"
+ astral_rift.2845.desc: "Kucuk gezegendeki iklim kosullarini incelemeye devam etmek icin gozlem ekipmani konuslandirildi.\n\nKabarcikli kar firtinalari, kurakliklar, siddetli yagmurlar ve her turlu asiri hava, kucuk dunyayi kasip kavurmaya basladi. Buradaki deneylerimiz, yerli turler kacinilmaz olarak yok olana kadar benzersiz meteorolojik ve antropolojik veriler saglamaya devam edecek."
+
+ astral_rift.2890.name: "Minik Gezegenin Yok Olmasi"
+ astral_rift.2890.desc: "[from.solar_system.GetName]'daki Astral Rift'in uzak tarafindaki kucuk gezegen, iklimdeki asiri degisiklikler nedeniyle yok oldu. Orada topladigimiz arastirma verileri sona erdi."
+ astral_rift.2890.a: "Kacinilmaz."
+
+#######################
+# Entertainment Nexus #
+#######################
+ astral_rift_interdimensional_circus: "Eglence Baglanti Noktasi"
+ revolutionary_medigel_modifier: "Devrimci Medi-Gel"
+
+ edict_spontaneous_crystallization: "Kendiliginden Kristallesme"
+ edict_spontaneous_crystallization_desc: "Taze hasat edilmis kayaya benzersiz bir katalizor matrisi uygulayarak cok daha degerli kristal yapilar olusturma sansimiz var."
+ edict_spontaneous_crystallization_tooltip: "Toplam £minerals£ Mineral gelirinin %1'ine kadarini £rare_crystals£ Nadir Kristallere donusturun."
+
+ astral_rift.2900.name: "Biriniz Gelin, Hepiniz Gelin"
+ astral_rift.2900.desc: "Cok sayida solucan deligiyle cevrili, hareketli bir yildiz sistemine ulastik. Cesitli sekil ve boyutlardaki Voidcraft, merkezi, parlak bir sekilde aydinlatilmis bir uzay istasyonunun etrafinda donuyor.\n\nMuazzam yapi, cafcafli, alisilmadik yazilarla yazilmis cok renkli tabelalarla kapli. Buyuk bir gosteriye izleyici cekmek icin tasarlanmis bir eglence tesisi gibi gorunuyor. Mevcut gemilerin sayisi goz onune alindiginda, burada hangi gosteri yapiliyorsa yapilsin, etkileyici bir kalabaligin ilgisini cekti."
+ astral_rift.2900.a: "Arastirmalara devam edin."
+
+ astral_rift.2905.name: "Beklenti"
+ astral_rift.2905.common_1: "Olaysiz bir sekilde yogun uzay istasyonuna yanastik. Iceri girdikten sonra kalabaligin bir parcasi olarak arastirmamiza devam ettik."
+ astral_rift.2905.common_2: "Iceride epik boyutlarda bir amfitiyatro gorduk. Kalabalik ic mekan, her biri merkezi bir performans alanina odaklanmis cesitli duyarli uzayli yasam formlariyla doluydu. Gosteri yakinda baslayacak."
+ astral_rift.2905.organic: "Merkezi kubbenin kapilarina yaklastigimizda, robotik bir gorevli diger musterilerle birlikte gecmemize izin vermeden once her bir [explorer.species.GetHandNamePlural]'dan ornek aldi."
+ astral_rift.2905.inorganic: "Merkezi kubbenin kapilarina yaklastigimizda robotik bir gorevli, diger musterilerle birlikte gecmemize izin vermeden once kucuk bir cihazla her birimizi kisaca taradi."
+ astral_rift.2905.desc.organic: "$astral_rift.2905.common_1$\n\n$astral_rift.2905.organic$\n\n$astral_rift.2905.common_2$"
+ astral_rift.2905.desc.inorganic: "$astral_rift.2905.common_1$\n\n$astral_rift.2905.inorganic$\n\n$astral_rift.2905.common_2$"
+ astral_rift.2905.a: "Cok iyi."
+
+ astral_rift.2910.name: "Tonozlu Vulpines"
+ astral_rift.2910.desc: "Yerlerimizi alir almaz, parlak kostumler giymis bir yabanil memeli grubu sahneye cikti. Kisa bir ileri duzey jimnastik gosterisinin ardindan sahnenin ortasinda kucuk bir solucan deligi belirdi. Cesur bir akrobat, delik tamamen yok olmadan hemen once iceri daldi. Kalabaligin uzerinde baska bir solucan deligi belirdi ve ustalikla yere dusen sanatciyi disari firlatti.\n\nDiger sanatcilar da onu takip ederek, surekli degisen bir dizi solucan deligi araciligiyla karmasik desenler orerek birbirlerini yakaladilar. Akrobatlardan biri bir gecide girip solucan deligi kapanirken vucudunun bir uzvunu kopardiginda kalabaligin nefesi kesildi. Tam yere dusmek uzereyken, yarali sanatci baska bir solucan deliginden gecerek gozden kayboldu.\n\nKesilen kol kirislerden dustu, duserken bir trapezi yakaladi ve kendini havaya firlatti. Tek kollu akrobat yeniden ortaya cikti, yuksege sicradi, protezini havada yeniden takti ve buyuk finalde diger sanatcilarin olusturdugu piramidin uzerine indi.\n\nKalabalik cok memnun oldu."
+ astral_rift.2910.a: "Etkileyici teknolojinin kustahca kullanimi..."
+
+ astral_rift.2915.name: "Hayatin Ceneleri"
+ astral_rift.2915.desc: "Buyuk, surungen bir cyborg sahnenin ortasina dogru ilerledi. Devasa metal agirliklari tasiyordu ve bunlari ustalikla devasa cenesine firlatti. Hidrolik bir tislamayla agirliklari birbiri ardina havaya firlatti, duserken onlari yakaladi ve zahmetsiz bir hokkabazlik yaparak bir kez daha firlatti.\n\nBir anons duyuldu ve seyircilerden bazilarinin atlamasina neden oldu. Cok dokunacli bir robot, iki ayakli bir varlik ve kalin sarmasiklardan olusan canli bir dugum sahneye getirildi. Bu yaratiklar daha sonra isteyerek surungen cyborg'un agzina atladilar ve ayni sekilde ustaca hokkabazlik yapmalarina izin verdiler.\n\nMekanik canavar daha sonra uc gonulluyu agzinda tuttu ve comelerek kendini yere bastirdi. Devasa cercevesi erimis turuncu renkte parliyordu. Islem tamamlandiktan sonra sanatci agzini acti ve yalnizca tek bir yaratik disari cikti. Dokunacli robotun yumrulu kafasina, toksoidin govdesine ve ic ice gecmis sarmasiklardan yapilmis kalin uzuvlara sahipti. Kalabaliga isaret ederek saskin bir sessizligi cagristirdi.\n\nSiborg daha sonra biyolojik karisimi yeniden yuttu ve uc kisiyi bir kez daha yeni gibi tukurdu. Kalabaligin gergin sessizligi tezahuratlara donustu."
+ astral_rift.2915.a: "Ilginc bir yetenek."
+
+ astral_rift.2920.name: "Nihai Perde"
+ astral_rift.2920.desc: "Son perdede kalin gri bir tastan yapilmis bir yaratik yer aliyordu. Tuhaf pozisyonlarda egilerek bloklu uzuvlarini imkansiz dugumlere donusturdu. Daha sonra havaya sicradi ve kalabaliktan gelen kibar miriltilar karsisinda genis parmak uclarinin uzerine kondu. Ancak bu sadece gercek performansa yonelik bir hazirlikti.\n\nYaratigin hareketleri yavas yavas yavaslamaya basladi, oyle ki zaman tersine donmeye basladi. Figuru onceki sicramasinin yay boyunca geriye dogru ilerledi ve havada dondu. Bu kalabaliga can verdi.\n\nBirdenbire sessizlik bozuldu. Yaratik yere dondu ve donusmeye basladi. Govdesi ozelliksiz gri tastan isiltili kirmizi kristale, serbestce akan kuma, kirilgan mavi kayaya ve daha fazlasina donustu. Her zamankinden daha karmasik bir dizi bukulme gerceklestirmeye devam etti.\n\nPerformansinin zirvesinde, binlerce prizmatik parcaya bolundu. Bunlar karmasik bir duzenlemeyle havada dondu ve sahnenin basit spot isigini inanilmaz renk ve desenlerden olusan karmasik bir gosteriye donusturdu.\n\nParcalar, sanatci bir butun olarak geri donene kadar yavas yavas yeniden sarildi ve yaratik, kalabaligin essiz kukremesiyle sahneyi terk etti."
+ astral_rift.2920.a: "Gercekten nadir bir ornek."
+
+ astral_rift.2925.name: "Gosteriden Sonra"
+ astral_rift.2925.desc: "Gosteri bitti ama seyirciler gosterilerden biriyle tanismaya davet edildi. Bireyleri daha ayrintili olarak incelemek mukemmel bir firsat olurdu, cunku her biri kopyalamaya bile baslayamayacagimiz yetenekler sergiliyordu.\n\nHer sanatci son derece populerdir, bu nedenle istasyon kapanmadan once yalnizca birini gormeye zamanimiz olabilir. Hangi harekete oncelik vermeliyiz?"
+ astral_rift.2925.a: "Vulpin akrobatlarla tanisin."
+ astral_rift.2925.b: "Cyborg maw ile tanisin."
+ astral_rift.2925.c: "Akrobatla tanisin."
+
+ astral_rift.2930.name: "Akrobatlarla Tanisin"
+ astral_rift.2930.desc: "Vulpin akrobatlar, ara sira segiren ucgen kulaklarla yaklasik bir metre boyunda duruyor. Diger fiziksel ozellikleri arasinda soluk sari kurk, kavisli sahte basparmak ile hunerli on penceler ve kisa asili kuyruklar bulunur. Keskin uzayli dillerinde heyecanla gevezelik ettiklerinde, sert, duz dislerini gorebiliyoruz, bu da otcul bir beslenmeyi ima ediyor.\n\nAkrobatlar seyircilerin cesitli uyeleriyle enerjik bir sekilde etkilesime giriyor. Goreceli olarak daha az sayida hayrana sahip olduklari icin, bagis karsiliginda ozel solucan deligi numaralari ve jimnastik becerileri sergileyerek tum hayranlariyla animasyonlu sohbetler gerceklestirebiliyorlar.\n\nOnlar uzerinde calisilacak bircok degerli ozellige sahip, yetenekli bir ornek grubudur."
+ astral_rift.2930.a: "Bir doku ornegini sabitleyin."
+ astral_rift.2930.b: "Onlara biraz enerji kredisi bahsis verin."
+
+ astral_rift.2935.name: "The Maw'la Tanisin"
+ astral_rift.2935.desc: "Surungen cyborg, kucuk bir nakliye gemisinin yuksekliginde ve genisliginde duruyor ve agzi onu neredeyse yutacak kadar buyuk. Diger fiziksel ozellikleri arasinda seffaf elektrik panelleriyle yamali gri pullu deri, govdesine tutturulmus parlak bir enerji cekirdegi ve karmasik bir hidrolik sistemle tamamlanan alasimli metal uzuvlar yer alir.\n\nMuazzam boyutu goz onune alindiginda, cyborg yerine saglam bir sekilde sabitlenmistir ve sanki bir anitmis gibi kabul edilmektedir. Pek cok hayran monolite yiyecek bir seyler getirdi ve bu da onu takdir ediyor gibi gorunuyor. Gosteri icin gonullu olan uzaylilar da gosterinin bir parcasi olarak poz vererek oradalar.\n\nBu devasa ornek, cesitli arastirma olanaklarinin onunu acmali."
+ astral_rift.2935.a: "Bir doku ornegini sabitleyin."
+ astral_rift.2935.b: "Bir atistirmalik teklif et."
+
+ astral_rift.2940.name: "Contortionist'le tanisin"
+ astral_rift.2940.desc: "Bu akrobat, kalabalik kalabaligin arasinda, gizli bir esnekligi gizleyen kalin gri taslardan olusan uzuvlariyla dimdik ayakta duruyor. Govdeleri dikkat cekici derecede incedir ve kusursuz beton uzantilariyla tam bir tezat teskil edecek sekilde cizikler, centikler ve centiklerle isaretlenmistir.\n\nAkrobat pek konuskan degildir, ancak ozellikle genc hayranlar veya buyuk bahsis verenler icin metamorfik yeteneklerini gosterme isteklerini kabul etmektedir.\n\nBu populer gosterinin manseti olarak, bu ornekten cok sey ogrenme firsatimiz var."
+ astral_rift.2940.a: "Bir doku ornegini sabitleyin."
+ astral_rift.2940.b: "Onlara biraz enerji kredisi bahsis verin."
+
+ astral_rift.2960.name: "Ekstra Boyutlu Genetik"
+ astral_rift.2960.desc: "Akrobatlari daha yakindan inceleyebildik. [leader.GetName] gizlice gevsek sac kokleri ve atilmis bandajlar seklinde veri ornekleri topladi. Sanatcilarin hicbiri davranislarimizdan endise duymuyor gibiydi. Bu oturumlar sirasinda tuhaf davranan hayranlara aliskin olabilirler.\n\nOrnekler son derece ilginc cikti: Analizimize gore, onlarin vulpin genetigi bir tur dunya disi kaynak tarafindan degistirilmis. Kristal kan hucrelerinin uzay ve zamandaki noktalar arasinda uzandigi gozlemlenebilir.  Bunun saglik uzerindeki olumsuz etkileri ne olursa olsun, turun uyelerinin solucan deliklerini dogal bir sekilde manipule etmelerine olanak tanir. Bu kesif, genetik anlayisimizda ve biyolojik yasamin muhtesem potansiyeline dair anlayisimizda devrim yaratacak."
+ astral_rift.2960.tt: "Genetik teknoloji verir."
+
+ astral_rift.2965.name: "Mikro Solucan Delikleri"
+ astral_rift.2965.desc: "Onemli bagislarimizin da yardimiyla akrobatlarla daha kisisel bir ortamda tanisma firsati bulduk. Sanatcilar bunu cok takdir ettiler ve mikro solucan deliklerini iceren cesitli etkileyici salon numaralarini gosterdiler - kucuk nesneleri ikiye bolmekten sonsuz donguye sahip eslestirilmis portallar dizisi olusturmaya kadar.\n\nBu benzersiz olguyu daha ileri calismalar icin belgelemeyi basardik ve bu gosterilerin hiperuzay teknolojisi anlayisimizi buyuk olcude derinlestireceginden eminiz. Kuskusuz, bu tur tehlikeli fizige yaklasmalarindaki siradan dogaya tanik olmak endise vericiydi."
+
+ astral_rift.2970.name: "Alisilmisin Disi Ornek Koleksiyonu"
+ astral_rift.2970.desc.common: "Surungen cyborg'un dokusundan kucuk bir parcayi gizlice toplama girisimlerimizde yaratigi kizdirdik. Daha sonra dis gorev ekibimizin uzerine yapiskan, yesil bir balcik dalgasi kustu ve guvenlik dronlari tarafindan tesisten disari cikarildik."
+ astral_rift.2970.desc.organic: "$astral_rift.2970.desc.common$\n\nGarip bir sekilde, slime'in [leader.species.GetSkinType] uzerinde dikkate deger iyilestirici ozelliklere sahip oldugu gozlemlendi. Kucuk yaralar ve siyriklar temiz bir sekilde bir butun haline geldi ve arkalarinda hos bir his birakti. Biyolojik olarak yogun olan bu sivi, cesitli tibbi ve iyilestirici tedaviler icin bir cozucu olarak kullanilabilir."
+ astral_rift.2970.desc.inorganic: "$astral_rift.2970.desc.common$\n\nYapiskan sivi biyolojik materyal acisindan yogundu ve oldukca besleyici bir gida jeli icin temel olarak kullanilmaya uygun gorunuyor. Gida uretim sistemlerimizin verimliligini buyuk olcude artiracak olan organik atiklardan benzer bir besinsel macun gelistirmek icin onun ozelliklerini kullaniyoruz."
+ astral_rift.2970.tt: "Tarim teknolojisi verir."
+
+ astral_rift.2975.name: "Kapsamli Yasam Destegi"
+ astral_rift.2975.desc: "Kismen onemli miktarda yiyecek bagisimizin da yardimiyla, devasa cyborg'la daha kisisel bir kapasitede tanisabildik.\n\nGenis agizli yaratik, alisilmadik derecede coskuluydu ve heyecanla arkasini dondu. Bu 360 derecelik donusu tamamlamak icin bircok dakika harcadi ve bize cyborg'un sibernetik gelistirmelerini ve destek sistemlerini derinlemesine kataloglama olanagi sagladi.\n\nAnalizimiz sonucunda, bunlarin bir zamanlar tipik akilli surungen turu olarak mevcut boyutunun cok kucuk bir kismi oldugunu ve kutlesinin cogunu buyumelerine borclu oldugunu tespit edebildik. Cesitli oksidasyon kosullarindaki cok sayida yukseltme goz onune alindiginda, bu bireyin yuzyillardir hayatta olmasi gerekir."
+ astral_rift.2975.tt: "Sibernetik teknolojisi verir."
+
+ astral_rift.2980.name: "Biyolojik Kristalizasyon"
+ astral_rift.2980.desc: "Kendimizi kalabaligin arasindan iterek akrobatlari daha yakindan inceleyebildik.\n\nBize agir tas kollarindan birini sergilediler ve onu zahmetsizce farkli minerallerden olusan bir kumeye donusturduler. Kaba granit olarak baslayan sey, donuk kirmizi degerli taslara ve sonunda isiltili kristallere donustu. Malzemenin kaymasi havaya ince toz parcaciklari gonderdi ve bunu ornek olarak almak icin hizli davrandik.\n\nOrnekler, belirli mineralleri cok ozel kosullar altinda kendiliginden kristallestirmek icin kullanilabilen ucucu bir biyolojik madde iceriyor. Bu malzemenin buyuk olcekte kullanimi mevcut maden uretimimizde kullanilabilir ve benzer etkiler elde edilebilir."
+ astral_rift.2980.tt: "§Y$edict_spontaneous_crystallization$§! Fermaninin kilidini acar."
+
+ astral_rift.2985.name: "Kuantum Mineralizasyonu"
+ astral_rift.2985.desc: "Kismen onemli bagisimizin da yardimiyla akrobatla daha kisisel bir kapasitede tanisabildik.\n\nBu yaratigin malzemesi bu gerceklige tamamen bagli gorunmuyordu. Daha yakindan incelendiginde, kompozit malzemelerinin manyetik hizalamalarini, kendi atomlarini baska bir zaman ve mekandan gelenlerle tam anlamiyla degistirecek kadar uzun sure baska boyutlara kucuk acikliklar olusacak sekilde nasil degistirebildigini bizimle paylasti. Bu tur kuantum yeniden duzenlemeleriyle, bu varligin yalnizca saatler once karsilastigimiz varlikla ayni olup olmadigini bilmek zordur.\n\nBoyle bir yetenek etkileyici bir performans saglarken, bu turun butun bir uygarliginin neler basarabilecegini dusunmek bizi urpertiyor. Yine de degerli bir arastirma firsatiydi."

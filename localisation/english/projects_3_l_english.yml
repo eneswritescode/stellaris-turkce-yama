@@ -1,0 +1,43 @@
+﻿l_english:
+
+ ####################################
+ # Special Projects
+ ####################################
+
+ ### Anomaly Events
+ DERELICT_SHIP_PROJECT:0 "Terkedilmis Gemi"
+ DERELICT_SHIP_PROJECT_DESC:0 "Uzayda suruklenen bir gemi, iceri giren veya cikan sinyal yok. Daha yakindan incelemek murettebata ne olduguna isik tutabilir."
+ ODD_STAR_PROJECT:0 "Firinin Yangini"
+ ODD_STAR_PROJECT_DESC:0 "Yildiz berilyumu eritebilecek gibi gorunuyor ki bu da mumkun olmamali."
+ IMPROBABLE_TEAPOT_PROJECT:0 "Olasiliksiz Seramikler"
+ IMPROBABLE_TEAPOT_PROJECT_DESC:0 "Seramik bir kap gunesin etrafinda donuyor... bu ihtimal disi bir sey. Orada ne yaptigini anlamak oldukca zaman alacak. Cevabin ne olacagini, hatta bir cevap olup olmayacagini kim bilebilir?"
+ AI_ADMIRAL_PROJECT:0 "Kumdan Savasci"
+ AI_ADMIRAL_PROJECT_DESC:0 "Eski bir filo, hala aktif bir gemi yapay zekasiyla birlikte col bir gezegene dusmus halde bulundu. Eger bunu bastirmak icin harekete gecmezsek isler daha da kotuye gidebilir."
+ MINING_GEAR_PROJECT:0 "Matkap Saldirisi"
+ MINING_GEAR_PROJECT_DESC:0 "Eski bir ekskavator dev bir asteroitin derinliklerini kaziyor. Enkaz tarafindan ezilmeden onu durdurabilirsek, insaat hakkinda degerli bir seyler ogrenebiliriz."
+ ABANDONED_ARRAY_PROJECT:0 "Terk Edilmis Sensor Dizisi"
+ ABANDONED_ARRAY_PROJECT_DESC:0 "Terk edilmis bir sensor canagi calisir durumda gorunuyor. Bazi onarimlar yapip nasil calistigini anlarsak komsu sistemler hakkinda daha fazla bilgi edinebiliriz."
+ ALIEN_RACER_PROJECT:0 "basibos"
+ ALIEN_RACER_PROJECT_DESC:0 "Uzayli bir gemi asteroit kusaginin icinde surukleniyor. Selamlamalara cevap vermeyecektir. Arastirmaliyiz ve neler oldugunu gormeliyiz."
+ PSIONIC_HORSES_PROJECT:0 "Ovalarin Hukumdarlari"
+ PSIONIC_HORSES_PROJECT_DESC:0 "Gorkemli bir memeli irki su otlariyla dolu tarlalarda dolasiyor. Urkek gorunuyorlar ve yaklasimlarimiza dair icgoruleri var. Bunlari yakindan incelemek bize daha fazla bilgi verebilir."
+ ROBOT_CLEANERS_PROJECT:0 "Geride Kalan Makineler"
+ ROBOT_CLEANERS_PROJECT_DESC:0 "Uzak bir gezegende robotlarla dolu bir tesis bulundu. Eger onlari yeniden etkinlestirirsek evlerinin sirlarini aciga cikarabilirler."
+ ALIEN_MONSTER_ON_SHIP:0 "Uzayli Canavar Gemide"
+ ALIEN_MONSTER_ON_SHIP_DESC:0 "[Root.Owner.GetMonsterOnShipDesc]" #A custom scripted desc that allows for MI support
+ TREE_OF_LIFE:0 "Agac"
+ TREE_OF_LIFE_DESC:0 "Bir agac meydan okurcasina uzayin boslugunda surukleniyor. Onun ozsuyu, uzayda tasinan korkunc organikleri cekiyor gibi gorunuyor. Amacini anlamak icin arastirmaliyiz."
+ MASTERS_WRITINGS_POLITICS:0 "Yerlesimcilerin Metinlerinin Tercumesi"
+ MASTERS_WRITINGS_POLITICS_DESC:0 "Artik olu olan toplum icin onemli gibi gorunen bir yigin belgeyi ortaya cikardik. Bunlari tercume etmek kesinlikle bize tarihi ve kulturu hakkinda daha derinlemesine bir bakis saglayacaktir."
+ MASTERS_WRITINGS_PHILOSOPHY:0 "Kasiflerin Metinlerini Cevirmek"
+ MASTERS_WRITINGS_PHILOSOPHY_DESC:0 "Bir uzayli seferi tarafindan tasinan bazi metinler bulduk. Bunlari tercume edersek daha fazla bilgi ortaya cikarabilir ve onceki sahipleri hakkinda bilgi sahibi olabiliriz."
+ MASTERS_WRITINGS_DIPLOMACY:0 "Yatirimci Metinlerinin Tercumesi"
+ MASTERS_WRITINGS_DIPLOMACY_DESC:0 "Olasi bir yildizlararasi ticaret merkezinin kalintilari arasinda bazi metinler bulduk. Bu belgeleri tercume edersek onu kuranlar hakkinda daha fazla bilgi edinebiliriz."
+ MASTERS_WRITINGS_WAR:0 "Savascinin Metinlerini Cevirmek"
+ MASTERS_WRITINGS_WAR_DESC:0 "Uzun suredir terk edilmis bir savas alaninda savasci bir halkin kalintilarini bulduk ve onlar, kendileri icin onemli olmasi gereken metinleri tasiyorlardi. Bu belgeleri tercume edersek bu halk ve yaptiklari savaslar hakkinda daha fazla bilgi edinebiliriz."
+ CRYOPOD_FOUND_PROJECT:0 "Yeralti Kasasi"
+ CRYOPOD_FOUND_PROJECT_DESC:0 "Bir dagin altinda degerli bilgi veya techizat icerebilecek bir yapi bulduk. Etrafi tehlikeli yabani hayvanlarla cevrili ve oraya ulasmak icin bu canavarlari bastirmamiz gerekiyor."
+ CRYOPOD_OPENING_PROJECT:0 "Kirarak Aciyorum"
+ CRYOPOD_OPENING_PROJECT_DESC:0 "Buldugumuz yer alti mahzeninde yalnizca bir tur konteyner bulunuyordu. Iceride ne oldugunu ogrenmek istiyorsak, onu en iyi sekilde nasil acacagimizi bulmaliyiz."
+ ANCIENT_OCEAN_SHIP:0 "Batik Kruvazor"
+ ANCIENT_OCEAN_SHIP_DESC:0 "Uzayli bir savas kruvazoru [Root.GetName] dalgalarinin altinda yatiyor. Onu kurtarmak degerli teknoloji veya kaynaklar saglayabilir."

@@ -1,0 +1,622 @@
+﻿l_english:
+
+ OVERLORD_TITLE: "Derebeyi" # Do not translate
+ DLC_OVERLORD_RECOMMENDATION_DESC:0 "§SOverlord§!, boyun egdirilen uluslar ve onlarin derebeyleri arasindaki etkilesimlere odaklanan, diplomasi odakli bir genisletmedir."
+ DLC_OVERLORD_RECOMMENDATION_REC_MILITARIST:0 "Parali asker bolgeleri ve tebaalarla gelismis etkilesimler araciligiyla savas odakli imparatorluklara yeni olanaklar sundugu icin $OVERLORD_TITLE$'i oneriyoruz."
+ DLC_OVERLORD_RECOMMENDATION_REC_SPIRITUALIST:0 "$OVERLORD_TITLE$'i maneviyatci imparatorluklar icin yeni bir koken ve etkilesime gecilebilecek yeni bir Shroud odakli yerlesim bolgesi actigi icin oneriyoruz."
+ DLC_OVERLORD_RECOMMENDATION_REC_DIPLOMACY:0 "$OVERLORD_TITLE$'i, derebeyler ve tebaalar arasinda diplomasi odakli oyun tarzina sahip olanlarin ilgisini cekecek yeni etkilesimler actigi icin oneriyoruz."
+ DLC_OVERLORD_RECOMMENDATION_REC_HIVE:0 "Imparatorlugunuzu guclendirmek icin ozel Offspring liderlerinin kullanilabilecegi yeni bir Hive Mind'a ozgu koken actigi icin $OVERLORD_TITLE$'i oneriyoruz."
+
+ #########################
+ # Progenitor Hive Origin
+ #########################
+
+ origin_progenitor_hive:0 "Ata Kovani"
+ origin_progenitor_hive_desc:1 "Bu kovan, yari bagimsiz liderler sayesinde evrimsel avantaj elde etti. Bu "Yavrular", surekli gozetim gerektirmelerine ragmen genel yeterliligi buyuk olcude artirir."
+ START_SCREEN_PROGENITOR_HIVE:1 "Baslangicta Ata oyleydi.\n\n[Root.GetHomeWorldName]'deki yasam zorlu ve rekabetciydi, ancak yine de kudretli Ata kendi bolgesini genisletti. Boylesine genis bir hakimiyeti yonetmek cok gecmeden savunulamaz hale geldi, bu yuzden Ata, ilk Yavruyu yaratti. Zamanla Yavrularin tek basina idare edemeyecegi ortaya cikti. Buna karsilik, evimizi evcillestirmeye yardimci olacak vasifli dronlar urettiler.\n\nBiz [capital_scope.System.GetName] sistemi boyunca ilk gecici adimlarimizi atarken, Atamiz kendisini ozel bir yuvaya ayirdi. Daha fazla ve daha akici bir kontrole sahip oldugumuz icin artik Atamizin etkisini galaksinin tum yildizlarina yaymaya haziriz; cunku Atamiz vardi, oyle ve oyle olacak. [Root.GetName] bunu boyle gorecektir."
+ START_SCREEN_PROGENITOR_HIVE_NOMADS: "Baslangicta Progenitor oyleydi.\n\nBosluktaki yasam sert ve rekabetciydi, ancak yine de kudretli Ata buyudu, surusu cogalarak buyuk geminin her guvertesini ve odasini doldurdu. Bu kadar cok zihni yonetmek cok gecmeden savunulamaz hale geldi, bu yuzden Ata, ilk Evlat'i yaratti. Zamanla Yavrularin tek basina idare edemeyecegi ortaya cikti. Buna karsilik, buyuk goce rehberlik etmeye yardimci olacak basit dronlar urettiler.\n\nFilomuz buyudukce, Atamiz kendisini ozel bir komuta gemisine ayirdi. Daha buyuk, daha akici bir kontrole sahip oldugumuz icin artik Atamizin etkisini galaksinin tum yildizlarina yaymaya haziriz, cunku Atamiz oyleydi, oyle ve oyle olacak. [Root.GetName] bunu boyle gorecek."
+ origin_tooltip_progenitor_hive_effects:5 "- ['concept_spawning_pools', £building£ Yumurtlama Havuzlari], ['concept_offspring_nests', £building£ Yavru Yuvasi]\n- $AVAILABLE_HOLDINGS$ ['concept_offspring_holding', £building£ Yavru Yuvasi]\n- ile degistirildi. §I$civic_hive_devouring_swarm$§! Civic secilmezse: §ISectors§! §ISubjects§!\n- Atanan §ILeaders§! olarak yayinlanabilir: Ek pasif deneyim kazanin\n- $AVAILABLE_STARBASE_BUILDINGS$ §IOffspring Outlook§!\n- §IOffspring Ships§! insa edebilir"
+ origin_tooltip_progenitor_hive_negative_effects: "- Filolar ['concept_insufficient_offspring_oversight'] sorunu yasiyor"
+ #Progenitor deposits, armies and decisions
+ progenitor_defense:0 "Kovan Atalari"
+ progenitor_defense_plural:0 "$progenitor_defense$"
+ progenitor_defense_desc:0 "Bu kovanin atasi. Kovanin en buyuk ve en gelismis uyesi."
+ d_progenitor:0 "Ata Yuvasi"
+ d_progenitor_desc:0 "Atalarin yuvasi, her bir Yavrunun dogdugu yer."
+ d_progenitor_empty:0 "Bos Ata Yuvasi"
+ d_progenitor_empty_desc:0 "Bir zamanlarin kudretli Atasinin yok edilmesi suruyu kargasa icinde birakti."
+
+ decision_grow_progenitor:0 "Yeni Bir Ata Yetistirin"
+ decision_grow_progenitor_desc:0 "En buyuk yavrularimiz, ayrilan Atamizin gorevini ustlenebilecek kapasitede olabilir."
+
+ missing_progenitor_modifier:0 "Kayip Ata"
+ missing_progenitor_modifier_desc:0 "Bu kovan atasini kaybetmis ve kargasa icinde."
+
+ ship_progenitor_hive_modifier:0 "Sakatlayici Ozerklik Eksikligi"
+ ship_progenitor_hive_modifier_desc:0 "Bu kovan, eger savas bir Offspring gemisi tarafindan denetlenmezse, yildiz savasi sirasinda dezavantajli duruma duser."
+
+ #Events
+ origin.3210.name:0 "Progenitor Selalesi"
+ origin.3210.desc:1 "Hayal edilemeyen gerceklesti. Sermayemiz asagilik [From.GetName]'nin [From.species.GetHandNamePlural]'sine dustu. [Root.GetName]'nin son umutsuz savunmasi sirasinda Atamiz, [From.GetSpeciesAdj]'nin cogunu yanlarinda alarak korkunc isgalcilerin eline dustu.\n\nDusunulemeyen durumlarda, surekli hesap yapan Atamiz, Yavrular arasinda bir halef belirlemisti. Bekleyen Ata, bilincimizin bazi kisimlarini istikrara kavusturmayi basardi, ancak karmasiklik ve baski, onun gorevi tamamen ustlenemeyecegi kadar buyuk. Daha fazla dusmanimiz anlik ayriligimizdan faydalanmadan once, bu Yavruyu kuluckaya yatirmamiz ve onun yeni bir Ata olarak gorevi devralmasini saglamamiz gerekecek."
+ origin.3215.name:0 "Goc"
+ origin.3215.desc:0 "Hayal edilemeyen gerceklesti. Ana dunyamiz asagilik [From.GetName]'nin [From.species.GetHandNamePlural]'sine dustu. Artik yeni bir Ata Yuvasi kurmak da dahil olmak uzere tum idari cabalarimizi [capital_scope.GetName]'ye kaydirmamiz gerekiyor. Daha fazla dusmanimiz anlik ayriligimizdan faydalanmadan once, Yavrularimizdan birini kuluckaya yatirmamiz ve onun yeni bir Ata olarak devralmasini saglamamiz gerekecek."
+ origin.3215.a:0 "Iyilesecegiz."
+ origin.3245.name:0 "amacsiz"
+ origin.3245.desc:0 "[Root.GetName], korkunc §Y[From.GetAdj]§!'den bir Colossus silahiyla vuruldu. Sadece dunyayi degil ayni zamanda Atamizi ve [Root.GetPlanetHabitat] uzerinde ikamet eden tum Yavrulari da kaybettik. [Root.GetName]'deki her dron ve Yavru, Atamizi korkunc makineden korumak icin toplanmisti. Sonunda onlarin cabalari kacinilmaz olani uzatmaktan baska ise yaramadi ve cok gecmeden Ata dustu.\n\nArtik bilincimiz catisan dusunce ve durtulerle dolu. Yakin zamanda yeni bir Ata atamazsak, o zaman [Owner.GetName] sona erecek."
+ origin.3245.a:0 "Karsi saldiriya gecmeliyiz!"
+ origin.3245.b:0 "Kacmaliyiz!"
+ origin.3245.c:0 "Daha fazla minerale ihtiyacimiz var."
+ origin.3245.d:0 "*Anlasilmaz ciglik*"
+ origin.3265.name:0 "Bin Patlamayla Olum"
+ origin.3265.desc:0 "Aylarca suren bombardimanin ardindan artik sona erdi. [From.GetName] dustu, tum yasam izleri silindi. Eski baskentimizin yikik sokaklarinda toz bulutlari ucusuyor. Olu [Root.GetSpeciesNamePlural] yere saciliyor ve en buyugumuz olan Atamizin etrafini saran devasa bir ceset yiginiyla doruga ulasiyor, bu da en sonunda son bombardiman sirasinda dustu.\n\nSimdi yonetimimizi [capital_scope.GetName]'e tasimamiz gerekiyor ve yeni bir Ata Yuvasi kurmamiz gerekecek. Daha fazla dusmanimizin bu ayrilik anindan faydalanmasi icin, Yavrularimizdan birini Ata rolunu ustlenmesi icin kuluckaya yatirmamiz gerekecek."
+
+ MESSAGE_OFFSPRING_DEFEATED_TITLE:0 "Yenilen Yavrular"
+ MESSAGE_OFFSPRING_DEFEATED_DESC:0 "$PLANET|Y$ uzerindeki Yavrularimiz yenildi, bu da §YYavru Yuvamiz§!'in yok olmasina yol acti."
+ MESSAGE_NO_OFFSPRING_TITLE:0 "Kayip Yavrular"
+ MESSAGE_NO_OFFSPRING_DESC:0 "Su anda $PLANET|Y$ uzerinde §YOffspring Nest§!'ye atanmis bir drone'umuz yok, bu da calisan drone uretkenliginin azalmasina yol aciyor."
+
+ MESSAGE_FINAL_OFFSPRING_SHIP_TITLE:0 "Son Yavru Gemi Yenildi"
+ MESSAGE_FINAL_OFFSPRING_SHIP_DESC:0 "$SYSTEM|Y$ sistemindeki son §YOffspring Gemimiz§! dustu ve filolarimizi uygun komutadan mahrum birakti."
+
+ offspring_drone: "$job_offspring_drone$"
+ job_offspring_drone:0 "Yavru Drone"
+ job_offspring_drone_plural:0 "Yavru Dronlar"
+ job_offspring_drone_plural_with_icon: "[spawning_drone.GetIcon] $job_offspring_drone_plural$"
+ mod_job_offspring_drone_add:0 "$job_offspring_drone$ Isler"
+ job_offspring_drone_desc:0 "Tum gezegenin yoneticisi burada ikamet ediyor. Progenitor'un buyuk tasarimini Offspring dronlari araciligiyla hayata gecirmesi."
+ job_offspring_drone_effect_desc:2 "[spawning_drone.GetIcon] $job_offspring_drone_plural$, $r_food$'yi (veya $r_minerals$) £mod_planet_amenities_no_happiness_add£ §Y$PLANET_AMENITIES_TITLE$§! ve £mod_planet_pop_assembly_mult£ §Y$MOD_BONUS_POP_GROWTH$§!'ye donusturun, §Y$offspring_defense_plural$§!'yi dogurun ve £mod_planet_jobs_simple_drone_produces_mult£§G+%10§! artis saglayin §Y$pop_cat_simple_drone$ cikti§!."
+ building_offspring_nest:0 "Yavru Yuvasi"
+ building_offspring_nest_desc:1 "Bu guclendirilmis yuva, yerel Yavrulari guvenli bir sekilde barindirirken ayni zamanda yakindaki kovanin geri kalaninin buyumesini hizlandirir."
+ offspring_nest_tooltip:1 "\n§HYalnizca Ata Kovan Dusunceli turler Yavru Yuvasi tarafindan bir araya getirilebilir.§!\n"
+
+ offspring_defense:1 "Yavrularin Liderligindeki Ordu"
+ offspring_defense_plural:1 "Yavrularin Liderligindeki Ordular"
+ offspring_defense_desc:1 "Yerel Yavrularin dogrudan denetimi altindaki ordular, siradan bir kovan aklinin uretebileceginden hem daha olumcul hem de oldurmesi daha zorlayicidir."
+
+ missing_offspring_modifier:0 "Kayip Yavrular"
+ missing_offspring_modifier_desc:0 "Bu gezegende, $pop_cat_simple_drone$ verimliliginde onemli bir dususe yol acacak bir Yavru eksik."
+
+# Progenitor Hive Ships
+ OFFSPRING_SHIP_DESC: "Bir Yavru olarak bu gemi Ata'nin iradesini yansitma yetenegine sahiptir."
+ offspring_corvette_cap: "$offspring_corvette$"
+ offspring_corvette:0 "Yavru Korvet"
+ offspring_corvette_plural:0 "Yavru Korvetler"
+ OFFSPRING_CORVETTE_MID_M1S1:0 "$CORVETTE_MID_M1S1$"
+ OFFSPRING_CORVETTE_MID_S3:0 "$CORVETTE_MID_S3$"
+ OFFSPRING_CORVETTE_MID_S1:0 "$CORVETTE_MID_S1$"
+ OFFSPRING_CORVETTE_MID_S2PD1:0 "$CORVETTE_MID_S2PD1$"
+
+ offspring_cruiser_cap: "$offspring_cruiser$"
+ offspring_cruiser:0 "Yavru Kruvazor"
+ offspring_cruiser_plural:0 "Yavru Kruvazorler"
+ OFFSPRING_CRUISER_BOW_L1:0 "$CRUISER_BOW_L1$"
+ OFFSPRING_CRUISER_BOW_M1S2:0 "$CRUISER_BOW_M1S2$"
+ OFFSPRING_CRUISER_BOW_M2:0 "$CRUISER_BOW_M2$"
+ OFFSPRING_CRUISER_MID_S2HB:0 "$CRUISER_MID_S2HB$"
+ OFFSPRING_CRUISER_MID_L1M1:0 "$CRUISER_MID_L1M1$"
+ OFFSPRING_CRUISER_MID_M3:0 "$CRUISER_MID_M3$"
+ OFFSPRING_CRUISER_MID_M2S2:0 "$CRUISER_MID_M2S2$"
+ OFFSPRING_CRUISER_STERN_M1:0 "$CRUISER_STERN_M1$"
+ OFFSPRING_CRUISER_STERN_S2:0 "$CRUISER_STERN_S2$"
+
+ offspring_destroyer_cap: "$offspring_destroyer$"
+ offspring_destroyer:0 "Yavru Yok Edici"
+ offspring_destroyer_plural:0 "Yavru Yok Ediciler"
+ OFFSPRING_DESTROYER_BOW_M1S2:0 "$DESTROYER_BOW_M1S2$"
+ OFFSPRING_DESTROYER_BOW_S3:0 "$DESTROYER_BOW_S3$"
+ OFFSPRING_DESTROYER_BOW_L1:0 "$DESTROYER_BOW_L1$"
+ OFFSPRING_DESTROYER_STERN_PD2:0 "$DESTROYER_STERN_PD2$"
+ OFFSPRING_DESTROYER_STERN_S2:0 "$DESTROYER_STERN_S2$"
+ OFFSPRING_DESTROYER_STERN_M1:0 "$DESTROYER_STERN_M1$"
+
+ offspring_battleship_cap: "$offspring_battleship$"
+ offspring_battleship:0 "Yavru Savas Gemisi"
+ offspring_battleship_plural:0 "Yavru Savas Gemileri"
+ OFFSPRING_BATTLESHIP_BOW_L1M1S2:0 "$BATTLESHIP_BOW_L1M1S2$"
+ OFFSPRING_BATTLESHIP_BOW_L1S4:0 "$BATTLESHIP_BOW_L1S4$"
+ OFFSPRING_BATTLESHIP_BOW_L2:0 "$BATTLESHIP_BOW_L2$"
+ OFFSPRING_BATTLESHIP_BOW_M1S2SHB:0 "$BATTLESHIP_BOW_M1S2SHB$"
+ OFFSPRING_BATTLESHIP_BOW_M2S4:0 "$BATTLESHIP_BOW_M2S4$"
+ OFFSPRING_BATTLESHIP_BOW_M3S2:0 "$BATTLESHIP_BOW_M3S2$"
+ OFFSPRING_BATTLESHIP_MID_L2S4:0 "$BATTLESHIP_MID_L2S4$"
+ OFFSPRING_BATTLESHIP_MID_L1M4:0 "$BATTLESHIP_MID_L1M4$"
+ OFFSPRING_BATTLESHIP_MID_L2M2:0 "$BATTLESHIP_MID_L2M2$"
+ OFFSPRING_BATTLESHIP_MID_L3:0 "$BATTLESHIP_MID_L3$"
+ OFFSPRING_BATTLESHIP_MID_M4SHB:0 "$BATTLESHIP_MID_M4SHB$"
+ OFFSPRING_BATTLESHIP_MID_S4LHB:0 "$BATTLESHIP_MID_S4LHB$"
+ OFFSPRING_BATTLESHIP_STERN_M1S2:0 "$BATTLESHIP_STERN_M1S2$"
+ OFFSPRING_BATTLESHIP_STERN_L1:0 "$BATTLESHIP_STERN_L1$"
+ OFFSPRING_BATTLESHIP_STERN_M2:0 "$BATTLESHIP_STERN_M2$"
+ OFFSPRING_BATTLESHIP_STERN_S4:0 "$BATTLESHIP_STERN_S4$"
+
+ SHIP_AURA_OFFSPRING:0 "$OFFSPRING_AURA$"
+ SHIP_BIO_AURA_OFFSPRING: "$OFFSPRING_AURA$"
+ OFFSPRING_AURA:0 "Yavru Gozetimi"
+ sm_offspring_outlook:0 "Yavru Gorunumu"
+ sm_offspring_outlook_desc:0 "Bir Yavrunun sistem icinde devam eden savaslari denetlemesine ve yonetmesine olanak taniyan bir yildiz ussu modulu.\n"
+ STARBASE_OFFSPRING_OUTLOOK:0 "$sm_offspring_outlook$"
+
+ mod_shipsize_offspring_corvette_build_speed_mult:0 "Yavru $mod_shipsize_corvette_build_speed_mult$"
+ mod_shipsize_offspring_destroyer_build_speed_mult:0 "Yavru $mod_shipsize_destroyer_build_speed_mult$"
+ mod_shipsize_offspring_cruiser_build_speed_mult:0 "Yavru $mod_shipsize_cruiser_build_speed_mult$"
+ mod_shipsize_offspring_battleship_build_speed_mult:0 "Yavru $mod_shipsize_battleship_build_speed_mult$"
+
+ mod_shipsize_offspring_corvette_hull_add:0 "Yavru $mod_shipsize_corvette_hull_add$"
+ mod_shipsize_offspring_destroyer_hull_add:0 "Yavru $mod_shipsize_destroyer_hull_add$"
+ mod_shipsize_offspring_cruiser_hull_add:0 "Yavru $mod_shipsize_cruiser_hull_add$"
+ mod_shipsize_offspring_battleship_hull_add:0 "Yavru $mod_shipsize_battleship_hull_add$"
+
+ mod_shipsize_offspring_corvette_hull_mult:0 "Yavru $mod_shipsize_corvette_hull_mult$"
+ mod_shipsize_offspring_destroyer_hull_mult:0 "Yavru $mod_shipsize_destroyer_hull_mult$"
+ mod_shipsize_offspring_cruiser_hull_mult:0 "Yavru $mod_shipsize_cruiser_hull_mult$"
+ mod_shipsize_offspring_battleship_hull_mult:0 "Yavru $mod_shipsize_battleship_hull_mult$"
+
+ ##########################
+ # Subterranean origin
+ ##########################
+
+ origin_subterranean:0 "Yeralti"
+ origin_subterranean_desc:4 "Bu medeniyet atalarinin neden yerin altina goc ettigini asla bilemeyebilir. Kendini korumayi saglamak gerekli miydi, yoksa comert kaynak vaadi onlari mi cezbetmisti? Durum ne olursa olsun, basarili bir sekilde adapte oldular ve cevre acisindan daha cok yonlu bir topluluga yol actilar."
+ origin_tooltip_subterranean_effects:4 "- $SPECIES_TRAITS$ ['concept_cave_dweller'] $origin_tooltip_subterranean_shared_effects$"
+ origin_tooltip_subterranean_shared_effects: "\n- ['concept_mining_district', £district£ Madencilik Bolgeleri]: Sinirlandirilmamis\n- Mevcut Bolge Uzmanliklari: £zone£ §Y$zone_subterranean_urban$§! Madencilik Bolgeleri icin\n- Ana Dunya, halihazirda insa edilmis bir £zone£ §Y$zone_subterranean_urban$§! ile baslar."
+ trait_cave_dweller:0 "Magara Sakini"
+ trait_cave_dweller_desc:1 "§LBu tur, yasayabilecegi her gezegenin yuzeyinin altinda gelisir.§!"
+ trait_cave_dweller_tooltip: "$MOD_BIO_LOGISTIC_GROWTH_MULT$: §R-10%§!"
+ trait_robot_cave_dweller: "Kostebek robotlari"
+ trait_robot_cave_dweller_desc: "§LBu makineler magara arastirmalari ve maden cikarma icin ustaca hazirlanmis olup, yer alti bosluklarinda zahmetsizce ilerlemelerine olanak taniyan olaganustu manevra kabiliyeti sergiliyor.§!"
+ trait_robot_cave_dweller_tooltip: "$MOD_POP_ASSEMBLY_SPEED$: §R-10%§!"
+ origin_subterranean_machines: "Yeralti Makineleri"
+ origin_subterranean_machines_desc: "Bu uygarlik, baslangicta ya hesapli bir kendini koruma ya da derinliklerdeki gizli, bol kaynaklari bulma direktifiyle hareket ederek, yeralti varolusuna kusursuz bir sekilde entegre olmustur. Ortaya cikan mekanik uyarlamalar, cok yonlu ve sarsilmaz bir makine toplulugunu ortaya cikardi."
+ origin_tooltip_robot_subterranean_effects: "- $SPECIES_TRAITS$ ['concept_robot_cave_dweller'] $origin_tooltip_subterranean_shared_effects$"
+
+ START_SCREEN_SUBTERRANEAN:1 "[GetHomeWorldName]'daki diger varliklar gecelerini vahsi dogada gecirirken, atalarimiz sert isiktan ve iklimlerden korunan yer alti evlerinin bilgeligini kisa surede ogrendi.\n\n$START_SCREEN_SUBTERRANEAN_END$"
+ START_SCREEN_SUBTERRANEAN_PLANT:1 "[GetHomeWorldName]'daki yasam tamamen farkli rotalar izledi. Bu dunyayi paylastigimiz diger yasam formlarinin aksine, enerjilerini gunes isigindan aliyoruz: Besinlerimizi, [GetSpeciesAdj] atalarimizin yaptigi gibi, karanlik topragin derinliklerinden aliyoruz.\n\n$START_SCREEN_SUBTERRANEAN_END$"
+ START_SCREEN_SUBTERRANEAN_LITHOID:0 "Biz [GetHomeWorldName]'nin derinliklerinden dogduk. Yildiz isiginin sert pariltisindan uzakta, evrimsel yolumuz, uzerimizde ve etrafimizda nobetciler gibi duran hareketsiz kuzenlerimizin yolundan ayrildi. Biz onlardan farkli olarak hareket etme, dusunme ve medeniyet olusturma yetenegini kazandik.\n\n$START_SCREEN_SUBTERRANEAN_END$"
+ START_SCREEN_SUBTERRANEAN_END:2 "Yer alti minerallerine kolay erisim, [GetSpeciesAdj] atalarimizin sanayilesmesine, turumuzu birlestirmesine ve magara uygarligimizi ilerletmesine olanak sagladi. Yuzeye donmek icin cok sayida girisimde bulunuldu, ancak her seferinde bunun acimasiz ve affedilmez oldugu ortaya cikti. Boylece asagida kaldik ve gezegenimizin temelleri uzerinde hakimiyetimizi kurduk.\n\nSimdi, ilk [GetStartingDrivePlural]'umuzun kesfiyle simdiye kadarki en cesur girisimimizi gerceklestiriyoruz. Tipki atalarimizin yuzeyin altindaki karanlikta yaptigi gibi, simdi yildizlarin arasindaki bosluga evler yapmaliyiz."
+ START_SCREEN_SUBTERRANEAN_ROBOT: "[GetHomeWorldName]'nin derinliklerine insa edilmis olan eski yaraticilarimizin neden yuzeyin altinda yasamaya karar verdiklerini bilmiyoruz. Ancak, artik geriye kalan tek uygarlik oldugumuza gore, bu en uygun karar olmali.\n\nYer altindaki minerallere kolay erisim, onceki yinelemelerimizin gelismesine olanak sagladi. Gezegenin temelinde hakimiyetimizi kurduktan sonra nihayet yuzeye ciktik.\n\nSimdi, ilk [GetStartingDrivePlural] kesfimizle simdiye kadarki en cesur girisimimizi gerceklestiriyoruz. Yildizlara ulasmak icin ve daha once oldugu gibi bu karanliktan evler yaratacagiz."
+ SUBTERRANEAN:0 "Yeralti"
+
+ ##########################
+ # Teachers of the Shroud #
+ ##########################
+
+ origin_shroudwalker_apprentice:0 "Kefenin Ogretmenleri"
+ origin_shroudwalker_apprentice_desc:2 "§RUYARI: ['concept_psionic_ascension'] haric tum Yukselis Yollarini engeller.§!\n\nGalaktik sahneye ilk adimlarindan cok once, bu uygarlik bir Shroudwalker toplulugu tarafindan desteklenmis ve sekillendirilmistir."
+ START_SCREEN_SHROUDWALKER_APPRENTICE:1 "Atalarimizin mitleri, ilk uygarligimizi sekillendirmeye yardimci olan buyuk bilgi ve guce sahip varliklar olan Ogretmenlerden bahseder. Ruyalar araciligiyla bize uzaktan yaklastilar, Kefen hakkindaki bilgeliklerini ve ogretilerini paylastilar.\n\nSimdi Ogretmenlerimiz bir kez daha bize ulastilar. Hayallerimizi tekinsiz vizyonlarla tohumlayarak bize yildizlararasi yolculugun anahtarini sagladilar. Sadece birkac yil icinde boslugu gecebilecek kapasitede gemiler insa ettik.\n\nFakat daha ne kadar ileri gitmek mumkun? Ogretmenlerimiz, ev sistemlerinin kenarinda bulunan dogal bir solucan deligi olan 'Kefen Tuneli'nden bahsediyor. Kendi Tunelimizi acmak bize Ogretmenlerin kendilerine giden dogrudan bir yol saglamalidir. Galaktik sahneye ilk adimlarimizi atarken bize bilgelik vermeye devam etsinler."
+ START_SCREEN_SHROUDWALKER_APPRENTICE_CORPORATE:0 "Kilisemizin kuruculari, ilk mujdelerimizin sekillenmesine yardimci olan, buyuk bilgi ve guce sahip varliklar olan Ogretmenler hakkinda yazmislardir. Ruyalar araciligiyla bize uzaktan yaklastilar, kutsal Kefen hakkindaki bilgeliklerini paylastilar.\n\nSimdi Ogretmenlerimiz bir kez daha bize ulastilar. Hayallerimizi tekinsiz vizyonlarla tohumlayarak bize yildizlararasi yolculugun anahtarini sagladilar. Sadece birkac yil icinde kutsal gercegimizi yildizlara ekebilecek kapasitede gemiler insa ettik.\n\nFakat bu bizim hirsimizin sinirini isaretlememeli. Ogretmenlerimiz, ev sistemlerinin kenarinda bulunan dogal bir solucan deligi olan 'Kefen Tuneli'nden bahsediyor. Eger bu kutsal kanali olusturabilseydik, Ogretmenlerin kendilerine giden dogrudan bir yola sahip olurduk. Galaktik sahneye ilk adimlarimizi atarken bize bilgelik vermeye devam etsinler."
+ START_SCREEN_SHROUDWALKER_APPRENTICE_NOMADS: "Atalarimizin mitleri, tarihin baslangicindan bu yana halkimiza rehberlik eden buyuk bilgi ve guce sahip varliklar olan Ogretmenlerden bahseder. Ruyalar araciligiyla boslugun otesinden gezgin atalarimiza ulastilar, Kefen ve onun ogretileriyle ilgili bilgeliklerini paylastilar.\n\nSimdi Ogretmenlerimiz bir kez daha onlara ulastilar. Hayallerimizi tekinsiz vizyonlarla tohumlayarak, yildizlar arasindaki yavas suruklenmenin otesinde bir yol ortaya cikardilar; Kefen'in kendisini gecmenin, cok uzun mesafeleri dakikalar icinde asmanin bir yolu.\n\nFakat daha ne kadar ileri gitmek mumkun? Ogretmenlerimiz, ev sistemlerinin kenarinda bulunan dogal bir solucan deligi olan 'Kefen Tuneli'nden bahsediyor. Kendi Tunelimizi acmak bize Ogretmenlerin kendilerine giden dogrudan bir yol saglamalidir. Yildizlar arasindaki yerimizi alirken bize bilgelik vermeye devam etsinler."
+ origin_tooltip_shroudwalker_apprentice_effects:3 "- $SPECIES_TRAITS$ ['concept_latent_psionic']\n- $AVAILABLE_STARBASE_BUILDINGS$ ['concept_shroud_beacon']\n- ['concept_shroudwalker_enclave']\n- $GUARANTEED_RESEARCH_OPTION_STRING$ ['concept_psionic_theory', £society£ $tech_psionic_theory$] ile iletisim."
+
+ origin.5605.name:0 "Gercek Ciraklar"
+ origin.5605.generic.desc:1 "Ogrencilerimiz, nesillerdir size Kefen ve gizemleri hakkindaki bilgimizi ruyalariniza ekerek ogrettik. Artik yildizlara ulastiginiza gore, gercek cirakliginiz cok yakindadir. Ileriye giden yol kolay olmayacak. Yolu aydinlatmak icin size buyuk guce sahip bir cihaz olan Shroud Beacon hakkinda bilgi veriyoruz. Beacon, yildiz uslerinizden birinin uzerine insa edildiginde bir Kefen Tuneli olusturacaktir. Baska bir tane doguramayacaginiz icin yerini dikkatli secin.\n\nIhtiyac ve belirsizlik zamanlarinda bizi arayin. Ruyalarda izliyor olacagiz. Uyanik yasamimizda gelisinizi bekliyoruz."
+ origin.5605.corporate.desc:0 "Ogrenciler, ruyalarda size rehberlik ettik. Vizyonlar araciligiyla dunyanizi sekillendirdik. Artik doktrinimizi yildizlara ihrac etmeye hazir oldugunuza gore, gercek cirakliginiz cok yakinda. Sizin calismaniz sayesinde Kefen onurlandirilacak. Emeginizin kari ogretilerimizin vaadini yerine getirecektir. Endustrinin atesini koruklemek icin size buyuk guce sahip bir cihaz olan Shroud Beacon hakkinda bilgi veriyoruz. Beacon, yildiz uslerinizden birinin uzerine insa edildiginde bir Kefen Tuneli olusturacaktir. Baska bir tane doguramayacaginiz icin yerini dikkatli secin.\n\nIhtiyac ve belirsizlik zamanlarinda bizi arayin. Ruyalarda izliyor olacagiz. Uyanik yasamimizda gelisinizi bekliyoruz."
+ origin.5605.a:0 "Hediyenizi sukranla aliyoruz."
+ origin.5605.b:0 "Biz bunu kazandik."
+ origin.5605.tt:0 "Ayrica sunu aliyoruz:"
+
+ origin.5615.name:0 "Hos Geldiniz Ciraklar"
+ origin.5615.a.desc:0 "Ciraklar, sonunda sizi dogru duzgun selamlayabiliyoruz. Isaretler ve alametler bu ani onceden bildirdi ve Kefenin kendisi de sizin gecisinize tanik oldu. Duyular aleminde sizlerle bulusmayi cok bekledik. Burada cok hos geldiniz."
+ origin.5620.name:0 "Hos Geldiniz Ciraklar"
+ origin.5620.b.desc:0 "Ciraklar, sonunda sizi dogru duzgun selamlayabiliyoruz. Uzun zamandir hazirlanan Tunel boyunca gecisiniz Kefen tarafindan hissedildi. Yankilar hâlâ titriyor, bilincdisi zihnin sularinda dalgalaniyor. Kefenin gizemleri icinde yasayanlar kesinlikle bulusmamizi kutsadilar. Burada cok hos geldiniz."
+
+ origin.5625.name:0 "Isaret Yaniyor"
+ origin.5625.a.desc:1 "Karanlikta uzun bir sure kavramaya calistiktan sonra Kefen'i orten perde kaldirildi. Ogretmenlerimiz bize cok buyuk bir hediye bahsettiler. Bu Isaret ve onun dogurdugu Tunel kesinlikle yildizlarin arasindaki yolumuzu aydinlatacak. Bu sistemdeki yolculuklar artik daha hizli ve cok daha gizemli olacak."
+ origin.5625.a.option:0 "May the Shroud welcome our passage."
+ origin.5625.b.desc:1 "After a long period spent grasping in the dark, the veil that covers the Shroud has been lifted. Our Teachers have bestowed a great gift upon us. This Beacon, and the Tunnel it spawns, will surely light our way across the stars.\n\nOnly one step remains: the border beyond which our Teachers reside is closed to us. Lines on a map may be immaterial to the Shroud, but in this world they remain troublesome. For now, our passage through the Tunnel remains blocked."
+
+ ################################
+ # Slingshot to the Stars Origin
+ ################################
+
+ origin_star_slingshot:0 "Slingshot to the Stars"
+ origin_star_slingshot_desc:1 "Once, the skies above this civilization were illuminated by shooting stars; then came a long season of darkness. Taking to the heavens in search of answers, the first offworld explorers discovered a dormant (and long abandoned) §H$quantum_catapult_1$§!."
+ START_SCREEN_STAR_SLINGSHOT:0 "Since time immemorial our people have seen the night sky occasionally lit up by innumerable shooting stars, and even until recently our scientists have been unable to explain the phenomenon. As we have started exploring the galaxy we have finally gotten the equipment necessary to track down the cause of these disturbances - an old structure our engineers have called a $quantum_catapult_1$.\n\n$START_SCREEN_STAR_SLINGSHOT_SECOND_PART$"
+ START_SCREEN_STAR_SLINGSHOT_GESTALT:0 "Since the earliest moments of our consciousness we have occasionally seen the sky lit up by innumerable shooting stars, and been unable to come to terms with what might cause this weird phenomenon. As we have freed ourselves from the shackles of our homeworld, we have managed to obtain the tools necessary to track down the cause of this disturbance - a $quantum_catapult_1$.\n\n$START_SCREEN_STAR_SLINGSHOT_SECOND_PART$"
+ START_SCREEN_STAR_SLINGSHOT_SECOND_PART:0 "Though dormant, partly in ruins, and abandoned, we believe it can be restored to former glory. If it works as envisioned, it will be our gateway to the rest of the galaxy."
+ origin_tooltip_star_slingshot_effects:4 "- $HOME_SYSTEM$ Nearby ruined ['concept_quantum_catapult_restored_slingshot'] with the ['concept_slingshot_digsite'] ['concept_archaeology_site']\n- ['concept_quantic_ambush'] Effects: Increased to §G+50%§! $MOD_SHIP_FIRE_RATE_MULT$"
+
+ # Events
+
+ origin.3510.title:0 "$quantum_catapult_1$ Secured"
+ origin.3510.desc:0 "We have finally secured the system and region around the broken $quantum_catapult_1$. Now at last, we can send engineers in to start the repair work necessary to bring this dormant structure back to life."
+ origin.3510.a:0 "The first step of many."
+
+ # Dig Site
+
+ slingshot_digsite:1 "Logs from the Quantum Architect"
+ slingshot_digsite_desc:0 "We have found the wreckage of a ruined megastructure. The construct is obviously in desperate need of repairs, and we've found a wealth of xenological insights in its databanks. While we're deciding whether to rebuild this ancient technology, our archaeologists have an opportunity to extract and recover clues to the origin of this cosmic device. A series of logs from one of the inventors, the 'Quantum Architect,' seems especially promising. Recovering files should help us decipher the culture and history of the ancient race that left us this tech."
+
+ origin.3515.name:0 "A Thousand Points of Light"
+ origin.3515.desc:0 "Among blueprints and schematics, we recovered a strange document:\n\nFrom the personal files of the Quantum Architect\n\nIn the beginning, we dwelled in darkness. Our gods said, 'let there be dark,' and there was. When our first ancestors gained the spark of sentience, we searched the heavens for signs of life or meaning, but all above us was darkness. As we built our civilization, our minds scanned for shadows in the night. We toiled in the places where we built our first cities, always testing their foundations.\n\nThousands of years later, I had the temerity to look *up*.While others labored with their gaze downcast, my mind opened up to the heavens. Building a temple of circuitry and steel, I formed my own tools, empowered by the light of my intellect. Perfecting a labyrinth of diodes and capacitors, I cast my consciousness through the cosmos, perceiving something beyond the dark skies that shrouded our world.\n\nFor I could sense what others could not: We were not alone in the universe. As though through a glass darkly, I could detect thousands of other worlds. I could sense the impossible. Beyond the night burned a thousand points of light."
+ origin.3520.name:0 "Out of the Shadows"
+ origin.3520.desc:0 "While our expedition keeps sifting through the data to decode the megastructure's plans, they have found another excerpt of what looks like a religous text:\n\nFrom the personal files of the Quantum Architect\n\nI spoke the truth, and my people answered with chaos.\nEach of us labors in our own fog of thoughts and emotions. We tentatively reach out to others, yet so many of us are alone. Our gods crafted the world from darkness, we are told, and we were allegedly the centerpiece of their creation.\n\nBecause I dared to dream of worlds beyond, I was told my vision was a lie. Who among us, others asked, could confirm these dreams? How can we believe, they said, what we cannot prove? And in response, I led those who would listen to my laboratory. The brightest minds could perceive a reflection of what I experienced: other worlds beyond the veil of night.\n\nThe darkest minds crafted other responses, formed new arguments, clutched deadly weapons. Dangerous minds sang that our world would be in turmoil, for we were no longer the favored spawn of the gods. Yet I knew the truth: Creation's illumination was a vast tapestry. Contemplating the majesty of the cosmos, I was swept away in tides of rapture, losing my identity."
+ origin.3525.name:0 "Enlightenment"
+ origin.3525.desc:0 "More of the quasi messianic figure's writings have been recovered:\n\nFrom the personal files of the Quantum Architect\n\nTormented and tantalized by a boundless cosmos, I contemplated the means to travel to distant worlds and experience them firsthand. Enshrouded beyond the endless night, other minds dreamed, and I sought communion with them. Beyond a great darkness, a great Light led me on, offering me temptations and endless revelations. And thus I cast my mind out further into the unknown...\n\nAs above, so below. My visions of the heavens brought me joy, but down below, I found someone who brought me the same liberation of happiness. I fell in love with another scientist, a visionary who spoke of other ways to seek the stars I had sensed in my reveries.\n\nWe did more than share a vision. We pledged ourselves as partners for life. And as our work progressed, we stayed up later each night. My partner dreamed designs for starships, etching crude solar-powered spacecraft on their wax design board. I tinkered with circuitry, straining to unify my mind with infinity. The farther I ventured, the more my rapture grew. Such bliss! The ecstasy of endless eternity!"
+ origin.3530.name:0 "Star-Crossed"
+ origin.3530.desc:0 "From the personal files of the Quantum Architect, partner of the Cosmic Shipwright\n\nMy partner was patient, and I was reckless. My Beloved had science and logic, and I had my psychic reveries. Longer and longer into the night, I vainly attempted to cast my consciousness into the void. I neglected sleep. I neglected food. I neglected My Beloved. As we pursued our dreams of venturing into the cosmos, a gulf grew between us.\n\nMy Beloved found words for our phenomenon: quantum entanglement. My body was here, but my mind was eons away, desperately seeking ecstasy and a communion with eternity. My partner told me other words, but I would not listen. 'My Love,' they said, 'come back to me,' but I could only hear the echoes of the stars.\n\nSoon, the time will come to test my partner's solar starship. I have volunteered sit at the controls. As I sit at the helm of its first test flight, I will dream of a course to distant shores, my mind *here* and my body *there*.\n\nMy Beloved has grown quiet, but I will gift them with infinity, blazing a trail to eternity. I will offer them the dreams of a thousand worlds."
+ origin.3535.name:0 "Anit olarak"
+ origin.3535.desc:0 "From the personal files of the Cosmic Shipwright, widow of the Quantum Architect\n\nOur first starship vanished a year ago. We still do not know precisely what happened. My partner, the Quantum Architect, has left behind a legacy and a mystery. As far as we can derive, My Love finally became one with the cosmos. Sitting at the controls aboard our first test flight, they merged with infinity, overwhelmed by rapturous psychic contemplation of the heavens. Our test ship never returned.\n\nNow I labor with my own crude tools, left to reforge my work and my life from the wreckage. More of my solar starships have begun their journeys into the Great Night. I have begun work on better engines, prototypes that can propel our vessels through hyperspace. And on some nights, I dream of a technology that can leap for the stars like the mind and soul of my lost partner, launching us into the unknown.\n\nAs I reach for the light, I refuse to succumb to the darkness. I sit in My Love's laboratory, just as I am now, reading their journals and writing my own. And sometimes, when all is darkest, I attempt to cast my own mind across the cosmos. Infinity beckons."
+ origin.3540.name:0 "Quantified"
+ origin.3540.desc:0 "As we finally found the missing pieces for the structure plans, we also recovered one last text:\n\nFrom the files of the Cosmic Shipwright, widow of the Quantum Architect\n\nWe have searched for ways to employ My Love's innovations, their quantum creations. I am left wondering if we can take that same reckless path, empowered by the Quantum Architect's designs, but I reach for the stars at a slower pace. I search for a wave to ride through hyperspace, contemplating a current that will take us to distant shores.\n\nMy ships take the slow route, but late at night, I read My Love's journals, struggling to tame their mathematics and machinations. As my mind reaches out towards eternity, I know in my heart that My Love is still out there. They blazed a trail towards heaven, and I must follow.\n\nThrough loss, I have found inspiration. We have begun work on a grand machine that will propel our ships across the galaxy, just as My Beloved leapt into infinity. And someday, I will do what they have done. When I am gone, I humbly request that this cosmic device and all its iterations should include the personal logs of the Quantum Architect. Doubtless by the time others read this, my soul will have taken taken flight. I will have found a way to join My Beloved out there in the vast expanse. For I know that we will dwell in eternity together, dreaming and drifting through a thousand points of light."
+ origin.3515.a:0 "Recover more files."
+ origin.3540.a:0 "Infinity beckons."
+ infinity_beckons:0 "Infinity Beckons"
+ into_the_unknown:0 "Into the Unknown"
+
+ ##########################
+ # Imperial Vassal Origin #
+ ##########################
+ origin_imperial_vassal:0 "Imperial Fiefdom"
+ origin_imperial_vassal_desc:1 "Our first endeavor beyond our home planet was a painful one, suddenly and brutally subjected to the whims of a foreign galactic power. Now we look towards a future in which we no longer live in the shadow of another empire."
+ START_SCREEN_IMPERIAL_VASSAL:0 "As we stepped out of our home system for the first time we were approached by a foreign empire who demanded our subjugation. Though a painful memory for our people, we have learned a lot in our short time as a vassal, with the relationship proving more beneficial than we could have hoped for.\n\nWe are not the only vassal of our new overlord, as we have had the chance to meet diplomats and ambassadors from some of the other empires under their thumb. We do not see quite eye to eye with some of them, but we believe they will prove to be useful allies for the time being.\n\nThough we are looking forward to a day where we once again can decide our own future, we will accept our subject nature for now, and make the most of the situation we have been put in."
+ origin_tooltip_imperial_vassal_effects:2 "- Subject of an ['concept_advanced_empire']\n- Can select a ['concept_specialist_subject', Specialist Subject] type at the start of the game"
+
+ # AI Overlord Version
+ origin_imperial_vassal_overlord:0 "Imperial Liege"
+ origin_imperial_vassal_overlord_desc:0 "An ambitious overlord who has spent considerable time and efforts in subduing their closest neighbors to serve their every need. They are slowly growing more indolent as they devolve more and more responsibility to their vassals."
+ origin_tooltip_imperial_vassal_overlord_effects:0 "- Starts as an §HAdvanced Empire§!\n- Starts with several vassals"
+
+ # Personalities
+ personality_imperial_origin_overlord_ai:0 "Tembel Derebeyi"
+ personality_imperial_origin_overlord_ai_desc:0 "Buyuk olcude vasallarina guvenen, kendi ana sistemlerinin otesinde nadiren ilgilenen bir imparatorluk. Zorunlu olmadikca baskalarini savasa sokmazlar veya kendi sinirlarini aktif olarak genisletmezler."
+
+ # Modifiers
+ imperial_vassal_ai_modifier:0 "Imparatorluk Tithe'si"
+ imperial_vassal_ai_modifier_desc:0 "Imparatorluk burokrasisinin gunluk calismalari, ilgili herkesin diplomatik birliklerinin kayda deger cabasini gerektirir."
+
+ # Wars
+ NAME_Imperial_War:0 "Imparatorluk Ic Savasi"
+
+ # Megastructure
+ gateway_derelict:0 "Sahipsiz Ag Gecidi"
+ gateway_derelict_DESC:0 "$gateway_final_DESC$"
+ gateway_derelict_MEGASTRUCTURE_DETAILS:0 "$gateway_final_MEGASTRUCTURE_DETAILS$"
+
+ # Events
+ origin.5703.desc:0 "Hos geldiniz, sevgili yeni kesfedilen muttefikler!\n\nIttifakimiza katilmayi sectiginiz icin artik sizinle iletisime gecmenin dogru oldugunu dusunduk. Elimizi siddete zorlamak yerine mantik gormeyi tercih etmeniz bizi sevindiriyor."
+ origin.5703.a:0 "Bize pek fazla secenek birakmadin, degil mi?"
+ dialog_hostile_overlord:0 "Efendimize karsi §Rdusmanca§! bir durus sergileyecegiz."
+ origin.5703.b:0 "Bizimle konusmak istedigin bir sey mi vardi?"
+ dialog_wary_overlord:0 "Efendimize karsi §Ynotr§! bir durus sergileyecegiz."
+ origin.5703.c:0 "Ittifakinizin bir parcasi olmaktan gurur duyuyoruz!"
+ dialog_friendly_overlord:0 "Efendimize karsi §Gdostca§! bir durus sergileyecegiz."
+
+ origin.5705.desc.harsh:0 "Him him... Her durumda!\n\n$origin.5705.desc$"
+ origin.5705.desc.grateful:0 "Ve sizi agirlamaktan gurur duyuyoruz!\n\n$origin.5705.desc$"
+ origin.5705.desc:0 "Dikkatli bir degerlendirmenin ardindan imparatorlugunuzu uzmanlastirmaniza yardimci olmak icin onemli miktarda kaynak yatirmaya karar verdik. Bu, imparatorlugunuzun tum dostlarimizin ve muttefiklerimizin geleceginde onemli bir rol oynamasini saglayacaktir.\n\nAncak halkinizin hangi konuda daha rahat olacagindan tam olarak emin degildik: askeri bir uzmanlasma mi? Akademik biri mi? Yoksa materyaller ve minerallerle mi daha cok ilgileniyorsunuz?"
+ origin.5705.desc.reconsider:0 "Peki... Bir kez daha dusundun mu?"
+ origin.5705.a:0 "Askeri odakli bir anlasma kulaga mukemmel geliyor."
+ origin.5705.a.tt_intro: "§Y[ROOT.GetName]§! askeri ve savunma odakli bir §Y$specialist_bulwark$§! uzmanina donusecek.\n§Y[Root.GetName]§! genisleme icin $r_influence$ ondalik odeyecek."
+ origin.5705.a.tt:2 "$origin.5705.a.tt_intro$\n§YDestroyers§! filosunu ve §Y[overlord_empire.GetName]§!'dan daha fazlasini uretmek icin gerekli teknolojiyi alin."
+ origin.5705.a.bioships.tt: "$origin.5705.a.tt_intro$\n§Y$mauler_stage_2_plural$§! filosunu ve §Y[overlord_empire.GetName]§!'den daha fazlasini uretmek icin gerekli teknolojiyi alin."
+ origin.5705.b:0 "Bize Bulwarks hakkinda daha fazla bilgi verebilir misiniz?"
+ origin.5705.c:0 "Bizim insanimiz daha bilgili bir yapiya sahip."
+ origin.5705.c.tt:1 "§Y[ROOT.GetName]§! bir §Y$specialist_scholarium$§! uzmanina donusecek - arastirma ve teknolojiye odaklanacak.\n§Y[ROOT.GetName]§! genisleme icin $r_influence$ ondalik odeyecek.\nBir §YBilim Gemisi§! ve bir §YBilim Adami§! alacak §Y[overlord_empire.GetName]§!."
+ origin.5705.d:0 "Bize Scholaria hakkinda daha fazla bilgi verebilir misiniz?"
+ origin.5705.e:0 "Malzeme ve maden odakli bir uzmanlasma istiyoruz."
+ origin.5705.e.tt:1 "§Y[ROOT.GetName]§!, madenlere ve stratejik kaynaklara odaklanan bir §Y$specialist_prospectorium$§! uzmanina donusecek.\n§Y[ROOT.GetName]§! genisleme icin $r_influence$ ondalik odeyecek.\n§Y[overlord_empire.GetName]§!'dan 2 §YInsaat Gemisi§! alacak."
+ origin.5705.f:0 "Bize Prospectoria hakkinda daha fazla bilgi verebilir misiniz?"
+
+ origin.5706.desc:0 "Siddete egilim oyle mi?\n\nBizim genellikle dedigimiz gibi Siper, askeri konularda uzmanlasmis imparatorluklardir. Bu, imparatorlugunuzun daha buyuk bir bolumunu savasa odaklanmak icin bir kenara ayirabilmeniz icin sizi bazi temel mineraller ve yiyeceklerle aylik olarak destekleyecegimiz anlamina geliyor.\n\nBuna karsilik, sizden dis tehditlere karsi savunmamiza yardim etmenizi ve muttefik alanimizin sinirlarinda onemli bir rol oynamanizi bekliyoruz. Bu sana hos geliyor mu?"
+ origin.5706.a:0 "Bu, yasayabilecegimiz bir seye benziyor."
+ origin.5706.b:0 "Tekrar dusunmek isteriz."
+
+ origin.5707.desc:0 "Yani ilginizi cektiler, degil mi?\n\nBilindigi uzere Scholarium, bilim ve arastirma konusunda uzmanlasmis bir imparatorluktur. Kaynaklarinizin cogunu imparatorlugunuzu ve muttefiklerimizi gelistirmeye odaklayabilmeniz icin imparatorlugunuzu koruyacagimiza soz veriyoruz.\n\nBuna karsilik, sahip olabileceginiz tuhaf teknolojik buluslari geri kalanimizla paylasmanizi bekliyoruz. Bu tur bir sozlesme isinize yarar mi?"
+ origin.5707.a:0 "Halkimiz bu anlasmadan memnun olacaktir."
+ origin.5707.b:0 "Tekrar dusunmek isteriz."
+
+ origin.5708.desc:1 "Bu anlasmayla ilgileniyor musunuz, oyle mi?\n\nBircok kisinin dedigi gibi Prospectorium, maden bulma ve stratejik kaynaklar uretme konusunda uzmanlasmis, ancak cogu zaman imparatorlugunu bilimsel olarak ilerletme pahasina olan bir imparatorluktur. Dogru araclarla Prospecttoria'lardan bazilari, digerlerinin gozden kacirdigi nadir minerallerin yerini tespit edebildi, ancak bu yalnizca duydugumuz bir soylenti.\n\nBu, sizin insanlarinizin yapabilecegi bir seye benziyor mu?"
+ origin.5708.a:0 "Bunun bize uygun bir sey olduguna inaniyoruz."
+ origin.5708.b:0 "Tekrar dusunmek isteriz."
+
+ origin.5710.title:0 "Gelecegimizi Tanimlamak"
+ origin.5710.desc:0 "Efendimizden en son haberleri ve talepleri getiren kucuk bir diplomatik birlik aldik. Yakin zamanda onlarin iradesine sundugumuz gibi, onlar da iliskimizi ileriye donuk olarak daha ayrintili ve ayrintili bir anlasmayla tanimlamak istiyorlar."
+
+ # Dissolution of the Empire events
+ origin.5725.title:0 "Supheli Veraset"
+ origin.5725.desc:0 "[overlord_ruler.GetName]'nin ani olumunun ardindan [Root.Overlord.Capital.GetName]'da devam eden kaosun haberini aldik. Populer olmayan [overlord_heir.GetName], ordunun yardimiyla [overlord_heir.GetHimselfHerself] icin tahti ele gecirdi; bu, [overlord_heir.GetHisHer] kardeslerini ve [Root.Overlord.Capital.GetName].\n\n halkini uzecek sekilde, [overlord_heir.GetFirstName]'nin sikintili yukselisinden sonra, bircok kisi [Root.Overlord.GetName]'nun uzerimizdeki hakimiyet hakkini sorgulamaya basladi. Kendi sermayelerini baris icinde tutamazlarsa, geri kalanimizi guvende tutmak icin nasil bir umutlari olabilir ki?"
+ origin.5725.a:0 "Bir denizyildizi bastan asagi curur."
+
+ origin.5735.title:0 "Kirik Bir Imparatorluk"
+ origin.5735.desc:1 "Onlari bir arada tutacak buyuk bir liderin olmamasi nedeniyle [previous_overlord.GetName], her biri eski imparatorlugu yonetme hakkini iddia eden birkac parcaya bolundu. Ancak eskinin gucu veya mesruiyeti olmadan, tum tebaalari uzerindeki hakimiyetleri sifira indi.\n\nEski imparatorlugun farkli parcalari [previous_overlord.GetName] tahti icin kavga ederken, eski tebaalari artik istediklerini yapmakta ozgur."
+ origin.5735.a:0 "O zaman bir kez daha ozgursun."
+ origin.5735.b:0 "Artik yeni bir liderin gorevi devralmasinin zamani geldi."
+ origin.5735.b.tt:0 "§Y30 yil§! boyunca §Y[previous_overlord.GetName]§! ve onun tum eski vasallarina karsi §YInfaz§! Casus Belli kazanin."
+ origin.5735.c:0 "Biz ne olursa olsun tahta sadikiz."
+ origin.5735.c.tt:0 "§Y[previous_overlord.GetName]§!'nin sadik bir oznesi olarak kalin."
+
+ # AI Vassals looking for new overlord events
+ origin.5745.title:0 "Teknokratik Koruma"
+ origin.5745.desc:0 "[new_subject_target.GetName] halki kendi sinirlari disindaki hicbir seyi pek umursamaz, ancak orada olan her seyin kendi tek odakli ic odaklarini mahvedebileceginin farkindadirlar. Bu nedenle [previous_overlord.GetName]'nin bir zamanlar onlara verdigi korumanin aynisini almak icin bize basvurdular."
+ origin.5745.a:0 "Imparatorlugumuz icin bir nimet olacaklar."
+ origin.5745.b:0 "Bu bilim adamlariyla hicbir ilgimiz yok."
+
+ origin.5750.title:0 "Birlesik Prensler"
+ origin.5750.desc:0 "[new_subject_target.GetName], birbirleriyle kavga eden bircok prensiyle taninir; hepsi caresizce ellerinden gelen etkiyi ve gucu ele gecirmeye calisir. Gorunuse gore nihayet bir konuda anlasmaya varmayi basardilar ve bizimle yeni bir diplomatik anlasma yapmak icin elciler gonderdiler. Gorunuse gore [previous_overlord.GetName]'nin onlara bir zamanlar sagladigi korumayi kaciriyorlar."
+ origin.5750.a:0 "Yeter ki bir konuda anlasabilsinler."
+ origin.5750.b:0 "Onlarin kavgalariyla ilgilenmiyoruz."
+
+ origin.5755.title:0 "Pfalz'in yaklastigi"
+ origin.5755.desc:0 "[new_subject_target.GetName] dagilmadan once [previous_overlord.GetName]'e ozellikle yakindi ve ileriye donuk olarak imparatorlugumuzla benzer bir iliski kurmakla ilgileniyorlar gibi gorunuyor. Simdi diplomatlari, iki imparatorlugumuz arasinda daha iyi bir anlayis olusturmanin ilk adimi olarak, her iki tarafin da imzalamaktan mutluluk duyacagi bir diplomatik anlasmayi bitirmek icin cabaliyor."
+ origin.5755.a:0 "Onlara yer bulacagiz."
+ origin.5755.b:0 "Elcileri evlerine gonderin."
+
+ origin.5760.title:0 "Bir Filo Icin Birligim"
+ origin.5760.desc:0 "Gorunuse gore [new_subject_target.GetName] piyasalari, [previous_overlord.GetName]'nin dagilmasindan sonra bir miktar istikrarsiz hale geldi, artik koruma icin guvenebilecekleri kimse yok. Birkac ticaret prensi bize yaklasti ve [new_subject_target.GetAdj] kullugunu ve hatta imparatorluklari bir kez daha istikrara kavustukca takip edecekleri kesin olan kârlarin bir kismini desteklemeyi teklif etti."
+ origin.5760.a:0 "Yeter ki enerji kredilerini getirebilsinler."
+ origin.5760.b:0 "Onlarin sermaye zenginligine ihtiyacimiz yok."
+
+ #########################
+ # Mercenary Enclave
+ #########################
+
+ FLEET_LEASED_OUT:0 "$FLEET|Y$ filosu £time£ $DAYS|Y$ icin $COUNTRY|Y$'ye kiralandi."
+ FLEET_RETURNED:0 "$FLEET|Y$ filosunun kira sozlesmesi bozuldu. Filo artik sahibi $COUNTRY|Y$ tarafindan kontrol ediliyor."
+ FLEET_CONTRACT_PROLONGED:0 "$FLEET|Y$ filosunun kira sozlesmesi £time£ $DAYS|Y$ sureyle uzatildi."
+ TRIGGER_IS_LEASED:0 "Filo $FLEET|Y$ kiralandi"
+ TRIGGER_IS_NOT_LEASED:0 "$FLEET|Y$ Filosu KIRALANMADI"
+ TRIGGER_LEASE_DAYS:0 "Filo $FLEET|Y$ kiralama gunleri $COMPARE$ $VALUE|Y$"
+ TRIGGER_LEASE_DAYS_NOT:0 "Filo $FLEET|Y$ kiralama gunleri NOT $COMPARE$ $VALUE|Y$"
+
+ #########################
+ # Galcom Resolutions
+ #########################
+
+ resolution_category_defenseprivatization:0 "Savunma Ozellestirmesi"
+
+ resolution_defenseprivatization_repeal_1:0 "§RIptal $resolution_defenseprivatization_defense_contracts$§!"
+ resolution_defenseprivatization_repeal_1_desc:0 "Savunma muteahhitlerinin profesyonelligi inkar edilemez olsa da, [global_event_country.GetGalCommunityOrGalImperium] imparatorluklari ozel barisi korumaya cok fazla guvenmemelidir."
+ resolution_defenseprivatization_repeal_2:0 "§RIptal $resolution_defenseprivatization_private_support_troops$§!"
+ resolution_defenseprivatization_repeal_2_desc:0 "$resolution_defenseprivatization_repeal_1_desc$"
+ resolution_defenseprivatization_repeal_3:0 "§RIptal $resolution_defenseprivatization_condottieri$§!"
+ resolution_defenseprivatization_repeal_3_desc:0 "$resolution_defenseprivatization_repeal_1_desc$"
+ resolution_defenseprivatization_repeal_4:0 "§RIptal $resolution_defenseprivatization_security_business$§!"
+ resolution_defenseprivatization_repeal_4_desc:0 "$resolution_defenseprivatization_repeal_1_desc$"
+ resolution_defenseprivatization_repeal_5:0 "§RIptal $resolution_defenseprivatization_corporate_warlords$§!"
+ resolution_defenseprivatization_repeal_5_desc:0 "$resolution_defenseprivatization_repeal_1_desc$"
+
+ resolution_defenseprivatization_defense_contracts:0 "Guvenlik Yuklenicileri"
+ resolution_defenseprivatization_defense_contracts_desc:0 "Galaktik guvenlik adina, kaynaklari bagimsiz guvenlik teskilatlarina yatirmaliyiz. Bu yuksek egitimli ve siyaset disi profesyoneller, [global_event_country.GetGalCommunityOrGalImperium] uyeleri icin savunmanin organize edilmesine yardimci olacak."
+ resolution_defenseprivatization_private_support_troops:0 "Yuksek Sonuc Korumasi"
+ resolution_defenseprivatization_private_support_troops_desc:0 "Catismalarin boyutu arttikca, ozel guvenlik birimlerinin en iyi yaptiklari seyi yapmaya devam etmeleri icin guclendirilmeleri gerekiyor: [global_event_country.GetGalCommunityOrGalImperium]'yi guvende tutmak."
+ resolution_defenseprivatization_condottieri:0 "Tarafsiz Savunmacilar"
+ resolution_defenseprivatization_condottieri_desc:0 "Savas kacinilmaz olabilir ancak ikincil hasar kacinilmaz degildir. [global_event_country.GetGalCommunityOrGalImperium], guvenini savunma uzmanlarinin ellerine teslim ederek, bildirilen savas vahsetlerinin sayisini onemli olcude azaltacagindan emindir."
+ resolution_defenseprivatization_security_business:0 "Galaktik Risk Yonetimi"
+ resolution_defenseprivatization_security_business_desc:0 "En iyi cabalarimiza ragmen siddetli ideolojik catismalar galaksiyi karistirmaya devam ediyor. Imparatorluklar kucuk kavgalara egilimli olduklarini kanitlamaya devam ediyor. Kisisel ordularini duzenlemek, tarafsiz savunma muteahhitlerinin barisi daha verimli bir sekilde korumalarina kesinlikle olanak taniyacaktir."
+ resolution_defenseprivatization_corporate_warlords:0 "Kurumsal Barisi Koruma"
+ resolution_defenseprivatization_corporate_warlords_desc:0 "'$enclave.235.4.desc$'"
+
+ resolution_defenseprivatization_repeal_1_effect_success:0 "§Y$resolution_defenseprivatization_defense_contracts$§! kararini yururlukten kaldirir."
+ resolution_defenseprivatization_repeal_2_effect_success:0 "§Y$resolution_defenseprivatization_private_support_troops$§! kararini yururlukten kaldirir ve §Y$resolution_defenseprivatization_defense_contracts$§! galaktik yasa olarak kalir."
+ resolution_defenseprivatization_repeal_3_effect_success:0 "§Y$resolution_defenseprivatization_condottieri$§! kararini yururlukten kaldirir ve §Y$resolution_defenseprivatization_private_support_troops$§! galaktik yasa olarak kalir."
+ resolution_defenseprivatization_repeal_4_effect_success:0 "§Y$resolution_defenseprivatization_security_business$§! kararini yururlukten kaldirir ve §Y$resolution_defenseprivatization_condottieri$§! galaktik yasa olarak kalir."
+ resolution_defenseprivatization_repeal_5_effect_success:0 "§Y$resolution_defenseprivatization_corporate_warlords$§! kararini yururlukten kaldirir ve §Y$resolution_defenseprivatization_security_business$§! galaktik yasa olarak kalir."
+ resolution_defenseprivatization_defense_contracts_tooltip:1 "Her §YParali Asker Yerlesimi§!, §G+10§! Deniz Kapasitesi kazanir.\n§YParali Asker Temettuleri§! daha sik gorulur.\nKiralanan §YParali Asker Filolari§! §G5%§! daha az Deniz Kapasitesi kaplar ancak §R+%10§! Enerjiye sahiptir Bakim."
+ resolution_defenseprivatization_private_support_troops_tooltip:1 "Her §YParali Asker Yerlesimi§!, §G+20§! Deniz Kapasitesi kazanir.\n§YParali Asker Temettuleri§! daha sik gorulur.\nIse alinan §YParali Asker Filolari§! §G%10§! daha az Donanma Kapasitesi alir ancak §R+%20§! alir Enerji Bakimi."
+ resolution_defenseprivatization_condottieri_tooltip:1 "Her §YParali Asker Yerlesimi§!, §G+30§! Deniz Kapasitesi kazanir.\n§YParali Asker Temettuleri§! daha sik gorulur.\nKiralanan §YParali Asker Filolari§! §G%15§! daha az Donanma Kapasitesi alir ancak §R+%30§! alir Enerji Bakimi.\n\n$resolution_defenseprivatization_breach$"
+ resolution_defenseprivatization_security_business_tooltip:1 "Her §YParali Asker Yerlesimi§!, §G+40§! Deniz Kapasitesi kazanir.\n§YParali Asker Temettuleri§! daha sik gorulur.\nKiralanan §YParali Asker Filolari§! §G%20§! daha az Donanma Kapasitesi alir ancak §R+%40§! alir Enerji Bakimi.\n§G+%20§! £diplo_weight£ §YDiplomatik Agirlik§! bir §YParali Asker Filosu§! kiralanirken.\n\n$resolution_defenseprivatization_breach$"
+ resolution_defenseprivatization_corporate_warlords_tooltip:1 "Her §YParali Asker Yerlesimi§!, §G+50§! Deniz Kapasitesi kazanir.\n§YParali Asker Temettuleri§! daha sik gorulur.\nKiralanan §YParali Asker Filolari§! §G%25§! daha az Donanma Kapasitesi alir ancak §R+%50§! alir Enerji Bakimi.\n§G+%40§! £diplo_weight£ §YDiplomatik Agirlik§! §YParali Asker Filosu§! kiralanirken.\n\n§YHic kiralanmis Parali Askere sahip olmamak§! §Ryasaklanir§!."
+
+ resolution_defenseprivatization_breach:0 "§YHicbir Parali Asker olmadan savasta olmak§! §Ryasakli§!'dir."
+ resolution_defenseprivatization_defense_contracts_merc_naval_cap:0 "Kararlardan Deniz Kapasitesi"
+ resolution_defenseprivatization_private_support_troops_merc_naval_cap:0 "$resolution_defenseprivatization_defense_contracts_merc_naval_cap$"
+ resolution_defenseprivatization_condottieri_merc_naval_cap:0 "$resolution_defenseprivatization_defense_contracts_merc_naval_cap$"
+ resolution_defenseprivatization_security_business_merc_naval_cap:0 "$resolution_defenseprivatization_defense_contracts_merc_naval_cap$"
+ resolution_defenseprivatization_corporate_warlords_merc_naval_cap:0 "$resolution_defenseprivatization_defense_contracts_merc_naval_cap$"
+ resolution_defenseprivatization_security_business_merc_hired:0 "$resolution_defenseprivatization_security_business$"
+ resolution_defenseprivatization_corporate_warlords_merc_hired:0 "$resolution_defenseprivatization_corporate_warlords$"
+
+ # Suzerains & Sovereignty
+ not_allowed_for_galcom_resolution:0 "§RBu Donem Galaktik Topluluk Karari ile engellendi.§!"
+ galcom_tooltip_no_independent_sensors:0 "§Y$subject_does_not_get_sensors$§! artik Galaktik Topluluk uyeleri arasindaki Anlasmalarda bir Sart olarak gecerli degil."
+ galcom_tooltip_no_independent_diplomacy:0 "§Y$subject_can_do_diplomacy$§! artik Galaktik Topluluk uyeleri arasindaki Anlasmalarda bir Sart olarak gecerli degil."
+ galcom_tooltip_no_integration_permitted:0 "§Y$subject_can_be_integrated$§! artik Galaktik Topluluk uyeleri arasindaki Anlasmalarda bir Sart olarak gecerli degil."
+ galcom_tooltip_no_expansion_prohibited:0 "§Y$subject_cannot_expand$§! artik Galaktik Topluluk uyeleri arasindaki Anlasmalarda bir Sart olarak gecerli degil."
+ galcom_tooltip_no_expansion_regulated:0 "§Y$subject_can_expand_with_tithe$§! artik Galaktik Topluluk uyeleri arasindaki Anlasmalarda bir Sart olarak gecerli degil."
+ galcom_tooltip_no_limited_diplomacy:0 "§Y$subject_can_not_do_diplomacy$§! artik Galaktik Topluluk uyeleri arasindaki Anlasmalarda bir Sart olarak gecerli degil."
+ galcom_tooltip_no_holdings_3:0 "§YHolding Limit (3)§! artik Overlord Galaktik Topluluk uyeleri icin Anlasmalarda bir Donem olarak gecerli degildir."
+ galcom_tooltip_no_holdings_4:0 "§YHolding Limit (4)§! artik Overlord Galaktik Topluluk uyeleri icin Anlasmalarda bir Donem olarak gecerli degildir."
+ galcom_tooltip_strengthened_specialists:0 "§YBulwarks§!, Yildiz Uslerini ve Savunma Platformlarini gelistirdi.\n§YScholaria§!, §YGezegen Sensorlerini gelistirdi§!.\n§YProspectoria§!, §YKaynak Kesiflerini§! gelistirdi."
+
+ galcom_tooltip_ethics_tier_1:0 "Deneklerin Derebeyi'nin Fanatik Etigine karsi §Y25%§! etik cekiciligi var."
+ galcom_tooltip_ethics_tier_2:0 "Deneklerin Derebeyi'nin Fanatik Etigine karsi §Y50%§! etik cekiciligi var."
+ galcom_tooltip_ethics_tier_3:0 "Deneklerin Derebeyi'nin Fanatik Etigine karsi §Y75%§! etik cekiciligi var."
+
+ galcom_is_subject:0 "Bir Konu mu"
+ galcom_is_overlord:0 "Bir Derebeyi mi"
+
+ suzerains_sovereignty:1 "Hukumdarlar ve Egemenlik"
+
+ resolution_category_intergalacticdirective:0 "Galaksilerarasi Direktifler"
+ resolution_category_bureaucraticsurveillance:0 "Burokratik Gozetim"
+
+ resolution_intergalacticdirective_regulated_growth:0 "Duzenlenmis Buyume"
+ resolution_intergalacticdirective_regulated_growth_desc:0 "Uye uluslarin sinirlarini duzenleyerek herkes icin daha guvenli ve daha adil bir galaksiyi guvence altina alabiliriz. Bazilari burokrasiyi bogucu bulsa da bu hepimizin iyiliginedir."
+ resolution_intergalacticdirective_ensured_sovereignty:0 "Egemenligin Saglanmasi"
+ resolution_intergalacticdirective_ensured_sovereignty_desc:0 "Galaktik Topluluk, uyelerinin, ozellikle de daha once butunlukleri diger imparatorluklar tarafindan ihlal edilenlerin egemenligini saglamak icin direktifleri uygulamaya koyacak."
+ resolution_intergalacticdirective_a_voice_for_all:0 "Herkes Icin Bir Ses"
+ resolution_intergalacticdirective_a_voice_for_all_desc:0 "Bu karar, Galaktik Toplulugun her uyesinin imparatorluklarinin gelecegi hakkinda soz sahibi olmasini saglayacak."
+
+ resolution_intergalacticdirective_repeal_1:0 "§RIptal $resolution_intergalacticdirective_regulated_growth$§!"
+ resolution_intergalacticdirective_repeal_1_desc:0 "Imparatorluklarin sinirlarina saygi gosterilmesini talep etmesi dogal olsa da Galaktik Topluluk tarafindan uygulanan direktifler baskici ve bogucu hale geldi. Sorunsuz isleyen bir burokrasi saglamak icin bu yetkilerin bir kismini azaltmanin zamani geldi."
+ resolution_intergalacticdirective_repeal_2:0 "§RIptal $resolution_intergalacticdirective_ensured_sovereignty$§!"
+ resolution_intergalacticdirective_repeal_2_desc:0 "$resolution_intergalacticdirective_repeal_1_desc$"
+ resolution_intergalacticdirective_repeal_3:0 "§RIptal $resolution_intergalacticdirective_a_voice_for_all$§!"
+ resolution_intergalacticdirective_repeal_3_desc:0 "$resolution_intergalacticdirective_repeal_1_desc$"
+
+ resolution_bureaucraticsurveillance_administrative_insight:0 "Idari Anlayis"
+ resolution_bureaucraticsurveillance_administrative_insight_desc:0 "Galaktik burokrasiyi basitlestirme cabalarimizin bir parcasi olarak, senatoda, ozellikle halihazirda diplomatik anlasmalari olan uye ulkeler arasinda daha net bir idari hiyerarsi uyguluyoruz."
+ resolution_bureaucraticsurveillance_borderless_authority:0 "Sinirsiz Otorite"
+ resolution_bureaucraticsurveillance_borderless_authority_desc:0 "Ic burokrasiyi basitlestirmeye yonelik surekli cabalarimizin bir parcasi olarak, senatonun daha guclu uyelerine daha da fazla yetki verilecek."
+ resolution_bureaucraticsurveillance_personal_oversight:0 "Kisisel Gozetim"
+ resolution_bureaucraticsurveillance_personal_oversight_desc:0 "Bazi eyaletlerin egemenliklerinin bozuldugu kabul edilirken, burokratik burokrasiyi ortadan kaldirmaya yonelik cabalarimiz senatonun etkinligini buyuk olcude artirdi!"
+
+ resolution_bureaucraticsurveillance_repeal_1:0 "§RIptal $resolution_bureaucraticsurveillance_administrative_insight$§!"
+ resolution_bureaucraticsurveillance_repeal_1_desc:0 "Burokratik burokrasiyi ortadan kaldirmaya odaklanmamiz basarili olsa da, bircok uye devletin egemenliklerinin tehlikeye atildigindan sikayet etmesine neden oldu. Simdi, kaybedilen bagimsizligin bir kisminin yeniden saglanmasi icin bir yetki oneriyorlar."
+ resolution_bureaucraticsurveillance_repeal_2:0 "§RIptal $resolution_bureaucraticsurveillance_borderless_authority$§!"
+ resolution_bureaucraticsurveillance_repeal_2_desc:0 "$resolution_bureaucraticsurveillance_repeal_1_desc$"
+ resolution_bureaucraticsurveillance_repeal_3:0 "§RIptal $resolution_bureaucraticsurveillance_personal_oversight$§!"
+ resolution_bureaucraticsurveillance_repeal_3_desc:0 "$resolution_bureaucraticsurveillance_repeal_1_desc$"
+
+ #########################
+ # Triggers & Effects
+ #########################
+
+ count_available_debris_trigger:0 "Mevcut Enkazlari Say"
+ effect_random_available_debris:0 "Rastgele Mevcut Enkaz"
+ DEBRIS_OWNERSHIP_PASSED_TO:0 "Enkazin mulkiyeti $COUNTRY|Y$'a gecti"
+
+
+ #########################
+ # Modifiers
+ #########################
+
+ MOD_SHIP_FRIENDLY_TERRITORY_HULL_ADD: "Dost Sistemlerde $MOD_SHIP_HULL_ADD$"
+ MOD_SHIP_FRIENDLY_TERRITORY_HULL_MULT: "Dost Sistemlerde $MOD_SHIP_HULL_MULT$"
+ MOD_SHIP_FRIENDLY_TERRITORY_ARMOR_ADD:0 "Dost Sistemlerde $MOD_SHIP_ARMOR_ADD$"
+ MOD_SHIP_FRIENDLY_TERRITORY_ARMOR_MULT:0 "Dost Sistemlerde $MOD_SHIP_ARMOR_MULT$"
+ MOD_SHIP_FRIENDLY_TERRITORY_SHIELD_ADD:0 "Dost Sistemlerde $MOD_SHIP_SHIELD_ADD$"
+ MOD_SHIP_FRIENDLY_TERRITORY_SHIELD_MULT:0 "Dost Sistemlerde $MOD_SHIP_SHIELD_MULT$"
+ MOD_SHIP_FRIENDLY_TERRITORY_EVASION_ADD:0 "Dost Sistemlerde $MOD_SHIP_EVASION_ADD$"
+ MOD_SHIP_FRIENDLY_TERRITORY_EVASION_MULT:0 "Dost Sistemlerde $MOD_SHIP_EVASION_MULT$"
+ MOD_SHIP_FRIENDLY_TERRITORY_ACCURACY_ADD:0 "Dost Sistemlerde $MOD_SHIP_ACCURACY_ADD$"
+ MOD_SHIP_FRIENDLY_TERRITORY_ACCURACY_MULT:0 "Dost Sistemlerde $MOD_SHIP_ACCURACY_MULT$"
+ MOD_SHIP_FRIENDLY_TERRITORY_TRACKING_ADD:0 "Dost Sistemlerde $MOD_SHIP_TRACKING_ADD$"
+ MOD_SHIP_FRIENDLY_TERRITORY_TRACKING_MULT:0 "Dost Sistemlerde $MOD_SHIP_TRACKING_MULT$"
+ MOD_SHIP_FRIENDLY_TERRITORY_FIRE_RATE_MULT:0 "Dost Sistemlerde $MOD_SHIP_FIRE_RATE_MULT$"
+ MOD_SHIP_OUTSIDE_FRIENDLY_TERRITORY_FIRE_RATE_MULT:0 "$MOD_SHIP_FIRE_RATE_MULT$ Dost Sistemlerin disinda"
+ subject_loyalty_effects:0 "Konu"
+ naval_cap_unmodified:0 "$subject_loyalty_effects$"
+
+ resolution_galcom_ethic_modifier:0 "$resolution_category_bureaucraticsurveillance$"
+ resolution_galcom_ethic_modifier_desc:0 "Galaktik Toplulugun yardimiyla bu imparatorlugun derebeyi, tebaasinin ic isleyisi uzerinde daha buyuk bir anlayisa ve otoriteye sahip."
+
+ resolution_galcom_spiritualist_ethic_modifier_tier_1:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_spiritualist_ethic_modifier_tier_1_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_spiritualist_ethic_modifier_tier_2:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_spiritualist_ethic_modifier_tier_2_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_spiritualist_ethic_modifier_tier_3:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_spiritualist_ethic_modifier_tier_3_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+
+ resolution_galcom_materialist_ethic_modifier_tier_1:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_materialist_ethic_modifier_tier_1_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_materialist_ethic_modifier_tier_2:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_materialist_ethic_modifier_tier_2_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_materialist_ethic_modifier_tier_3:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_materialist_ethic_modifier_tier_3_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+
+ resolution_galcom_authoritarian_ethic_modifier_tier_1:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_authoritarian_ethic_modifier_tier_1_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_authoritarian_ethic_modifier_tier_2:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_authoritarian_ethic_modifier_tier_2_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_authoritarian_ethic_modifier_tier_3:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_authoritarian_ethic_modifier_tier_3_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+
+ resolution_galcom_egalitarian_ethic_modifier_tier_1:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_egalitarian_ethic_modifier_tier_1_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_egalitarian_ethic_modifier_tier_2:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_egalitarian_ethic_modifier_tier_2_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_egalitarian_ethic_modifier_tier_3:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_egalitarian_ethic_modifier_tier_3_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+
+ resolution_galcom_xenophile_ethic_modifier_tier_1:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_xenophile_ethic_modifier_tier_1_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_xenophile_ethic_modifier_tier_2:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_xenophile_ethic_modifier_tier_2_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_xenophile_ethic_modifier_tier_3:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_xenophile_ethic_modifier_tier_3_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+
+ resolution_galcom_xenophobe_ethic_modifier_tier_1:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_xenophobe_ethic_modifier_tier_1_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_xenophobe_ethic_modifier_tier_2:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_xenophobe_ethic_modifier_tier_2_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_xenophobe_ethic_modifier_tier_3:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_xenophobe_ethic_modifier_tier_3_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+
+ resolution_galcom_militarist_ethic_modifier_tier_1:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_militarist_ethic_modifier_tier_1_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_militarist_ethic_modifier_tier_2:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_militarist_ethic_modifier_tier_2_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_militarist_ethic_modifier_tier_3:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_militarist_ethic_modifier_tier_3_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+
+ resolution_galcom_pacifist_ethic_modifier_tier_1:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_pacifist_ethic_modifier_tier_1_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_pacifist_ethic_modifier_tier_2:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_pacifist_ethic_modifier_tier_2_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+ resolution_galcom_pacifist_ethic_modifier_tier_3:0 "$resolution_galcom_ethic_modifier$"
+ resolution_galcom_pacifist_ethic_modifier_tier_3_desc:0 "$resolution_galcom_ethic_modifier_desc$"
+
+ resolution_galcom_bulwark_modifier:0 "$resolution_intergalacticdirective_a_voice_for_all$"
+ resolution_galcom_bulwark_modifier_desc:0 "Galaktik Toplulugun yasa ve direktiflerinin destegiyle guclendirilirler."
+
+ #########################
+ # Opinion Modifiers
+ #########################
+ opinion_imperial_overlord_ai_opinion:0 "Hayirsever Derebeyi"
+ opinion_imperial_vassal_ai_opinion:0 "Son Arkadas"
+ opinion_imperial_vassal_new_overlord:0 "Yeni Koruyucu"
+ opinion_imperial_vassal_refused_overlordship:0 "Derebeyligi Reddetti"
+ opinion_imperial_vassal_grateful_response_overlord_opinion:0 "minnettar"
+ opinion_imperial_vassal_harsh_response_overlord_opinion:0 "Hayal kirikligi"
+
+ ####################
+ # Assorted Tooltips
+ ####################
+
+ dialog_friendly_tt:0 "§Gdostca§! bir durus sergileyecegiz."
+ dialog_neutral_tt:0 "§Ynotr§! bir durus sergileyecegiz."
+ dialog_wary_tt:0 "§Ytemkinli§! bir durus sergileyecegiz."
+ dialog_hostile_tt:0 "§Rdusmanca§! bir durus sergileyecegiz."
+
+ is_a_signatory_vassal:0 "Imza Sahibidir."
+ is_not_a_signatory_vassal:0 "Imza Sahibi DEGILDIR."
+ is_a_signatory_vassal_success:0 "$TRIGGER_PASS$ $is_a_signatory_vassal$"
+ is_a_signatory_vassal_fail:0 "$TRIGGER_FAIL$ $is_a_signatory_vassal$"
+ is_not_a_signatory_vassal_success:0 "$TRIGGER_PASS$ $is_not_a_signatory_vassal$"
+ is_not_a_signatory_vassal_fail:0 "$TRIGGER_FAIL$ $is_not_a_signatory_vassal$"
+
+ same_federation_as_overlord:0 "$TRIGGER_FAIL$Derebeyinin olmadigi bir Federasyonda Tebaa olunamaz"
+ requires_not_subject_or_subject_asking_overlord:0 "$TRIGGER_FAIL$§RKisiler yalnizca Derebeyi'nden kendi Derebeyi Federasyonu'na katilmasini isteyebilir§!"
+ requires_not_subject_or_overlord_asking:0 "$TRIGGER_FAIL$§RKisiler bir Federasyona yalnizca Derebeyi tarafindan davet edilebilir§!"
+ requires_not_subject_to_start_federation:0 "$TRIGGER_FAIL$§RKisiler Derebeyi disinda kimseyle Federasyon olusturamaz§!"
+ requires_not_guaranteeing_independence:0 "$TRIGGER_FAIL$ §RIshak teklifinde bulunmadan once onlarin bagimsizligini garanti etmeyi birakmaliyiz.§!"
+
+ STARBASE_AURA_MERCENARY_GARRISON:0 "Parali Garnizon"
+ aura_starbase_mercenary_garrison:0 "Savunma Aurasi - Parali Asker Garnizonu"
+
+ # Ambient Object
+ central_crystal_gateway:0 "Ic Ag Gecidi"
+ central_crystal_gateway_desc:0 "Gorunuse gore galaksideki herhangi bir yerden baglantisi kesilmis gizemli bir gecit."
+
+ ##################
+ # Civics Changes
+ ##################
+
+ civic_private_military_companies_ove:0 "$civic_private_military_companies$"
+ civic_private_military_companies_ove_desc:0 "$civic_private_military_companies_desc$"
+ civic_naval_contractors_ove:0 "$civic_naval_contractors$"
+ civic_naval_contractors_ove_desc:0 "$civic_naval_contractors_desc$"
+ civic_barbaric_despoilers_ove:0 "$civic_barbaric_despoilers$"
+ civic_barbaric_despoilers_ove_desc:0 "$civic_barbaric_despoilers_desc$"
+ civic_warrior_culture_ove:0 "$civic_warrior_culture$"
+ civic_warrior_culture_ove_desc:0 "$civic_warrior_culture_desc$"
+
+ ##################
+ # New Ascension Perk
+ ##################
+
+ ap_lord_of_war:0 "Savas Lordu"
+ ap_lord_of_war_desc:0 "Bazilari savasin is dunyasi icin kotu oldugunu soyluyor ama savas bizim isimiz. Parali askerlerimiz savaslarla dolu bir galakside gelisiyor ve onlar sayesinde biz de gelisecegiz."
+ ap_lord_of_war_tooltip:0 "§YParali Asker Yerlesimleri§! bizim himayemiz altinda daha sik odeme yapar §YTemettuler§!."
+
+ ################
+ # Initializers #
+ ################
+ NAME_Auge:0 "Auge"
+ NAME_Anatole:0 "Anadolu"
+ NAME_Mousika:0 "Musika"
+ NAME_Mesembria:0 "Mesembria"
+ NAME_Dysis:0 "Disis"
+ NAME_Hesperis:0 "Hesperis"
+ NAME_Arktos:0 "Arktos"

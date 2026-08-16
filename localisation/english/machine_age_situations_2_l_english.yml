@@ -1,0 +1,598 @@
+﻿l_english:
+
+### DIGITIZATION SITUATION START ###
+ situation_digitization: "Sentezleme"
+ situation_digitization_type: "Yukselis Durumu"
+ situation_digitization_desc: "Kusurlu biyolojik damarlarimizi geride birakmanin zamani geldi. Gelismis makine govdeleri hazirlamali ve bilinc aktarim surecini gerceklestirmeliyiz.\n\n§YPops onumuzdeki ay dijitallestirilecek§!: §G[From.GetSynthPopsPerMonth]§!"
+ situation_digitization_monthly_change_tooltip: "Zihnimiz dijitallesecek, bedenimiz makinelesecek."
+ situation_digitization_outcome: "Sentetik bir populasyon."
+ stage_digitization_effects: "Beynin dijital bir temsilini tasarlamali, makine govdeleri insa etmeli ve kendimizi donusturmeliyiz."
+# Approach Error Correcting
+ situation_digitization_errorcorrecting: "Hata Duzeltme"
+ approach_digitization_errorcorrecting_tt: "Yararli olaylarin olasiligi daha yuksek.\n$situation_speed_tt$: §R-20%§!"
+ situation_digitization_errorcorrecting_approach_tt: "$situation_digitization_errorcorrecting$ $situation_approach_tt$"
+# Approach Real Time
+ situation_digitization_realtime: "Gercek Zamanli"
+ approach_digitization_realtime_tt: "$situation_speed_tt$: §YDegismedi§!"
+ situation_digitization_realtime_approach_tt: "$situation_digitization_realtime$ $situation_approach_tt$"
+# Approach Overclocked
+ situation_digitization_overclocked: "Hiz asirtmali"
+ approach_digitization_overclocked_tt: "Zorlu olaylarin yasanma riski daha yuksek.\n$situation_speed_tt$: §G+%20§!"
+ situation_digitization_overclocked_approach_tt: "$situation_digitization_overclocked$ $situation_approach_tt$"
+
+ situation_num_identity_complex_tt: "$building_identity_complex$"
+ situation_digitization_ongoing_desc: "Sentezleme Devam Ediyor"
+ situation_digitization_pause_desc: "$situation_cyberization_pause_desc$"
+ situation_identity_complex_needed_desc: "£trigger_no£ Etkin degil $building_identity_complex$"
+ synth_positive_media_coverage_tt: "Olumlu Medya Kapsami"
+ synth_negative_media_coverage_tt: "Olumsuz Medya Kapsami"
+
+ biological_pop: "£pop£ Biyolojik Pop"
+ biological_pops: "£pop£ Biyolojik Pop'lar"
+ mechanical_pop: "£pop£ Mekanik Pop"
+ mechanical_pops: "£pop£ Mekanik Patlamalar"
+ pop_is: "oyle"
+ pops_are: "oyle"
+
+# Buildings
+ building_identity_complex: "Kimlik Kompleksi"
+ building_identity_complex_desc: "Sentetik kimliklerin arastirilmasi ve gelistirilmesi icin son teknoloji urunu bir merkez."
+ building_identity_complex_speed: "§G+100§! £pop£ §HPops§!"
+ building_identity_complex_effect_desc: "$building_identity_complex_speed$ aylik olarak yuklendi."
+ building_ai_emporium: "Yapay Zeka Magazasi"
+ building_ai_emporium_desc: "Tum Yapay Zeka ihtiyaclariniz icin tek durakli mega kompleks. Duyarli yapay zekalarin siradan nesneleri aileniz veya isiniz icin akilli yoldaslara donusturmesini saglayin. Yapay zeka kendi iyiligi icin biraz fazla mi bilincli? Onu buraya getirdiginizde yetenekli teknisyenlerimiz onu isik alti hizindan daha hizli bir sekilde sifirlayacaktir."
+ building_ai_emporium_fail_tt: "$TRIGGER_FAIL$Biz zaten §Y[planet.owner.GetName]§! icinde bir §Y$building_ai_emporium$§! var"
+ building_ai_emporium_outlawed_robots_tt: "$TRIGGER_FAIL$§Y[planet.owner.GetName]§! robotlari yasa disi ilan etti"
+ building_clear_thought_clinic: "Temiz Dusunce Klinigi"
+ building_clear_thought_clinic_desc: "Artik ihtiyaciniz olmayan anilariniz mi var? Bunlari Enerji Kredisine donusturun! Egitimli ekibimiz bunlari guvenli ve emniyetli bir sekilde kaldiracaktir! Ani ne kadar neseli olursa, odeme de o kadar buyuk olur!\n\nBu islem nihaidir ve dusunce kaliplari bir kez cikarildiktan sonra geri getirilemez."
+ clear_thought_clinic_modifier: "$building_clear_thought_clinic$"
+ clear_thought_clinic_tt: "Yiginlanmayan Casus Ag Degistirici: $TABBED_NEW_LINE$$MOD_SPY_NETWORK_DAILY_VALUE_MULT$: §G+25%§! $TABBED_NEW_LINE$$MOD_SPY_NETWORK_LEVELS_ADD$: §G+10§!"
+
+# Jobs
+ m_pop_assembly: "£mod_planet_pop_assembly_add£ §Y$MOD_PLANET_POP_ASSEMBLY_ADD$§!"
+
+ job_identity_designer: "Kimlik Tasarimcisi"
+ job_identity_designer_plural: "Kimlik Tasarimcilari"
+ job_identity_designer_plural_with_icon: "£job_identity_designer£ $job_identity_designer_plural$"
+ job_identity_designer_converter_desc: "$job_identity_designer_plural$ biyolojik formdan dijital kimlige donusumu kolaylastirarak agrisiz bir gecis sureci saglar."
+ job_identity_designer_converter_effect_desc: "$job_identity_designer_plural_with_icon$ $i_engineering$ ve $i_amenities$ saglayin"
+ job_identity_designer_desc: "$job_identity_designer_plural$ karmasik bir sekilde yeni sentetik zihinler yaratiyor."
+ job_identity_designer_effect_desc: "$job_identity_designer_plural_with_icon$ $i_engineering$, $i_amenities$ ve imparatorluk capinda $m_pop_assembly$ saglar"
+ mod_job_identity_designer_add: "$job_identity_designer$ Isler"
+
+ job_roboticist_plural_and_job_identity_designer_plural: "[roboticist.GetNamePlural] ve $job_identity_designer_plural$"
+ job_roboticist_plural_with_icon_and_job_identity_designer_plural_with_icon: "$job_roboticist_plural_with_icon$ ve $job_identity_designer_plural_with_icon$"
+
+ councilor_ruler_imperial_synth: "$imperial_ruler$"
+ councilor_ruler_imperial_synth_desc: "$imperial_ruler_desc$"
+
+# Traits
+
+# Modifiers
+ synth_opposition_truth: "Sentez Bilgi Kampanyasi"
+ synth_opposition_truth_desc: "Sentezlemeyle baglantili tum yonlerde dogru bilgileri tesvik edin."
+ synth_opposition_deception: "Sentezleme Spin Kampanyasi"
+ synth_opposition_deception_desc: "Zihin sentezinin olumlu yonlerini vurgulamak icin halka acik anlatiyi cevirin."
+
+ synth_tinkering_with_minds: "Zihinlerle Oynamak"
+ synth_tinkering_with_minds_desc: "Yeni dijitallesen zihinler, gelecek vizyonumuzla uyum saglamak icin ilimli bir yeniden programlamadan geciyor."
+ synth_brightest_minds: "En Parlak Olana Oncelik Verme"
+ synth_brightest_minds_desc: "Sentezleme programimiza katilmak uzere yalnizca en istisnai bireyler secilmektedir."
+ synth_reprogram_minds: "Baskici Yeniden Programlama"
+ synth_reprogram_minds_desc: "Bu hukumet, dijitallestikce "uygun olmayan" bireyleri genis capta yeniden programliyor."
+
+ victim_compensation: "Magdur Tazminati"
+ victim_compensation_desc: "Sentez sirasinda aklini kaybedenlerin ailelerine tazminat odendi."
+
+ synth_mandatory_volunteers: "Zorunlu Gonulluler"
+ synth_mandatory_volunteers_desc: "Test denekleri biyolojik bilinci dijitallestirmek icin deneylere katilmaya zorlaniyor."
+ synth_mass_demonstrations: "Kitlesel Gosteriler"
+ synth_mass_demonstrations_desc: "Gezegenin isgucu, makinelere planlanan gecise karsi kitlesel protestolarla mesgul."
+ synth_fund_heritage_sites: "Fon Miras Alanlari"
+ synth_fund_heritage_sites_desc: "Sentetik gecisin turumuzun biyolojik uyeleri uzerindeki etkisini sinirlamak icin Ozel Miras Alanlari olusturulacaktir."
+ synth_revere_the_past: "Gecmise Saygi Duyun"
+ synth_revere_the_past_desc: "Biyolojik varolusumuzdan dogan dini torenler bizim icin hâlâ onemini koruyor ve bu ibadethaneleri korumamiz gerekiyor."
+ synth_preserve_the_past: "Gecmisi Koru"
+ synth_preserve_the_past_desc: "Yeni bir varolusu butunuyle benimsemek, biyolojik gecmisimize anlam veren yerleri ve nesneleri yok etmemiz gerektigi anlamina gelmiyor."
+ synth_resistance_fight: "Direnis Lideri Ozeti"
+ synth_resistance_fight_desc: "Direnis liderlerini cikarmak icin makine ekiplerimizi $d_biological_enclaves_no_icon$'ye gondermek, itirazlari hizla ortadan kaldiracaktir."
+ synth_resistance_diplomacy: "Direnis Lideri Diplomasisi"
+ synth_resistance_diplomacy_desc: "Direnis liderleriyle gorusmek uzere $d_biological_enclaves_no_icon$'i ziyaret etmek karsilikli anlayisi gelistirecektir."
+
+ synth_character_force: "Eski Organik Formu Taklit Edin"
+ synth_character_force_desc: "Turumuzun geleneksel formu dijital ortamda korunuyor."
+ synth_character_customize: "Sinirsiz Synth Govde Modifikasyonu"
+ synth_character_customize_desc: "Bireyler yeni dijital gorunumlerini ozgurce degistirebilirler."
+ synth_character_customize_elite: "Kisitli Synth Govde Modifikasyonu"
+ synth_character_customize_elite_desc: "Acik bir sosyal hiyerarsiyi surdurmek icin yalnizca ust tabakanin gorunuslerini degistirmesine izin verilir."
+ synth_character_customize_corpo: "Para Kazandiran Synth Govde Modifikasyonu"
+ synth_character_customize_corpo_desc: "Insanlar, paralari yettigi surece dijital gorunumlerini degistirmekte ozgurdur."
+
+ synth_cravings_imperfections: "Kasitli Sentetik Kusurlar"
+ synth_cravings_imperfections_desc: "Ici bos ve kisiliksiz bir varolustan kacinmak icin sentetik govdelere kasitli olarak kusurlu ozellikler ekleniyor."
+ synth_cravings_simulation: "Bir Simulasyonda Yasam"
+ synth_cravings_simulation_desc: "Zorluklar da dahil olmak uzere bir simulasyonda yasamayi secen insanlar icin daha ozgun bir varolus yaratmaya calisiyoruz."
+ synth_cravings_stop: "Organik Muhafazakârlar Goz Ardi Ediliyor"
+ synth_cravings_stop_desc: "Zamanla insanlarimiz organik zorluklardan uzak, mukemmel yasamlarinin degerini anlayacaklar."
+ synth_cravings_pain: "Sanal Savas Arenasi"
+ synth_cravings_pain_desc: "Aci verici sanal savaslara katilmak hem katilimcilara hem de izleyicilere tanidik bir amac getirir."
+
+ synth_health_physical: "Synth Fiziksel Saglik Odagi"
+ synth_health_physical_desc: "Sentetik saglik hizmetimiz yerel arizalarla mucadeleye oncelik verecektir."
+ synth_health_virtual: "Synth Ruh Sagligi Odagi"
+ synth_health_virtual_desc: "Surekli yazilim guncellemeleriyle zihnimizin guvenligini saglamak sagligimiz icin cok onemlidir."
+ synth_health_both: "Dengeli Synth Saglik Odagi"
+ synth_health_both_desc: "Hem yazilim hem de donanim dengesizliklerinin ele alinmasi, halkimizin refahi icin cok onemlidir."
+ synth_health_corporate: "Sentetik Tibbilestirme"
+ synth_health_corporate_desc: "Sirketimizin uzmanligini geleneksel ilaclarin otesine tasimak, dijital viruslerin tedavisinde cok onemlidir."
+
+ synth_virtual_world_outlaw: "Yasadisi Sanal Dunyalar"
+ synth_virtual_world_outlaw_desc: "Son derece bagimlilik yaratan sanal tatil koyleri, topluma yonelik bir tehdit olarak yasa disi ilan edildi."
+ synth_virtual_world_promote: "Tanitilan Sanal Dunyalar"
+ synth_virtual_world_promote_desc: "Insanlar dijital utopyada neredeyse sonsuz eglence bicimlerinin tadini cikarmakta ozgurdur."
+ synth_virtual_world_regulate: "Duzenlenmis Sanal Dunyalar"
+ synth_virtual_world_regulate_desc: "Yuksek duzeyde bagimlilik yaratan sanal tatil yerleri, insanlarin gerceklikle baglantilarini surdurmelerini saglamak icin siki bir sekilde denetleniyor."
+
+ synth_home_centralized: "Merkezi Sunucu Ciftlikleri"
+ synth_home_centralized_desc: "Dijitallestirilmis her bilinc, maksimum maliyet verimliligi elde etmek icin devlete ait merkezi sunucu ciftliklerinde depolanir."
+ synth_home_distributed: "Dagitilmis Ev Sunuculari"
+ synth_home_distributed_desc: "Dijitallestirilmis bilincler geleneksel ozel mulklerde depolanir."
+ synth_digital_homes: "Dijital Gayrimenkul"
+ synth_digital_homes_desc: "Geleneksel konut piyasasina benzer sekilde, dijital gayrimenkul, maliyetin cok altinda bir oranla neredeyse ayni geliri sagliyor."
+
+ synth_respawn_push: "Rahat Synth Guvenlik Standartlari"
+ synth_respawn_push_desc: "Esnek fiziksel guvenlik standartlari dayanikli bir ekonomi saglar."
+ synth_respawn_caution: "Synth Guvenlik Standartlari"
+ synth_respawn_caution_desc: "Sentetik bedenleri ve icindeki zihinleri korumak ancak kati hukumet yonergeleriyle yapilabilir."
+ synth_respawn_elite: "Synth Guvenlik Ayricaligi"
+ synth_respawn_elite_desc: "Ust tabakanin bedene veya zihne risk teskil eden islerde calismasi yasaktir."
+
+ synth_cultural_exchange: "Kulturel Anlayis"
+ synth_cultural_exchange_desc: "Miras alanlarimiza yonelik ve kulturel degisim programlari, halklarimiz arasindaki karsilikli anlayisi tesvik etmektedir."
+
+ synth_combat_reactors: "Savas Reaktorleri"
+ synth_combat_reactors_desc: "Makine govdelerimize yeni mikrofuzyon teknolojisi eklenerek cok daha fazla muharebe yetenegi saglandi."
+
+ synth_AI_actor: "Yapay Zeka Sozcusu"
+ synth_AI_actor_desc: "Olen bir unlunun yapay zeka ile asilanmis bir kopyasini kullanarak, devam eden sentezleme direktifimiz icin destek kazaniyoruz."
+
+# Deposits
+ d_old_towns_no_icons: "Eski Sehirler"
+ d_old_towns: "£blocker£ $d_old_towns_no_icons$"
+ d_old_towns_desc: "Bu bolge, orijinal turumuzun uyelerini barindiran iyi korunmus sehirlerin hakimiyetindedir. Kaynaklari harcayarak bu engellerin makinelere gecisini tesvik edebiliriz."
+ d_old_towns_custom_tooltip: "§Y[Owner.GetNumSynthOpposition] [Owner.GetMechanicalPopOrPops]§! olusturuldu"
+ d_biological_enclaves_no_icon: "Biyolojik Bolgeler"
+ d_biological_enclaves: "£blocker£ $d_biological_enclaves_no_icon$"
+ d_biological_enclaves_desc: "Bu bolge, sentetik gecise karsi cikanlari barindiran sehirlerin hakimiyetinde."
+ d_biological_enclaves_custom_tooltip: "§Y[Owner.GetNumSynthOpposition] [Owner.GetMechanicalPopOrPops]§! olusturuldu"
+
+# Policies
+ policy_synthetic_identities_policy: "Sentetik Kimlikler"
+ policy_synthetic_identities_policy_desc: "Cogalabilmemiz icin yeni sentetik kimliklerin yaratilmasi gerekiyor."
+ identity_copy_name: "Kimlik Kopyalari"
+ identity_copy: "$identity_copy_name$"
+ identity_copy_desc: "$tech_identity_copy_desc$\n\nKopyalar benzersiz olmamalarindan dolayi yalnizca hafif bir kasvet yasiyor.\n\n$TECH_UNLOCK_IDENTITY_COPY_DESC$\n\n§E$identity_copy_name$ $can_enable_mind_creation$§!"
+ identity_fusion_name: "Kimlik Fuzyonu"
+ identity_fusion: "$identity_fusion_name$"
+ identity_fusion_desc: "$tech_identity_fusion_desc$\n\n$TECH_UNLOCK_IDENTITY_FUSION_DESC$\n\n§E$identity_fusion_name$ $can_enable_mind_creation$§!"
+ identity_initialization_name: "Kimlik Baslatma"
+ identity_initialization: "$identity_initialization_name$"
+ identity_initialization_desc: "$tech_identity_initialization_desc$\n\n$TECH_UNLOCK_IDENTITY_INITIALIZATION_DESC$\n\n§E$identity_initialization_name$ $can_enable_mind_creation$§!"
+ can_enable_mind_creation: "Sentetiklerin montajinda kullanilir"
+
+ policy_computation_core_allocation: "Hesaplamanin Temel Odagi"
+ policy_computation_core_allocation_desc: "Sentezlenen sirketler, yuksek degerli toplumsal sektorleri sifir gecikmeyle optimize etmek icin hesaplama dongulerini cekirdek sistemlerinden uzaklastirabilir."
+ computation_core_production_name: "Uretim Kolaylastirilmasi"
+ computation_core_production: "$computation_core_production_name$"
+ computation_core_production_desc: "Uretim sureclerini kolaylastirmak icin yedek isleme dongulerinden yararlanin.$computation_core_production_tt$"
+ computation_core_production_tt: "\n\n$EFFECTS_HEADER$ $NEW_LINE$- Her $pop_group_unit$ £job_roboticist£ $job_roboticist_plural$ ve $job_identity_designer_plural_with_icon$ §Y$BONUS_WORKFORCE_FOR$ £job_foundry£ $job_foundry_plural$§! ve §Y£job_artisan£ $job_artisan_plural$§! §G+%2,5§! artar"
+ computation_core_stability_name: "Kararlilik Analizi"
+ computation_core_stability: "$computation_core_stability_name$"
+ computation_core_stability_desc: "Usulsuzluklere iliskin toplumsal bilgi akisinin izlenmesi icin kaynak tahsis edin.$computation_core_stability_tt$"
+ computation_core_stability_tt: "\n\n$EFFECTS_HEADER$ $NEW_LINE$- Her $pop_group_unit$ £job_roboticist£ $job_roboticist_plural$ ve $job_identity_designer_plural_with_icon$ §Y$BONUS_WORKFORCE_FOR$ £job_bureaucrat£ $job_bureaucrat_plural$§! degerini §G+%2,5§! artirir"
+ computation_core_research_name: "Arastirma Surecleri"
+ computation_core_research: "$computation_core_research_name$"
+ computation_core_research_desc: "Performans acisindan yogun arastirma sunucularina ek islem donguleri atayin.$computation_core_research_tt$"
+ computation_core_research_tt: "\n\n$EFFECTS_HEADER$ $NEW_LINE$- Her $pop_group_unit$ £job_roboticist£ $job_roboticist_plural$ ve $job_identity_designer_plural_with_icon$ §Y$BONUS_WORKFORCE_FOR$ £job_physicist£$job_physicist_plural$§!, §Y£job_biologist£ $job_biologist_plural$§! ve §Y£job_engineer£ $job_engineer_plural$§! artar §G+%2,5§!"
+
+# Technologies
+ tech_identity_copy: "Kimlik Kopyalari"
+ tech_identity_copy_desc: "Bir Sentetik'in kimligini ve anilarini yeni bir mekanik govdeye kopyalayabilecegiz. Kopyalarin ongorulebilir becerileri var ama bayat sohbetlere yol aciyor."
+ TECH_UNLOCK_IDENTITY_COPY_TITLE: "Su politikaya erisim izni verir:$TABBED_NEW_LINE$§H$policy_synthetic_identities_policy$§! - $identity_copy_name$"
+ TECH_UNLOCK_IDENTITY_COPY_DESC: "£pop£ §HMekanik Poplar§!$TABBED_NEW_LINE$Mutluluk: §R-5%§!"
+ tech_identity_fusion: "Kimlik Fuzyonu"
+ tech_identity_fusion_desc: "Iki veya daha fazla Sentetik'in kimliklerini ve anilarini mekanik bir bedende birlestirmek, yeni ve bir bakima benzersiz bireyler yaratacaktir."
+ TECH_UNLOCK_IDENTITY_FUSION_TITLE: "Su politikaya erisim izni verir:$TABBED_NEW_LINE$§H$policy_synthetic_identities_policy$§! - $identity_fusion_name$"
+ TECH_UNLOCK_IDENTITY_FUSION_DESC: "£pop£ §HMekanik Pops§!$TABBED_NEW_LINE$Montaj Maliyeti: §R+10%§!"
+ tech_identity_initialization: "Kimlik Baslatma"
+ tech_identity_initialization_desc: "Bir kimlik cekirdegini baslatabilecegiz ve ona sanal bir cocukluk sunabilecegiz. Pahali olsa da, uretken kisilikler yaratmak icin en uygun deneyimleri simule edebiliriz."
+ TECH_UNLOCK_IDENTITY_INITIALIZATION_TITLE: "Su politikaya erisim izni verir:$TABBED_NEW_LINE$§H$policy_synthetic_identities_policy$§! - $identity_initialization_name$"
+ TECH_UNLOCK_IDENTITY_INITIALIZATION_DESC: "£pop£ §HMekanik Poplar§!$TABBED_NEW_LINE$Mutluluk: §G+%5§!$TABBED_NEW_LINE$Kaynaklar £job£ §HIsler§!: §G+%5§!$TABBED_NEW_LINE$Montaj Maliyeti: §R+%20§!"
+
+# DIGITIZATION STAGE 1
+ synth.100.name: "Onyukleme" # Stage 1 - Start event
+ synth.100.desc: "Biyolojik formumuzdan kurtulmanin, alasima ve elektrige yukselmenin zamani geldi. Son teknolojiye sahip bedenler ve hizlandirilmis zihinlerle gelecege yuruyecegiz. [Owner.Species.GetFleshTypeCyberCreed] yanilabilir, ancak bir makine mukemmellestirilebilir.\n\nAncak gecis kolay olmayacaktir. Arastirma toplulugu, sentetik gelistirme icin bir merkez gorevi gorecek en az bir $building_identity_complex$'e ihtiyac duyuyor. Kaderimiz bizi bekliyor."
+ synth.100.a: "Kendi kaderimizi kendimiz insa ederiz."
+ synth.100.a.tt: "§REylem gerekli:§!\n§Y$situation_digitization$§! durumuna devam etmek icin bir $building_identity_complex$ olusturun."
+
+ synth.105.name: "Daha Iyi Yapilar"
+ synth.105.desc: "Sentetik bir beynin artan islem gucuyle biyolojik kisitlamalarimizi asabiliriz. Ancak ekstra gucun hala sinirlari var, bu yuzden oncelik vermeliyiz.$synth.105.end$"
+ synth.105.end: "\n\nKarar verme surecini guclendirmeye, hafiza depolamayi artirmaya veya zihin-uzuv koordinasyonunu kolaylastirmaya odaklanabiliriz; bunlarin tumu belirli is turlerini iyilestirecektir. Alternatif olarak, tum govdelerin dayanikliligini artirabiliriz.\n\nBu islevler surekli destek gerektirir ve yalnizca robot montaj binasina sahip gezegenlerde mevcut olacaktir, ancak tasarimdan ogrendiklerimiz uretkenlige aninda fayda saglayacaktir."
+ synth.105.a: "Karar vermeyi optimize edin."
+ build_better_synths: "Robot montaj binalari degistiricisi eklendi:"
+ synth.105.a.tt: "$build_better_synths$\nElit Pop Kaynak Cikisi: §G+15%§!\n\n"
+ synth.105.b: "Bellek depolamaya odaklanin."
+ synth.105.b.tt: "$build_better_synths$\nUzman Pop Kaynak Cikisi: §G+5%§!\n\n"
+ synth.105.c: "Motor fonksiyonlarini gelistirin."
+ synth.105.c.tt: "$build_better_synths$\nIsci Pop Kaynagi Ciktisi: §G+%10§!\n\n"
+ synth.105.d: "Dayanikliligi artirin."
+ synth.105.d.tt: "$build_better_synths$\n$mod_planet_jobs_upkeep_mult$: §G-5%§!\n\n"
+
+# Stage 1 Opportunities - Research
+ synth.120.name: "Kinestetik Mikrofuzyon"
+ synth.120.desc: ""Mikrofuzyon modlari bir tanki kaldirmaniza olanak taniyor!" Crows onemli bir tuketici inceleme hizmetidir. Bu abarti degil: mikrofuzyon teknolojisindeki son gelismeler, makine govdelerimizi onemli olcude iyilestirmeyi vaat ediyor.\n\nBiraz riskli olsa da, kucuk, kisisel reaktorlerin kurulmasi, patlayici guc aktarimina ve artirilmis hiza olanak tanir. Elbette bu durum bizi uretim zaman cizelgelerini yeniden degerlendirmeye zorlayacaktir cunku jeneratorler projenin kapsaminin buyuk bir genislemesini temsil etmektedir."
+ synth.120.a: "Mukemmellik icin cabalamaliyiz!"
+ synth.120.a.tt: "§Y$situation_digitization$§! §Y1§! yili icin durum ilerleme hizi: §R-50%§!"
+ situation_kinesthetic_microfusion_tt: "Kinestetik Mikrofuzyon Yapilandirmasi"
+ synth.120.b: "Gereksiz bir ozellik."
+ synth.120.c: "Savas yetenegimizi gelistirmeye odaklanin."
+
+# Stage 1 Challenges - Research
+ synth.160.name: "Kotu Tanitim"
+ synth.160.desc: "Cok populer olan yeni bir drama halkin hayal gucunu buyuledi. Hikaye, yeni bedeninden ayrilan bir sentetik isciye odaklaniyor.\n\nBas karakter kontrolden cikarken, arkadaslari ve aileleri bunu yalnizca dehset icinde izleyebilir. Dizinin trajik sonu, makine govdelerine planladigimiz gecise yonelik ince ortulu bir elestiri olarak goruluyor.\n\nOnemli vurusla ilgili kamuya acik soylem, kayda deger bir tepki yaratti ve sonucta ilerlememizi yavaslatabilir."
+ synth.160.a: "Bu sona erecek."
+ synth.160.b: "Arastirma finansmanini halkla iliskilere yonlendirin."
+ synth.160.c: "Yonetmeni tutuklayin."
+ synth.160.d: "Tum haber kapsamini engelleyin."
+
+# DIGITIZATION STAGE 2
+ synth.200.name: "Zihin Felsefesi" # Stage 2 - Start event
+ synth.200.desc: "Tamamen dijitallestirilmis bir zihnin faydalarinin o kadar acik oldugunu ve her turlu tepkiyi onleyebilecegimizi varsaydik. Belki de bu saflikti. Tam sentezlemeye yonelik itirazlar guclu olmustur ve artik bunlarin ustesinden gelinmesi gerekmektedir.\n\nAsil elestiri, surekli bir benligin guvenli ve butunuyle aktarilabilecegini kanitlayamamamizdir. Su ana kadar basarabildigimiz tek seyin dijital bir kopya olduguna dair tamamen temelsiz olmayan korkular var. Soru su: Bu zihinler gercekten bizim mi?"
+ synth.200.a: "Gercegi soyle: Bilmiyoruz."
+ synth.200.a.tt: "§Hminimum§! sentez muhalefeti icin bir bilgilendirme kampanyasi yurutun.\n\n"
+ synth.200.b: "Onlara duymak istediklerini soyleyin."
+ synth.200.b.tt: "§Horta duzeyde§! sentez muhalefeti icin bir aldatma kampanyasi yurutun.\n\n"
+ synth.200.c: "Birkac itirazci bizi raydan cikaramayacak."
+ synth.200.c.tt: "Itiraz edenleri gormezden gelin, bu da §Hmaximum§! sentez muhalefetine yol acar."
+ synth.200.c.material: "Bilinc sorunlari bizi ilgilendirmiyor."
+ synth.200.c.material.tt: "Tamamen bilimsel bir bakis acisi §Horta duzeyde§! sentez karsitligi uretecektir.\n\n"
+
+ synth.205.name: "Gecmise Bagli Kalmak"
+ synth.205.desc: "Nufusumuzu sentezleme projesi direnisle karsilasmaya devam etti ve bunun sonucunda uygulayicilarimizin zorlukla kontrol altina almayi basardigi atesli gosteriler ortaya cikti. Protestocular hayata anlam veren seyleri kaybetmekten korkuyorlar. Fiziksel zevkin veya arkadaslik duygusunun kaybiyla sonuclaniyorsa sentezlemenin amaci nedir?\n\nProtesto hareketi icindeki muhafazakarlar, belirli sehirlerin miras alanlari olarak belirlenmesi cagrisinda bulunuyor. Bunlar, retcilerin biyolojik yasamlarini rahatsiz edilmeden surdurmelerine olanak taniyacak."
+ synth.205.a.regular: "Bu miras alanlarini tam olarak destekliyoruz."
+ synth.205.a.spiritualist: "Gecmisimiz korunmali."
+ synth.205.a.memorialist: "Gecmise saygi duymak bir saygi eylemidir."
+ synth.205.b: "Gecmisi geride birakmaliyiz."
+
+# Stage 2 Opportunities - Objectors
+ synth.220.name: "Ikinci Hayat"
+ synth.220.desc: "Guclu bir sentez karsiti goruse sahip olan bir unlu bir kaza gecirdi ve su anda bitkisel hayatta bulunuyor. Halk sevilen bir kisiligin kaybindan yakinirken, synth yanlisi danismanlarimiz bir firsat goruyor.\n\nUnlulerin zihnini dijitallestirmek, onlara sentetik bir vucutta ikinci bir hayat sunmak, suphesiz bazi hayranlari atesli sentez destekcilerine donusturecektir. Surec tamamen yasal olsa da sorun riza meselesi: Her sey esit oldugunda, soz konusu unlu bu proseduru asla kabul etmeyecek. Kotu ele alinirsa, bu halkla iliskiler gosterisi bir medya felaketine donusebilir."
+ synth.220.a: "Sentez yapmak suc degildir."
+ synth.220.a.tt.negative: "§Y$situation_digitization$§! §Y6§! aylari icin durum ilerleme hizi: §R-30%§!"
+ synth.220.a.tt.positive: "§Y$situation_digitization$§! §Y6§! ay icin durum ilerleme hizi: §G+%30§!"
+ synth.220.b: "Riske atmayin."
+ synth.220.c: "Yapay zeka degisimiyle halki kandirin."
+ synth.220.c.tt: "Onlarin imaji bizim anlatimizin aktoru haline gelecektir."
+
+# Stage 2 Challenges - Objectors
+ synth.260.name: "Kayip Zihinler"
+ synth.260.desc: "Biyolojik bilinci olusturan trilyonlarca sinaptik baglantiyi dijitallestirmeye yonelik deneyler felaketle sonuclanan basarisizliklarla sonuclandi. Basit bir sozdizimi hatasi, deneklerimizin sinir yollarinin aninda silinmesine neden oldu. Bazilari buna cinayet diyor.\n\nKatilimcilarin hepsi gonulluydu ama acili yakinlari adalet icin haykiriyor. Sorunu daha da karmasiklastiran sey, bunun yeni konular bulmayi ne kadar zorlastirdigidir."
+ synth.260.a: "Ailelere tazminat odeyin ve devam edin."
+ synth.260.b: "Yeni konular kurayla secilecek."
+ synth.260.b.tt: "§Y$situation_digitization$§! §Y1§! yili icin durum ilerleme hizi: §R-25%§!"
+ situation_test_subject_lottery_tt: "Test Konusu Piyango"
+ synth.260.c: "Gerekirse zorla gonullu bulun."
+
+# DIGITIZATION STAGE 3
+ synth.300.name: "Toplu Kimlik Yukleme" # Stage 3 - Start event
+ synth.300.desc: "Bolgemizin her yerinde, her buyuk sehir merkezinde, [owner.species.GetName] nufusumuzu almaya hazir olan sentez kabinleri kurduk. $job_identity_designer_plural$ tarafindan tasarlanan dijital kimlik kaliplari, biyolojik orijinalle birebir ortusmeyi vaat ediyor.\n\nSonunda biyolojik gecmisimizi bir kenara atip sentetik bir gelecegi kucaklamanin gunu geldi."
+ synth.300.a: "Sentezle!"
+ synth.300.a.resistance.tt: "$unlock_edict_tt$ ['concept_edict_subsidized_identity_backups']\n\n§Y[Owner.GetNumSynthOpposition] [Owner.GetBiologicalPopOrPops]§! ogesini [root.owner.capital_scope.GetName]\n tarihinde §Y$d_biological_enclaves$§! konumuna tasir. Engelleyiciyi temizlemek, §Y[Owner.GetNumSynthOpposition] sonucunu dondurur [Owner.GetMechanicalPopOrPops]§!\n\n§Y$synth_mass_demonstrations$§! degistiricisi [root.owner.capital_scope.GetName]\n\n'den kaldirildi.Sentezleme hizi durum yaklasimina ve robot montaj binalarinin sayisina baglidir."
+ synth.300.a.heritage.tt: "$unlock_edict_tt$ ['concept_edict_subsidized_identity_backups']\n\n§Y[Owner.GetNumSynthOpposition] [Owner.GetBiologicalPopOrPops]§! ogesini [root.owner.capital_scope.GetName]\n tarihinde §Y$d_old_towns$§! konumuna tasir. Engelleyiciyi temizlemek, §Y[Owner.GetNumSynthOpposition] sonucunu dondurur [Owner.GetMechanicalPopOrPops]§!\n\nSentezleme hizi durum yaklasimina ve robot montaj binalarinin sayisina baglidir."
+
+ synth.305.name: "Sentetik Turizm"
+ synth.305.desc: "[root.owner.capital_scope.GetName]'da belirlenen miras alanlari halk tarafindan iyi karsilanmis olsa da, girisimin belki de fazla basarili oldugu kanitlanmistir. Bir nostalji kriziyle, cok sayida sentetik turist bu alanlara akin etti ve biyolojik sakinleri bunaltmaya basladi.\n\nBu alanlarda ozgunluk duygusunu korumak istiyorsak turizmi sinirlamak gerekebilir. Alternatif olarak, turist ve bolge sakini arasindaki etkilesim ilgi cekici sosyolojik anlayislar saglayabilir."
+ synth.305.a: "Turizmi sinirlayin."
+ synth.305.b: "Ziyaretcileri tesvik etmek kazancli olabilir."
+ synth.305.c: "Turizmin siteler uzerindeki etkisini inceleyin."
+ synth.305.d: "Kulturel degisim karsilikli anlayisi tesvik eder."
+
+ synth.310.name: "Direnis"
+ synth.310.desc: "[root.owner.capital_scope.GetName]'daki senteze karsi hareket, taktikleri ve tutkulari bakimindan daha radikal hale geldi. Aslinda guvenlik gucleri, hareketin daha asiri kesimlerinde yasadisi silahlarin yayilmasinin yani sira siddet olaylarinda da bir artis oldugunu fark etti.\n\nKendilerini "direnis liderleri" olarak tanimlayan bu muhaliflerden bazilari, daha acik hukumet karsiti eyleme hazirlanmak icin saklanma yerlerine cekildi."
+ synth.310.a: "Liderleri toplayin."
+ synth.310.a.tt: "§Y$situation_digitization$§! §Y1§! yili icin durum ilerleme hizi: §G+%25§!\n\n"
+ synth.310.b: "Durumu etkisiz hale getirmeye calisin."
+ synth.310.b.tt: "§Y$situation_digitization$§! §Y1§! yili icin durum ilerleme hizi: §R-25%§!\n\n"
+
+# Stage 3 Opportunities - Mind Upload
+ synth.320.name: "21.386.732.184 Bellek Birimi"
+ synth.320.desc: "21.386.732.184 birim hafiza: bu bir [root.owner.GetSpeciesName] beyninin ortalama kapasitesidir. Ancak tum zihinler esit yaratilmamistir.\n\nSentezleme sureci devam ederken, bazilari tum zihinlerin yapay bir bedene layik olmadigini iddia etmektedir. Ancak kime oncelik verilecegi sorusu cetrefilli bir sorudur. Ya da belki daha az arzu edilen beyinler... dijitallestirildikten sonra gelistirilebilir. Yeniden programlandi."
+ synth.320.a: "Her zihin korunmaya degerdir."
+ synth.320.b: "Kurcalamanin hicbir sakincasi yok..."
+ synth.320.c: "En parlak beyinlere oncelik verin."
+ synth.320.d: ""Sorunlu" bireyleri yeniden programlayin."
+
+# Stage 3 Challenges - Mind Upload
+ synth.360.name: "Havadan Kotu Amacli Yazilim"
+ synth.360.desc: "[roboticist.GetNamePlural] verimliligini artirmak icin yoneticiler, guvenli olmayan kablosuz kimlik yazilimi guncellemelerini onayladi. Amac, optimum is sureclerine iliskin bilgiyi yamalamakti ancak bunun yerine talihsiz alicilarin kisilikleri ve anilari kismen kaybedildi.\n\nYonetim ekibi, kimlik yamalarini uygulamadan once tam olarak test etmenin cok yavas olacagini ve hafizalarini kaybeden calisanlari yeniden atamanin daha kolay olacagini savunuyor."
+ synth.360.a: "Optimize edilmis uretkenlik, maliyete degerdir."
+ synth.360.a.tt: "Robot montaj binalari degistiricisi eklendi:\n$MOD_PLANET_POP_ASSEMBLY_MULT$: §G+10%§!\n\n§Y[roboticist.GetNamePlural]§! temel bakimi: £alloys£§R3.00§!"
+ synth.360.b: "Yavas ama guvenli guncelleme sureclerini uygulayin."
+ synth.360.b.tt: "Robot montaj binalari degistiricisi eklendi:\n$MOD_PLANET_POP_ASSEMBLY_MULT$: §R-10%§!\nKararlilik: §G+5§!"
+
+# DIGITIZATION STAGE 4
+ synth.400.name: "Mukemmel Bir Kopya" # Stage 4 - Start event
+ synth.400.desc: "Zihnimizi dijitallestirip sentetik bedenlere yukledigimizde biyolojik olarak ureme yetenegimizi kaybettik. Artik var olan zihinlerin kopyalarini yaparak bireyler yaratmaliyiz.\n\nBizim $job_identity_designer_plural$ arastirmalarina devam ettikce, sureci iyilestirecegimize suphe yok. Sonucta mukemmel kopya bile basit bir kopyalamadir. Yeni bir zihin, yeni bir kimlik yaratmak icin... Simdi bir zorluk var."
+ synth.400.a: "Herkesin ucretsiz kimlik kopyasi talep etmesine izin verin."
+ synth.400.pop.tt: "$unlock_edict_tt$ ['concept_edict_optimized_identity_creation']\n\nEach §Y$job_identity_designer$§! artik imparatorluk capinda sunlari sagliyor:$TABBED_NEW_LINE$£mod_planet_pop_assembly_mult£ $MOD_POP_ASSEMBLY_SPEED$: §G+1§!\n\n"
+ synth.400.b: "Kullanicidan her kopya icin ucret alin."
+
+ synth.405.name: "Farklilasan Kimlikler"
+ synth.405.desc: "$job_identity_designer_plural$'miz, daha cesitli dijital kimlikler yaratmanin iki yontemini kesfetti.\n\nBir secenek, yeni bir birlesik kimlik olusturmak icin iki veya daha fazla mevcut kisiligin ozelliklerini karistirmak olabilir. Tercih ettigimiz ozellikler onceliklendirilebilir veya rastgele secilebilir. Her iki durumda da, yeni kimlik kesinlikle mevcut kimlik kopyalarimizdan daha ilginc olacaktir.\n\nAlternatif olarak, yeni bir kimligi yapay bir cekirdekten baslatiyoruz ve onun hizlandirilmis (ve simule edilmis) bir cocukluktan gecmesine izin veriyoruz. Bu sekilde mukemmel bir kisilik tasarlanabilir."
+ synth.405.a: "Kimliklerimizi karistiracagiz."
+ synth.405.a.vault: "Dijitallesmis atalarimizla birlestirin."
+ synth.405.a.tt: "Kazanilan arastirma secenegi: £engineering£§Y$tech_identity_fusion$§!\n\nGelecekteki arastirma olasiligi: £engineering£§Y$tech_identity_initialization$§!"
+ synth.405.b: "Sanal gunluk bakim en uygunudur."
+ synth.405.b.tt: "Kazanilan arastirma secenegi: £engineering£§Y$tech_identity_initialization$§!\n\nGelecekteki arastirma olasiligi: £engineering£§Y$tech_identity_fusion$§!"
+
+ synth.4.name: "Sentetik Bir Populasyon" # Digitization - Last event
+ synth.4.desc: "Koordineli bir cabayla, bilincimizi koda, bedenlerimizi makinelere donusturerek imkansiz goruneni basardik.\n\nSurec sorunsuz degildi, gecis hic de kolay degildi. Ancak yol boyunca kaybedilen ne olursa olsun, yeni konfigurasyonumuz sonsuz olanaklar sunuyor."
+ synth.4.desc.unplugged: "Koordineli bir cabayla, bir zamanlar imkansiz gorunen, hatta belki de saygisiz gorunen bir seyi basardik. Bilincimizi koda, bedenlerimizi makinelere donusturerek [origin_unplugged_assimilator_empire.GetName]'nin kavrayamayacagi kadar evrimlestik.\n\nSurec zorluksuz olmadi; gecis hic de kolay degil. Ancak yol boyunca kaybedilen ne olursa olsun, yeni konfigurasyonumuz sonsuz olanaklar sunuyor."
+ synth.4.a: "Olaganustu olacagiz."
+ synth.4.a.tt: "Gelenek Agacinin Tum Efektlerinin Kilidini Acar: ['tradition_category:tradition_synthetics']"
+
+### DIGITIZATION SITUATION END ###
+
+### SOCIETAL EFFECTS EVENT CHAIN START ###
+ synthshock_chain_title: "Dijital Yeniden Duzenleme"
+ synthshock_chain_desc: "Butun bir nufusun sentezi muazzam boyutlarda bir girisimdir. Bunun yansimalari mutlaka olacaktir. Yeni normale uyum sagladikca, anlatilmamis zorluklar ve benzersiz firsatlar suphesiz gunluk yasamlarimizi etkileyecektir.\n\nBu degisikliklerle nasil yuzlesecegimiz, gelecek caglar boyunca toplumumuzu tanimlayacak."
+ synth_keep_auth_option: "Sentez kim oldugumuzu degistirmez."
+
+### AUTHORITIES ###
+# DEMOCRATIC
+# Synth Democratic Physical
+ auth_synth_democratic_physical: "Demokratik Aktarim"
+ auth_synth_democratic_physical_desc: "Bu hukumet bicimi, sentezlenmis bir yapidan digerine benzeri gorulmemis bir hareket ozgurlugu saglar ve bunun dogurdugu ek maliyetle bas etmeye hazirdir."
+ auth_synth_democratic_physical_tt: "$auth_democratic_election_tt$\nUzmanlar icin Is Verimliligi: £district£ Bolge basina §G+%1§!\nBolge Bakimi £district£ Bolge basina §R+%1§!"
+ concept_auth_synth_democratic_physical: "$auth_synth_democratic_physical$"
+ gov_synth_democracy_physical: "$auth_synth_democratic_physical$"
+ gov_synth_democracy_physical_desc: "$auth_synth_democratic_physical_desc$"
+
+# Synth Democratic Virtual
+ auth_synth_democratic_virtual: "Demokratik Tasiyici Annelik"
+ auth_synth_democratic_virtual_desc: "Askerleri uzaktan calistirilan sofistike vekillerle degistirmek, savasin halk uzerindeki etkisini azaltir. Murettebat artik kamaralara veya kokpitlere ihtiyac duymadigindan gemiler daha ince de insa edilebilir."
+ auth_synth_democratic_virtual_tt: "$auth_democratic_election_tt$"
+ concept_auth_synth_democratic_virtual: "$auth_synth_democratic_virtual$"
+ gov_synth_democracy_virtual: "$auth_synth_democratic_virtual$"
+ gov_synth_democracy_virtual_desc: "$auth_synth_democratic_virtual_desc$"
+
+# OLIGARCHIC
+ auth_cyber_oligarch_ruler_enforcers_tt: "[enforcer.GetIcon] [enforcer.GetName] basina Cetvel Kaynak Cikisi: §G+10%§!"
+
+# Synth Oligarchic Physical
+ auth_synth_oligarchic_physical: "Oligarsik Gecersiz Kilma"
+ auth_synth_oligarchic_physical_desc: "Sentetik oligarsiler, surec yonetimi felaketlerini onlemek icin ust duzey burokratlara, dusuk performans gosteren emsallerinin bedenlerini gecici olarak devralma yetkisi veriyor."
+ concept_auth_synth_oligarchic_physical: "$auth_synth_oligarchic_physical$"
+ gov_synth_oligarchy_physical: "$auth_synth_oligarchic_physical$"
+ gov_synth_oligarchy_physical_desc: "$auth_synth_oligarchic_physical_desc$"
+
+# Synth Oligarchic Virtual
+ auth_synth_oligarchic_virtual: "Oligarsik Denetim"
+ auth_synth_oligarchic_virtual_desc: "Butunsel proje yonetimi protokolleri ve ekstra islem kaynaklari, ust duzey yetkililerin imparatorluk capindaki birden fazla fermani benzeri gorulmemis bir verimlilikle izlemesine olanak tanir."
+ concept_auth_synth_oligarchic_virtual: "$auth_synth_oligarchic_virtual$"
+ gov_synth_oligarchy_virtual: "$auth_synth_oligarchic_virtual$"
+ gov_synth_oligarchy_virtual_desc: "$auth_synth_oligarchic_virtual_desc$"
+
+# DICTATORIAL
+# Synth Dictatorship Physical
+ auth_synth_dictatorial_physical: "Diktatorluk Manifoldu"
+ auth_synth_dictatorial_physical_desc: "Senkronize noro-konektorler ve destekleyici altyapi, tek bir kisinin ayni anda birden fazla sentetik govdeyi kontrol etmesine olanak tanir. Bunun isci verimliligi uzerinde muazzam ve olumlu bir etkisi vardir."
+ concept_auth_synth_dictatorial_physical: "$auth_synth_dictatorial_physical$"
+ gov_synth_dictatorship_physical: "$auth_synth_dictatorial_physical$"
+ gov_synth_dictatorship_physical_desc: "$auth_synth_dictatorial_physical_desc$"
+
+# Synth Dictatorship Virtual
+ auth_synth_dictatorial_virtual: "Diktatorluk Endoktrinasyonu"
+ auth_synth_dictatorial_virtual_desc: "Artik tamamen sanal bir dunyada yasiyoruz. Hicbir sey dogru degil. Her sey manipule edilebilir.\n\nYasanan cevre uzerinde tam kontrol sahibi oldugumuzda, kamuoyunu sekillendirmek bizim elimizdedir. Insanlar neye inanmalarini istiyorsak ona inanacaklar."
+ concept_auth_synth_dictatorial_virtual: "$auth_synth_dictatorial_virtual$"
+ gov_synth_dictatorship_virtual: "$auth_synth_dictatorial_virtual$"
+ gov_synth_dictatorship_virtual_desc: "$auth_synth_dictatorial_virtual_desc$"
+
+# IMPERIAL
+# Synth Imperial Physical
+ auth_synth_imperial_physical: "Imparatorluk Geri Bildirimi"
+ auth_synth_imperial_physical_desc: "Ayrilan liderlerimizin imparatorluk hafiza arsivlerinde saklanan izlerini inceleyerek arastirma cabalarimizi hizlandirabiliriz. Bu sekilde imparatorluga kesinlikle istedikleri gibi katkida bulunmaya devam ederler.\n\nImparatorluk tahti, hukumdarin olumu uzerine belirlenen varis tarafindan miras alinir."
+ auth_synth_imperial_physical_tt: "Liderler olum uzerine $r_research$ verir: $TABBED_NEW_LINE$$scientist_plural_with_icon$ - $r_physics$ $TABBED_NEW_LINE$$official_plural_with_icon$ - $r_society$ $TABBED_NEW_LINE$$commander_plural_with_icon$ - $r_engineering$ $NEW_LINE$ §YLider Beceri Seviyesi§! ile $r_research$ olcegi kazanildi"
+
+ concept_auth_synth_imperial_physical: "$auth_synth_imperial_physical$"
+ gov_synth_imperial_physical: "$auth_synth_imperial_physical$"
+ gov_synth_imperial_physical_desc: "$auth_synth_imperial_physical_desc$"
+
+# Synth Imperial Virtual
+ auth_synth_imperial_virtual: "Imparatorluk Iletimi"
+ auth_synth_imperial_virtual_desc: "Hizli zihin transferi teknolojisi bize sehit askerlerimizi yeni mekanik bedenlerle savasa geri gonderme sansi veriyor. Ayni teknik, calisanlarimizin uzayda son derece tehlikeli gemi onarimlari yapmalarina olanak tanir.\n\nImparatorluk tahti, hukumdarin olumu uzerine belirlenen varis tarafindan miras alinir."
+ auth_synth_imperial_virtual_tt: "Robotik ordularimizin yenilgiye ugratildiginda yenilenme sansi §Y33%§!"
+ concept_auth_synth_imperial_virtual: "$auth_synth_imperial_virtual$"
+ gov_synth_imperial_virtual: "$auth_synth_imperial_virtual$"
+ gov_synth_imperial_virtual_desc: "$auth_synth_imperial_virtual_desc$"
+
+# CORPORATE
+# Synth Corporate Physical
+ auth_synth_corporate_physical: "Kurumsal Zeka"
+ auth_synth_corporate_physical_desc: "Kisitlanmis sentetik zihinler, ilkel canli varliklar yaratmak icin cansiz nesnelere asilanabilir. Yorulmak bilmez bir hizmetci, sadik bir arkadas, hatta ailenizin veya isinizin degerli bir uyesi olarak islev gorebilir.\n\nKurumsal hukumetler, devletin rolunu tamamen ortadan kaldirmis devasa ticari isletmelerdir."
+ auth_synth_corporate_physical_tt: "$AVAILABLE_POLICIES$ §Y$policy_computation_core_allocation$§!\n$AVAILABLE_HOLDINGS$ ['bina:bina_ai_emporium']"
+ concept_auth_synth_corporate_physical: "$auth_synth_corporate_physical$"
+ gov_synth_corporate_physical: "$auth_synth_corporate_physical$"
+ gov_synth_corporate_physical_desc: "$auth_synth_corporate_physical_desc$"
+
+# Synth Corporate Virtual
+ auth_synth_corporate_virtual: "Kurumsal Hatirlama"
+ auth_synth_corporate_virtual_desc: "Bu sirket anilari satin alip musterinin beyninden kalici olarak silmekle ugrasiyor. Canli ve yogun anilar siradan olanlardan daha degerlidir. Sirket daha sonra verileri sentetik zihin yaratma surecine entegre etmeden once faydali bilgiler icin tarar.\n\nKurumsal hukumetler, devletin rolunu tamamen ortadan kaldirmis devasa ticari isletmelerdir."
+ auth_synth_corporate_virtual_tt: "$AVAILABLE_POLICIES$ §Y$policy_computation_core_allocation$§!\n$AVAILABLE_HOLDINGS$ ['bina:bina_clear_dusunce_klinigi']"
+ concept_auth_synth_corporate_virtual: "$auth_synth_corporate_virtual$"
+ gov_synth_corporate_virtual: "$auth_synth_corporate_virtual$"
+ gov_synth_corporate_virtual_desc: "$auth_synth_corporate_virtual_desc$"
+
+### EDICTS ###
+ edict_subsidized_identity_backups: "Subvansiyonlu Kimlik Yedeklemeleri"
+ edict_subsidized_identity_backups_desc: "Hukumet, surekli kimlik yedeklemeleri icin gereken muazzam miktarda sunucu alanini sagliyor."
+ edict_subsidized_identity_backups_effect: "$MOD_LEADER_LIFESPAN_ADD$: §G+20 Yil§!\n$MOD_LEADER_SPECIES_EXP_GAIN$: §G+%10§!"
+ concept_edict_subsidized_identity_backups: "$edict_subsidized_identity_backups$"
+ edict_optimized_identity_creation: "Optimize Edilmis Kimlik Olusturma"
+ edict_optimized_identity_creation_desc: "Gelismis kisilik algoritmalari ve cekirdek bellek sikistirma teknikleri kimlik olusturma hizimizi artirir."
+ concept_edict_optimized_identity_creation: "$edict_optimized_identity_creation$"
+
+### EVENTS ###
+ synth.social_consequences.tt: "Devam eden §YSentetik Toplum Degisimini§!.\n\n etkiliyor" # Standard tooltip to indicate that the Physical/Virtual focus variables has changed
+
+# FIRST EVENT #
+# DEMOCRATIC
+ synth.505.name: "$synthshock_chain_title$"
+ synth.505.desc: "Hukumetimizin cabalari sayesinde isteyen her vatandasimizin bilinci dijital ortama aktarildi. Sentezleme henuz hayal edemedigimiz yollari acarak yeni zorluklara ve olasiliklara yol acti.\n\nCabalarimizi fiziksel dunyaya odaklayarak, dijitallestirilmis zihinlerimizi cok uzak mesafelerden bizim icin hazirlanmis yeni bir bedene tasiyabiliriz. Veya savasin zorluklarini hafifletmek icin uzaktan kumandali vekil askerler yaratmanin yollarini bulabiliriz."
+ synth.505.a: "Hareket ozgurlugune odaklanmaliyiz."
+ synth.505.a.tt: "Yeniden yerlesim ve ilcelere vurgu."
+ synth.505.b: "Savasin dehsetine hazirlanmaliyiz."
+ synth.505.b.tt: "Savas yorgunluguna ve isik alti yolculuguna vurgu."
+
+# OLIGARCHIC
+ synth.510.name: "$synthshock_chain_title$"
+ synth.510.desc: "Sentezleme zaten toplumu hic tahmin edemeyecegimiz sekillerde etkilemis olsa da, genel dusunce daha da ileri gidebilecegimiz yonunde. Mevcut sentetik bedenlerimiz iyilestirilebilir, hatta tamamen sanal varolus icin tamamen atilabilir.\n\nHerkese sentetik bir vucut atamaya karar verirsek, bu, yetkililerin hukumetin etkisiz uyelerinin bedenlerini gecici olarak devralmasina olanak saglayabilir. Alternatif olarak, tamamen sanal, toplumsal bir deneyim lehine yukarida belirtilen ozel fiziksel formlar, kararlari her zamankinden daha verimli bir sekilde uygulamamizi saglayacaktir."
+ synth.510.a: "Etkisiz bedenleri devralmaya odaklanin."
+ synth.510.a.tt: "Burokratik verimlilige vurgu."
+ synth.510.b: "Butunsel sanal gozetim seceneklerini inceleyin."
+ synth.510.b.tt: "Fermanlara ve imparatorlugun buyuklugune vurgu."
+
+# DICTATORIAL
+ synth.515.name: "$synthshock_chain_title$"
+ synth.515.desc: "Nufusun tam sentezinin buyuk bir basari sagladigi kanitlandi. Organik gecmisimiz tarihin tozuna gomuldu, ancak ileriye dogru bir yol cizmek icin §Y[From.GetRulerTitle] [From.GetRulerName]§! hem en parlak beyinlerimizin kosulsuz itaatini hem de bir karar almayi gerektirir.\n\nSentetik bedenlerimizi gelistirmek, bireylerin birden fazla konakciyi tek bir sekilde kontrol etmesine olanak tanir. Alternatif olarak, tamamen sanal bir ortam araciligiyla halkin duyarliligini manipule ederek fiziksel alandan tamamen vazgecebiliriz."
+ synth.515.a: "Noro-senkronize bedenlere odaklanin."
+ synth.515.a.tt: "Iscilere ve bolgelere vurgu."
+ synth.515.b: "Sanal manipulasyona odaklanin."
+ synth.515.b.tt: "Binalara ve hukumet etigine vurgu."
+
+# IMPERIAL
+ synth.520.name: "$synthshock_chain_title$"
+ synth.520.desc: "Sentezleme imparatorlugu ongorulemeyen sekillerde etkilemis olsa da halk daha da ileri gitmeye istekli gorunuyor. Sentetik bedenlerimiz kimligimizin bir uzantisi ya da sanal bilincimiz tarafindan uzaktan kontrol edilebilecek basit araclar haline gelebilir. Yolumuz henuz kararlastirilmadi.\n\nBir bilinci, harcanabilir bir bedenden digerine hizla aktarmanin yollarini arastirabiliriz. Alternatif olarak, arastirma cabalarimizi hizlandirmak icin yakin zamanda olenlerden bilgi cikarmaya odaklanabiliriz."
+ synth.520.a: "Olen kisiden bilgi cikarmaya bakin."
+ synth.520.a.tt: "Liderlere ve arastirmaya vurgu."
+ synth.520.b: "Hizli bilinc aktarimini inceleyin."
+ synth.520.b.tt: "Ordulara ve gemilere vurgu."
+
+# CORPORATE
+ synth.525.name: "$synthshock_chain_title$"
+ synth.525.desc: "Toplumumuzun tamaminin sentezi, derinlemesine bir risk ve fayda analizini hak ediyor. Sentezlenmis gelecegin yeni, karli bir sinirina girerken, ayni zamanda materyalist olarak daha uyumlu musteri tabanimizi da geride birakiyoruz. Mukemmel bir dunyada, her iki segmenti de bir miktar kapasitede tutmak isteriz.\n\nYapay zeka gibi sentezleme ile ilgili alanlardaki ilerlemeler, cansiz nesnelere ilkel yasami asilamamiza ve birden fazla urun grubu baslatmamiza olanak taniyacaktir. Sanal alanin daha kapsamli bir sekilde kesfedilmesi, insanlarin anilarindan yeni bir tur meta olarak yararlanmayi mumkun kilacaktir."
+ synth.525.a: "Yapay zekalarin dahil edilmesini inceleyin."
+ synth.525.a.tt: "Uretim ve kar vurgusu."
+ synth.525.b: "Anilari kazanca donusturen arastirmalar."
+ synth.525.b.tt: "Ticarete, mallara ve istihbarata vurgu."
+
+### EVENT POOL 1: IDENTITY ###
+ synth.610.name: "Sentetik Koken"
+ synth.610.desc: "Sentezlemenin getirdigi temel toplumsal degisimler hissedilmeye basliyor. Artik bedensel formlarla sinirli olmadigimiz icin cinsiyet, irk ve bedensel ozerklik kategorilerini radikal bir sekilde yeniden tanimladik. Bazilari icin ozgurlestirici olsa da, daha geleneksel unsurlar eski cerceveyi birakma konusunda isteksizdir; faaliyet gosterecekleri onceden belirlenmis bir kimlik istiyorlar.\n\nOnlari yatistirmak icin organik mirasimizin bazi kisimlarini sentetik formumuzda tutabiliriz. Alternatif olarak halkin kimligini daha ozgur bir sekilde ifade etmesine izin vermek isteyebiliriz."
+ synth.610.a: "Orijinal formumuzu koruyun."
+ synth.610.b: "Sinirsiz govde degisikligine izin verin."
+ synth.610.c: "Kimlik ozellestirmesi icin makul sinirlar koyun."
+ synth.610.d: "Gorunur durum simgeleri kalmalidir."
+ synth.610.e: "Dogal olarak bundan para kazanilabilir mi?"
+
+ synth.620.name: "Organik Istekler"
+ synth.620.desc: "Sentezleme konusunda isteksiz olan bazi insanlar, organik gecmislerine ozlemle bakiyorlar. Daha kisa omurlerin ve "dogal bedenin" dogustan gelen kusurunun hayati daha anlamli kildigini iddia ediyorlar.\n\nSentetik veya sanal kopyalarinin kisisel olmayan ve bos hissettirdigini iddia eden bir grup kati goruslu, organik bedenlere karsi kult benzeri bir baglilik gelistiriyor.\n\nBelki de onlara icinde var olabilecekleri daha az mukemmel bir simulasyon sunmaliyiz. Yoksa kusurlu bir kabugu mu tercih ederler?"
+ synth.620.a: "Synth govdelerine planli kusurlar ekleyin."
+ synth.620.b: "Onlara kusurlu bir dunya saglayin."
+ synth.620.c: "Gecmisi romantiklestirmek aptalliktir."
+ synth.620.d: "Aci onlara amaclarini hatirlatacaktir."
+ synth.620.d.tt: "Sanal savaslar BASLASIN!\n\n"
+
+ synth.630.name: "Ev Sunucusu Mimarisi"
+ synth.630.desc: "§Y[root.GetSpeciesAdj]§! turunun tamaminin sentezi ayni zamanda barinma uygulamalarimizda da ciddi bir degisim anlamina geldi; Devasa sunucu ciftliklerinde zihinler rahat oldugundan, sentetik govdeler raflarda saklanabilir. Bu uygun maliyetli bir cozumu temsil etse de, bazi savunucu gruplar bazi cok ciddi endiseleri dile getiriyor.\n\nOnceden kazancli olan emlak piyasasi tamamen cokebilir ve ekonomimizde onemli bir gocuk birakabilir. En azindan psikolojik acidan potansiyel olarak daha zararli olan sey, insanlarin artik ev diyebilecekleri fiziksel bir yere sahip olmayacak olmalaridir."
+ synth.630.a: "Merkezi sunucular en verimli olanlardir."
+ synth.630.b: "Bireysel sunucular mevcut evlerde saklanabilir."
+ synth.630.c: "Dijital evler satmaya baslayin."
+
+### EVENT POOL 2: POSSIBILITIES ###
+ synth.1010.name: "Sonsuz Olasilik Matrisi"
+ synth.1010.desc: "Dijital endustri hizla gelisiyor. Birinci sahis macera simulasyonunun heyecanindan dijital bir tesiste dinlenmeye kadar, sanal eglence hic bu kadar ilgi cekici ve bagimlilik yapici olmamisti. Bu gelisen endustri onemli bir ekonomik itici gucu temsil ederken, insanlar dijital utopyalarinda giderek daha fazla zaman harcadikca fiziksel dunyadaki uretim de zarar gormeye basladi. Bazilari "gercek" hayatla baglarini tamamen kaybetme tehlikesiyle karsi karsiya ama yine de dijital ekonomiye katilarak topluma katkida bulunabilirler.\n\nBagimlilik yaratan sanal dunyalari yasaklamali miyiz, onlari yeni bir kazancli eglence bicimi olarak tanitmali miyiz yoksa duzenleme yoluyla bir orta yol mu bulmaliyiz?"
+ synth.1010.a: "Surekli bagimlilik yaratan sanal dunyalari yasaklayin."
+ synth.1010.b: "Bu sanal cennetleri tanitin."
+ synth.1010.b.hedonist: "Sonunda, nihai cennet!"
+ synth.1010.c: "Sektoru duzenleyin."
+
+ synth.1020.name: "Sentetik Tip"
+ synth.1020.desc: "Yeni sentetik formlarimiz bizi organik bedenin rahatsizliklarindan ve yaralanmalarindan kurtardi. Ne yazik ki, basit mekanik arizalardan yasami tehdit eden sunucu istikrarina, baglanti sorunlarina ve dijital viruslere kadar yepyeni bir dizi sorun da yarattilar.\n\nBedeni tek kullanimlik bir meta olarak gorerek dijitallestirilmis zihinlerimizi korumaya mi odaklanmaliyiz, yoksa ona kimligimizin bir uzantisi olarak daha fazla onem mi vermeliyiz?"
+ synth.1020.a: "Vucudu korumaya devam etmeliyiz."
+ synth.1020.a.spiritual: "Beden ruhun kutsal kabidir."
+ synth.1020.b: "Zihninizi korumaya odaklanin."
+ synth.1020.b.spiritual: "Fiziksel bicimi coktan astik."
+ synth.1020.c: "Denge anahtardir."
+ synth.1020.d: "Bu yeni rahatsizliklar ciddi bir buyume potansiyeli sunuyor..."
+
+ synth.1030.name: "Yeniden dogma"
+ synth.1030.desc: "Daha hizli, daha iyi, daha guclu olduk. Ancak sentetik bedenleri tehlikeli durumlara maruz birakmanin hâlâ zihinsel bir bedeli var. Zihnin onarilabilecegini bilmek travmayi azaltabilir ama tamamen ortadan kaldirmaz. Ozellikle geri alma her zaman garanti edilmediginden. Yeni bedenler de yoktan var edilemez.\n\nYa synth performansinin sinirlarini zorlamak icin psikolojik travmayi goz ardi edebiliriz ya da nufusun zihinsel sagligini tehlikeye atmamak icin hirslarimizi yumusatabiliriz."
+ synth.1030.a: "Sinirlari zorlamaya devam edin."
+ synth.1030.b: "Exercise caution."
+ synth.1030.c: "Seckinler riske atilmamali."
+
+# FINAL EVENT #
+ synth_virtual_trait: "\n[owner.species.GetNamePlural] Kazanim Ozelligi: §Y$trait_robot_digital_1$§!\nLiderler §Y$leader_trait_synthetic$§! ozelliginin yerini §Y$leader_trait_virtual$§! ozelligi alir"
+ synth_physical_traits: "\nTur Degisikligi icin §YGelismis§! Ozelliklerinin Kilidini Acar"
+# DEMOCRATIC
+ synth.1505.name: "Sentezlenmis Toplum"
+ synth.1505.desc.physical: "Bireyselligi tamamen silmek gibi bir niyetimiz yok. Kendimizi geri donulmez bir sekilde kaybetmeden sentezlemenin faydalarindan yararlanabiliriz.\n\nBu degisimle birlikte hareket ozgurlugu hic bu kadar erisilebilir olmamisti. Bilinclerimizi cok sayida uzman kurulusa naklederek insanlarin en cok ihtiyac duyulan yerde yasamasina ve calismasina olanak saglayabiliriz."
+ synth.1505.desc.virtual: "Toplumumuz fiziksel dunyadan kopmus, gelecege heyecan ve kaygi karisimi bir bakisla bakiyor. Kendimizi henuz tam olarak anlamadigimiz sekillerde donusturduk, ancak bu onemli yolculuga birlikte cikiyoruz.\n\nNufusumuz artik makinelerle bilincimizi tehlikeye atmayacak sekillerde arayuz kurabiliyor. Bu, savasin tehlikeleri veya uzayin umursamaz boslugunda nasil yol aldigimiz konusunda onemli bir kilometre tasidir."
+ synth.1505.desc.neutral: "Anlasilmaz bir degisimin ortasinda tereddut etmek anlasilabilir bir durumdur. Bircogu ne kazanabileceklerinden ziyade ne kaybedebilecekleri konusunda endiseleniyor. Ancak yol ayriminda bos duramayiz ve bu yuzden insanlarimizi ileriye dogru yonlendirmeliyiz.\n\nBu, insanlarin istedikleri zaman icine girebilecekleri uzmanlasmis kisisel bedenlerden bir secim olusturmak ya da uzay yolculugu ve savasin zorluklarina dayanmak icin bunlarin sentezlenmis formlarini tamamen benimsemek anlamina gelebilir."
+ synth.1505.a: "Fiziksel bedenler arasinda hareketi kolaylastirin."
+ synth.1505.a.tt: "$change_auth_tt$ ['concept_auth_synth_democratic_physical'] $synth_physical_traits$"
+ synth.1505.b: "Bizim icin savasmak icin vekilleri kullanin."
+ synth.1505.b.tt: "$change_auth_tt$ ['concept_auth_synth_democratic_virtual'] $synth_virtual_trait$"
+ synth.1505.c: "$synth_keep_auth_option$"
+ synth.1505.c.tt: "$keep_auth_tt$ ['kavram_auth_demokratik']"
+
+# OLIGARCHIC
+ synth.1510.name: "Sentezlenmis Toplum"
+ synth.1510.desc.physical: "Sentezlenmis toplumumuz, gelistirilmis sentetik bedenlerimiz ve genel duyarliligimiz, sentez icin daha muhafazakar bir yola isaret ediyor. Calisanlarimiz, ozel fiziksel formunu korurken, neredeyse istedikleri gibi beden degistirebilecek.\n\nBu, daha deneyimli yetkililerin, daha az etkili meslektaslarinin kontrolunu gecici olarak ustlenmelerine olanak taniyacak ve burokratik performansi belirgin sekilde artiracak."
+ synth.1510.desc.virtual: "Artik sentezleme devriminde bir sonraki mantiksal adimi atmaya, tamamen sanal bir varolusu benimsemeye haziriz.\n\nGecici bedenler fiziksel dunyadaki gorevleri yerine getirecek, ancak nufusun cogunlugu daha maddi olmayan bir varolus durumuna gecmeye istekli.\n\nBu, siparislerin hizli ve verimli bir sekilde ve cok daha az hukumet gozetimi ile yerine getirilmesine olanak taniyacak."
+ synth.1510.desc.neutral: "Toplumun tum kesimlerini sentetik hayata uyarladik, ancak veriler daha fazla uzmanlasmanin yararlari konusunda hala sonucsuz kaliyor.\n\nDenetleyici yetkililerin etkisiz astlarin bedenlerini devralmasina olanak taniyan kimlik arka kapilari olusturabilir veya gecikme olmaksizin birden fazla hukumet projesini ayni anda denetlemeleri icin ag baglantili bir sanal arayuz gelistirebiliriz."
+ synth.1510.a: "Yetkililerin verimsiz meslektaslari devralmasina izin verin."
+ synth.1510.a.tt: "$change_auth_tt$ ['concept_auth_synth_oligarsik_fiziksel'] $synth_physical_traits$"
+ synth.1510.b: "Tam sanal gozetimi benimseyin."
+ synth.1510.b.tt: "$change_auth_tt$ ['concept_auth_synth_oligarchic_virtual'] $synth_virtual_trait$"
+ synth.1510.c: "$synth_keep_auth_option$"
+ synth.1510.c.tt: "$keep_auth_tt$ ['kavram_auth_oligarsik']"
+
+# DICTATORIAL
+ synth.1515.name: "Sentezlenmis Toplum"
+ synth.1515.desc.physical: "Halkimiz durust fiziksel emek karsisinda cekinmiyor. Calisanlarimiz bir aga baglandi ve artik birden fazla organi uzaktan kontrol edebiliyor; bu surecte uretim kotalari onemli olcude artiyor.\n\nBu gelisme, yuce liderimiz §Y[From.GetRulerTitle] [From.GetRulerName]§!'nin rehberligine guvenme konusunda hakli oldugumuzun acik bir isaretidir."
+ synth.1515.desc.virtual: "Insanlar dijital bilinc ugruna fiziksel formlarindan vazgecmeye hazir. Varliklarini tamamen sanal bir ortamda surdurmeye istekliler.\n\nBoylece onlarin algisini ortadan kaldirarak, onlarin gercekligini manipule etme ve devlete karsi olumlu duygulari guclendirme konusunda tam bir ozgurluge sahibiz. Liderlikleriyle uyumlu bir nufus, guclu bir ulusun temel diregidir."
+ synth.1515.desc.neutral: "§Y[root.GetSpeciesAdj]§! nufusu, dijitallestirilmis bilincimizin nasil bir bicim almasi gerektigi konusunda kararsiz durumda. Daha muhafazakar sesler, maddi bedenlerde derin koklere sahip olmamizi isterken, digerleri eski ile yeni arasindaki bu "yarim olcuye" kiziyor.\n\nBu secimi yapmak bize dusuyor. Fiziksel odaklanma, tek bir calisanin birden fazla bedeni kontrol etmesine izin verirken, sanal varolus, benzeri gorulmemis bir olcekte toplumsal kontrolu mumkun kilacaktir."
+ synth.1515.a: "Noro-senkronize isci bedenleri olusturun."
+ synth.1515.a.tt: "$change_auth_tt$ ['concept_auth_synth_dictatory_physical'] $synth_physical_traits$"
+ synth.1515.b: "Populer dusunceyi sanal alanda manipule edin."
+ synth.1515.b.tt: "$change_auth_tt$ ['concept_auth_synth_dictatory_virtual'] $synth_virtual_trait$"
+ synth.1515.c: "$synth_keep_auth_option$"
+ synth.1515.c.tt: "$keep_auth_tt$ ['kavram_auth_diktatorluk']"
+
+# IMPERIAL
+ synth.1520.name: "Sentezlenmis Toplum"
+ synth.1520.desc.physical: "Imparatorluk, yeni sentetik bedenlerimizin gelistirilmesini destekliyor.\n\nBu yeni formlar, yakin zamanda olen seckinlerimizden bilgi damgalari elde etmek icin pozitronik beyinlerin parcalarina ayrilmasina olanak taniyor. Imparatorlugun hizmetkarlari olarak kesinlikle istedikleri sey buydu."
+ synth.1520.desc.virtual: "§Y[From.GetSpeciesAdj]§! insanlar daha da ileri gitmeye istekli ve fiziksel dunyanin yarim olculeri yerine tamamen sanal bir varolusu tercih ediyorlar. Bu onemli olay, gelecegimizde yankilanacak sok dalgalari yaratacak. Kimlik aktarim hizini ve menzilini artirarak, tehlikeli gorevler sirasinda yok edilen sentetik cisimlerin yerine hizla yenilerini yerlestirebiliyoruz.\n\nBu yeni gelismelerin savasla ilgili cesitli durumlarda verimliligimizi artiracagi ve §Y[From.GetSpeciesAdj]§! imparatorluguna zafer getirecegi kesin!"
+ synth.1520.desc.neutral: "§Y[From.GetSpeciesAdj]§! imparatorlugu bir donum noktasinda. Bazilari ismarlama fiziksel bedenlerin bize guvenlik ve asinalik getirecegine inaniyor, digerleri ise sentezlemenin ve getirebilecegi her seyin tum avantajlarindan yararlanmaya karsi cikiyor.\n\nFiziksel yonlere odaklanmak, yakin zamanda yok edilen ileri gelenlerin bilgilerini arastirma cabalarimiz icin yeniden kullanmamizi saglayacaktir. Alternatif olarak, sanal varolusa giden yol, yok edilen sentetik bedenlerin hizli kimlik aktarimi yoluyla toplu olarak degistirilmesine olanak taniyacaktir."
+ synth.1520.a: "Ayrilmis liderlerimizin akillarindan yararlanin."
+ synth.1520.a.tt: "$change_auth_tt$ ['concept_auth_synth_imperial_physical']"
+ synth.1520.b: "Tek kullanimlik fiziksel bedenler yaratin."
+ synth.1520.b.tt: "$change_auth_tt$ ['concept_auth_synth_imperial_virtual']"
+ synth.1520.c: "$synth_keep_auth_option$"
+ synth.1520.c.tt: "$keep_auth_tt$ ['concept_auth_imperial']"
+
+# CORPORATE
+ synth.1525.name: "Sentezlenmis Toplum"
+ synth.1525.desc.physical: "Pazarlama ve arastirma departmanimiz, tum musteri tabanimiz icin yapay zeka uygulamasinda yeni bir yenilik gelistirdi. Yeni sentetik varliga dengeli yaklasim, fiziksel dunyaya fayda saglamak icin sanal dunyadan yararlanan urunler gelistirmemize olanak taniyor.\n\nArtik cansiz nesnelere kisitli yapay zekalar asilayabiliyor ve onlara etkili bir sekilde hayat verebiliyoruz. Bu yeni urun segmenti daha sonra tuketicilere, ozel sektore ve galaksideki diger ilgili taraflara yonelik olarak daha da hedeflenebilir."
+ synth.1525.desc.virtual: "Sanal alana olan bagliligimiz, anilara dayali tamamen yeni bir urun serisinin kilidini acti. Sube teknisyenlerimiz, fenotipleri ne olursa olsun, bunlari gonullu deneklerden elde edebiliyorlar.\n\nBu izler daha sonra casusluk departmanimiz tarafindan dikkatle inceleniyor ve bu, bu cephede diger imparatorluklara karsi rekabet avantaji kazanmamizi sagliyor. Son olarak anilar, onemli performans kazanimlari icin sentetik zihin olusturma sureclerimize dahil edilir."
+ synth.1525.desc.neutral: "Titiz maliyet/fayda analizine ragmen, sentezleme surecinde ne fiziksel ne de sanal uzmanlasma one cikmiyor. Ancak bu tur firsatlarin kenarinda duramayiz ve paydaslarimiza net bir yol sunmak zorunda kalamayiz.\n\nFiziksel dunyaya odaklanmak bize, yeni yasamin basitlestirilmis versiyonu olarak satilmak uzere cansiz nesnelere kisitli yapay zeka asilama yetenegi kazandirir. Sanal alemdeki yatirimlar, anilari ve dusunce kaliplarini metalastirmamiza olanak taniyacaktir."
+ synth.1525.a: "Kisitlanmis yapay zeka varliklarini dagitin."
+ synth.1525.a.tt: "$change_auth_tt$ ['concept_auth_synth_kurumsal_fiziksel'] $synth_physical_traits$"
+ synth.1525.b: "Insanlarin anilarini metalastirin."
+ synth.1525.b.tt: "$change_auth_tt$ ['concept_auth_synth_corporate_virtual'] $synth_virtual_trait$"
+ synth.1525.c: "$synth_keep_auth_option$"
+ synth.1525.c.tt: "$keep_auth_tt$ ['kavram_auth_kurumsal']"
+
+### SOCIETAL EFFECTS EVENT CHAIN END ###

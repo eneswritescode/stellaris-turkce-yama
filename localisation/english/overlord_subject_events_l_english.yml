@@ -1,0 +1,438 @@
+﻿l_english:
+ ### Bulwark
+ ## Event Chain - Lucrative Adventures for Veterans
+ subject.1.title:0 "Kazancli Maceralar"
+ subject.1.desc:0 "Gazilerimizden olusan buyuk bir birlik, vasalimiz [subject_empire.GetName]'nin baskenti [subject_empire.Capital.GetName]'deki koloniye seyahat etmek icin izin isteyen bir mektup gonderdi. Mektubun icinde, cok hassas bir sekilde ifade ettikleri gibi, "burokrasinin carklarini yaglamak" icin bir kredi hediyesi de yer aliyor.\n\nGorunuse gore bazi askerlerimiz arasinda, ister parali asker ister korsan olarak bu sistemlerde bulunabilecek kazancli maceralar hakkinda pek cok hikaye var. Her iki durumda da, sahip olduklari kredileri bir araya getirdikleri ve [subject_empire.Capital.GetName].\n\n'ye gonderilirlerse, onlari resmi olarak [subject_empire.Capital.GetName]'ye gonderirsek en azindan oradaki liderlige bir lutuf olma olasiliklarinin daha yuksek olacagini - ve onlarin serbest kalmasina izin vermemize kiyasla vasalimizin yasa ve kurallarina saygi duyma olasiliklarinin daha yuksek olacagini umarak sahip olduklari kredileri bir araya getirdikleri acikca belirtiliyor."
+ subject.1.a:0 "Onlara [subject_empire.Capital.GetName]'ye seyahat etmeleri icin resmi izin verin."
+ subject.1.a.tt:0 "Gaziler [subject_empire.GetName] yardimina gonderilecek."
+ subject.1.b:0 "Birakin diledikleri gibi yapsinlar."
+ subject.1.b.tt:0 "Gaziler [subject_empire.GetName]'da hasara neden olabilir."
+ subject.1.c:0 "Bu sozde korsanlar tarafindan rusvet almayacagiz."
+ subject.1.c.tt:0 "Gazilerin imparatorlugumuzu terk etmelerine izin verilmeyecek."
+
+ subject.3.title:0 "[overlord_empire.Capital.GetName] gazileri"
+ subject.3.desc:0 "Efendimiz [overlord_empire.GetName]'dan bir grup gaziyi teslim aldik. Gorunuse gore [overlord.Ruler.GetRegnalName] tarafindan bize yardim etmek ve deneyimlerini ve bilgilerini birliklerimizle paylasmak icin buraya resmi olarak gonderilmisler - ya da oyle iddia ediyorlar.\n\nEn basindan itibaren, bu askerlerin bulduklarindan farkli bir ortam tasavvur ettikleri acikca ortaya cikti. Birliklerdeki mirildanmalar ve homurdanmalar bize geri dondu. Gorunuse gore zenginlik bulacaklarina ya da korsan olup bizden calacaklarina inaniyorlardi.\n\nEger bu gazilerin kalmasina izin vereceksek, onlari kisa sureli tasmali tuttugumuzdan emin olmaliyiz."
+ subject.3.a:0 "Deneyimlerini iyi bir sekilde kullanin."
+ subject.3.b:0 "Bunlari [overlord_empire.GetName]'a geri gonderin."
+
+ subject.10.title:0 "Iyi Iliskiler"
+ subject.10.desc:0 "Macera arayan gazileri [subject_empire.Capital.GetName]'ye gonderme konusunda cekincelerimiz olmasina ragmen, vassallarimizdan kendilerini orada evlerinde bulduklarina ve baslangicta bekledigimizden daha yararli olduklarini kanitladiklarina dair raporlar aldik."
+ subject.10.a:0 "Gorunuse gore endiselerimiz yersizmis."
+
+ subject.12.title:0 "Gaziler Geri Donuyor"
+ subject.12.desc:0 "Gazilerimiz [subject_empire.Capital.GetName]'da kisa bir sure kaldiktan sonra [Root.Capital.GetName]'ye evlerine gonderildi. Gorunuse gore bunlar sadece sorun cikarmis ve tabi nufusumuz arasinda bir miktar hasara yol acmisti."
+ subject.12.a:0 "Yani sonucta beklendigi gibi cikti."
+
+ subject.14.title:0 "Ozellestirme Maceralari"
+ subject.14.desc:0 "Baslangictaki endiselerimiz yerinde gorunuyor. [subject_empire.GetName]'a vardiktan kisa bir sure sonra eski askerlerimiz korsanligi benimsemis gorunuyor. Baska bir sey olmasa bile, bu ihanetin izi henuz bize kadar surulmemis gibi gorunuyor."
+ subject.14.a:0 "Umariz bu sekilde kalir."
+
+ subject.16.title:0 "Emirlere Karsi Gelen - Parali Askerler"
+ subject.16.desc:0 "Gorunuse gore bizden [subject_empire.Capital.GetName]'a gitmek icin izin isteyen gaziler sadece emirlerimize karsi gelmekle kalmadi, ayni zamanda bunun bizim adimiza yapildigini da iddia ettiler. Bu noktada iceri girip herkese kendi insanlarimizin kontrol altinda olmadigini soylersek bu utanc verici olur."
+ subject.16.a:0 "O zaman iyi bir izlenim birakmalarini umalim."
+
+ subject.18.title:0 "Emirlere Karsi Gelmek - Korsanlar"
+ subject.18.desc:0 "Gorunuse gore gaziler emirlerimize karsi geldiler ve sonucta [subject_empire.Capital.GetName]'a dogru yola ciktilar. Son raporlarimiza gore, bizimle baglantili olduklarina dair tum isaretleri geride biraktilar ve korsanlikla dolu bir hayata baslamaya basladilar."
+ subject.18.a:0 "O halde tam da beklendigi gibi."
+
+ # Modifiers
+ specialist_bulwark_veterans_modifier:0 "Kidemli Deneyim"
+ specialist_bulwark_veterans_modifier_desc:0 "Gazilerden olusan bir birlik, bize egitim vermede, yardim etmede ve [subject_empire.GetHandNamePlural]'deki teknolojiden en iyi sekilde yararlanmada hayati bir rol oynadi."
+
+ ## Event Chain - Subject upgrade
+ subject.55.title:0 "Bir Talep"
+ subject.55.desc:0 "Derebeyimizin, yildiz ussu muhendisliklerini gelistirmek, ciktilarini ve potansiyellerini hizla artirmak icin onemli miktarda enerji ve kaynak yatirimi yaptigi konusunda bilgilendirildik.\n\nSavunma, iki imparatorlugumuz arasindaki iliskide onemli bir temel tasi oldugundan, bazi muhendislerinden uslerimizden birinin iyilestirilmesine yardim etmelerini isteyebilecegimiz bir anlasma hazirlamaya basladik."
+ subject.55.a:0 "[overlord_empire.Capital.GetName]'a gonderilecek bir mesaj hazirlayin."
+ subject.55.b:0 "Dilenmeye basvuracak kadar cok ihtiyacimiz yok."
+
+ subject.60.title:0 "Bir Talep"
+ subject.60.desc:0 "Dogrudan [subject_empire.Capital.GetName]'den, [subject_empire.GetName].\n\n'den bir talep alan bir haberci aldik. Gorunuse gore yildiz uslerine yatirim yapmakla ilgileniyorlar ve bizim yildiz uslerimizi gelistirme konusunda kaydettigimiz ilerlemeyi duymuslar. Gorunuse gore bu cabadaki yardimimizin karsiligini odemeye oldukca istekliler."
+ subject.60.a:0 "Oyle olsun, muhendislerimizden birkacini gonderelim."
+ subject.60.a.tt:0 "§Y[targeted_starbase.GetName]§! en son yildiz ussu teknolojimizi kullanacak sekilde yukseltilecektir."
+ subject.60.b:0 "Onlara bizim de ihtiyacimiz var."
+
+ subject.62.title:0 "Yukseltilmis Taban"
+ subject.62.desc:0 "Muhendisler, mesajimizi [overlord_empire.GetName]'ye gonderdikten kisa bir sure sonra [targeted_starbase.GetName]'a ulastilar. Soylenene gore herkesi yildiz ussunun yeniden insasi icin hemen gorevlendirdiler ve sureci kisa surede tamamladilar.\n\nYildiz ussunun yeniden yapilandirilmasina iliskin bazi ayrintilar hâlâ gozumuzun onunden kacsa da, muhendislerimiz zamanla daha fazlasini anlamayi umuyorlar."
+ subject.62.desc_overlord_gestalt:0 "[overlord_empire.GetEngineerPlural], elcimizi [overlord_empire.GetName]'ye gondermemizden kisa bir sure sonra [targeted_starbase.GetName]'ye ulasti. Guya her seyi istedikleri gibi organize etmekte hizli davrandilar ve yildiz ussunu yeniden yerlestirme sureci hizla gerceklestirildi.\n\nYildiz ussunun yeniden yapilandirilmasina iliskin bazi ayrintilar hâlâ gozumuzden kaciyor olsa da, muhendislerimiz zamanla daha fazlasini anlamayi umuyorlar."
+ subject.62.a:0 "Yine de minnettariz."
+
+ subject.65.title:0 "Istek Reddedildi"
+ subject.65.desc:0 "Efendimizden, savunmamizi gelistirme cabalarimizda bize yardim etmeye ne zamanlarinin ne de ilgilerinin oldugunu belirten sert bir yanit aldik."
+ subject.65.a:0 "Ne hayal kirikligi."
+
+ # Modifiers
+ specialist_bulwark_helpful_overlord_modifier:0 "Yardimsever Derebeyi"
+ specialist_bulwark_helpful_overlord_modifier_desc:0 "Bu derebeyi, sorun yasayan tebaalarina yardim etmek icin elinden geleni yapmasiyla taniniyor ve bu sayede daha da populer hale geldi."
+
+ ## Event Chain - Occupied Bulwark
+ subject.100.title:0 "Kirik Siper"
+ subject.100.desc:0 "Isgal altindaki [subject_empire.GetName] kolonilerinden, su anda olduklari gibi daginik ve yoksul olduklarina dair raporlar aldik. Denegimiz artik kendilerini savunamayacak durumda olduklari icin bizden yardim bekliyor.\n\nDiplomatik anlasmamizin militarist dogasi dikkate alindiginda, bizim devreye girip onlari daha fazla zarardan korumamiz cok dogal olacaktir. Danismanlarimizdan bazilari, dogrudan mudahale etmek yerine vassallarimiza ayaga kalkip kendilerini savunmalari konusunda ilham vermenin hepimize daha iyi hizmet edip edemeyecegini merak ediyor."
+ subject.100.desc_overlord_gestalt:0 "Isgal altindaki [subject_empire.GetName] kolonilerinden, su anda olduklari gibi daginik ve yoksul olduklarina dair raporlar aldik. Denegimiz artik kendilerini savunamayacak durumda olduklari icin bizden yardim bekliyor.\n\nDiplomatik anlasmamizin militarist dogasi dikkate alindiginda, bizim devreye girip onlari daha fazla zarardan korumamiz cok dogal olacaktir. Dogrudan mudahale etmek yerine vassallarimiza ayaga kalkip kendilerini savunmalari konusunda ilham vermenin daha iyi olup olmayacagini hesapliyoruz."
+ subject.100.a:0 "Kendilerini savunmalari icin onlara ilham verecegiz."
+ subject.100.a.tt:0 "§Y[subject_empire.GetName]§! potansiyel olarak daha militarist hale gelecektir."
+ subject.100.b:0 "Ne olursa olsun, tebaasini korumak bir derebeyinin gorevidir."
+ subject.100.c:0 "Simdilik kendi baslarinalar."
+
+ subject.105.title:0 "Kirik Siper"
+ subject.105.desc:0 "Halkimiza kotu muamele devam ederken, cogu kisi potansiyel yardim icin derebeyimiz [overlord_empire.GetName]'a bakiyor. Uzun zamandir bizden cok sey talep ettiler ve artik halkimiz yabanci isgali altinda aci cekerken devreye girmeleri adil gorunuyor.\n\nKamuoyunun tepkisinden sonra, sonunda topraklarimizi geri almak icin kendi halkimizi hazirlamamiza yardimci olmak uzere devreye giren derebeyimizden bazi askeri danismanlar aldik. Halkimizi askeri acidan daha iyi nasil kullanabilecegimizi tartismaya basladilar, ancak bunun bazi bedelleri de olacak."
+ subject.105.desc_subject_gestalt:0 "Kolonilerimize kotu muamele devam ederken, yardim icin [overlord_empire.GetName]'a bakmaya basladik. Uzun zamandir bizden cok sey talep ettiler ve artik yabanci isgali altinda aci cektigimiz icin devreye girmeleri adil gorunuyor.\n\nBir tur yardim istemek icin birkac insansiz hava araci gonderdikten sonra, sonunda kendi bolgelerimizi kendi basimiza geri almaya daha hazirlikli olmamiz icin varliklarimizi yeniden duzenlememize yardimci olacak bazi askeri danismanlar aldik. Efendimizden baslangicta ne istedigimizi dusunursek, kucuk bir hayal kirikligi, ozellikle de kaynaklarimizi baslangicta planlandigi gibi kullanamayacagimiz icin."
+ subject.105.desc_overlord_gestalt:0 "Halkimiza kotu muamele devam ederken, cogu kisi potansiyel yardim icin derebeyimiz [overlord_empire.GetName]'a bakiyor. Uzun zamandir bizden cok sey talep ettiler ve artik halkimiz yabanci isgali altinda aci cekerken devreye girmeleri adil gorunuyor.\n\nKamuoyunun tepkisinden sonra, sonunda halkimizi sakin bir sekilde yeniden organize eden ve onlari topraklarimizi geri almaya hazirlayan derebeyimizden askeri bir [overlord_empire.GetIndividualName] aldik. Gorunuse gore derebeyimiz, bir bekcinin devreye girip bunu bizim icin yapmasini beklemek yerine, nufusumuzu kendi kolonilerimizi geri alacak sekilde organize etmemizin daha iyi olacagina inaniyor."
+ subject.105.desc_both_gestalt:0 "Kolonilerimize kotu muamele devam ederken, yardim icin [overlord_empire.GetName]'a bakmaya basladik. Uzun zamandir bizden cok sey talep ettiler ve yabanci isgali altinda aci cektigimiz su anda devreye girmeleri adil gorunuyor.\n\nBir cesit yardim istemek icin haberciler gonderdikten sonra nihayet derebeyimizden askeri bir [overlord_empire.GetIndividualName] aldik, o da varliklarimizi sakin bir sekilde yeniden duzenledi ve onlari topraklarimizi geri almaya hazirladi. Gorunuse gore derebeyimiz, bir bekcinin devreye girip bunu bizim icin yapmasini beklemek yerine, kendi kolonilerimizi organize edip ozgurlestirmemizin daha iyi olacagina inaniyor."
+ subject.105.a:0 "Isgalden kurtulmak her turlu bedele deger."
+ subject.105.b:0 "Ozgurluk bile onlarin onerdigi seye degmez."
+
+ subject.107.title:0 "Savunucular"
+ subject.107.desc:0 "[subject_empire.GetName] genelinde insanlar evlerini yabanci isgale karsi korumak icin bir araya gelerek imparatorluklarina hizmet etmeye hazirdilar. Insallah bu, vasalimizin yasadigi sorunlar icin sonun baslangici olur."
+ subject.107.a:0 "O halde iyi haber."
+
+ subject.110.title:0 "Pasifistler"
+ subject.110.desc:0 "Isgal altinda bile [subject_empire.GetName] halki topraklarini geri almalarina yardimci olacak her turlu girisimi reddetti."
+ subject.110.a:0 "O halde onlara yardim edemeyiz."
+
+ # Modifiers
+ specialist_bulwark_home_defense_force_modifier:0 "Vatani Korumak"
+ specialist_bulwark_home_defense_force_modifier_desc:0 "Birine, evinin yandigini gormek kadar kolay bir sekilde buyukluge ilham verecek cok az sey vardir."
+
+ specialist_bulwark_defensive_overlord_modifier:0 "Koruyucu Derebeyi"
+ specialist_bulwark_defensive_overlord_modifier_desc:0 "Iyi bir derebeyi delege eder, buyuk bir derebey ise ornek olarak liderlik eder."
+
+ ## Event Chain - War Fever
+ subject.1003.title:0 "Savas Atesi"
+ subject.1003.desc:0 "[Root.Capital.GetName]'da merkezinde madalyali bir gazinin yer aldigi sahin bir hareketin gelismekte olduguna dair raporlar var. Diger imparatorluklara saldirmakta ve yerle bir etmekte ozgur oldugumuz bir gecmisi romantiklestirerek, rakiplerimizi zayiflatirken guya kendi halkimizin icindeki en iyiyi ortaya cikarmak icin daha savas benzeri bir gundem talep ediyorlar.\n\nMevcut barisimizla - ne kadar zayif olursa olsun - hizla yoksullar ve ordu icinde kendilerine buyuk bir taraftar buldular. Bunu bir sorun olarak degerlendirirsek, danismanlarimiz hareketin emektar kuklaya bagli oldugunu belirtiyor; bu sorunlu unsuru ortadan kaldirirsaniz tum hareket dagilir."
+ subject.1003.a:0 "Aslinda onlarin kucuk gundemleri bizim planlarimizla ortusuyor."
+ subject.1003.b:0 "Kontrolden cikmadan buna bir son verin."
+
+ subject.1005.title:0 "Savas Yonu"
+ subject.1005.desc:0 "Hiz kesmeden devam etmelerine izin verildiginden, hukumetimizden daha savasci bir gundem talep eden hareketin gucu gecen ay daha da artti. Liderligimiz ile hareket arasindaki catisma doruga ulastiginda, [Root.GetRulerTitle] [Root.GetRulerName]'miz hareketi acikca kucakladi.\n\nBizim sadece onu desteklemekle kalmayip, bize iletilen bircok talebi de takip etmeye hazir oldugumuz acikca ortaya ciktigindan, buyuk bir takipci grubu bundan sonra ne yapacagimizi sabirsizlikla bekliyor."
+ subject.1005.a:0 "Eski liderlerine bir pozisyon bulacagiz."
+ subject.1005.a.tt:0 "Bir §YKomutan§! ise alinacak."
+ subject.1005.b:0 "Imparatorlugumuzun askeri egilimlerini benimsemenin zamani geldi."
+ subject.1005.c:0 "Kaynaklarimiz gemilerimizin eski ihtisamina kavusturulmasi icin harcanacak."
+
+ subject.1010.title:0 "Savas Atesi"
+ subject.1010.desc:0 "Vasal imparatorlugumuz olan [subject_empire.GetName]'dan bir rapor aldik. Raporlarda, halkin kidemli bir asker tarafindan nasil cilgina cevrildigi ve simdi ofkelerine bir cikis yolu aradiklari belirtiliyor. Liderlerinden savas talep ediyorlar.\n\nIsyancilari yatistirmak icin umutsuz bir hamleyle, [subject_empire.GetName]'deki hukumet hareketi benimsedi ve muhbirimizin yerine getirebileceklerinden suphe duydugu cesitli sozler verdi."
+ subject.1010.a:0 "Yani bizim daha savasci olmamizi istiyorlar, oyle mi?"
+
+ # Modifiers
+ specialist_overlord_war_fever_modifier:0 "Savas Odakli"
+ specialist_overlord_war_fever_modifier_desc:0 "Imparatorluk, kaynaklarinin buyuk bir bolumunu daha guclu bir donanmanin yaratilmasina ve bakimina ayirdi."
+
+ ## Event Chain - War Exhaustion
+ subject.1052.title:0 "Savas Yorgunlugu"
+ subject.1052.desc:0 "[overlord_empire.GetName] ile olan anlasmamiz dogasi geregi militarist olsa da, bunun bizim uzerimizde yaratacagi korkunc etkileri beklemiyorduk. Halkimiz, derebeyimizin surekli taleplerinden dolayi aci cekiyor ve bazi danismanlarimiz, bunun daha uzun sure devam etmesi halinde, bunun uzun vadeli planlarimiz uzerinde kalici bir etkisi olacagini dusunuyor."
+ subject.1052.desc_gestalt:0 "[overlord_empire.GetName] ile olan anlasmamiz dogasi geregi militarist olsa da, bunun uzerimizde yaratacagi korkunc etkiyi ne planlamis ne de ongormustuk. Efendimizin talepleriyle surekli mucadele ettigimiz icin, ordumuzun kapsamli ihtiyaclarini karsilayabilmek icin bircok ic planimizi bir kenara birakmak zorunda kaliyoruz."
+ subject.1052.a:0 "[overlord_empire.GetName] durumumuzu duyacak."
+ subject.1052.b:0 "Bununla yasamak zorunda kalacagiz."
+
+ subject.1055.title:0 "Savas Yorgunlugu"
+ subject.1055.desc:0 "Vasalimiz [subject_empire.GetName], onlari icine soktugumuz savaslar nedeniyle imparatorluklarinin yasadigi mucadeleler hakkinda bize ayrintili bir bildiri iceren bir haberci gonderdi. Uzerinde anlasmaya vardiklari diplomatik sozlesmenin niteligini bildiklerinden, bizden politikalarimizi kendi cikarlari icin degistirmemizi istemeye baslamalari biraz sasirtici."
+ subject.1055.a:0 "Onlara konuyu arastiracagimiza dair guvence verecegiz."
+ subject.1055.b:0 "Onlarin mucadelesi kendilerine aittir."
+ subject.1055.b.tt:0 "§Y[subject_empire.GetName]§! onlarin kotu durumlarini gormezden gelme tercihimiz nedeniyle sadakatini kaybedebilir."
+
+ subject.1057.title:0 "Gecerli Endiseler"
+ subject.1057.desc:0 "[overlord_empire.GetName]'dan, mevcut diplomatik durumlariyla ilgili neler yapabileceklerini arastiracaklarini ve ileriye donuk olarak sorunlarimizi dikkate alacaklarini aciklayan saygili bir yanit aldik."
+ subject.1057.a:0 "Takdir ediliyor."
+
+ subject.1060.title:0 "Bir Yoksulluk Kurumu"
+ subject.1060.desc:0 "Durumu aciklayan ayrintili tebligimize ragmen, [overlord_empire.GetName]'daki muttefikimiz sorunlarimizla ilgilenmiyor gibi gorunuyor. Savasci dogalari azalmadan devam ederse halkimizin aci cekecegi kesindir.\n\nEfendimizin cevabinin yani sira mevcut durumumuzun ayrintilarinin kamuoyunun bilgisine ulasmasi cok uzun surmuyor ve [overlord_empire.Capital.GetName]'den itibaren devam eden yonetime karsi cikan kucuk bir siyasi grubun yukselisini goruyoruz. Bizi memnun etme konusunda acikca ilgisizler, peki onlara sadik kalarak gercekten ne elde ederiz?"
+ subject.1060.desc_gestalt:0 "Durumu aciklayan ayrintili ancak kisa tebligimize ragmen, [overlord_empire.GetName]'daki bekcimiz durumumuzu gormezden gelmeyi secmis gibi gorunuyor. Sadakatimizi umursamamakla kalmiyorlar, ayni zamanda mevcut yikici yollarina devam etmeye kararli gorunuyorlar.\n\nOnlarla ilk anlasmalarimizi imzaladigimizda daha iyi bir sonuc elde etmeyi ummus olsak da, mevcut tum hesaplamalarimiz bunun imparatorlugumuz uzerindeki sorunlu etkisinin devam edecegine isaret ediyor."
+ subject.1060.a:0 "Ama efendimize karsi cikamayiz."
+ subject.1060.b:0 "... Yoksa yapabilir miyiz?"
+
+ subject.1062.title:0 "Yukselen Muhalefet"
+ subject.1062.desc:0 "Gorunuse gore gorevden alinmamiz [subject_empire.GetName]'da bize karsi cikan kucuk bir siyasi harekete yol acti. Her ne kadar bizim tepkimizden pek memnun olmasalar da, hareket zemin bulmakta zorlaniyor ve onlarin imparatorlugu bir butun olarak bizim yonetimimize karsi cikma kapasitesine sahip degil."
+ subject.1062.desc_gestalt:0 "Gorunuse gore bizim gorevden alinmamiz [subject_empire.GetRulerTitle] uzerinde hukum surmeye devam etme hakkimiz konusunda suphelere yol acti. Su an itibariyla diplomatik sozlesmemiz konusunda tereddutleri olsa da henuz bize karsi cikabilecek durumda degiller."
+ subject.1062.a:0 "Devam eden boyun egdirilmeleri kesindir."
+
+ # Modifiers
+ specialist_overlord_war_exhaustion_modifier:0 "Savas Yorgunlugu"
+ specialist_overlord_war_exhaustion_modifier_desc:0 "Bazen savas mucadeleleri en guclu imparatorluklari bile parcalayabilir."
+
+ specialist_overlord_war_exhaustion_lithoid_modifier:0 "$specialist_overlord_war_exhaustion_modifier$"
+ specialist_overlord_war_exhaustion_lithoid_modifier_desc:0 "$specialist_overlord_war_exhaustion_modifier_desc$"
+
+ specialist_overlord_war_exhaustion_robot_modifier:0 "$specialist_overlord_war_exhaustion_modifier$"
+ specialist_overlord_war_exhaustion_robot_modifier_desc:0 "$specialist_overlord_war_exhaustion_robot_modifier$"
+
+ ## Event Chain - Rival Commanders
+ subject.1102.title:0 "Kavga eden komutanlar"
+ subject.1102.desc:0 "Bazi komutanlarimiz ve liderlerimiz arasinda anlasmazliklarin ve tartismalarin arttigini gorduk. Eger [admiral_democracy.GetName] bizim bir seyi yapmamiz gerektigini dusunuyorsa, [admiral_oligarchy.GetName]'nin bizim tam tersini yapmamiz gerektigini savunacagindan emin olabilirsiniz.\n\nIlk basta bu sadece esitler arasinda iyi huylu bir rekabet gibi gorunuyordu, ancak son zamanlarda giderek daha zehirli ve dusmanca bir hale geldi ve akranlarinin da taraf tuttugunu gormeye basliyoruz."
+ subject.1102.a:0 "Oyle ya da boyle bu cekismeye son verecegiz."
+ subject.1102.b:0 "Bunu zamanla cozecekler."
+
+ subject.1105.title:0 "Bolunmus Amirallik"
+ subject.1105.desc_democracy:0 "Tum Amirallik birbirine karsi acik bir dusmanlik noktasina ulastigindan, bu artik basit bir fikir ayriligi durumu degil. Ilk basta iki komutanin tartistigi sey, simdi tum ofisi ikiye boldu ve artik aralarinda barisi saglamaya calisan kimse kalmadi.\n\nAmiralligi bolmenin yani sira, artik acikca tanimlanmis iki siyasi gruba da ayrildilar; biri mevcut demokratik liderligimizi destekliyor, digeri ise amiralligin hukumetimizde daha guclu bir siyasi role sahip olmasi gerektigini dusunuyor."
+ subject.1105.desc_oligarchy:0 "Tum Amirallik birbirine karsi acik bir dusmanlik noktasina ulastigindan, bu artik basit bir fikir ayriligi durumu degil. Ilk basta iki komutanin tartistigi sey, simdi tum ofisi ikiye boldu ve artik aralarinda barisi saglamaya calisan kimse kalmadi.\n\nAmiralligi bolmenin yani sira, artik acikca tanimlanmis iki siyasi gruba da ayrildilar; biri mevcut liderligimizi destekliyor, digeri ise genel halkin hukumetimizde daha buyuk bir rol oynamasi gerektigini dusunuyor."
+ subject.1105.desc_neither:0 "Tum Amirallik birbirine karsi acik bir dusmanlik noktasina ulastigindan, bu artik basit bir fikir ayriligi durumu degil. Ilk basta iki komutanin tartistigi sey, simdi tum ofisi ikiye boldu ve artik aralarinda barisi saglamaya calisan kimse yok.\n\nAmiralligi bolmenin yani sira, artik acikca tanimlanmis iki siyasi gruba da ayrildilar; biri amiralligin hukumetimizde guclu bir rol oynamasi gerektigine inaniyor, digeri ise genel halka daha fazla siyasi guc verilmesi gerektigini dusunuyor."
+ subject.1105.a:0 "Bu sacmaligi daha ne kadar surdurecekler?"
+
+ subject.1107.title:0 "Kavga eden komutanlar"
+ subject.1107.desc:0 "Vassalimiz [subject_empire.GetName]'nin, iki komutanin bir catismaya karismasinin ardindan amirallikleri darmadagin oldugu icin su anda bir ic mucadelenin devam ettigine dair haber aldik.\n\nLiderlikleri her seyi kontrol altina almak icin cabalarken, rakip komutanlari destekleyen iki taraf surekli guc icin rekabet ettiginden onlarin ne kadar guvenilir bir muttefik ve vasal olabileceginden emin degiliz."
+ subject.1107.a:0 "Durum daha da kotulesmeden mudahale edelim."
+ subject.1107.b:0 "Onlarin ic islerini duzeltmek bizim isimiz degil."
+
+ subject.1110.title:0 "Derebeyi Mudahale Etti"
+ subject.1110.desc:0 "Amirallikteki catismalarin imparatorlugumuzun geri kalan liderlerine yayilmasindan korktugumuz icin muttefikimiz [overlord_empire.GetName] devreye girdi ve durumu sakinlestirmeyi basardi. Gorunuse gore [admiral_oligarchy.GetName] veya [admiral_democracy.GetName] bile [overlord_empire.Capital.GetName]'deki liderlige karsi cikmaya istekli degil."
+ subject.1110.a:0 "Sonunda tartismalara son verildi."
+
+ subject.1112.title:0 "Derebeyi Bozulmasi"
+ subject.1112.desc:0 "[admiral_oligarchy.GetName] ve [admiral_democracy] arasindaki sorunlarin, [overlord_empire.GetName]'den diplomatlarin catismada barisa aracilik etmeye yardim etmek icin gelmesiyle nihayet sona erecegine dair buyuk umutlarimiz vardi. Ancak gunlerce suren cekismelerden sonra, iki tarafin uzerinde anlastigi tek sey, derebeyimizin bu anlasmazliklarda hicbir rol oynayamayacagi gibi gorunuyor."
+ subject.1112.a:0 "Onlar bile yardim edemediler mi?"
+
+ subject.1115.title:0 "Oldurme Niyeti"
+ subject.1115.desc:0 "Amiralligin biri [admiral_oligarchy.GetName] liderligindeki, digeri [admiral_democracy.GetName] liderligindeki iki tarafi arasindaki catisma haftalar ve aylar surdu, ancak henuz dogrudan bir siddet yasanmadi. Simdiye kadar - demokrat destekcilerden birinin cesedinin bulunmasiyla birlikte.\n\nDiger tarafin supheli cinayete karistigina dair hicbir kanit bulamamis olsak da, bu durumun ilerleyen surecte iki tarafin da daha sert ve siddetli tepkilerine yol acacagi kesin."
+ subject.1115.a:0 "Bu durumu kurtarmak icin ne yapilabilir?"
+
+ subject.1120.title:0 "Kamusal Bir Felaket"
+ subject.1120.desc:0 "Bize, kimligi belirlenemeyen bir kargo gemisinin [crash_planet.GetName] tarihinde bir yerlesim bolgesine dustugune dair bir rapor geldi. Orada yasayan herkes gecici olarak barinaklara tasindi, biz de yardim etmek icin neler yapabilecegimizi dusunuyoruz.\n\nOligarsik grup, sadece evlerinden tahliye edilenlerin kotu durumlarinin gormezden gelinmesini degil, ayni zamanda kargo gemisinin daha once gormedigimiz zengin bir damar buldugu anlasilan bolgede yeni bir maden madeni acilmasini da savundu. Rakipleri elbette bu fikre siddetle karsi cikiyor ve cabalarimizi etkilenenlerin evlerini yeniden insa etmeye odaklamamizi talep ediyor."
+ subject.1120.a:0 "Ve evlerini yeniden insa edecegiz."
+ subject.1120.b:0 "Mineraller mi dedin?"
+
+ subject.1125.title:0 "Bir Finansman Sorunu"
+ subject.1125.desc:0 "Artik sadece amirallikle sinirli degil, imparatorlugumuzun her ofisinde tartismalari ve catismalari goruyoruz. Son olay, oligarklarin ordu icin yeniden tahsis etmek istedigi [Root.Capital.GetName]'da sivil ihtiyaclar icin ayrilan fonlarla ilgili."
+ subject.1125.a:0 "Bir nedenden dolayi tahsis edildi."
+ subject.1125.b:0 "Oligarklar hakli, finansmani orduya aktarin."
+
+ subject.1130.title:0 "Sokaklarda Siddet"
+ subject.1130.desc:1 "Oligarsik grubun ofislerine yakin siddetli bir protestonun ardindan, her iki grubun bazi uyeleri sorguya cekildi. Beklendigi gibi, her iki tarafin da inanilmaz derecede farkli hikayeleri var ve cogunlukla olup biten her sey icin rakiplerini sucluyorlar.\n\nSadece bir taraf secmemizi istemiyorlar, ayni zamanda her iki taraf da devreye girip zamanimiza degdiginden emin olmak istiyor."
+ subject.1130.a:0 "Populistlerin buna hakki var."
+ subject.1130.b:0 "Bu saldirida oligarklarin masum oldugu aciktir."
+
+ subject.1135.title:0 "Demokratik Bir Skandal"
+ subject.1135.desc:0 "[admiral_democracy.GetName]'nin yakin bir muttefiki tarafindan kamu fonlarinin skandal niteligindeki kisisel harcamalarina iliskin bir rapor bize geri getirildi. Bircogu bunun kendi gruplari adina yapilmis olabilecegini iddia ediyor. Eger halk bu hareketin kamu fonlarini kendisi icin kullandigini ogrenirse, bu onlarin populist gundemlerini kesinlikle sekteye ugratacaktir."
+ subject.1135.a:0 "Onlari bu seferlik koruyacagiz."
+ subject.1135.b:0 "Paylasilmaya deger bir skandal."
+
+ subject.1140.title:0 "Katil Bulundu"
+ subject.1140.desc:0 "Uzun suren bir sorusturmanin ardindan, nihayet amirallik ofislerindeki ilk cinayetin failini bulmus gibi gorunuyorlar. Tum deliller, rakibinin oldurulmesi emrini bizzat veren [admiral_oligarchy.GetName]'ya en yakin danismanlardan birine isaret ediyor.\n\nHer ne kadar [admiral_oligarchy.GetName] herhangi bir suctan masum olsa da, halkin bunu bilmesi onlarin hareketine kotu yansiyacaktir."
+ subject.1140.a:0 "Bilmeyeceklerinden emin olacagiz."
+ subject.1140.b:0 "Demek katil sonunda bulunmus oldu."
+
+ subject.1142.title:0 "Bira Firtinasi"
+ subject.1142.desc:0 "Catismanin sadece amirallikte degil, imparatorlugumuzun her yerinde yasandigini gorduk. Siddetin cogu kamuoyundan uzak tutulmus olsa da, bu noktada her iki taraf da onemli kayiplar yasadi.\n\nHer iki taraftaki bilgi kaynaklarimiz, her ikisinin de artik ulusun liderligini gozetledigini ve rakiplerinden kurtulmak icin onu guc kullanarak almayi planladiklarini bize bildirdi. Gorunuse gore bu noktada bizim [Root.GetRulerTitle]'miz bile bir taraf tutmak zorunda kalacak, aksi takdirde diger taraf tarafindan gorevden alinmayla karsi karsiya kalacak."
+ subject.1142.a:0 "[admiral_democracy.GetName] populist hareketi."
+ subject.1142.b:0 "[admiral_oligarchy.GetName] askeri liderligi."
+
+ subject.1145.title:0 "Rekabetin Sonu"
+ subject.1145.desc:0 "[Root.GetAdmiraltyWinner]\n\n[Root.GetAdmiraltyLoserConsequences]\n\n[Root.GetAdmiraltyConsequences]"
+ subject.1145.a:0 "Umariz en kotusu geride kalir."
+ subject.1145.a.separatist.tt:0 "Ayrilikcilar §Y[separatist_home.GetName]§!'nin kontrolunu ele gecirdi."
+
+ subject.1147.title:0 "Bolunmus Bir Vasal"
+ subject.1147.desc:0 "Gorunuse gore vassalimiz [subject_empire.GetName]'in amiralligindeki pek cok anlasmazlik ve catisma imparatorlugun iki parcaya bolunmesine yol acmis. Hâlâ hararetli bir catisma icinde olmasina ragmen her iki taraf da devam eden yonetimimizi kabul ediyor gibi gorunuyor."
+ subject.1147.a:0 "En azindan bu konuda daha fazla sey duymak zorunda kalmayacagiz."
+
+ # Scripted Loc
+ overlord_admiralty_democratic_victory:0 "Amirallikte catismanin doruga ulasmasinin ardindan, demokratik hizip, bircok merkezi fakultemizin kontrolunu ele gecirerek rakiplerini geri puskurtmus gibi gorunuyor."
+ overlord_admiralty_oligarchic_victory:0 "Amirallikte catismanin doruga ulasmasinin ardindan, tum kolonilerimizde yaygin bir duyuru paylasildigindan, oligarsik hizip, gelismekte olan catismada zafer kazanmis gibi gorunuyor."
+
+ overlord_admiralty_democratic_killed_opponents:0 "Her sey kendi kontrolleri altinda olan demokratik komutanlar, imparatorlugumuzun hainleri olarak herkesin onunde idam edilmeden once eski rakiplerini kisa bir sahte kovusturmaya tabi tutuyorlar."
+ overlord_admiralty_democratic_released_opponents:0 "Her sey kendi kontrolleri altinda olan demokratik komutanlar, eski rakiplerini kisa bir sahte kovusturmaya tabi tutuyor, ancak cogu agir para cezalari aldiktan sonra serbest birakiliyor."
+ overlord_admiralty_democratic_separatists:0 "Her sey demokratik kontrol altinda olmasina ragmen eski rakipleri kaos icinde ortadan kayboldu. Amiralligin bircok eski uyesinin etrafinda buyuyen ayrilikci hareketin haberlerini almamiz cok uzun surmuyor."
+
+ overlord_admiralty_oligarchic_killed_opponents:0 "Kamuoyuna duyurulduktan sonra, rakiplerini ayaktakimini kiskirtan, populist ve hain olarak suclayan bir konusma geliyor. En guclu demokratik unsurlar hizla olduruluyor, geri kalanlar ise kamuoyunun gozunden kayboluyor."
+ overlord_admiralty_oligarchic_released_opponents:0 "Kamuoyuna duyurulduktan sonra eski rakiplerini kinayan bir konusma yapiliyor. Hepsine agir cezalar kesiliyor ve bunlarin bir daha asla sikinti yaratmamasi icin gerekli adimlar atiliyor."
+ overlord_admiralty_oligarchic_separatists:0 "Kamuoyuna duyurulduktan sonra, eski rakiplerinin pesine dusmeye baslarlar, ancak ise yaramazlar. Amirallik ofislerindeki kavganin kaosundan sonra demokratik unsurlar neredeyse tamamen ortadan kalkti."
+
+ overlord_admiralty_imposed_government:0 "Rakiplerinden kurtulduktan kisa bir sure sonra kendi hukumet politikalarini imparatorlugumuza dayatmaya karar veriyorlar."
+ overlord_admiralty_continued_government:0 "Rakiplerinden kurtulmalarina ve imparatorlugumuzun kontrolunu ele gecirmelerine ragmen, simdilik her seyin normal sekilde devam etmesine izin vermekten memnunlar gibi gorunuyor."
+ overlord_admiralty_imposed_leadership:0 "Rakipleri gittikten sonra, sadece kendi politikalarini hukumetimize empoze etmekle kalmayip, ayni zamanda eski liderlerinin de hukumete liderlik etme sorumlulugunu kisisel olarak ustlenecegine karar verdiler."
+
+ # Tooltip loc
+ bickering_admirals_democratic_boon_tt:0 "Amiralligin demokratik kesimi daha fazla nufuz kazanacak."
+ bickering_admirals_democratic_boon_significant_tt:0 "Amiralligin demokratik grubu onemli olcude daha fazla nufuz kazanacak."
+
+ bickering_admirals_oligarchic_boon_tt:0 "Amiralligin oligarsik kesimi daha fazla nufuz kazanacak."
+ bickering_admirals_oligarchic_boon_significant_tt:0 "Amiralligin oligarsik grubu onemli olcude daha fazla nufuz kazanacak."
+
+ # Modifiers & Deposits
+ d_admirals_bickering_crashed_cargo_ship:0 "Kaza yapan kargo gemisi"
+ d_admirals_bickering_crashed_cargo_ship_desc:0 "Kargo gemisi bir yerlesim bolgesini yok etti ancak beklenmedik bir maden damari acti."
+
+ specialist_overlord_admirals_bickering_democratic_funding_modifier:0 "Sivil Finansman"
+ specialist_overlord_admirals_bickering_democratic_funding_modifier_desc:0 "Sermayemizin sivil ihtiyaclari icin tahsis edilmis fon."
+
+ specialist_overlord_admirals_bickering_oligarchic_funding_modifier:0 "Askeri Finansman"
+ specialist_overlord_admirals_bickering_oligarchic_funding_modifier_desc:0 "Ordumuz ve ihtiyaclari icin fon ayirdik."
+
+ ### Scholarium
+ ## Event Chain - Technology Advancement
+ subject.2005.title:0 "Teknolojik Ilerleme"
+ subject.2005.desc:0 "[overlord_empire.GetName] ile yaptigimiz bircok anlasma sayesinde cabalarimizin cogunu imparatorlugumuzun ic isleyisini insa etmeye ve gelistirmeye odaklayabildik. Bilim adamlarimiz ve muhendislerimiz yogun bir sekilde calisirken, son yillarda kolonilerimizin cicek actigini gorduk, cunku sadece birkac yil once bir fantezi olarak kabul edilebilecek seyler aniden sadece gercek degil, ayni zamanda siradan hale geldi.\n\n[overlord_empire.GetName]'deki gardiyanlarimizin son ilerlememizi sahsen gormek istediklerine ve potansiyel olarak bunlarin bir kismini anavatanlarina geri getirmek istediklerine dair haberler aldik."
+ subject.2005.desc_gestalt:0 "[overlord_empire.GetName] ile yaptigimiz bircok anlasma sayesinde cabalarimizin cogunu imparatorlugumuzun yapisini insa etmeye ve gelistirmeye odaklayabildik. Zekamizin onemli bir kismini bu goreve ayirdigimizda, asla mumkun olmadigi dusunulen teknolojiler ve muhendislik becerileri artik dunyalarimizda siradan hale geldi.\n\n[overlord_empire.GetName]'deki gardiyanlarimizin en son ilerlememizi bizzat gormek istediklerine ve potansiyel olarak bunlarin bir kismini kendi ulkelerine geri getirmek istediklerine dair haberler aldik."
+ subject.2005.a:0 "Elbette hos karsilanirlar."
+
+ subject.2010.title:0 "Bir Denegin Gorevi"
+ subject.2010.desc:0 "Temsilci [overlord_empire.GetName]'dan gelmek uzereyken, en son tasarimlarimizi ve kreasyonlarimizi derebeyimizle paylasmaya ne kadar istekli oldugumuza karar vermeliyiz. Bunu yapsaydik elbette memnuniyetle karsilanirdi, ancak ileriye yonelik cabalarimizi nereye odaklayacagimiz konusunda daha dogrudan kontrol sahibi olabilirler."
+ subject.2010.a:0 "Yine de bunu efendimiz ile paylasin."
+ subject.2010.b:0 "Cogunu kendimize saklayalim."
+
+ subject.2015.title:0 "Teknolojik Ilerleme"
+ subject.2015.desc:0 "Vassallarimiz [subject_empire.GetName]'nin son zamanlarda kolonilerinin gelisimini iyilestirme konusunda onemli adimlar attigina dair haber aldik. Cesitli tasarimlar ve kreasyonlar [overlord_empire.Capital.GetName]'e geri getirildi ve hepsi oldukca umut verici. Dilersek denetimsiz bir sekilde calismalarini surdurmelerine izin vermek yerine, belirli bir alana yonelmelerini isteyebiliriz."
+ subject.2015.a:0 "Kendi baslarina acikca iyi durumdalar."
+ subject.2015.b:0 "Cabalarini bilime odaklamalarini saglayin."
+ subject.2015.c:0 "Toplumlarinin sosyolojik yonlerini inceleyecekler."
+ subject.2015.d:0 "Muhendislik; onlarin odak noktasi bu olacak."
+
+ subject.2020.title:0 "Denetimsiz Gelistirme"
+ subject.2020.desc:0 "Gorunuse gore [overlord_empire.GetAdj] derebeyimiz minnettar ve mudahale etmeden veya kontrolu ele gecirmeye calismadan istedigimizi yapmamiza izin vermeye devam edecek."
+ subject.2020.a:0 "Bundan sonra da cabalarimiza devam edecegiz."
+
+ subject.2025.title:0 "Bir Bilim Direktifi"
+ subject.2025.desc:0 "Tasarimlarimizi ve son kreasyonlarimizi gordukten sonra derebeyimizden bir direktif aldik. Gorunuse gore bundan sonra cabalarimizi bilime odaklamamizi istiyorlar cunku bu tasarimlarin ve yaratimlarin en fazla potansiyele sahip oldugunu dusunuyorlar."
+ subject.2025.a:0 "Ve oyle de olacak."
+
+ subject.2030.title:0 "Sosyolojik Bir Yonerge"
+ subject.2030.desc:0 "Tasarimlarimizi ve son kreasyonlarimizi gordukten sonra derebeyimizden bir direktif aldik. Gorunuse gore bundan sonra cabalarimizi sosyal bilimler uzerine yogunlastirmamizi istiyorlar cunku bu tasarimlarin ve fikirlerin en fazla potansiyele sahip oldugunu dusunuyorlar."
+ subject.2030.a:0 "Ve oyle de olacak."
+
+ subject.2035.title:0 "Bir Muhendislik Direktifi"
+ subject.2035.desc:0 "Tasarimlarimizi ve son kreasyonlarimizi gordukten sonra derebeyimizden bir direktif aldik. Gorunuse gore bundan sonra cabalarimizi muhendislik uzerine yogunlastirmamizi istiyorlar cunku bu tasarimlarin ve iyilestirmelerin en fazla potansiyele sahip oldugunu dusunuyorlar."
+ subject.2035.a:0 "Ve oyle de olacak."
+
+ # Modifiers
+ specialist_technocracy_technology_inflation_general:0 "Teknolojik Ilerleme"
+ specialist_technocracy_technology_inflation_general_desc:0 "Teknolojik gelisimin her bir sektoru onemli ilerlemelerin kaydedildigini gordu."
+
+ specialist_technocracy_technology_inflation_physics:0 "Teknolojik Gelisme - Fizik"
+ specialist_technocracy_technology_inflation_physics_desc:0 "Her alanda onemli bir gelisme gordukten sonra, efendimizden cabalarimizi tek bir sektore odaklama yonunde bir direktif aldik."
+
+ specialist_technocracy_technology_inflation_society:0 "Teknolojik Ilerleme - Toplum"
+ specialist_technocracy_technology_inflation_society_desc:0 "Her alanda onemli bir gelisme gordukten sonra, efendimizden cabalarimizi tek bir sektore odaklama yonunde bir direktif aldik."
+
+ specialist_technocracy_technology_inflation_engineering:0 "Teknolojik Gelisme - Muhendislik"
+ specialist_technocracy_technology_inflation_engineering_desc:0 "Her alanda onemli bir gelisme gordukten sonra, efendimizden cabalarimizi tek bir sektore odaklama yonunde bir direktif aldik."
+
+ ## Event Chain - Destructive Research
+ subject.2055.title:0 "Yikici Arastirma"
+ subject.2055.desc:0 "[targeted_planet.GetName] tarihinde, kolonilerimiz icin gezegenin yapisini nasil iyilestirebilecegimizi gormek amaciyla gezegenin yapisi hakkinda onemli arastirmalar yurutuyoruz. Son gelismeler ne yazik ki ters gitti; zehirli atiklar genis arazi alanlarini etkileyerek buralari tamamen yasanmaz hale getirdi.\n\nHesaplamalarimiz bunun yalnizca tek bir olay olmadigini ve bu kapsamli gezegen arastirmalari devam ettigi surece bu felaketlerden daha fazlasinin meydana gelme ihtimalinin yuksek oldugunu gosteriyor."
+ subject.2055.a:0 "Simdilik devam edecegiz."
+ subject.2055.a.tt:0 "[targeted_planet.GetName] uzerinde daha fazla yan etki gorulme olasiligi cok yuksektir."
+ subject.2055.b:0 "Bunu cozene kadar arastirmayi erteleyin."
+
+ subject.2060.title:0 "Yikici Arastirma - Kisir Kriz"
+ subject.2060.desc:0 "[targeted_planet.GetName] uzerindeki arastirmamizin neden oldugu zehirli atiklarin bir yan etkisi olarak, orada gelisen bazi bitki ve hayvan yasaminin neslinin tukendigi ve gezegendeki bircok fauna ve flora icin zincirleme bir sorun reaksiyonuna neden oldugu goruluyor. Ne kadar beklenmedik olursa olsun, [targeted_planet.GetName]'de yasayanlar cok sukur bundan cogunlukla zarar gormediler, ancak bu onlar icin hayati zorlastirdi."
+ subject.2060.a:0 "O zaman halledilemeyecek kadar buyuk bir sorun degil."
+ subject.2060.a.tt:0 "[targeted_planet.GetName] uzerinde daha fazla yan etki gorulme olasiligi onemli."
+ subject.2060.b:0 "Bu yeterince uzun surdu, deneyleri sonlandirin."
+
+ subject.2065.title:0 "Yikici Arastirma - Okyanus Krizi"
+ subject.2065.desc:0 "Orijinal tahminlerimiz umdugumuz kadar kesin degildi ve [targeted_planet.GetName] ile ilgili son gelismeler umdugumuzdan daha da ters gitti. Orijinal zehirli atik zaten gezegendeki suya yayilmisti ve yakinlardaki karayi da etkilemisti.\n\nBuyuk su ve toprak parcalarinin yasanmaz hale gelmesiyle kolonilerimiz kendi guvenlikleri icin uzaklasmak zorunda kaldi."
+ subject.2065.a:0 "Bu noktada geri donmek icin cok gec."
+ subject.2065.a.tt:0 "[targeted_planet.GetName] uzerinde daha fazla yan etki gorulme olasiligi yuksektir."
+ subject.2065.b:0 "Gec olmasi hic olmamasindan iyidir, bunu sonlandirmaliyiz."
+
+ subject.2070.title:0 "Yikici Arastirma - Erimis Kriz"
+ subject.2070.desc:0 "[targeted_planet.GetName]'daki kabuktan erimis lavin ciktigina dair bir rapor aldik. Gorunuse gore gezegende yapilan son arastirmalar, son aylarda depremlerin siradan hale gelmesine neden olacak kadar dengesiz hale geldi ve insanlar oradaki bilim adamlarina olan guvenlerini kaybetmeye basladi.\n\nHer acidan, bilim adamlarimiz artik hem mecazi hem de gercek anlamda dibe vurdugumuzdan eminler."
+ subject.2070.desc_gestalt:0 "Gorunuse gore [targeted_planet.GetName] uzerinde yaptigimiz son arastirma gezegende daha da fazla yan etkiye neden oldu. Kolonilerimizden birinin yakininda meydana gelen kucuk bir depremin ardindan, erimis kayalar ve gazlar aniden yeryuzunden fiskirdi ve kontrol altinda tuttugumuz durumu bir felakete donusturdu.\n\nEn son felaketlerin tumu [targeted_planet.GetName]'de meydana geldiginde, hesaplamalarimiz su ana kadar en kotusunu gordugumuzu tahmin ediyor."
+ subject.2070.a:0 "En azindan daha kotuye gidemez."
+
+ # Modifiers & Deposits
+ specialist_technocracy_reduced_research:0 "Engellenen Arastirma"
+ specialist_technocracy_reduced_research_desc:0 "Gecmiste gezegene ciddi zararlar vermis oldugundan, gezegendeki bilimsel ilerleme daha guvenli bir sekilde ilerleyebilmek icin gecici olarak durduruldu."
+
+ d_technocracy_toxic_waste_blocker:0 "Zehirli Atik"
+ d_technocracy_toxic_waste_blocker_desc:0 "Gezegenin yapisal butunlugu uzerine yapilan arastirmalarin neden oldugu zehirli bir corak arazi. Soguk kalpli bilim insanlari bunun gezegende yasayanlari nasil etkileyecegiyle ilgilenebilirler."
+
+ d_technocracy_barren_lands_blocker:0 "Corak Topraklar"
+ d_technocracy_barren_lands_blocker_desc:0 "Onemli miktarda fauna ve floranin yok edilmesinin ardindan, orijinal zehirli atiklarin gezegende biraktigi corak topraklar."
+
+ d_technocracy_toxic_ocean_blocker:0 "Zehirli Su"
+ d_technocracy_toxic_ocean_blocker_desc:0 "Gezegendeki suyun onemli bir kismi gezegendeki zehirli atiklardan etkilendi, bu atiklar yakinlardaki topraklara inanilmaz derecede zarar verdi ve orayi eskiden orada yasayanlar icin yasanmaz hale getirdi."
+
+ d_technocracy_molten_waste_blocker:0 "Erimis Atik"
+ d_technocracy_molten_waste_blocker_desc:0 "Gezegendeki kayda deger bir depremin ardindan yerden erimis lav ortaya cikti ve yakindaki kolonilerin coguna anlatilmamis hasara neden oldu."
+
+ ## Event Chain - Experiments!
+ subject.2105.title:0 "Deneysel Arastirma"
+ subject.2105.desc:1 "[overlord_empire.GetName]'dan gelen surekli talep akisi isiginda arastirma cabalarimiz her zamankinden daha onemli hale geliyor. Bilim adamlarimizin bircogu bu baskiyla mucadele ediyor, ancak deha pariltilari ve ara sira sasirtici buluslar goruyoruz.\n\nBunlarin en sonuncusu, bolumlerimizden birinin ustlenmesi icin bir dizi cesur deney tasarlayan [targeted_scientist.GetName]'den gelebilir. Tek sorun, canli [Root.GetSpeciesNamePlural] uzerindeki deneylerin tekliflerinin her birinin bir parcasi olmasi."
+ subject.2105.desc_gestalt:0 "Arastirma ciktilarimizi gelistirmemizi istedikleri icin [overlord_empire.GetName]'dan daha fazla talep aldik. Efendimizin beklentilerini nasil karsilayabilecegimizi anlamak icin cesitli hesaplamalar yapildi ve sureclerimizi bunu saglayacak sekilde ayarlamanin bir yolunu buldugumuza inaniyoruz.\n\nAncak bunu basarmak icin dronlarimiz ve ortak sinir agimiz uzerinde birkac deney yapmamiz gerekecek. Onemli bir risk soz konusu olacaktir."
+ subject.2105.a:0 "Sponsor olacagiz." # Non-Gestalt yes
+ subject.2105.b:0 "Kapat sunu." # Non-Gestalt no
+ subject.2105.c:0 "Devam edelim." # Gestalt yes
+ subject.2105.d:0 "Benligimizden taviz veremeyiz." # Gestalt no
+
+ subject.2110.title:0 "Arastirma Icin Her Sey"
+ subject.2110.desc:0 "[Root.Capital.GetName] tarihinde yerlesim bolgelerinden birinden [targeted_scientist.GetName] ikametgahina iliskin bir rapor aldik. Yerel kolluk kuvvetleri bolgede birkac [Root.GetSpeciesNamePlural]'nin (basarisiz olsa da korkunc gorunen deneylerin bir parcasi) kalintilarini buldu.\n\nBize, bir sekilde tum sensorlerden kacan [targeted_scientist.GetName]'yi kimsenin takip edemedigi soylendi."
+ subject.2110.a:0 "Belki o zaman daha iyiydi."
+
+ subject.2112.title:0 "Deneysel Arastirma"
+ subject.2112.desc:0 "[subject_empire.GetName]'dan bize haberler ulasti; iddiaya gore kendi turleri uzerinde ciddi deneylere basladilar ve cogu zaman feci sonuclar elde edildi. Yerel elcimiz acikca mudahale etmemizi talep etmese de, iletisimlerinde bu kesinlikle ima ediliyor."
+ subject.2112.desc_gestalt:0 "[subject_empire.GetName]'un kendi turu uzerinde ciddi deneylere basladigi haberi bize ulasti, ancak hangi nedenle oldugu belli degil. Kendilerine verebilecekleri zarar disinda, devam etmelerine izin verilmesinde herhangi bir risk ongormuyoruz."
+ subject.2112.a:0 "Onlarin ic islerine karismak bize dusmez."
+ subject.2112.b:0 "Kapat sunu."
+
+ subject.2115.title:0 "Arastirma Reddedildi"
+ subject.2115.desc:0 "Derebeyimizden bir elci, yakin zamanda [Root.Capital.GetName]'de baslatilan [Root.GetSpeciesAdj] deneylerine ve testlerine son verilmesi yonunde acik emirler getirdi. Mesajda bunun nedeni konusunda ozel bir neden belirtilmezken, anlami acikti."
+
+ subject.2120.title:0 "Arastirma Kabul Edildi"
+ subject.2120.desc:0 "Efendimiz [overlord_empire.GetName]'den herhangi bir iletisim alamamis olsak da, yakin zamanda baslattigimiz arastirmanin farkindalar ve hicbir sekilde mudahale etmemeyi secmisler gibi gorunuyor.\n\nPlanlarimizda ilerlemeye devam ederek, bundan sonra hangi deneyleri yapacagimizi bulmamiz gerekiyor. Bir tasarim ne kadar riskli ve muhtemelen zararli olursa, imparatorlugumuza getirecegi uzun vadeli faydalar da o kadar fazla olur."
+ subject.2120.a:0 "Uygun deneyleri taahhut edecegiz."
+ subject.2120.a.tt:0 "Daha riskli deneylere devam edecegiz."
+ subject.2120.b:0 "Daha hafif testler yapin."
+ subject.2120.b.tt:0 "Daha guvenli deneylere devam edecegiz."
+
+ subject.2125.title:0 "Deneysel Basarisizlik"
+ subject.2125.desc:0 "Sonucta yaptigimiz bircok deney basarisizlik ve hayal kirikligindan baska bir seyle sonuclanmadi. Hicbir sey olmasa bile gelecekte ne yapmamamiz gerektigini ogrendik."
+
+ subject.2130.title:0 "Deneysel Basari"
+ subject.2130.desc:0 "Deneylerimizin cogu sonunda meyvesini verdi ve bazi beklenmedik ogrenmelere yol acti. Hatta test deneklerinin cogu hayatta kaldi ve iyi durumda gorunuyorlar, yani genel olarak bakildiginda bu oldukca basarili sayilabilir."
+ subject.2130.a:0 "Harika bir haber."
+
+ subject.2135.title:0 "Deneysel Basari"
+ subject.2135.desc:0 "Bazilari maliyetin beklenenden daha yuksek oldugunu soylese de, bircok denememizde dizginlenemeyen bir basari ile karsilastik. Bircok ilginc ve beklenmedik sonucla, tahminlerimizin gosterdiginden cok daha fazlasini ogrendik."
+ subject.2135.a:0 "O halde odemeye deger bir bedel."
+
+ subject.2140.title:0 "Beklenmeyen Mutasyonlar"
+ subject.2140.desc:0 "Pek cok deneyimiz, test deneklerimizde bazi ilginc mutasyonlara yol acti; bunlar, grotesk ve korkunctan, fizik veya kisiliklerinde sinirli degisikliklere kadar uzaniyordu. Beklenmedik bir surpriz olarak gelen sey, bu degisikliklerin laboratuvarlarimizin otesine gecerek imparatorlugumuzun geri kalanini etkilemeye baslamasiydi."
+ subject.2140.a:0 "Ne kadar ilginc..."
+
+ subject.2145.title:0 "Karistir ve Eslestir"
+ subject.2145.desc:0 "Ilk deneylerimizin cogu basarisizlikla sonuclandi; oyle ki, tasarimlarin bircogu uzerinde yeniden calisip yeniden denemek zorunda kaldik. Yeniden tasarlanan alisilmadik senaryolarimizdan biri, deneye konu olan bir [targeted_species.Species.GetAdj]'yi tanitti. Beklentiler dusuktu ama beklenmedik bir basari elde edildi. Bu zaferi elde ettikten sonra iki turumuz uzerinde deneyler yapmaya devam ettik."
+ subject.2145.a:0 "Tam olarak bekledigimiz gibi olmasa da yine de ilginc."
+ subject.2145.a.tt:0 "§Y100§! £pop£ §H[Root.Species.GetName] Pops§! ve §Y100§! £pop£ §H[targeted_species.Species.GetName] Pops§! birleserek §Y100§! £pop£ §H[new_species.Species.GetName] Pops§!"
+
+ subject.2150.title:0 "Deneysel Basarisizlik"
+ subject.2150.desc:0 "$subject.2125.desc$"
+
+ ### General
+ ## Event Chain - Overlord Tourist Disagreements
+ subject.3005.title:0 "Evde Sorun"
+ subject.3005.desc:0 "[overlord_empire.GetName]'dan cok sayida insan, biz onlarin konusu olduktan sonra, kulturumuze ve insanlarimiza ilgi duyduklarini ifade ederek dunyalarimizi ziyaret etmeye basladi. Ilk basta bunun hepimiz icin iyi bir sey olacagini dusunmustuk, ancak son zamanlarda yerel halk ile [overlord_empire.GetAdj] ziyaretcileri arasindaki catismalarin arttigini goruyoruz - imparatorlugumuz hakkinda bazi yanlis kanilara sahipler gibi gorunuyorlar ve kabaliklarini hakli cikarmak icin [overlord_empire.GetAdj] kulturunu ve ideallerini kullanma egilimindeler."
+ subject.3005.a:0 "Iki imparatorlugumuz zamanla birlikte gelismeyi ogrenecek."
+ subject.3005.b:0 "Sivil seyahati kisitlayin."
+
+ subject.3010.title:0 "[subject_empire.Capital.GetName] ile ilgili anlasmazliklar"
+ subject.3010.desc:0 "[subject_empire.GetName]'nin baskenti [subject_empire.Capital.GetName]'yi ziyaret eden bazi insanlarimizdan sikintili haberler aldik. [subject_empire.GetName] rejimi onlara, gezegeni derhal bosaltmalari talimatini verdi, zira sivillerimiz, iddia edilen birkac catismanin ardindan imparatorluklarinda artik hos karsilanmiyor."
+ subject.3010.a:0 "Oyle ya da boyle sinirlar acik kalacak."
+ subject.3010.b:0 "Insanlarimiz uslu duramiyorsa evde kaliyor."
+
+ subject.3015.title:0 "Sinirlari Ac"
+ subject.3015.desc:0 "Gorunuse gore efendimiz durumu duymus ve bu konudaki tutumlarini acikliga kavusturmak icin burokrat ve askerlerden olusan kucuk bir birlik gondermis. Ya sivillere sinirlari bariscil bir sekilde acacagimizi ya da aramizdaki sinirlari zorla acik tutacaklarini acikca belirtiyorlar."
+ subject.3015.a:0 "Ugrunda savasilacak kadar onemli degil."
+
+ subject.3020.title:0 "Ayricalikli Konu"
+ subject.3020.desc:0 "Gorunuse gore efendimiz durumu duymus ve sinirlarimizi [overlord_empire.GetAdj] sivil seyahatine kapatma kararimizi kabul etmeyi secmis. Yoneticilerimizden bazilari bunun diplomatik bir olaya yol acabileceginden korktu ancak bu sefer kil payi kurtulmus gibi gorunuyor."
+ subject.3020.a:0 "Umdugumuzdan daha iyi sonuc verdi."
+
+ # Modifiers
+ specialist_overlord_frustrated_population:0 "Yerel Catismalar"
+ specialist_overlord_frustrated_population_desc:0 "Ziyaretciler yerel gelenek ve normlari bu dunyadaki gunluk yasami bozacak kadar goz ardi ediyor."
+
+ ## Event Chain - Pilgrimages
+ subject.3055.title:0 "[overlord_empire.Capital.GetName] gunu hacilar"
+ subject.3055.desc:0 "[subject_empire.GetName]'dan bir grup hacinin uzayimiza dogru ilerledigi haberi bize ulasti. Gorunuse gore [overlord_empire.GetName]'nin anavatanlari icin bazi dini oneme sahip olduguna inaniyorlar. Dini inanclarinin ayrintilari belirsiz kalsa da oldukca iyi huylu turistler ve burada kalmalari hakkinda sadece iyi seyler duyduk."
+ subject.3055.a:0 "Bir iyi niyet gosterisi gibi gorunuyor."
+
+ subject.3060.title:0 "Siviller Geri Dondu"
+ subject.3060.desc:0 "[overlord_empire.GetName]'de [overlord_empire.Capital.GetName]'ye seyahat eden bir grup sivil, sonunda tanistiklari insanlarla ve nasil bir seyle ilgili hikayeler ve hikayelerle geri dondu. Gorunen o ki halkimiz ziyaretleri sirasinda sasirtici derecede iyi muamele gordu ve simdi cok daha fazlasi oraya bizzat seyahat etmekle ilgileniyor. Efendimiz uzerinde biraz nufuz sahibi olsaydik, bu kulturel alisverisleri daha sik hale getirebilirdik."
+ subject.3060.a:0 "Gelecekteki iliskilerin temeli."
+ subject.3060.b:0 "Kisa sureli bir cilginliktan baska bir sey degil."
+
+ subject.3065.title:0 "Daha Yakin Bir Bag"
+ subject.3065.desc:0 "Buraya gelen orijinal hacilar grubu sadece dost canlisi ve iyi niyetli degildi, ayni zamanda [subject_empire.GetName] kaynaklarinin bir kismini bunu daha kalici bir iliskiye donusturmek icin harcamis gibi gorunuyor, hacilara duzenli olarak yolumuzu gonderecekleri bir iliski."
+ subject.3065.a:0 "Bunu duymak guzel."
+
+ subject.3070.title:0 "Hac Yolculugunun Sonu"
+ subject.3070.desc:0 "[overlord_empire.Capital.GetName] tarihinde kabul ettigimiz hacilar grubuna iyi davranilmasina ve konaklamalarindan memnun gorunmelerine ragmen, [subject_empire.GetName]'nin gelecekte bu tur seyahatlere kisitlamalar getirdigini duyduk."

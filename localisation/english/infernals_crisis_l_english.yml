@@ -1,0 +1,446 @@
+﻿l_english:
+
+# Ascension Perk
+ap_galactic_hyperthermia: "Galaktik Hipertermi"
+ap_galactic_hyperthermia_desc: "Evren atesle basladi ama soguyarak karanlik ve dusmanca bir yere donustu. Gelismek icin, baskalari yok olsa bile bizim isiyi artirmamiz gerekiyor."
+must_be_infernals: "$TRIGGER_FAIL$Nufusumuzun Termofillerden olusmasini gerektirir."
+
+# UI
+entropy_crystals: "Kristalize Entropi"
+entropy_crystals_name: "$entropy_crystals$:"
+entropy_crystals_value: "£entropy_crystals£ $VAL|0$"
+entropy_crystals_gaining: "Daha fazla £entropy_crystals£ §Y$entropy_crystals$§! kazanmak icin §HKriz Hedefleri§!'yi tamamlayin."
+entropy_crystals_desc: "Bu puruzlu, parildayan ham enerji matrisi bir sekilde kararlidir; yakit olarak tasinmaya veya ekipmana gomulmeye yetecek kadardir."
+mod_country_base_entropy_crystals_produces_add: "Aylik £entropy_crystals£ $entropy_crystals$"
+entropy_crystals_crisis_objective: "$menace_crisis_objective$"
+entropy_crystals_crisis_objective_gained: "Kazanilan £entropy_crystals£"
+entropy_crystals_crisis_objective_reward: "$REWARD$"
+entropy_crystals_crisis_objective_progress: "Bu Kriz Hedefinden £entropy_crystals£ $AMOUNT$ kazandik."
+entropy_crystals_crisis_level_locked: "Bu seviyenin kilidini acmak icin gereklidir:\n" # remove?
+entropy_crystals_crisis_level_unlocked: "$LEVEL$'da su odulleri alirsiniz:\n"
+entropy_crystals_crisis_level_desc: "Kriz seviyelerinde ilerlemek icin $entropy_crystals$ biriktirin ve §Y$galactic_crucible_4$§! insa edin."
+entropy_crystals_crisis_level_unlock: "£entropy_crystals£ §Y$CURRENCY$§! $entropy_crystals$ var"
+entropy_crystals_current_value: "Mevcut Deger: §Y$VALUE|0$§!"
+entropy_crystals_crisis_description_title: "$ap_galactic_hyperthermia$"
+entropy_crystals_crisis_description: "$menace_crisis_description_intro$\n\nEnerjiyi manipule etmenin yeni bir yolu, gucumuzu buyuk olcude artirmamiza olanak taniyacak. Bu cagi ateslemek icin yildizlarin atesinden yararlanmamiz gerekecek."
+entropy_crystals_crisis_howto_title: "Guc Kaynagi"
+entropy_crystals_crisis_howto: "§HKriz Hedeflerini§! takip etmek, $galactic_crucible_4$'yi yukseltmek ve bir sonraki Kriz Seviyesinin kilidini acmak icin kullanilabilen £entropy_crystals£ §H$entropy_crystals$§! uretir."
+
+# Level
+crisis_hyperthermia_already_ongoing: "Baska bir imparatorluk simdiden galaktik cekirdegin kontrolunu ele geciriyor."
+crisis_hyperthermia_already_happened: "Baska bir imparatorluk zaten galaktik cekirdegi kontrol ediyor ve galaksiyi yeniden sekillendiriyor."
+crisis_hyperthermia_level_1: "§REndise§!"
+crisis_hyperthermia_level_1_desc: "$crisis_level_1_desc$"
+crisis_hyperthermia_lv1_tt: "£trigger_yes£ §Y$INF_CRISIS_ENTROPY$§! Ozel Projesini tamamladi"
+crisis_hyperthermia_lv1_req_tt: "£trigger_no£ §Y$INF_CRISIS_ENTROPY$§! Ozel Projesini tamamladi"
+crisis_hyperthermia_level_2: "§RRisk§!"
+crisis_hyperthermia_level_2_desc: "$crisis_level_2_desc$"
+crisis_hyperthermia_lv2_tt: "£trigger_yes£ §Y$galactic_crucible_0$§! Megayapisini insa etti ve onu §Y$galactic_crucible_1$§!'ye yukseltti"
+crisis_hyperthermia_lv2_req_tt: "£trigger_no£ §Y$galactic_crucible_0$§! Megayapisini insa etti ve onu §Y$galactic_crucible_1$§!'ye yukseltti"
+crisis_hyperthermia_level_3: "§RTehlike§!"
+crisis_hyperthermia_level_3_desc: "$crisis_level_3_desc$"
+crisis_hyperthermia_lv3_tt: "£trigger_yes£ §Y$galactic_crucible_1$§! Megayapisini yukseltti"
+crisis_hyperthermia_lv3_req_tt: "£trigger_no£ §Y$galactic_crucible_1$§! Megayapisini yukseltti"
+crisis_hyperthermia_level_4: "§RFelaket§!"
+crisis_hyperthermia_level_4_desc: "$crisis_level_4_desc$"
+crisis_hyperthermia_lv4_tt: "£trigger_yes£ §Y$galactic_crucible_2$§! Megayapisini yukseltti"
+crisis_hyperthermia_lv4_req_tt: "£trigger_no£ §Y$galactic_crucible_2$§! Megayapisini yukseltti"
+crisis_hyperthermia_dec_lv4_tt: "£trigger_yes£ §Y$INF_CRISIS_ENTROPY_EVIL$§! Ozel Projesini tamamladi"
+crisis_hyperthermia_lv4_dec_req_tt: "£trigger_no£ §Y$INF_CRISIS_ENTROPY_EVIL$§! Ozel Projesini tamamladi"
+crisis_hyperthermia_level_5: "§RVarolussal Tehdit§!"
+crisis_hyperthermia_level_5_desc: "$crisis_level_5_desc$"
+crisis_hyperthermia_lv5_tt: "£trigger_yes£ §Y$galactic_crucible_3$§! Megayapisini yukseltti"
+crisis_hyperthermia_lv5_req_tt: "£trigger_no£ §Y$galactic_crucible_3$§! Megayapisini yukseltti"
+
+# MPerks Level 1
+menp_hyperthermia_crystals: "$entropy_crystals$"
+menp_hyperthermia_crystals_desc: "§Y$entropy_crystals$§! kontrollu enerji istikrarsizlastirmasinda bir donum noktasina isaret ediyor. Bu degisken kaynak emrimizdeyken galaktik duzenin kendisini yeniden sekillendirebiliriz."
+unlocks_entropy_objectives: "§HKriz Hedefleri§! tamamlanarak £entropy_crystals£ §Y$entropy_crystals$§! birikimine izin verilir."
+menp_hyperthermia_harnessing: "Entropiden Yararlanma"
+menp_hyperthermia_harnessing_desc: "§Y$entropy_crystals$§! sentezini sektorumuze entegre etmek, teknik odagimizi stratejik hedeflerle hizalayarak bu degisken kaynagin daha verimli kullanilmasina olanak tanir."
+unlocks_entropy_edict: "§HKilidi Acar Fermani:§! $edict_entropy_harnessing$"
+menp_hyperthermia_crucible: "Galaktik Pota"
+menp_hyperthermia_crucible_desc: "Onerilen bu Pota, yildiz entropisinden yararlanmak icin merkezi bir motor gorevi gorecek. Onu kristallestirme ve tasima yetenegi sayesinde Pota, atesli gucumuzun bir isareti haline gelebilir ve onu yildizlara yayabilir."
+unlocks_galactic_crucible: "§H$UNLOCKS_MEGASTRUCTURE$:§! $galactic_crucible_0$"
+
+# MPerks Level 2
+menp_hyperthermia_conc_entropy: "Konsantre Entropi"
+menp_hyperthermia_conc_entropy_desc: "$entropy_conduit_plural$ bu asamada gucumuzu genisletmek icin hayati onem tasiyor. Pota uretiminin arttirilmasi, daha parlak, yakici bir gelecege dogru yuruyusumuzu hizlandiracaktir."
+unlocks_conduit_spawn: "§H$UNLOCKS_SHIP_TYPE$:§! $entropy_conduit$ \n- §Y$entropy_conduit_plural$§!, §Y$galactic_crucible_4$§! tarafindan otomatik olarak yaratilir ve yakindaki yildiz sistemlerine seyahat eder. \n- Hedeflenen sistemdeki koloniler bonus alir. \n- Dusmanlari birkac gun boyunca etkisiz hale getiren £ship_xl_slot£ §Y$LENS_FLARE_BEAM$§! silahiyla donatilmistir. \n\n"
+menp_hyperthermia_radiant: "Isildayan Hirslar"
+menp_hyperthermia_radiant_desc: "Galaksiyi atesleyen kivilcim olmak, ikinci bir tahminde bulunmaya veya burokrasiye zaman birakmaz. Sayisiz sistemi yeniden sekillendirerek zaman kaybetmeyi goze alamayiz. Hedeflerimize ulasmak icin insaat kapasitemizi onemli olcude artirmaliyiz."
+menp_hyperthermia_ignition: "Zorla Atesleme"
+menp_hyperthermia_ignition_desc: "Bazen daha fazla zorlamak yeterli olmuyor. Teknolojimizi bir sonraki seviyeye tasimali ve potansiyelinin tamamini kullanmaliyiz. Korumalari en aza indirmenin ve ciktiyi en ust duzeye cikarmanin zamani geldi."
+unlocks_crucible_overclocking: "§Y$galactic_crucible_1$§! §HMegastructure§!'nin 'hiz asirtmasini' etkinlestirir."
+
+# MPerks Level 3
+menp_hyperthermia_cruiser: "$ember_cruiser$"
+menp_hyperthermia_cruiser_desc: "En son teknolojiyle donatilmis bu gemiler, ucucu isi akisini yonlendirilmis imhaya donusturerek dusmanlarimizi komurlesmis kullere donusturur."
+unlocks_ember_cruiser: "§H$UNLOCKS_SHIP_TYPE$:§! $ember_cruiser$"
+menp_hyperthermia_flames: "yutan alevler"
+menp_hyperthermia_flames_desc: "Hayal ettigimiz utopya, hedeflerimize karsi muhalefete yer birakmiyor. Bizi durdurmaya calisanlar, direnisin ana dunyalarina ates yagmuruyla karsilik verecegini hemen ogrenecekler."
+unlocks_firestorm_stance: "§HDunyalastirmanin Kilidini Acar:§! $pc_volcanic$ \n§HBombardiman Durusunun Kilidini Acar:§! $bombardment_firestorm$\n\n"
+menp_hyperthermia_coronal: "Koronal Havalandirma"
+menp_hyperthermia_coronal_desc: "$entropy_conduit_plural$ urunumuz su anda stabil kalabilmek icin buyuk isiyi dagitiyor. Bu isiyi cevredeki alana dagitarak $entropy_conduit_plural$'yi dusmanlarimiza karsi yikici silahlara donusturebiliriz."
+unlocks_conduit_damage: "§Y$entropy_conduit_plural$§! dusman gemilerine ve istasyonlarina pasif hasar verir. \n\n"
+
+# MPerks Level 4
+menp_hyperthermia_reactors: "Heliofuzyon Reaktorleri"
+menp_hyperthermia_reactors_desc: "Askeri teknolojide §Y$entropy_crystals$§!'yi kullanmak, benzersiz guce sahip tahrik sistemlerinin kilidini acar. Gemilerimiz yildizlarin uzerinde daha once hic olmadigi kadar parlayacak."
+menp_hyperthermia_solarflare: "Yapay Gunes Patlamasi"
+menp_hyperthermia_solarflare_desc: "Galaksinin bazi kisimlarinin kavrayisimizin otesinde oldugu bir donem vardi. Bu yanilsama sona eriyor. Yakinda, $entropy_conduit_plural$'mizin suruleri yildizlari dolduracak ve bize karsi cikan herkese kalibre edilmis bir yikim getirecek."
+unlocks_conduit_borders: "§Y$entropy_conduit_plural$§! siniri otomatik olarak gecerek dusman bolgesine girer. \n\n"
+menp_hyperthermia_armada: "Alevli Armada"
+menp_hyperthermia_armada_desc: "Galaksi bize karsi guclenirken seferberlik zorunlu hale geliyor. Artik her vatandasin, yukselisimizin alevlerini korukleyerek enerji cephesinin surdurulmesine katkida bulunmasi gerekiyor."
+unlocks_blazing_navalcap: "§Y[GetAlloyProducerPlural]§! ve §Y[GetResearcherPlural]§! artis £navy_size£ §Y$MOD_COUNTRY_NAVAL_CAP_ADD$§!.\n\n"
+
+# MPerks Level 5
+menp_hyperthermia_battleship: "$ember_battleship$"
+menp_hyperthermia_battleship_desc: "Galaksiyi yutmak uzere olan ates firtinasi kadar sicak silah namlulariyla bu buyuk gemiler, Crucible'in etrafindaki savunma kuvvetlerimizin buyuk kismini olusturacak."
+unlocks_ember_battleship: "§H$UNLOCKS_SHIP_TYPE$:§! $ember_battleship$ \n- £ship_xl_slot£ §Y$LENS_FLARE_BEAM$§! silahini donatabilir."
+menp_hyperthermia_critical_mass: "Kritik Kutle"
+menp_hyperthermia_critical_mass_desc: "Bir yildizin dis kabugundaki entropik aktivitenin artmasi, yildizin bir radyasyon dalgasi yaymasina neden olur. Bu, tum sistemlerin daha hizli isinmasina neden oluyor."
+unlocks_conduit_boost: "§Y$entropy_conduit_plural$§! yakalanan sistemlerin miktarina bagli olarak guclenir.\n\n$hyperthermia_map_perc$\n\n"
+hyperthermia_map_perc: "Galaksinin §G20%§!'si: $TABBED_NEW_LINE$- $entropy_conduit_plural$ yakindaki kolonilere zarar verir $TABBED_NEW_LINE$- Etkilenen koloniler yavas yavas kaybeder £pop£ $POPS$ $TABBED_NEW_LINE$- Yalnizca §YTermofil§! turu olmayan imparatorluklari etkiler $TABBED_NEW_LINE$- Gerekli sistemler: §Y[root.hyperthermia_own_systems_var]§!/§Y[root.hyperthermia_systems_var]§!"
+menp_hyperthermia_ammunition: "Infuze Muhimmat"
+menp_hyperthermia_ammunition_desc: "Muhimmat tasariminda bir iyilestirme: Standart muhimmat artik mikro olcekli entropi cekirdekleriyle guclendirildi ve carpisma aninda dengesiz termal dalgalanmalar ortaya cikti. Sonuc, belirgin sekilde artan yikimdir."
+
+# Misc
+entropy_crystals_deficit: "$entropy_crystals$ Kitlik"
+edict_entropy_harnessing: "Entropiden Yararlanma"
+edict_entropy_harnessing_desc: "$entropy_crystals$ uretimini altyapimiza entegre etmek, teknik becerilerimizden tam anlamiyla yararlanmamiza ve bu degisken yeni kaynagi tam potansiyeliyle kullanmamiza olanak tanir."
+mod_planet_technician_entropy_crystals_produces_add: "£entropy_crystals£ §Y$entropy_crystals$§!, £job_technician£ [GetTechnician]'den"
+mod_shipsize_ember_cruiser_weapon_damage: "$MOD_SHIP_WEAPON_DAMAGE$ ($ember_cruiser$)"
+mod_shipsize_ember_battleship_weapon_damage: "$MOD_SHIP_WEAPON_DAMAGE$ ($ember_battleship$)"
+mod_conduit_spawnrate_add: "£time£ $entropy_conduit$ Insaat Suresi"
+mod_conduit_spawnrate_switch: "$entropy_conduit$ Insaat: §REngelli§!"
+mod_conduit_spawnrate_switch_short: "§RDevre Disi Birakir $entropy_conduit$ Insaat§!"
+mod_shipsize_ember_cruiser_speed_mult: "$MOD_SHIP_SPEED_MULT$ ($ember_cruiser$)"
+mod_shipsize_ember_battleship_speed_mult: "$MOD_SHIP_SPEED_MULT$ ($ember_battleship$)"
+ENTROPY_WORMHOLE: "$NATURAL_WORMHOLE_GALACTIC$"
+BYPASS_ENTROPY_WORMHOLE: "$ENTROPY_WORMHOLE_GALACTIC$"
+BYPASS_DESC_UNKNOWN_ENTROPY_WORMHOLE: "Daha once boyle bir olusum gormemistik"
+ENTROPY_WORMHOLE_GALACTIC: "Garip Solucan Deligi"
+ENTROPY_WORMHOLE_DESC: "Bu sistem $DEST|Y$'a bagli bir §YWormhole§! iceriyor"
+ENTROPY_WORMHOLE_DESC_UNEXPLORED: "Bu sistem bir §Rkesfedilmemis§! §YSolucan deligi§! iceriyor"
+ENTRY_BYPASS_ENTROPY_WORMHOLE: "$BYPASS_TYPE$"
+EXIT_BYPASS_ENTROPY_WORMHOLE: "$BYPASS_TYPE$'dan cik"
+personality_hyperthermia_empire: "termarsi"
+personality_hyperthermia_empire_desc: "Thermarchic imparatorlugu enerjiyi, entropiyi ve yildiz atesini yucelten bir ideoloji tarafindan yonetiliyor. Fethetmiyorlar - dagliyorlar, galaksiyi isi ve iradeyle sekillendiriyorlar."
+triggered_opinion_hyperthermia_empire: "$personality_hyperthermia_empire$ Imparatorluk"
+mod_job_metallurgist_naval_cap_add: "£mod_country_naval_cap_add£ $MOD_COUNTRY_NAVAL_CAP_ADD$, £job_foundry£ [GetAlloyProducer] Islerinden"
+crisis_thermophile_adaptation: "Termofilik Adaptasyon"
+crisis_thermophile_adaptation_desc: ""
+crisis_conduit_stop: "$mod_conduit_spawnrate_switch$" # modifier is hidden
+crisis_conduit_stop_desc: ""
+
+sm_gravitational_centrifuge: "Yercekimi Santrifuju"
+sm_gravitational_centrifuge_desc: "Bu yapi, atik malzemeyi molekuler duzeyde parcalamak icin guclu yercekimsel gradyanlardan yararlanarak daha sonra kullanilmak uzere kristallestirilebilen entropik bir plazma olusturur."
+gravitational_centrifuge_tt: "Kriz Hedefini Tamamlar §H$crisobj_entropy_starbase_name$§!"
+requires_multiple_stars_or_or_bh: "§RYa bir §Ybinary§!, §Ytrinary§! sistemi ya da bir §Y$pc_black_hole$§!.§! gerektirir"
+
+# Conduit Starforming
+crisis_conduit_buff: "Yildiz Denetimi"
+crisis_conduit_buff_desc: "Yerel yildizin atmosferi hizli degisimler geciriyor ve bu da sistem capinda siddetli gunes patlamalarina neden oluyor. Bu baskalari icin felaket olsa da bizim gelismemiz icin mukemmel."
+TERRAFORM_ORDER: "Yildizi Donustur"
+TERRAFORM_ORDER_DESC: "Hedeflenen yildizi yavasca §Y$pc_m_giant_star$§!.\n\n$TERRAFORM_ORDER_CLICK_DESC$'ye donusturecek"
+TERRAFORM_ORDER_RESEARCH: "Kristallestirilmis Entropinin bilesik enerji potansiyelini kullanarak, daha kucuk yildizlar kudretli Kirmizi Devlere genisletilebilir."
+FLEETORDER_TERRAFORM_BUTTON: "$TERRAFORM_ORDER$"
+FLEETORDER_TERRAFORM: "Starforging $PLANET|Y$ ($PROGRESS|Y%0$)"
+FLEETORDER_BOOST_STAR: "Yildizi Tutustur"
+CAN_NOT_TERRAFORM_STAR: "$TRIGGER_FAIL$Birincil yildiz olmali."
+CAN_NOT_CRISIS_TERRAFORM_STAR_CLASS: "$TRIGGER_FAIL$Donusum icin gecersiz yildiz sinifi."
+CAN_NOT_CRISIS_TERRAFORM_STAR_MEGASTRUCTURE: "$TRIGGER_FAIL$Yorungedeki mega yapi donusumu engelliyor."
+VALID_TERRAFORM_STAR: "Yildiz dunyalastirilabilir."
+STATION_CAN_NOT_TERRAFORM_STAR: "Kanal Istasyonunun yorungede olmasi gerekiyor."
+
+# Objectives
+crisobj_own_volcanics_name: "Kendi Volkanik Dunyalari"
+crisobj_own_volcanics_desc: "Yukselen sistem isi yakitlari volkanizmayi artirdi, bu da atesli gorevimizi ilerletmek icin mukemmel. Ileride kalabilmek icin §YVolkanik Dunyalar§! kolonilestirmeye oncelik vermeliyiz.\n\nHer yil pasif §Y$entropy_crystals$§! geliri saglar, §Y$pc_volcanic$§! koloni sayisina gore olceklenir."
+crisobj_create_volcanics_name: "Volkanik Dunyalar Yaratin"
+crisobj_create_volcanics_desc: "Gezegensel volkanizmanin galaksiye yayilmasi Entropi Kristali ekonomimizi besleyecek. Dogru dunyalastirma teknikleriyle, sectigimiz her yerde surekli volkanik aktiviteyi tetikleyebiliriz.\n\nBir gezegeni §Y$pc_volcanic$§! seklinde dunyalastirabiliriz."
+crisobj_own_red_stars_name: "Kizil Yildizlara Sahip Olun"
+crisobj_own_red_stars_desc: "Kirmizi yildizlarin etrafindaki sistemlerde calismaya oncelik vermeliyiz. Genis emisyon yuzeyleri termal enerji toplamak icin idealdir.\n\nKullandigimiz sistemlerde her §Y$pc_m_star$§! veya §Y$pc_m_giant_star$§! ile olceklenerek her ay pasif §Y$entropy_crystals$§! geliri saglar."
+crisobj_create_red_stars_name: "Kirmizi Yildizlar Yaratin"
+crisobj_create_red_stars_desc: "Entropi Kristallerini kanalize ederek yildizlari Kirmizi Devlere donusturebiliriz, bu da yeni imparatorlugumuzun yukselisini atesleyebilir.\n\n§Y$entropy_conduit_plural$§! tarafindan dunyalastirilan yildizlar §Y$pc_m_giant_star$§! olur"
+crisobj_planet_firestorm_name: "Gezegensel Kundaklama"
+crisobj_planet_firestorm_desc: "Dunyalarini kuller icinde birakacak bir ates firtinasi bombardimani ile rakiplerimize ustunlugun gercek anlamini ogretmenin zamani geldi.\n\nBir koloniyi §Y$bombardment_firestorm$§! ile bombalayarak §R%100 yikim§!"
+crisobj_lens_beam_impact_name: "Gemileri Engelleyin"
+crisobj_lens_beam_impact_desc: "Soguk ve iliman dunyalar bize hicbir amaca hizmet etmez. Yuzeylerini eriterek ihtiyaclarimiza daha uygun formlara donusturerek onlari yeniden sekillendirmeliyiz.\n\nDusman dunyalarini bombalamak icin §Y$entropy_conduit_plural$§! ve §Y$ember_battleship_plural$§! ile donatilmis £ship_xl_slot£ §Y$LENS_FLARE_BEAM$§! silahini kullanin."
+crisobj_entropy_starbase_name: "Kendi Yercekimi Santrifujleri"
+crisobj_entropy_starbase_desc: "Yercekimi Santrifujleri daha fazla $entropy_crystals$ toplamamiza yardimci olacak. \n\n§Y$sm_gravitational_centrifuge$§! yildiz ussu binasini §Ybinary§!, §Ytrinary§! veya §Y$pc_black_hole$§! sistemlerinde insa edin."
+
+# Ships
+NAME_Ember_Cruiser: "Atesli Yikici"
+ember_cruiser_cap: "$ember_cruiser$"
+ember_cruiser: "Kor $cruiser$"
+ember_cruiser_plural: "Kor $cruiser_plural$"
+SHIP_GRAPHICS_EMBER_CRUISER_DESC: "$SHIP_GRAPHICS_CRUISER_DESC$\n\n$ember_cruiser$ degiskeni, ucucu isi akisini yonlendirilmis yok olusa donusturmek icin §Y$entropy_crystals$§! kanallarini kullanir."
+EMBER_CRUISER_BOW_L1: "$CRUISER_BOW_L1$"
+EMBER_CRUISER_BOW_M1S2: "$CRUISER_BOW_M1S2$"
+EMBER_CRUISER_BOW_M2: "$CRUISER_BOW_M2$"
+EMBER_CRUISER_MID_S2HB: "$CRUISER_MID_S2HB$"
+EMBER_CRUISER_MID_L1M1: "$CRUISER_MID_L1M1$"
+EMBER_CRUISER_MID_M3: "$CRUISER_MID_M3$"
+EMBER_CRUISER_MID_M2S2: "$CRUISER_MID_M2S2$"
+EMBER_CRUISER_STERN_M1: "$CRUISER_STERN_M1$"
+EMBER_CRUISER_STERN_S2: "$CRUISER_STERN_S2$"
+
+NAME_Ember_Battleship: "Alevli Izabe Tesisi"
+ember_battleship_cap: "$ember_battleship$"
+ember_battleship: "Kor $battleship$"
+ember_battleship_plural: "Kor $battleship_plural$"
+SHIP_GRAPHICS_EMBER_BATTLESHIP_DESC: "$SHIP_GRAPHICS_BATTLESHIP_DESC$\n\n$ember_battleship$ cesidi §Y$galactic_crucible_4$§!'da dovulmustur ve §Y$LENS_FLARE_BEAM$§! silahini donatabilir."
+EMBER_BATTLESHIP_BOW_L1M1S2: "$BATTLESHIP_BOW_L1M1S2$"
+EMBER_BATTLESHIP_BOW_L2: "$BATTLESHIP_BOW_L2$"
+EMBER_BATTLESHIP_BOW_M1S2SHB: "$BATTLESHIP_BOW_M1S2SHB$"
+EMBER_BATTLESHIP_BOW_XL: "$BATTLESHIP_BOW_M2S4$"
+EMBER_BATTLESHIP_MID_L2M2: "$BATTLESHIP_MID_L2M2$"
+EMBER_BATTLESHIP_MID_L3: "$BATTLESHIP_MID_L3$"
+EMBER_BATTLESHIP_MID_M4SHB: "$BATTLESHIP_MID_M4SHB$"
+EMBER_BATTLESHIP_MID_S4LHB: "$BATTLESHIP_MID_S4LHB$"
+EMBER_BATTLESHIP_STERN_L1: "$BATTLESHIP_STERN_L1$"
+EMBER_BATTLESHIP_STERN_M2: "$BATTLESHIP_STERN_M2$"
+
+conduit_station_cap: "$entropy_conduit$"
+conduit_station: "$entropy_conduit$"
+conduit_station_plural: "$entropy_conduit_plural$"
+NAME_Conduit_Station: "$NAME_Entropy_Conduit$"
+entropy_conduit_cap: "$entropy_conduit$"
+entropy_conduit: "boru"
+entropy_conduit_plural: "Borular"
+entropy_conduit_key: "Boru Cekirdegi"
+NAME_Entropy_Conduit: "Entropi Borusu"
+
+# Weapon
+LENS_FLARE_BEAM: "Lensli Felc Edici"
+LENS_FLARE_BEAM_DESC: "Bu silahin isini, kritik kontrol sistemlerini bozacak sekilde kalibre edilmistir ve karsi cikilmayan saldirilar icin sinirli bir firsat penceresi saglar."
+lfb_on_hit_stun_tt: "§YHedefi §G7§! gun boyunca devre disi birakir§!, hareket etmesini veya karsilik vermesini engeller."
+lf_weapon_stun_effect: "§R$LENS_FLARE_BEAM$ Etki§!"
+lf_weapon_stun_effect_desc: "   " # not visible
+
+# Megastructure
+galactic_crucible_0: "Galaktik Pota Cercevesi"
+galactic_crucible_0_DESC: "Istasyonun insaatinin geri kalanini desteklemek ve yonlendirmek icin insa edilen $galactic_crucible_4$'nin temel cercevesi."
+galactic_crucible_0_MEGASTRUCTURE_DETAILS: "Bu genis istasyon, ev sahibi yildizdan enerji cekerek §Y$entropy_conduit_plural$§! ureten otomatik tersanelere guc sagliyor; yildizlarin kaderini yeniden sekillendirebilecek kapasiteye sahip gemiler."
+galactic_crucible_1: "$galactic_crucible_4$ Sasi"
+galactic_crucible_1_DESC: "Temel altyapisi tamamlanmis olan $galactic_crucible_4$ artik islevsel bir istasyondur. Entropi kristalizasyon sistemlerinin insasi halihazirda devam etmektedir."
+galactic_crucible_2: "$galactic_crucible_4$ Cekirdek"
+galactic_crucible_2_DESC: "$galactic_crucible_4$ artik tamamen calisir durumdadir ve §Y$entropy_crystals$§! dagitimini genisletmeye hazirdir. Gelecekteki tum yukseltmeler bu temele bagli olacaktir.\n§HSonraki asamanin kilidini acmak icin Ozel Projeyi tamamlayin.§!"
+galactic_crucible_3: "$galactic_crucible_4$ Merkez"
+galactic_crucible_3_DESC: "Genisleyen $galactic_crucible_4$ artik kesintisiz yeniden yapilandirma ve buyume icin tasarlanmis moduler entropik sistemler iceriyor. Teknisyenler verimsizlikleri en aza indirirken kapasitelerini artirabilirler."
+galactic_crucible_4: "Galaktik Pota"
+galactic_crucible_4_DESC: "Tamamen silahli ve calisir durumda olan $galactic_crucible_4$, galaksideki atesli saldirisini serbest birakmaya hazir. Entropik aki sistemleri artik en yuksek teorik verimlilikte calismaktadir."
+galactic_crucible_5: "$galactic_crucible_4$ Enstitusu"
+galactic_crucible_5_DESC: "$galactic_crucible_4$ tehlikeli derecede yuksek enerji cikisini onlemek icin geri donulemez sekilde yeniden tasarlandi. Imparatorluk icin istikrarli ve guvenli bir refah kaynagi olmaya devam edecek."
+galactic_crucible_ruined: "Mahvolmus $galactic_crucible_4$"
+galactic_crucible_ruined_DESC: "Bir zamanlar yikilmis bir imparatorlugun atesli emellerine hizmet etmek icin yapilmis, yikik bir tersane."
+galactic_crucible_ruined_MEGASTRUCTURE_DETAILS: "Bu devasa harabe hâlâ titresen isi kabarciklariyla yayiliyor ve parcalanmis kalintilarin uzerinde ongorulemez bir sekilde nabiz gibi atiyor."
+SPAWN_CONDUITS: "$entropy_conduit_plural$"
+SPAWN_CONDUITS_DESC: "$galactic_crucible_4$, $entropy_conduit_plural$'yi otomatik olarak olusturur. §Y$pc_m_giant_star$§!'ye donusturulebilecek bir yildiza dogru yol alacaklar."
+megastructure_overclocking_desc: "Stratejik hiz asirtma sayesinde bu mega yapi, standart operasyonel sinirlari asabilir ve benzersiz efektlerin kilidini acabilir."
+overclock_mode: "Mod:"
+overclock_gc_default: "$overclock_mode$ §HVarsayilan§!"
+overclock_gc_default_desc: "Istikrarli, mutevazi bir Kristalize Entropi kaynagi uretir.\n"
+overclock_gc_high: "$overclock_mode$ §HFazla Ucretlendirilmis§!"
+overclock_gc_high_desc: "Boru insaatini guclendirmek icin buyuk miktarda enerji rezervi kullanir.\n"
+overclock_gc_eco: "$overclock_mode$ §HUretim§!"
+overclock_gc_eco_desc: "Agir alasim yatirimi, Kristalize Entropinin daha yuksek oranda uretilmesine olanak tanir.\n"
+overclock_gc_war: "$overclock_mode$ §HKoordinasyon Merkezi§!"
+overclock_gc_war_desc: "$galactic_crucible_4$ yakindaki gemilere bol miktarda yedek enerji saglamak icin kullanilabilir ve savunma filolarinin savas gucunu en ust duzeye cikarir.\n"
+
+# Event Chain
+galactic_hyperthermia_chain_title: "$ap_galactic_hyperthermia$"
+galactic_hyperthermia_chain_desc: "Gelecegin alevler icinde olduguna karar verdik ve tum galaksiyi atese vermek icin harekete geciyoruz."
+
+# Special Projects
+INF_CRISIS_ENTROPY: "Yeni Guc Kaynagi"
+INF_CRISIS_ENTROPY_DESC: "Ates, toplumumuzda uzun zamandir onemli bir rol oynamistir, ancak artik onun kaotik gucunden yeni yollarla faydalanabiliriz. Bu, bilim adamlarinin uzun suredir hayalini kurdugu sey olabilir: mevcut uygarligimizi beslemenin otesine gecen ve bizi yildizlarin otesine firlatabilecek bir enerji kaynagi.\n\n§HEtki:§! Yeni £entropy_crystals£ §Y$entropy_crystals$§! kaynaginin kilidini acar."
+INF_CRISIS_ENTROPY_EVIL: "Tasarlanmis Ates Firtinasi"
+INF_CRISIS_ENTROPY_EVIL_DESC: "Crucible bize turumuz icin yeni bir yol gosterdi. Bunu benimsememek aptallik olur ve aptallara katlanmamaliyiz. Galaksiyi goz kamastirici yeni bir goruntude yeniden yaratmanin ve gorusumuzu reddeden herkesi yakmanin zamani geldi.\n\n§HEffects:§!\n- §Y$galactic_crucible_4$§!.\n- §Y$entropy_conduit_plural$§! artik dusman bolgesindeki yildizlari donusturebilir.\n\n'nin bir sonraki yukseltmesinin kilidini acar." # Crystallized Entropy is used to its full potential
+INF_CRISIS_ENTROPY_GOOD: "Ongorulemeyen Korelasyon"
+INF_CRISIS_ENTROPY_GOOD_DESC: "Crucible'in gucu muazzam olsa da ayni zamanda degiskendir. Yeteneklerini kalici olarak sakatlarsak, galaksiyi tehlikeye atmadan veya komsularimizin iyi niyetini kaybetmeden kendimiz icin mutevazi bir refah kaynagi elde etmis olacagiz." # Crystallized Entropy can be used for the economy
+
+# Countdown Situation
+situation_galactic_hyperthermia_timer: "Seferberlik"
+situation_galactic_hyperthermia_timer_type: "$situation_galactic_hyperthermia_timer$"
+situation_galactic_hyperthermia_timer_desc: "§Y$entropy_crystals$§! ustaligimiz yakinda galakside radikal bir donusume baslamamiza izin verecek. Galaktik cekirdegin etrafindaki alti sisteme solucan delikleri actik.\nEger bunlarin her birinde §Y$entropy_conduit_plural$§! kurarsak ve onlari planlarimiza mudahale edecek herkesten korursak, galaksiyi atese verebilecegiz."
+situation_galactic_hyperthermia_timer_monthly_change_tooltip: "Galaktik cekirdege yayilan mevcut entropi seviyesi. Zirveye ulastiginda galaksi yanacak."
+situation_gh_timer_outcome: "Istihbaratimiz, cesitli uluslarin planlarimizi bozmak icin savasa hazirlandiklarini bildiriyor. Eger onlarla hazirliksiz karsilasirsak girisimimiz daha baslamadan basarisizliga ugrar."
+situation_gh_approach_timer: "Serpinti ile Yuzlesin"
+situation_gh_approach_timer_tt: "Zamani geldi. Kacinilmaz bir catisma, galaksiyi destansi boyutlarda bir savasa suruklemek uzere."
+situation_gh_difficulty_progress: "Zorluk"
+situation_gh_opponent_progress: "§G-0.1§! rakip imparatorluk basina"
+
+# Crisis Situation
+situation_galactic_hyperthermia: "Galaktik Ates Firtinasi"
+situation_galactic_hyperthermia_type: "$situation_galactic_hyperthermia$"
+situation_galactic_hyperthermia_monthly_change_tooltip: "Galaksinin tamamen tutusmaya yaklasma hizi."
+situation_hyperthermia_desc_perp: "§LAtesli bir utopya hayal ediyoruz, ancak onu yaratmak icin yolumuza cikan her seyi yakmaliyiz. Ilk kivilcimlari yaktik ve simdi galaksinin her kosesi tukenene kadar alevleri koruklemeliyiz.§!\n\n$situation_hyperthermia_stats$"
+situation_hyperthermia_desc: "§L§Y[event_target:hyperthermia_empire.GetName]§! yildizlari atese verdi. Simdi galaksinin karsi karsiya kaldigi en buyuk yanginla mucadele etme sirasi bizde. Ikinci sans yoktur. Basarisiz olursak, elde ettigimiz her sey kule donusecek.§!\n\n$situation_hyperthermia_stats$"
+situation_hyperthermia_stats: "§HYakalanan Cekirdek Sistemler:§! [event_target:hyperthermia_empire.gh_crisis_core_var]"
+
+situation_galactic_hyperthermia_outcome: "[GetHyperthermiaOutcome]"
+situation_gh_outcome_perp: "Basarili olursak, bir ates yagmuru galaksiyi yok edecek ve yalnizca sicaga kucak acanlar kullerin arasinda kalacak. Yildizlar bile bundan muaf degil; milyarlarca yil sonra yildizimizin goruntusune gore yeniden sekillenecekler."
+situation_gh_outcome_other: "§Y[hyperthermia_empire.GetName]§! basarili olursa tum galaksi kule donecek ve yalnizca Termofil yasam formlarinin hayatta kalacagi bir bolge yaratilacak."
+
+situation_galactic_hyperthermia_progress: "§Y$entropy_conduit_plural$§! tarafindan isgal edilen Galaktik Cekirdek sistemlerinin miktari aylik ilerlemeyi belirler. \n$TABBED_NEW_LINE$- §Y3§!'den az sistemler: §R-3§! $TABBED_NEW_LINE$- Kullanan §Y3§! sistemler: §Y0§! $TABBED_NEW_LINE$- §Y3§!'den fazla sistemler: §G+3§! \n\nMevcut Ilerleme"
+situation_galactic_hyperthermia_stage1: "Minimuma Ulasildi ($stage_1$)"
+
+situation_gh_approach_perp: "Atesi korukle"
+situation_gh_approach_perp_tt: "Ya simdi ya da asla. Basarili olmaliyiz, yoksa basardiklarimizi kaybetme riskiyle karsi karsiyayiz."
+situation_gh_approach_other: "Alevi Sondurmek"
+situation_gh_approach_other_tt: "Bu imparatorluk galaktik istikrara yonelik varolussal bir tehdidi temsil ediyor. Tam katilim artik bir secim degil, bir zorunluluktur."
+
+# Events
+# NOTE: Remove most #comments below after texts are done
+infernals.1000.name: "Yeni Bir Guc"
+infernals.1000.desc: "[GetHyperthermiaIntroIfRedGiant]"
+infernals.1000.descNormal: "[GetScientistPlural] bizim, entropiyi yuksek enerjili bir kristal matrise baglayarak toplamak ve depolamak icin yeni bir yontem rapor ediyor. Bu §Y$entropy_crystals$§!, endustriyel, ekonomik ve yildizlararasi operasyonlarda gecerli olan onemli miktarda termal enerjiyi depolayabilir ve tasiyabilir.\n\nModelleme, gezegenleri daha sicak iklimlere donusturmek icin, hatta yildizlarin kirmizi devlere dogru evrimini hizlandirmak icin kullanilabilecegini one suruyor. Prensip olarak, galaksinin dort bir yanindan gelen basibos entropi geri kazanilabilir ve kullanilabilir isiya donusturulebilir, bu da galaktik olcekte bilesik termal genlesmeyi tetikleyebilir.\n\n§HIssues Ozel Projesi:§! §Y$INF_CRISIS_ENTROPY$§!"
+infernals.1000.descRedGiant: "[GetScientistPlural]'miz, bir zamanlar uygarligimizi baslamadan neredeyse sona erdiren bir eylem olan Kizil Dev'i ateslemek icin kullanilan §Y$entropy_crystals$§!'u analiz etti. Artik bu ucucu maddeyi endustriyel, ekonomik ve yildiz olceginde kullanim icin buyuk termal enerjiyi baglayacak ve tasiyacak sekilde yeniden tasarlayabiliriz.\n\nSimulasyonlar, bunun daha sicak iklimlere dogru yasanabilir hale getirilebilecegini veya yildizlarin kirmizi devlere dogru evrimini tetikleyebilecegini one suruyor. Teorik olarak, ortamdaki galaktik entropi geri kazanilabilir ve isiya donusturulebilir, bu da sistemik termal genlesmeyi tetikleyebilir.\n\n§HIssues Ozel Proje:§! §Y$INF_CRISIS_ENTROPY$§!" # Intro if you've learned about entropy from the Red Giant Miners
+
+infernals.1005.name: "Kristallesme Saglandi"
+infernals.1005.desc1: "Enerjinin toplanmasi ve §Y$entropy_crystals$§!'ye donusturulmesine yonelik ilk calisma altyapimizi tamamladik. Bu kristaller muazzam termal enerji barindiriyor ve endustrimizin gucu geleneksel yontemlere gore cok daha verimli bir sekilde depolamasina ve tasimasina olanak taniyor.\n\nKizil Devler, genis emisyon yuzeyleri ve termal ciktilari sayesinde bu surec icin idealdir ve biz teknolojiyi kontrolumuz altindaki herhangi bir sistemde uygulamaya haziriz.\n\nTeknisyenlerimiz ayni zamanda sureci endustriyel kullanima uyarlamaya basladi ve ortam entropisinden yararlanarak $entropy_crystals$ sentezleme yollarini denemeye basladi. Bu yeni ekonominin ateslenmesiyle birlikte zenginlik ve gucun de gelecegi kesindir. [GetScientistPlural]'imiz halihazirda uretimi nasil daha fazla olceklendirebilecegimizi arastiriyor.\n\n§H$UNLOCKS_MEGASTRUCTURE$:§! §Y$galactic_crucible_0$§!" # Reaching lv1
+infernals.1005.desc2: "Mevcut §Y$entropy_crystals$§! orneklerimiz ile onlari kendi yildizimizi tehlikeye atmadan toplayip sentezleyebiliriz. Bu kristaller, endustrimizin gucu geleneksel yontemlere gore cok daha verimli bir sekilde depolamasina ve tasimasina olanak taniyan muazzam termal enerji barindiriyor.\n\nKizil Devler, genis emisyon yuzeyleri ve termal ciktilari sayesinde bu surec icin idealdir ve biz teknolojiyi kontrolumuz altindaki herhangi bir sistemde uygulamaya haziriz.\n\nTeknisyenlerimiz ayni zamanda sureci endustriyel kullanima uyarlamaya basladi ve ortam entropisinden yararlanarak $entropy_crystals$ sentezleme yollarini denemeye basladi. Bu yeni ekonominin ateslenmesiyle birlikte zenginlik ve gucun de gelecegi kesindir. [GetScientistPlural]'imiz halihazirda uretimi nasil daha fazla olceklendirebilecegimizi arastiriyor.\n\n§H$UNLOCKS_MEGASTRUCTURE$:§! §Y$galactic_crucible_0$§!" # Reaching lv1
+infernals.1005.a: "Insaata baslamaliyiz."
+infernals.1005.a.tt: "Bir yildizin etrafinda §Y$galactic_crucible_0$§! olusturmak icin $constructor$ kullanin."
+infernals.1005.b: "Drone'larin insaata baslamasini emredin."
+infernals.1005.b.tt: "Bir yildizin etrafinda §Y$galactic_crucible_0$§! olusturmak icin $constructor$ kullanin."
+
+infernals.1006.name: "Termofilik Evrim"
+infernals.1006.desc: "Galaksiyi atese vermek icin yola cikiyoruz ama kendi formlarimizin da sicaklikla yuzlesmeye hazirlikli olmasi gerekiyor. Nufusumuzu daha yuksek sicakliklara uyarlamak, atesli yeni gelecegimizde basarili olmamiza yardimci olacaktir."
+infernals.1006.descRedGiant: "Yildizimizin degisikliklerini tersine cevirmek icin yorulmadan calisirken, kendi formlarimizin da isiyla yuzlesmeye hazir olmasi gerekiyor. Nufusumuzu daha yuksek sicakliklara uyarlamak, yildizimizin atesli yeni gelecegiyle birlikte gelismemize yardimci olacaktir."
+
+infernals.1010.name: "$entropy_conduit_plural$ baslatiliyor"
+infernals.1010.desc: "$galactic_crucible_1$ artik §Y$entropy_conduit_plural$§!'u konuslandirmaya hazir: yildiz entropisini yonlendirmek ve guclendirmek icin tasarlanmis otomatik sistemler. Bir kez gonderildiklerinde, bir yildizin enerji cikisini geri donusturecek ve yogunlastiracak, onu bir Kirmizi Dev'e donusturecek ve imparatorlugumuzun genisleyen altyapisini desteklemek icin tum sistemleri isitacaklar.\n\nBunlar §Y$entropy_conduit_plural$§! bizim rahatligimiz icin duzenli araliklarla uretilebilir ve otonom olarak calisabilirler. Simdilik bizim bolgemizde kalacaklar ama zamanla galaksiye yayilmalarina izin vermemiz isimize yarayabilir. Sonucta imparatorlugumuzun buyumesi asla durmaz.\n\n§HMegayapi Yukseltmesi Mevcut:§! §Y$galactic_crucible_2$§!" # Reaching lv2
+infernals.1010.a: "$entropy_crystals$ uretim hizlanacak."
+infernals.1010.b: "Daha fazla yildiz fethetmeliyiz."
+
+infernals.1015.name: "Ne Kadar Sicak Olacak?"
+infernals.1015.desc: "§Y$entropy_crystals$§! ile ilgili devam eden arastirmamiz tuyler urpertici bir olasiligi ortaya cikardi: Yuksek duzeyde yogunlastiklarinda, tum gezegeni yok edebilecek, hayal edilemeyecek olcekte silahlara guc saglayabilirler. Boyle bir gucle galaksi bizim merhametimize dusebilir.\n\nFakat bu askeri uygulamalari kesfetmek, komsularimizla aramizda kalan azicik guveni de paramparca eder. Peki bu tur silahlarin bir gun aleyhimize kullanilamayacagini kim soyleyebilir?\n\nBos baris sozleri yeterli olmayacak. Niyetimizi kanitlamak istiyorsak, $galactic_crucible_2$'yi alenen sakatlamaliyiz ve asla bu tur silahlar uretemeyeceginden emin olmaliyiz. Aksi takdirde, bu teknolojinin bizim tarafimizdan veya bir baskasi tarafindan silah haline getirilmesi yalnizca an meselesidir.\n\n§HBu karar, Ozel bir Projenin kilidini acar§!" # Reaching lv3 & decision
+infernals.1015.a: "Savasin alevlerini korukleyin!" # evil path
+infernals.1015.a.desc: "$crisis_hyperthermia_level_4$.\n kriz seviyesinin kilidini acar" #\n\n§HIssues Special Project:§! §Y$INF_CRISIS_ENTROPY_EVIL$§!
+infernals.1015.b: "Hirslarimizi yumusatalim." # good path
+infernals.1015.b.desc: "Kriz seviyesi $crisis_hyperthermia_level_4$'ye erisimi engeller. \n\n§HIssues Ozel Projesi:§! §Y$INF_CRISIS_ENTROPY_GOOD$§! §Y$galactic_crucible_2$§!'yi §Y$galactic_crucible_5$§!'ye donusturmek icin."
+
+infernals.1020.name: "Atesin icine"
+infernals.1020.desc: "§Y$entropy_crystals$§! ve §Y$INF_CRISIS_ENTROPY_EVIL$ Projesi§! ile ilgili arastirmamiz suphelendigimiz seyi dogruladi: yikici silah potansiyeli gercek. Elimizde boyle bir guc varken, artik diplomatik incelikler ugruna kendimizi yumusatmamiza gerek yok.\n\n$galactic_crucible_3$'nin genislemesi, daha agresif uygulamalarina ozel olarak odaklanilarak hizlanacak. Bu silahlarin kilidini ne kadar cabuk acarsak galaksinin gorusleri o kadar az onem tasiyacak.\n\n§HMegayapi Yukseltmesi Mevcut:§! §Y$galactic_crucible_4$§!" # Finishing special project for evil path
+infernals.1020.a: "Kendimizi savasa hazirlamaliyiz."
+infernals.1020.a.tt: "- §Y$galactic_crucible_4$§! genisletmesi oncelikli olmalidir.\n- $unlocks_conduit_damage$"
+infernals.1020.b: "Rakiplerimiz ates yakmaya baslayacak."
+infernals.1020.b.tt: "- §Y$galactic_crucible_4$§! genisletmesi oncelikli olmalidir.\n- $unlocks_conduit_damage$"
+
+infernals.1021.name: "Sabit Bir Parilti"
+infernals.1021.desc: "$galactic_crucible_3$ basariyla aksadi ve artik genisletilemeyecegi veya yikici amaclar icin yeniden kullanilamayacagi garanti altina alindi. Tam potansiyelinin kaybi uzuntu verici olsa da, bu yolda devam etmek felaket ve tum diplomatik baglarin cokmesi riskiyle karsi karsiya kalacakti.\n\nNeyse ki, sinirli haliyle bile $galactic_crucible_5$ guclu bir enerji ve refah kaynagi olmaya devam edecek. Cizgiyi gecmeden once geri adim attik ve galaktik toplulukla is birligi yaparken bu olaganustu bilimden yararlanmaya devam edebilecegimiz bir gelecegi guvence altina aldik.\n\n§HMegayapi Yukseltmesi Mevcut:§! §Y$galactic_crucible_5$§!" # Finishing special project for good path
+infernals.1021.a: "Hepimiz isbirliginden faydalaniyoruz."
+infernals.1021.b: "Uyum icinde refahi buluruz."
+
+infernals.1025.name: "Cekirdegi Cevreleyen"
+infernals.1025.desc: "§Y$entropy_conduit_plural$§! ile ilgili devam eden arastirmamiz ve yildizlari Kirmizi Devlere donusturme calismalarimizi, Galaktik Cekirdegin kendisini asiri isitacak sekilde olceklendirebilecegimizi, tum Galaksi boyunca termal bir kademeyi tetikleyebilecegimizi ve boylece onu bizim icin cok daha misafirperver bir yere donusturebilecegimizi gosteriyor.\n\nCekirdegi cevreleyen, bu caba icin operasyonel merkezler olarak hizmet verebilecek alti sistem belirledik. Bu sistemler galaktik hiper-serit aginin otesinde yer alir, ancak kararli solucan delikleri olusturma ve erisim saglama cabalari devam etmektedir." # Reaching lv4
+infernals.1025.a: "Alevlerden sag kurtulabilecek tek kisi biziz."
+infernals.1025.a.tt: "Diger turler bize karsi cikmaya calisacak. Galaktik savasa hazirlanin."
+infernals.1025.b: "Butun galaksi uyum icinde parlayacak."
+infernals.1025.b.tt: "Diger turler bize karsi cikmaya calisacak. Galaktik savasa hazirlanin."
+
+infernals.1030.name: "Atesleme Yarisi"
+infernals.1030.desc: "$galactic_crucible_4$ artik tamamen silahlandirilmis ve calisir durumdadir. Solucan deligi tunellerinin tamamlanmasiyla Galaktik Cekirdek cevresindeki alti evreleme sisteminin tumune erisimi guvence altina aldik.\n\nCekirdegi asiri isitmaya yonelik calismalarimiz baslayabilir. Diger imparatorluklar faaliyetimizi algilayabilir ve bu sistemlere ulasmaya calisabilir, ancak simdilik avantaj bizde ve cekirdek bizim irademize bagli.\n\n§HGalaktik Cekirdek sistemlerini guvence altina almak icin solucan deligini kullanin§!" # Reaching lv5, lanes open in 3 years!
+infernals.1030.a: "Cekirdek sistemlerde kuruluma baslayin."
+infernals.1030.a.tt: "§Y$entropy_conduit_plural$§!'yi alti Galaktik Cekirdek sistemine yerlestirmek, tum galaksiyi ayni anda asiri isitmamiza izin verecektir. Hazirliklara baslamaliyiz."
+infernals.1030.b: "Gelecegimiz atesle parlak."
+infernals.1030.b.tt: "$infernals.1030.a.tt$"
+
+infernals.1035.name: "Galaktik Yangin Alarmi"
+infernals.1035.desc: "Rakip imparatorluklar, galaktik cekirdege yakin konumlanma alanlarimiza acik hiper seritler kurmaya zorladi. Cekirdegi asiri isitmaya devam ederken dirence hazirlanmaliyiz.\n\nAma durdurulmayacagiz. Uzayin soguk karanligi temizlenecek ve yerini yukselen gelecegimizin yakici ihtisami alacak."
+# core is now connected with the galaxy!
+infernals.1035.a: "Bizi asla yok edemeyecekler."
+infernals.1035.b: "Kendilerini yakici atesimize atsinlar."
+
+infernals.1040.name: "Yaklasan Firtina"
+infernals.1040.desc: "Galaktik cekirdek hareketlenmeye basladi. Super kutleli kara deligin etrafindaki entropi seviyeleri hizla yukseliyor ve yakindaki sistemlere termal radyasyon dalgalari yagdiriyor.\n\nTam panik baslarken, bircok dunyadan gelen cesur bilim adamlarindan olusan bir ekip, cekirdegi cevreleyen alti sisteme baglanan yeni olusturulmus hiper seritleri ortaya cikardi. Gorunuse gore bu sistemler, cekirdegi aktif olarak asiri isitan §Y[hyperthermia_empire.GetName]§! tarafindan isletilen tesisleri barindiriyor. Bu pervasiz mudahale, galakside ardi ardina gelen bir ates firtinasini atesleyerek, onlarin ates tutkunu tutkularini durdurmayi basaramayan herkesi yakip kul etme tehlikesi yaratiyor.\n\nEger hayatta kalmak istiyorsak, bu sistemleri asmali ve kontrolu onlarin elinden almaliyiz. Kriz kapida ve sicaklik hâlâ artiyor." # other empires learn about the core, forming a coalition war
+infernals.1040.a: "Bunu durdurmaliyiz!" # generic reply (declares war)
+infernals.1040.a.tt: "§LBenzersiz boyutlarda bir kriz galaksimizi yutmak uzere. Yalnizca yeni olusturulan bir ittifakin birlesik gucu bizi kurtarabilir.§! \n\nKrize karsi cikan imparatorluklardan olusan bir §Ykoalisyon§! olusturacak, bu da galaksi capinda bir catismaya yol acacak. §Y[hyperthermia_empire.GetName]§!'a karsi §Rsavas ilan edecegiz§!."
+infernals.1040.b: "Yan, zayiflar!" # Genocidals reply
+infernals.1040.b.tt: "§LKriz zamanlarinda her tur kendi basinin caresine bakar. Bunu kendi basimiza cozecek guce sahibiz.§!"
+infernals.1040.c: "Onlar da tipki bizim gibiler." # Infernals reply
+infernals.1040.c.tt: "§L§Y[hyperthermia_empire.GetName]§! yontemleri, yenilenmis galaksi vizyonumuza uygundur. Bu uyumun isiginda, digerlerinin felaket olarak degerlendirecegi durumdan tamamen kurtulmus olabiliriz.§!"
+infernals.1040.d: "Bizim endisemiz degil." # neutral reply
+infernals.1040.d.tt: "§LAtesle oynayan bir imparatorluk pek de yeni bir sey degil. Her sey gibi bu calkanti da gececek. Kendimizi dahil etmemiz icin cok az neden var.§!"
+
+infernals.1042.name: "Artis: §RKriz Ilan Edildi§!"
+infernals.1042.desc: "Tarihin en buyuk donusumleri her zaman fedakarlik gerektirmistir. Ancak Galaktik Topluluk calismalarimizi bir zorunluluktan ziyade bir tehdit olarak goruyor. Buna karsilik, birlesik bir askeri koalisyon bize karsi harekete gecti.\n\nBelirttikleri hedefin yok edilmesiyle, baska secenegimiz kalmadi: Galaktik Cekirdege veya $galactic_crucible_4$'ye yonelik herhangi bir yaklasim ezici bir gucle karsilanacak.\n\nVizyonumuz yildizlari atesledi. Birakin buna karsi cikanlar, cagirdigimiz firtinayla mucadele etsin.\n\n§HGalaktik Cekirdek sistemlerini savunun ve zaferimiz garanti olsun!§!"
+infernals.1042.a: "Sonuc kacinilmazdir."
+
+infernals.1043.name: "Silahlanmaya Cagri: §RKriz Ilan Edildi§!"
+infernals.1043.desc: "Galaktik cekirdekte artan tehditlerin isiginda Galaktik Topluluk, galaktik sicakligi yukseltmeye yonelik radikal cabalari bilinen tum yasami tehlikeye sokan §Y[hyperthermia_empire.GetName]§!'ye karsi birlesik bir tepki baslatti.\n\nBu hirslar kontrol edilmeden devam ederse, sayisiz uygarlik yok olma tehlikesiyle karsi karsiya kalacak. Sozde §Y[hyperthermia_empire.GetName]§! artik zorunluluk nedeniyle birlesmis bir koalisyona dogrudan karsi cikiyor.\n\nSavas basladi ve trilyonlarca hayat tehlikede.\n\n§HGalaktik Cekirdek sistemlerini ele gecirin yoksa hepsi kaybolacak!§!"
+infernals.1043.a: "Filolari harekete gecirin!"
+
+infernals.1045.name: "Zamana Karsi Yaris"
+infernals.1045.desc1: "Basamakli bir ates firtinasi yaklasiyor. Yakinda galaktik cekirdek patlayacak, dusmanlarimizi temizleyecek ve yildizlar uzerindeki hakimiyetimizi saglamlastiracak.\n\nFakat galaksi parlak gelecegimizi kucaklamayi reddediyor. Yeni dovulmus hiper seritler araciligiyla, hazirlik alanlarimizi istila etmeyi ve insa ettigimiz her seyi yerle bir etmeyi planliyorlar. Ne icin? Soguk, durgun karanliklarini korumak icin mi?\n\nOnlarin mudahale etmesine izin veremeyiz. Ates firtinasi ateslenip onlari kule cevirene kadar hatti merkezde tutmaliyiz." # last stage of global situation - crisis
+infernals.1045.desc2: "Galaktik cekirdek, §Y[hyperthermia_empire.GetName]'nin§! yildizlari tutusturma konusundaki fanatik takintisinin etkisiyle giderek daha da isiniyor. Bu hizda, onlarin ates firtinasi tum muhalefeti yok edecek ve galaksiyi neredeyse tum yasamdan arindiracak.\n\nOnlarla mantik yurutulemez. Hayatta kalmak istiyorsak kaynaga saldirmaliyiz: Guclerinin en parlak oldugu Galaktik Cekirdek sistemlerine. Ancak o zaman §Y[hyperthermia_empire.GetName]§! durdurulabilir.\n\nTum galaksinin kaderi tehlikede. §Y[hyperthermia_empire.GetName]§! atesle oynayanlarin yanacagini gostermenin zamani geldi." # last stage of global situation - others
+infernals.1045.a: "Biz hatti tutacagiz."
+infernals.1045.a.tooltip: "Zafere ulasmak icin alti temel sistemin kontrolunu elimizde tutmaliyiz."
+infernals.1045.b: "Onlari tamamen yok etmemiz gerekiyor."
+infernals.1045.b.tooltip: "Alti cekirdek sisteme saldirip §Y[hyperthermia_empire.GetName]§!'nin kanallarini yok etmeliyiz, yoksa yakilacagiz."
+
+infernals.1055.name: "Galaksi bizimdir!"
+infernals.1055.desc: "Zafer alevlerini galaktik cekirdekten en distaki yildizlara kadar korukledik. Ates firtinasi dusmanlarimizi kule cevirdi. Iddia ettigimiz muhtesem gelecegi kucaklayacak vizyon ve cesaretten yoksunlardi. Galaksi bizimdir.\n\nBu yeni ates ve ofke duzeninde, gezegenler magma ve isikla kayniyor, kirmizi devlerin artan isisiyla alevleniyor. Entropi her sistemde dalga dalga yayiliyor; hasat etmek ve kendi irademize boyun egmek bizim sistemimiz. Her gecen gun imparatorlugumuz daha da zenginlesiyor, gucleniyor... durdurulamaz.\n\nGalaksiyi tukettik ve onu bosluktaki egemenligimizin yanan bir feneri olarak yeniden yarattik. Ve belki bir gun baska galaksileri de atese atacagiz." # crisis won
+infernals.1055.a: "Bu yeni galaksi bizimdir."
+infernals.1055.b: "Sonunda tum yanginlar birleserek bir olur."
+infernals.1055.c: "Atesli evimizin ilik zayiflara ihtiyaci yok." #Scorched world heralds (genocidal Infernal)
+infernals.1055.d: "Dayanikliligimiz nihayet odullendirildi." #Infernal Fire Cult
+infernals.1055.e: "Sonunda soguk karanligi bu galaksiden kovduk." #Other Infernals
+infernals.1055.f: "Sonunda zavalli rakiplerimiz kule dondu." #Generic Genocidal
+
+infernals.1052.name: "$galactic_crucible_4$ Yakalandi"
+infernals.1052.desc: "§H[crucible_system.GetName]§! sisteminin ele gecirilmesiyle guclerimiz, yerel yildizin etrafinda insa edilen $galactic_crucible_4$ sisteminin de kontrolunu ele gecirdi. \n\nBu mega yapinin kaybi, yaraticilarinin galaksiyi guc kullanarak ele gecirme yonundeki tum umutlarini da yerle bir etti."
+infernals.1052.a: "Onu yok et!"
+infernals.1052.a.tt: "§Y$galactic_crucible_4$§! tamir edilemeyecek sekilde mahvolacak."
+infernals.1052.b: "Bunu kullanabiliriz."
+infernals.1052.b.tt: "$r_alloys$ uretmek icin §Y$galactic_crucible_4$§! ogesini §Y$galactic_crucible_5$§! ogesine donusturur."
+
+infernals.1053.name: "$galactic_crucible_4$ Yakalandi"
+infernals.1053.desc: "§H[crucible_system.GetName]§! sisteminin ele gecirilmesi, §H[crucible_builders.GetName]§!'nin, benzeri gorulmemis bir ates firtinasi tarafindan tum galaksinin tamamen yok edilmesini iceren ugursuz planlarini aciga cikardi. \n\nSimdilik kitlesel yok olusa neden olma potansiyeli tasiyan makine beklemeye alindi. Savas biter bitmez kalan kaynaklarimizi ve gucumuzu bu dev mega yapiyi tamamen devre disi birakmak icin kullanmaliyiz."
+infernals.1053.a: "Bu savasi bir an once sonlandirmaliyiz!"
+infernals.1053.b: "Buyuleyici yapi."
+
+infernals.1056.name: "Galaktik Yeniden Dogus"
+infernals.1056.desc: "Biz galaksiyi atese verecek kivilcimi ateslemekle mesgulken, §Y[hyperthermia_empire.GetName]§! coktan yildizlari silahlara donusturmus ve galaksiyi sonsuza dek yeniden sekillendirmisti. \n\nSimdilik bu yeni olusturulmus utopyayi kucaklayabiliriz, ancak galaksideki hakimiyetlerini sikilastirirken sonraki hareketlerini yakindan izlemeliyiz."
+infernals.1056.a: "Muazzam guc catismalara yol acar."
+infernals.1056.b: "Yeni bir tehdit ortaya cikti."
+infernals.1056.c: "Sasirtici bir gelisme."
+
+# Relic
+r_crystallized_singularity: "Kristallesmis Tekillik"
+r_crystallized_singularity_desc: "Yanan bir galaksinin carpittigi bu tekillik, cekici bir isiyla catirdiyor. Dikkatli bir sekilde muhurlenmedigi surece, hacilari en issiz dunyalara bile aciklanamaz bir sekilde cekecektir. Onun onunde duranlar kendilerini daha basit bir yasami benimsemeye mecbur hissediyorlar... alevlere daha yakin."
+r_crystallized_singularity_effect_tt: "\n- §G10%§! veya £physics_research£ §Y$physics_research$§! gelirimiz de $r_energy$ olusturacaktir."
+r_crystallized_singularity_ls_effect_tt: "- Yeni bir ilkel medeniyet yaratmak icin somurgelestirilebilir dunyalara iliskin §Y$decision_gh_life_seeding$§! kararinin kilidini acar."
+crystallized_singularity_mod: "$r_crystallized_singularity$"
+crystallized_singularity_mod_desc: "$r_crystallized_singularity_desc$"
+
+decision_gh_life_seeding: "Hayat Tohumlama"
+decision_gh_life_seeding_desc: "Galaksiyi yeniden sekillendirmedeki basarimiz cogu gezegendeki turlerin hizla yok olmasina yol acti. Hayati kendi imajimizda yeniden yaratmak artik bizim ayricaligimiz."
+decision_gh_life_seeding_limit: "$TRIGGER_FAIL$§RBu gezegende zaten ilkel bir uygarlik var.§!"
+decision_gh_life_seeding_colony: "$TRIGGER_FAIL$§RKoloni bulunan bir sistemde yapilamaz.§!"
+decision_gh_life_seeding_effect: "Imajimizda ilkel bir medeniyet yaratir. \n\n§HEtkinlestirme siniri:§! [from.gh_life_seeder_var] / 3"
+
+# Grand Archive Specimen
+infernal_burning_gem: "Yanan Mucevher"
+infernal_burning_gem_desc_short: "[GetName]'un entropiyi kontrol altina alma cabalari sirasinda olusturulan ilk calisan prototiplerden biri"
+infernal_burning_gem_desc_details: "Cogu gorsel sistem icin yaniltici derecede sonuk olan bu kristal parcasinin soluk beyaz isiltisi, icinde zar zor barindirilan inanilmaz miktardaki enerjiyi gizler. Daha yeni tekniklerle asilmis olsa da, yapisi ve ozelliklerinde hala ogretilecek cok sey var."
+
+# Timeline
+TIMELINE_EVENT_GH_START: "Ates firtinasi\n§L[GetDate]§!"
+TIMELINE_EVENT_GH_START_TOOLTIP: "§HKriz Olun§!\n§YKriz Olayi§!\n\n[EVENT_TARGET_0.GetName] galaksinin kaderinin kontrolunu ele gecirmeye baslayarak egemenligini atesledi. Bu vizyonu paylasmayanlar, arkalarinda sadece kuller birakarak, fethin alevli bir yoluna suruklenecekler."
+TIMELINE_EVENT_GH_END: "Alevleri Tuketmek\n§L[GetDate]§!"
+TIMELINE_EVENT_GH_END_TOOLTIP: "§HGalaxy Yenildi§!\n§YKriz Olayi§!\n\nAtesli bir hirs olarak baslayan sey, galaksiyi atesleyen kivilcim haline geldi. Bize karsi cikanlar tarihleriyle birlikte kul oldular."
+
+# Hyperthermia Terraformed Stars
+sc_crisis_binary_1: "$sc_binary_1$"
+sc_crisis_binary_2: "$sc_binary_1$"
+sc_crisis_binary_5: "$sc_binary_1$"
+sc_crisis_binary_7_8_9: "$sc_binary_1$"
+sc_crisis_binary_10: "$sc_binary_1$"
+sc_crisis_trinary_1: "$sc_trinary_1$"
+sc_crisis_trinary_2: "$sc_trinary_1$"
+sc_crisis_trinary_3: "$sc_trinary_1$"
+sc_crisis_trinary_4: "$sc_trinary_1$"

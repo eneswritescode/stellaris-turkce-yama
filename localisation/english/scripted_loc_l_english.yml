@@ -1,0 +1,174 @@
+﻿l_english:
+
+ # GetEdibleSpeciesName Test
+ edible_avi:0 "Tavuk Nugget"
+ edible_avi_plural:0 "Tavuk Nuggets"
+ edible_mam:0 "Hamburger"
+ edible_mam_plural:0 "Burgs"
+ edible_rep:0 "Cubuktaki Kertenkele"
+ edible_rep_plural:0 "Mangalda Kertenkeleler"
+ edible_fun:0 "Shiitake"
+ edible_fun_plural:0 "Bir suru Shiitake"
+ edible_mol:0 "Istiridye"
+ edible_mol_plural:0 "tarak"
+ edible_hum:0 "Nefis Biftek"
+ edible_hum_plural:0 "Ihale Konulari"
+ edible_art:0 "Citir Bocek"
+ edible_art_plural:0 "Soslu Sivrisinekler"
+ edible_plant:0 "Buzdagi"
+ edible_plants:0 "Karisik Salatalar"
+ edible_fallback:0 "Lokma"
+ edible_fallback_plural:0 "Lokmalar"
+
+ avian_species:0 "kus" # lower-case adjective, used for 'GetSpeciesClass'
+ mammalian_species:0 "memeli" # lower-case adjective, used for 'GetSpeciesClass'
+ reptilian_species:0 "surungen" # lower-case adjective, used for 'GetSpeciesClass'
+ fungoid_species:0 "mantarsi" # lower-case adjective, used for 'GetSpeciesClass'
+ mollusc_species:0 "yumusakca" # lower-case adjective, used for 'GetSpeciesClass'
+ human_species:0 "insan" # lower-case adjective, used for 'GetSpeciesClass'
+ arthropoid_species:0 "eklembacakli" # lower-case adjective, used for 'GetSpeciesClass'
+ plantoid_species:0 "bitki benzeri" # lower-case adjective, used for 'GetSpeciesClass'
+ aquatic_species:0 "suda yasayan" # lower-case adjective, used for 'GetSpeciesClass'
+ toxic_species:1 "toksoid" # lower-case adjective, used for 'GetSpeciesClass'
+ necroid_species:1 "nekroid" # lower-case adjective, used for 'GetSpeciesClass'
+ lithoid_species:0 "tas" # lower-case adjective, used for 'GetSpeciesClass'
+
+ test.edible.title:0 "Ac misin?"
+ test.edible.desc:0 "Bizim buyuk [Root.GetRulerTitle]'imiz olan [Root.GetRulerName] bile [Root.GetEdibleNamePlural] arasinda nemli bir [Root.GetEdibleName]'den baska bir sey degil."
+
+# Individual Leaders
+ getunitdrone_unit:0 "Birim"
+ getunitdrone_unit_plural:0 "Birimler"
+ getunitdrone_drone:0 "Otonom Drone"
+ getunitdrone_drone_plural:0 "Otonom Dronlar"
+ getunitdrone_symbiont: "Ortakyasar"
+ getunitdrone_symbiont_plural: "Ortakyasamlar"
+ getunitdrone_leader:0 "Lider"
+ getunitdrone_leader_plural:0 "Liderler"
+
+# Individuals
+ individual_key: "bireysel"
+ individual_key_cap: "Bireysel"
+ individuals_key: "bireyler"
+ individuals_key_cap: "Bireyler"
+ drone_key:0 "dron"
+ drone_key_cap: "Dron"
+ drones_key:0 "dronlar"
+ drones_key_cap: "Dronlar"
+ unit_key:0 "birim"
+ unit_key_cap: "Birim"
+ units_key:0 "birimler"
+ units_key_cap: "Birimler"
+ symbiont_key: "ortakyasar"
+ symbiont_key_cap: "Ortakyasar"
+ symbionts_key: "ortakyasarlar"
+ symbionts_key_cap: "Ortakyasamlar"
+
+ team_member_key:0 "ekip uyesi"
+ team_members_key:0 "ekip uyeleri"
+ crew_key: "murettebat"
+ crew_member_key: "murettebat uyesi"
+ worker_key: "isci"
+ worker_key_cap: "Isci"
+ workers_key: "isciler"
+ workers_key_cap: "Isciler"
+
+ hive_key: "Kovan" # definitive noun
+ machine_key: "Makine" # definitive noun
+ wilderness_key: "Vahsi doga" # definitive noun
+ collective_key: "Toplu" # definitive noun
+
+ getterraformer_machine:0 "dunyalastirma unitesi"
+ getterraformer_machine_plural:0 "yasanabilirlestirme uniteleri"
+ getterraformer_hive:0 "Dunyalastirma drone'u"
+ getterraformer_hive_plural:0 "Dunyalastirma dronlari"
+ getterraformer_wilderness: "yasanabilirlestirici ortakyasam"
+ getterraformer_wilderness_plural: "ortakyasarlar"
+ getterraformer_normal:0 "dunyalastirma uzmani"
+ getterraformer_normal_plural:0 "dunyalastirma uzmanlari"
+
+ monsteronship_desc:0 "Vahsi bir yaratik bilim gemimizi istila etti ve murettebati oldurmeye calisiyor. Ordunun yardimi olmadan uzun sure dayanamazlar!"
+ monsteronship_mach_desc:0 "Vahsi bir organik canavar bilim gemimizi istila etti ve murettebat birimlerimizi yok etmeye calisiyor. Ordunun yardimi olmadan uzun sure dayanamazlar!"
+
+ FRIEND_GESTALT: "koruyucu"
+ FRIEND_DEFAULT: "arkadas"
+
+ getscientist_machine:0 "fen unitesi"
+ getscientist_hive:0 "bilim drone"
+ getscientist_wilderness: "bilim ortakyasari"
+ getscientist_normal:0 "bilim adami"
+
+ getscientist_machine_capital:0 "Bilim Birimi"
+ getscientist_hive_capital:0 "Bilim Drone"
+ getscientist_wilderness_capital: "Bilim Ortak Yasami"
+ getscientist_normal_capital:0 "Bilim adami"
+
+ getscientistplural_machine:0 "bilim uniteleri"
+ getscientistplural_hive:0 "bilim dronlari"
+ getscientistplural_wilderness: "bilim ortakyasarlari"
+ getscientistplural_normal:0 "bilim adamlari"
+
+ getscientistplural_machine_capital:0 "Bilim Birimleri"
+ getscientistplural_hive_capital:0 "Bilim Dronlari"
+ getscientistplural_wilderness_capital: "Bilim Ortakyasamlari"
+ getscientistplural_normal_capital:0 "Bilim adamlari"
+
+ getengineer_machine:0 "muhendislik unitesi"
+ getengineer_hive:0 "muhendislik drone"
+ getengineer_wilderness: "muhendislik ortakyasari"
+ getengineer_normal:0 "muhendis"
+ getengineerplural_machine:0 "muhendislik birimleri"
+ getengineerplural_hive:0 "muhendislik dronlari"
+ getengineerplural_wilderness: "muhendislik ortakyasarlari"
+ getengineerplural_normal:0 "muhendisler"
+
+ getcolonist_machine: "kolonizasyon birimi"
+ getcolonist_hive: "kolonizasyon drone'u"
+ getcolonist_wilderness: "somurgelestirme ortakyasami"
+ getcolonist_normal: "somurgeci"
+
+ getcolonist_machine_capital: "Kolonizasyon Birimi"
+ getcolonist_hive_capital: "Kolonizasyon Drone"
+ getcolonist_wilderness_capital: "kolonizasyon Symbiont"
+ getcolonist_normal_capital: "somurgeci"
+
+ getcolonistplural_machine: "kolonizasyon birimleri"
+ getcolonistplural_hive: "kolonizasyon dronlari"
+ getcolonistplural_wilderness: "kolonizasyon ortakyasarlari"
+ getcolonistplural_normal: "somurgeciler"
+
+ getcolonistplural_machine_capital: "Kolonizasyon Birimleri"
+ getcolonistplural_hive_capital: "Kolonizasyon Drone'lari"
+ getcolonistplural_wilderness_capital: "Kolonizasyon Ortakyasamlari"
+ getcolonistplural_normal_capital: "Somurgeciler"
+
+ get1stplanetkiller_cracker:0 "$PLANET_KILLER_CRACKER$"
+ get1stplanetkiller_shielder:0 "$PLANET_KILLER_SHIELDER$"
+ get1stplanetkiller_neutron:0 "$PLANET_KILLER_NEUTRON$"
+ get1stplanetkiller_godray:0 "$PLANET_KILLER_GODRAY$"
+ get1stplanetkiller_nanobots:0 "$PLANET_KILLER_NANOBOTS$"
+ get1stplanetkiller_none:0 "Gezegen Katili"
+
+ zero:0 "§R0§!"
+ onetoten:0 "1-10"
+ eleventotwenty:0 "11-20"
+ twentyonetothirty:0 "21-30"
+ thirtyonetoforty:0 "31-40"
+ fortyonetofifty:0 "41-50"
+ fiftyonetosixty:0 "51-60"
+ sixtyonetoseventy:0 "61-70"
+ seventyonetoeighty:0 "71-80"
+ eightyonetoninety:0 "81-90"
+ ninetyonetohundred:0 "91-100"
+ hundredplus:0 "100+"
+
+ gray_goo_world_active_nanites:0 "Aktif nanitlerle dolup tasan bu dunya, litosfer ve atmosfer surekli olarak yeniden islendiginden surekli bir degisim halindedir."
+ gray_goo_world_inactive_nanites:0 "Cilgin bir tasarima gore sekli bozulmus, kaotik ve misafirperver olmayan bir dunya."
+
+ submantle_sub:0 "yeralti"
+ submantle_mantle:0 "mantoda yasayan"
+ SubMantle_Sub:0 "Subterranean"
+ SubMantle_Mantle:0 "Manto Konutu"
+
+ getmechanical: "mekanik"
+ getbiological: "biyolojik"

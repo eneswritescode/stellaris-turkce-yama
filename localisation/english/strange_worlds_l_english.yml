@@ -1,0 +1,628 @@
+﻿l_english:
+
+ ##THE WORLD IS BLEEDING
+ strange_worlds.1.name: "Dunya Kaniyor"
+ strange_worlds.1.desc: "§Y[Root.GetName]§!'nin yuzeyi insaat calismalarimiza benzeri gorulmemis bir tepki gosteriyor. Tanimlanamayan viskoz bir madde, onemli tesislerin temellerinden sizmaya basliyor.\n\nSizinti bir tur koyu kirmizi sividir; gorunuste jelatinimsi ama dokunusta son derece yapiskan.\n\nBizim [Owner.GetScientistPlural] bu akintiyi daha fazla incelemek icin sabirsizlaniyor. Su anda bu sadece bir rahatsizliktir, ancak [Owner.GetColonistPlural]'nin guvenligini saglamak ihtiyatli bir davranis olacaktir."
+
+ strange_worlds.5.name: "Buyuk Kanama"
+ strange_worlds.5.desc: "§Y[Root.GetName]§!, garip kirmizi sizintiyla ilgili rahatsiz edici gelismeler bildiriyor.\n\nMadde, etkilenen bolgelerde daha buyuk bir oranda ortaya cikarak kontrol edilemez hale geliyor.\n\nSizinti, yararlarindan yoksun degil. Pihtilastikca yapiskan ozellikleri daha belirgin hale gelir ve insaat calismalarimizi desteklemek icin kullanilabilecek dogal bir cimento olusturur.\n\nEndise verici bir sekilde, maddenin onunla temas eden herhangi bir [Owner.GetColonistPlural]'dan cikarilmasi neredeyse imkansizdir. Etkilenenleri tedavi etmeye ve incelemeye calismak, daha fazla bilgi toplamamiza olanak tanir ancak insaatin ilerlemesini yavaslatir."
+
+ strange_worlds.5.a: "Etkilenenleri tedavi edin ve inceleyin."
+ strange_worlds.5.b: "Insa etmeye devam edin."
+
+ strange_worlds.15.name: "Kan Dagi"
+ strange_worlds.15.desc: "§Y[Root.GetName]§! uzerindeki insaat olaganustu bir hizla devam etti, ancak yapiskan maddenin ortaya cikisi artik yalnizca tesislerimizin temelleriyle sinirli degil.\n\nBirden fazla yerde kanama catlaklari kesfedildi. Baslangicta yalnizca [Root.GetName]'e ozgu olmayan nesneler maddeden etkileniyordu, ancak simdi ayrim gozetmeksizin yayiliyor.\n\nMateryal artik [Root.GetName] yuzeyinin buyuk bir bolumunu tuketti ve hizla donarak [Root.GetName].\n\n'yi cevreleyen kalin bir mineral pihtisina donusuyor. Pahali deneme yanilma yoluyla, muhendislerimiz daha fazla hasari azaltmanin yani sira maddeyi verimli bir sekilde toplamanin bir yolunu buldu. Bu ancak sizintiya onemli bir zemin birakilmasi pahasina mumkun oldu."
+ strange_worlds.15.a: "Ilginc bir gelisme."
+
+ strange_worlds.20.name: "Parazit"
+ strange_worlds.20.desc: "§Y[Root.GetName]§!'de etkilenen isciler uzerinde yapilan yogun calisma ve tedavinin ardindan, bilim adamlarimiz sorunun temel nedenini izole etti.\n\nBaslangicta yapiskan jelatinimsi bir madde olarak sunulan sey, aslinda gezegenle simbiyotik bir iliski olusturan parazitik mikroorganizmalarin bir koleksiyonudur. Parazitler, [Root.GetName] kabugunun altindaki organik maddeyi ayristirir ve onu yeni malzemeye donusturur.\n\n[Root.GetName]'nin gelisiminin neden oldugu rahatsizlik, onlarin dogal yasam dongusunu bozdu ve ekosistemlerine verdigimiz yabanci maddelere tepki vermelerine neden oldu.\n\nDaha fazla zaman verilirse, bilim ekibimiz, bu yasam formlariyla uyum icinde calismanin ve benzersiz biyolojilerini entegre etmenin bir yolunu bulabilecegimizden emin. [Root.GetName]'in uretim hatlari."
+ strange_worlds.20.a: "Buyuleyici, devam et."
+
+ strange_worlds.25.name: "Uretken Iliski"
+ strange_worlds.25.desc: "Kapsamli arastirmalar sayesinde bilim adamlarimiz §Y[Root.GetName]§! uzerindeki parazit mikroorganizmalarin farkli turlerini tasarladilar. Bu mutasyon, kendi malzemelerimizi dogal ekolojilerine zararsiz katkilar olarak tanimak ve daha fazla sorun yasamadan insaata devam etmemizi saglamak icin tasarlanmistir.\n\nOnlari gezegenin biyosferine dahil ettikten sonra, muhendislikle tasarlanmis parazitlerimiz onunla basarili bir sekilde butunlesti.\n\nAyrica, mikroorganizmalarin orijinal ayrisma etkilerini yeniden kullanarak, gezegenimizin uretim sureclerini artirmak icin maddenin yapiskan ozelliklerinden yararlanmayi basardik."
+ strange_worlds.25.a.evopred: "Peki bize ne ogretebilirler?"
+
+ strange_worlds.30.name: "Hicbir Yerden"
+ strange_worlds.30.desc: "§Y[Root.GetName]§! uzerinde gelecekteki genisleme icin araziyi hazirlarken, buyuk bir yapi aniden ortaya cikti.\n\nYapi son derece dengesiz enerji dalgalari yayiyor ve bu da onun aralikli olarak gorunup kaybolmasina neden oluyor. Bu, bu sektorun ilk taramalarinda neden mevcut olmadigini acikliyor.\n\nGorunur oldugunda, muhurlu dis yuzeyini anlasilmaz semboller susluyor, ancak kayitlarimizdaki bilinen hicbir dille eslesmiyor. \n\nGorunurde hicbir islev fark edilemiyor. Yapi su ana kadar herhangi bir zarar vermedi ancak gelistirme cabalarimizi engelliyor."
+ strange_worlds.30.a: "Arastirin."
+
+ strange_worlds.35.name: "Gorsel Anomaliler"
+ strange_worlds.35.desc.no_cloak: "§Y[Root.GetName]§! uzerindeki parildayan binanin analizi, nesnenin isigi bir sekilde buktugunu veya bozdugunu varsaymamiza neden oluyor.$strange_worlds.35.desc.common_1$Binanin ozelliklerine iliskin bilgimiz artarken, su ana kadar ona giremedik - tabii bu gercekten mumkunse.$strange_worlds.35.desc.common_2$"
+ strange_worlds.35.desc.cloak: "§Y[Root.GetName]§! uzerindeki parildayan binanin analizi, nesnenin bir sekilde aralikli bir gizleme etkisi urettigini varsaymamiza neden oluyor.$strange_worlds.35.desc.common_1$Binanin gizleme etkilerine dair bilgimiz artarken, su ana kadar ona giremedik - eger bu gercekten mumkunse.$strange_worlds.35.desc.common_2$"
+ strange_worlds.35.desc.common_1: "\n\nAsagidaki silikat mantoda olaganustu jeotermal aktivite tespit edildi. Bu guclu enerji kaynagi izole edilmis yapiya guc veriyor ancak seviyeleri cilginca dalgalaniyor.\n\n"
+ strange_worlds.35.desc.common_2: "\n\nSizdirmaz dis kismi alisilmadik ve oldukca reaktif malzemelerden olusuyor. Yapiya zorla girmeye yonelik ilk girisimler, binanin elektromanyetik alanlarini daha da istikrarsizlastirmaktan baska ise yaramadi. Daha fazlasini ogrenmek icin yolumuza devam edebiliriz, ancak ongorulemeyen istikrarsizlasma riski oldukca yuksek."
+ strange_worlds.35.a: "Kaba kuvvet kullanin."
+ strange_worlds.35.b: "Dis calismalara devam edin."
+
+ strange_worlds.40.name: "Kacak Reaksiyon"
+ strange_worlds.40.desc: "§Y[Root.GetName]§! uzerindeki yapiya zorla girme girisimleri felaketle sonuclandi. Ekipmanlarimiz binanin enerji duzenini daha da istikrarsizlastirarak bir dizi guclu patlamaya neden oldu. Artik kul rengi bir enkazdan biraz daha fazlasi.\n\nKazayla yok edilmesi beklenmedik bir sonuc dogurdu. Yakinlardaki bir vadide uzun suredir terk edilmis bir uzayli yerlesiminin yerle bir edilmis kalintilari ortaya cikti.\n\nGorunuse gore nesne bir sekilde eski koloniye guclu bir gizleme alani yansitiyordu; Neyden saklandiklari bir sir olarak kalmaya devam ediyor, ancak kesin olan sey, tum cabalarina ragmen yok olduklaridir. Arkeolojik degeri olan hicbir sey bozulmadan kalmadi.\n\nBu alisilmadik teknolojinin tam isleyisi bizim icin bilinmiyor, ancak deneyimlerden bazi yeni bilgiler topladik. Bu guclu jeotermal enerji kaynagini kendi kolonimiz icin yeniden kullanacagiz."
+ strange_worlds.40.a: "Degerli bir kesif."
+ strange_worlds.40.a_ct: "§YParildayan Yapi§! Engelleyici temizlendi"
+
+ strange_worlds.45.name: "Komuta Odasi"
+ strange_worlds.45.desc.intro: "§Y[Root.GetName]§! uzerindeki uzayli yapisinin dis yuzeyindeki tuhaf isaretlerin daha ayrintili incelenmesi, bunlarin bir tur arayuz oldugunu ortaya cikardi. Onlari manipule ederek binanin issiz ic kismina gizli bir kapi acmayi basardik ve genis bir kontrol odasini ortaya cikardik.\n\nDaha derin isleyisinden habersiz olsak da, deneme yanilma yoluyla komutlar hakkinda temel anlayis kazandik. Islevlerinin kesintiye ugramasi beklenmedik bir sonuc dogurdu; yakinlardaki bir vadide uzun suredir terk edilmis bir uzayli yerlesiminin terk edilmis kalintilari ortaya cikti.\n\nGorunuse gore nesne bir sekilde eski koloniye guclu bir gizleme alani yansitiyordu; Neyden saklandiklari bir sir olarak kalmaya devam ediyor, ancak kesin olan su ki, tum cabalarina ragmen yok oldular. Arkeolojik degeri olan hicbir sey saglam kalmamisken, bilim adamlarimiz kontrol odasindan mukemmel bir sekilde yararlandi."
+ strange_worlds.45.desc.a: "$strange_worlds.45.desc.intro$\n\nArtik binanin tuhaf gizleme etkisini sabitleyip tum vadiyi kaplayacak sekilde genisletebiliyoruz. Kolonimizin guvenligi acisindan buyuk bir gelisme olacak."
+ strange_worlds.45.desc.b: "$strange_worlds.45.desc.intro$\n\nArtik tum vadiyi korumak icin binanin gizleme alanini sabitleyip genisletebiliyoruz ve gizleme teknolojileri hakkindaki bilgimizi buyuk olcude artirdik."
+ strange_worlds.45.a: "Degerli bir kesif."
+
+ strange_worlds.55.name: "Doga Soku"
+ strange_worlds.55.desc.intro: "Cok sayida otcul megafauna turu, §Y[Root.GetName]§!'nin enerji uretimini bozmaya basladi. Dramatik kitlesel intihar gosterileriyle elektrik santrallerimizde kendilerini canli canli kizartiyorlar.\n\nHayvanlar amaclari dogrultusunda son derece kararlilar, hedeflerine ulasmak icin enerji aglarimizin etrafindaki citleri asiyorlar. Bu tuhaf davranis nedeniyle enerji uretimi zarar goruyor.\n\n"
+ strange_worlds.55.desc.outro: "Tur, gezegenin ekosisteminde onemli bir rol oynamaktadir. Bu olaylarin mevcut hiziyla kendilerini yok olusa surukleyecekler."
+ strange_worlds.55.desc.a: "$strange_worlds.55.desc.intro$Ancak bu, yiyecek uretiminin artmasi gibi beklenmedik bir faydaya yol acti; [Owner.GetColonistPlural] yaratiklarin etinin oldukca lezzetli oldugunu kesfetti.\n\n$strange_worlds.55.desc.outro$"
+ strange_worlds.55.desc.b: "$strange_worlds.55.desc.intro$Bu, hasat edebilecegimiz biyokutle miktarini artirsa da oldukca sakincalidir.\n\n$strange_worlds.55.desc.outro$"
+ strange_worlds.55.a: "Bu davranisi arastirin."
+
+ strange_worlds.60.name: "Katalitik Fizyoloji"
+ strange_worlds.60.desc: "§Y[Root.GetName]§!.\n\n'deki intihara meyilli fauna turleri hakkinda degerli bilgiler elde ettik. Bu megafaunalar islevsel olarak kordur ve birbirlerini gormek ve tanimlamak icin ekolokasyonu kullanirlar. Enerji aglarimizin, onlarin akut isitmelerini bastiracak bir frekans yaydigindan ve bu durumun enerji santrallerimize karsi bu saldirgan davranisi tetiklediginden supheleniyoruz.\n\nBuna ek olarak, onlarin benzersiz sindirim enzimlerinin, metalurjik aritmada katalizor gorevi gorebilecegini ogrendik. Ilk testler alasim uretimimizi iyilestirme potansiyeli oldugunu gosteriyor.\n\nBu kesiflere ragmen, normal enerji uretimine devam etmekten hâlâ cok uzaktayiz. Bilim adamlarimiz konuyu arastirmaya devam ediyor."
+ strange_worlds.60.a: "$FASCINATING$"
+
+ strange_worlds.65.name: "Hayvan Manyetizmasi"
+ strange_worlds.65.desc.intro: "[Root.GetName].\n\nYaratiklardaki agresif intihar durtulerinin nedenini belirledik. Ekolokasyon ve sosyal davranislarina iliskin daha ileri gozlemsel calismalar sok edici gercegi ortaya cikardi; ciftlesme cagrilari enerji aglarimizin urettigi seslerle neredeyse ayni frekansi paylasiyor.\n\n"
+ strange_worlds.65.desc.common: "Goc yollarini kolonimizden uzaklastirmak icin bu hayvanlarin cigliklarini yeniden yaratabilir, boylece nufuslarini dengeleyebilirdik. Bu, bir yandan alasim uretimini artirmak icin onlarin diskilarindan katalitik enzimler toplamamiza olanak taniyacak, bir yandan da onlarin benzersiz fizyolojileri uzerinde calismaya devam edecegiz.\n\nDiger yandan [Owner.GetSpeciesHandName],\n\n"
+ strange_worlds.65.desc.outro: "Enerji uretimini aksatmadan bu hayvanlari verimli bir sekilde islemek icin kolaylikla ozel elektrikli hasat makineleri yaratabiliriz."
+ strange_worlds.65.desc.devouring_swarm: "$strange_worlds.65.desc.intro$Uygun bir sekilde, bu bilgiyi yaratiklari ozel hasat makinelerine yonlendirmek icin kullanabiliriz. Gelin bayramlasalim."
+ strange_worlds.65.desc.food: "$strange_worlds.65.desc.intro$$strange_worlds.65.desc.common$Bu yaratiklar §Y[Root.GetName]§! diyetinin temel ogesi haline geldi.\n\n$strange_worlds.65.desc.outro$"
+ strange_worlds.65.desc.no_food: "$strange_worlds.65.desc.intro$bu canlilar §Y[Root.GetName]§!\n\n$strange_worlds.65.desc.outro$ uzerinde tutarli ve surdurulebilir bir biyokutle kaynagidir"
+ strange_worlds.65.a: "Diskilarini hasat edin"
+ strange_worlds.65.b_devouring_swarm: "Ziyafet zamani!"
+ strange_worlds.65.b_default: "Etlerini hasat edin."
+
+ strange_worlds.75.name: "Garip Kumlar"
+ strange_worlds.75.desc: "[Owner.GetColonistPlural] bizim §Y[Root.GetName]§!.\n\n uzerindeki kumlarla ilgili garip olaylar rapor ediyor. Aksi takdirde sakin gunlerde kolonimizin yakininda aniden siddetli kum firtinalari meydana geliyor. Hizla hareket eden kum nehirleri birdenbire ortaya cikiyor ve basladiklari gibi aniden duruyor. Tamamen ruzgarsiz bir gunde kum tepelerinin yanal olarak hareket ettigine dair raporlar bile var.\n\nSu ana kadar bu olaylarla ilgili herhangi bir atmosferik veya jeolojik aciklama tespit edilemedi.\n\nBu tuhaf kumlar bize dogrudan zarar vermiyor ancak kolonimizin faaliyetlerine engel oluyor. Bu essiz fenomenin incelenmesi devam etmektedir."
+ strange_worlds.75.a: "Merakli."
+
+ strange_worlds.80.name: "Sarki Soyleyen Kumlar"
+ strange_worlds.80.desc: "§Y[Root.GetName]§! uzerindeki kum firtinalari derin bir ugultu sesi yaymaya basladi. Frekans duzenli olarak perdede degisir ve yinelenen desenlerde module olur.\n\nBu 'sarki soyleyen kum' olgusu serbest parcaciklarin bilinen ozelliklerine atfedilebilirken, bu modulasyonlarin duzenliligi yalnizca surtunmeyle aciklanamaz.\n\nAyrica tuhaf sembollerle kazinmis kum tepeleriyle dolu bir vadi de bulduk. Bu glifler kisa sureligine yukseltilmis olusumlar halinde beliriyor ve ardindan neredeyse aninda dagiliyor.\n\nKumu neyin canlandirdigi belirsiz, ancak desenlerin tutarli dogasi, davranisinin ardindaki amac veya niyete isaret ediyor."
+ strange_worlds.80.a: "Desenleri inceleyin."
+
+ strange_worlds.85.name: "Psiyonik Kum"
+ strange_worlds.85.desc_part1_no_zro: "§Y[Root.GetName]§! uzerindeki kum firtinalarini inceleyen [Owner.GetScientistPlural] ekibimiz, silikat materyali boyunca yeni bir egzotik madde formunun dagildigini kesfetti."
+ strange_worlds.85.desc_part1_zro: "§Y[Root.GetName]§! uzerindeki kum firtinalarini inceleyen [Owner.GetScientistPlural]'miz, Zro'nun silikat malzeme boyunca dagildigini kesfetti."
+ strange_worlds.85.desc_part2_non_machine_common_no_psionic_zroni: "\nOrneklerle ilgilenirken, [Owner.GetResearchers] kisa ama guclu goruntuler yasadi. Gezegenin glifli kum tepelerinde dolasan Zroni figurlerinin hayaletlerine tanik oldular."
+ strange_worlds.85.desc_part2_non_machine_common_no_psionic_no_zroni: "\nOrneklerle ilgilenirken, [Owner.GetResearchers] kisa ama guclu goruntuler yasadi. Gezegenin glifli kum tepelerinde dolasan tanidik olmayan uzayli figurlerinin hayaletlerine tanik oldular."
+ strange_worlds.85.desc_part2_non_machine_common_psionic_zroni: "\nOrneklerle ilgilenirken, [Owner.GetResearchers] kisa ama guclu psionik vizyonlar deneyimledi. Gezegenin glifli kum tepelerinde dolasan Zroni figurlerinin hayaletlerine tanik oldular."
+ strange_worlds.85.desc_part2_non_machine_common_psionic_no_zroni: "\nOrneklerle ilgilenirken, [Owner.GetResearchers] kisa ama guclu psionik vizyonlar deneyimledi. Gezegenin glifli kum tepelerinde dolasan tanidik olmayan uzayli figurlerinin hayaletlerine tanik oldular."
+ strange_worlds.85.desc_part2_machine_common: "\nOrneklerle ilgilenirken [Owner.GetResearchers] dahili devrelerinde parazit yasadi.\n\n"
+ strange_worlds.85.desc_part2_machine_zroni: "$strange_worlds.85.desc_part2_machine_common$Bu guclu kesintiler gorsel islemede arizalara neden oldu ve bunun sonucunda gezegenin glifli kum tepelerinde dolasan Zroni figurleri ortaya cikti."
+ strange_worlds.85.desc_part2_machine_no_zroni: "$strange_worlds.85.desc_part2_machine_common$Bu guclu kesintiler gorsel islemede arizalara neden oldu ve bu da gezegenin glifli kum tepelerinde dolasan tanidik olmayan uzayli figurlerinin ortaya cikmasina neden oldu."
+ strange_worlds.85.desc_part3_common: "\nBu hayaletler gliflerin kaynagi gibi gorunuyor. Sembollerin kodunu cozmek zaman alicidir, ancak bunun acikca bir cesit yazili dil olduguna inaniyoruz.\n\n"
+ strange_worlds.85.desc_part3_zro: "$strange_worlds.85.desc_part3_common$Zro'yu kumdan kolayca cikarabilirdik, ancak bunu yapmak muhtemelen hayaletlerin dagilmasina neden olacaktir. Ancak oldukca fazla miktarda degerli madde var."
+ strange_worlds.85.desc_part3_no_zro: "$strange_worlds.85.desc_part3_common$Egzotik maddeyi kumdan kolayca cikarabilirdik, ancak bunu yapmak hayaletlerin dagilmasina neden olabilir. Ancak fizige meydan okuyan bu essiz maddenin oldukca degerli oldugu ortaya cikabilir."
+ strange_worlds.85.a: "Ceviri calismalarina devam edin."
+ strange_worlds.85.b_no_zro: "Egzotik malzemeyi hemen cikarin."
+ strange_worlds.85.b_zro: "Zro'yu hemen cikarin."
+
+ strange_worlds.90.name: "Kum Gosterisi"
+ strange_worlds.90.desc_intro_zroni: "§Y[Root.GetName]§! uzerindeki kumlarin uzerine yeni bir glif isaretlemek icin Zroni kulturune iliskin onceki bilgilerimizi kullandik; Zroni selamlamasinin sembolu. Yanit hemen geldi."
+ strange_worlds.90.desc_intro_no_zroni: "Dil veritabanlarimizi kullanarak, §Y[Root.GetName]§! uzerindeki kumlarin uzerine, bilinen her uzayli alfabesindeki selamlasmayi temsil eden yuzlerce sembolu isaretledik. Sonunda bir yanit geldi."
+ strange_worlds.90.desc_common: "\nKum firtinalari dagildi, vadi tabani yerlesti ve kumul sarkisi sustu. Tum kum tepeleri daha sonra havaya yukseldi ve bu surecte yeni bicimler aldi. Hareketli kumdan olusan figurler karmasik bir hava gosterisinde donuyordu.\n\n"
+ strange_worlds.90.desc_storyline_started: "$strange_worlds.90.desc_common$Bunun Zroni'nin hikayesi oldugunu hemen fark ettik; yeni kesfedilen guc ve korkunc catisma vizyonu. Icindeki Zro'nun canlandirdigi bu kumlar antik Zroni irkinin kozmik bir yankisini olusturuyordu.$strange_worlds.90.desc_outro$"
+ strange_worlds.90.desc_storyline_finished: "$strange_worlds.90.desc_common$Bunun Zroni'nin hikayesi oldugunu hemen anladik; Kefene yukselisleri ve ardindan gelen yikim. Icindeki Zro'nun canlandirdigi bu kumlar, Zroni'nin trajik kaderinin kozmik bir yankisini olusturuyordu.$strange_worlds.90.desc_outro$"
+ strange_worlds.90.desc_storyline_not_started: "$strange_worlds.90.desc_common$Sadece bunun, onlari bolen ve yok eden yeni bulunmus bir gucu kesfeden uzayli bir irkin hikayesi oldugunu anladik.$strange_worlds.90.desc_outro$"
+ strange_worlds.90.desc_outro: "\n\nDaha sonra psionik kumlar bir kez daha yerlesti. Firtinalar geri donmedi; yalnizca bu kumlarin §Y[Root.GetName]§! uzerindeki varligimiza daha uygun hale geldigine inanabiliriz."
+ strange_worlds.90.a: "$FASCINATING$"
+
+ strange_worlds.95.name: "Hasat Islemleri"
+ strange_worlds.95.desc_zroni_tech: "Zro Distilasyonundaki uzmanligimizi kullanarak, §Y[Root.GetName]§! kumlarindan buyuk bir miktar cikardik ve bu surecte cok sey ogrendik.$strange_worlds.95.desc_outro$"
+ strange_worlds.95.desc_no_zroni_tech: "Zro'yu §Y[Root.GetName]§! tarihinde hasat etme cabalari karisik sonuclar verdi. Basarili bir sekilde kucuk bir miktar cikardik, ancak deneylerimiz sirasinda buyuk bir kismi kaybedildi. Ancak bu surecte cok sey ogrendik.$strange_worlds.95.desc_outro$"
+ strange_worlds.95.desc_outro: "\n\nZro kirliliginin giderilmesiyle buradaki kumlarin normale dondugu goruluyor. Kolonimiz artik ongorulemeyen kum firtinasi olgusuyla karsilasmiyor. Daha once bu kumlari manipule eden her ne ise artik eterde kaybolmustur."
+
+ strange_worlds.105.name: "Ani Kaybolma"
+ strange_worlds.105.desc_intro: "Daha once haritasi cikarilmamis bir vadide potansiyel bir §YEgzotik Gaz§! kesfi bildirildikten kisa bir sure sonra §Y[Root.GetName]§! uzerindeki [Owner.GetExplorer]'larimizdan biriyle iletisim kesildi.\n\n"
+ strange_worlds.105.desc_gestalt_non_machine: "Dugumler susmadan once kisa ama izdirap verici bir aci hissettik."
+ strange_worlds.105.desc_gestalt_machine: "Dugumlerin verileri cevrimdisina gecmeden once bozuldu. Artik agimiza bagli degiller."
+ strange_worlds.105.desc_non_gestalt: "Endise verici bir sekilde, son iletimleri, aci dolu cigliklara benzeyen seslerle aniden kesildi. En kotusunden korkuyoruz."
+ strange_worlds.105.a: "Endise verici."
+
+ strange_worlds.110.name: "Kostik Havuzlar"
+ strange_worlds.110.desc: "Kayip [Owner.GetExplorer]'nin §Y[Root.GetName]§! uzerindeki bilinen son konumunu arastirirken, saf §YEgzotik Gaz§! sisi yayan oldukca asitli batakliklardan olusan bir manzara kesfettik. Bu batakliklar, asiri asitli ortamda hayatta kalabilen, dayanikli bir dogal bitki turune ev sahipligi yapmaktadir.\n\nManzara son derece tehlikeli olsa da, gaz sisleri uzerinde daha fazla arastirma yapmak koloni kaynaklari icin faydali olabilir."
+ strange_worlds.110.a: "Bu sisleri inceleyin."
+
+ strange_worlds.115.name: "Sindirim Batakligi"
+ strange_worlds.115.desc: "§Y[Root.GetName]§! uzerindeki asidik batakliklari incelerken, [Owner.GetScientistPlural]'lerimizden biri ve gozlem ekipmani, yuksek derecede yakici bir havuza suruklenmeden once yerel bitki ortusunun dallari tarafindan tuzaga dusuruldu. Neredeyse aninda cozulduler. Benzer bir kaderin kayip [Owner.GetExplorer].\n\n'nin basina geldigine inaniyoruz. Kisa sure sonra bitkinin dallari gozle gorulur sekilde sisti ve §YEgzotik Gaz§! izleri artti. Gorunuse gore bu yirtici bitki ortusu asidik batakliklari harici bir sindirim sistemi olarak kullaniyor; Avi avci dallari araciligiyla cozundurulecek sekilde surukler ve ardindan besinleri emer. Bu surec, surecte az miktarda toplanabilir Egzotik Gaz aciga cikarir.\n\nBiz, bu organizmanin biyolojisinin, daha fazla gaz uretmek icin koloni atigi beslenerek somurulebilecegini dusunuyoruz. Alternatif olarak, besin acisindan zengin topraklari tarim icin geri kazanmak amaciyla bu asidik batakliklari etkisiz hale getirebiliriz."
+ strange_worlds.115.a: "Bu organizmalari yetistirin."
+ strange_worlds.115.b: "Araziyi yeniden kullanin."
+
+ strange_worlds.120.name: "Bogplants Notralize Edildi"
+ strange_worlds.120.desc: "§Y[Root.GetName]§! uzerindeki asidik batakliklari etkisiz hale getirmeyi basardik, ayni zamanda bu batakliklarda yasayan flora turlerini de yok ettik. Sonuc olarak §YEgzotik Gaz§! sisleri ortadan kayboldu.\n\nBu islah edilen topraklar, yerel bitki ortusunun beslenme surecinden kalan besin maddeleri nedeniyle olagandisi derecede verimlidir. Ilave degerli tarim alanlari yarattik."
+ strange_worlds.120.a_ct: "§G2§! §Y$district_farming_plural$§! ogesini [This.GetName] ogesine ekler"
+ strange_worlds.120.b.evopred: "Harika, kalintilari da toplayin."
+
+ strange_worlds.130.name: "Karanlik Madde Patlamasi"
+ strange_worlds.130.desc: "Daha once §Y[Root.GetName]§! uzerinde uzun suredir hareketsiz olan bir sofben oldugu dusunulen sey siddetli bir sekilde patladi ve §YKaranlik Madde§! atmosfere gaz puskurttu.\n\nPatlama gokyuzunu doyurdu ve dunya disi seyahat ve iletisimi engelleyen ciddi kutlecekimsel anormalliklere yol acti.\n\nKaranlik maddenin bir sekilde gezegenin essiz cekirdeginden kaynaklandigina inaniyoruz. Asiri kosullar [Owner.GetColonistPlural] icin tehlike olusturdugundan, miyasmayi stratosferden cikarmak icin yorunge sifonlari yerlestirildi."
+ strange_worlds.130.a: "Bunu yakindan izleyin."
+
+ strange_worlds.135.name: "Sivi Karanlik"
+ strange_worlds.135.desc_common_1: "§YKaranlik Madde§! miazmasini §Y[Root.GetName]§! atmosferinden basarili bir sekilde cektik ve hasari degerlendirmeye basliyoruz."
+ strange_worlds.135.desc_common_2: "\nKoloni ile yeniden baglanti kurdugumuzda, [Owner.GetColonistPlural]'nin katilasmis karanlik madde gibi gorunen bir sey tarafindan taslastigini kesfettik."
+ strange_worlds.135.desc_organic_non_gestalt: "$strange_worlds.135.desc_common_2$ Bu kabuklarin icindeki yasam isaretlerini tespit ederek dikkatlice cikardik."
+ strange_worlds.135.desc_machine: "$strange_worlds.135.desc_common_2$ Kabuklarin icinden islevsel elektronik sinyalleri tespit ederek onlari serbest biraktik."
+ strange_worlds.135.desc_gestalt: "$strange_worlds.135.desc_common_2$ Kolektife yeniden entegre olma cabalarini algilayarak onlari fiziksel mezarlarindan kurtardik."
+ strange_worlds.135.desc_outro: "\nTum beklentilerin aksine, [Owner.GetColonistPlural] uzun sureli maruz kalma ve duraganliktan etkilenmemis gorunuyor.\n\nOrijinal olaydan sorumlu olan sofben, o zamandan beri sivi karanlik maddeden olusan bir gole coktu.\n\nBu, yogun calisma gerektiren benzeri gorulmemis bir olaydir. [Owner.GetScientistPlural]'miz zaten kisitli olan kaynaklarini nereye odaklayacaklarindan emin degiller."
+ strange_worlds.135.a: "Karantinaya alin ve nufusu inceleyin."
+ strange_worlds.135.b: "Karanlik maddeyi incelemeye oncelik verin."
+
+ strange_worlds.140.name: "Karanlik Madde Kirliligi"
+ strange_worlds.140_intro: "[Owner.GetScientistPlural]'miz, §Y[Root.GetName]§! uzerindeki §YKaranlik Madde§! golunun gezegen icin minimum duzeyde tehlike olusturdugundan emin. Ayni sey, populasyonu etkileyen ortaya cikan semptomlar icin soylenemez.\n\nKarantinaya alinan [Owner.GetColonistPlural] uzerinde calisirken, maddeye gomulmelerinden kaynaklanan devam eden fiziksel degisiklikler tespit ettik."
+ strange_worlds.140_common: "\nUzun sureli maruz kalma vucutlarindaki molekulleri karanlik maddeyle doyurdu,"
+ strange_worlds.140_machine_1: "$strange_worlds.140_common$sistemlerini tamamen bozuyorlar."
+ strange_worlds.140_non_machine_1: "$strange_worlds.140_common$dolasim sistemlerini kirletiyor."
+ strange_worlds.140_machine_2: "\nBu kirletici maddeler erken sistem arizasini tetikleme riskini tasisa da, bu dunyada insa edilen birimlerin, montaj sureclerine entegre edilmeleri halinde bir alt rutin olarak Karanlik Maddeyi verimli bir sekilde islemesine ve hasat etmesine olanak taniyacak."
+ strange_worlds.140_non_machine_2: "\nBiz bu anormallikleri gelistirebilir, [Owner.GetColonistPlural]'lerimizin vucutlarinin hasat edilebilir Karanlik Maddeyi islemesine ve salgilamasina izin vererek, yasam beklentilerini kisaltma pahasina da olsa gelistirebiliriz."
+ strange_worlds.140.a.dc_empire: "Bu hediyeyi kucaklayin."
+ strange_worlds.140.a.machine_empire: "Anormallikleri gelistirin."
+ strange_worlds.140.a.normal: "Kirleticileri isleyin."
+ strange_worlds.140.b: "Kirliligi temizleyin."
+
+ strange_worlds.145.name: "Mikro Kara Delik"
+ strange_worlds.145.desc: "§Y[Root.GetName]§! uzerindeki karanlik madde golu uzerinde yapilan daha ileri arastirmalar, ilk olayin nedenini aciklayabilecek onemli jeolojik bilgileri ortaya cikardi.\n\nGezegenin cekirdegi, uzunlugu bir metreden kisa bir mikro kara delige ev sahipligi yapiyor. Gezegenin daha buyuk kutlesi, boyle bir anormallikten tespit edebilecegimiz beklenen yercekimi kuvvetlerini gecersiz kilar. Gorunuse gore kutleler arasindaki bu iliski, bir sure daha boyle kalmasi gereken hassas bir dengeye ulasti.\n\nSon sismik aktivite, ic mantoda bir yer degistirmeye yol acarak ilk sofben patlamasina neden oldu. Karanlik madde golunun kendisi gezegenin cekirdegini stabilize etmek ve daha fazla patlamayi onlemek icin bir tikac gorevi gordu.\n\nAncak, karanlik maddedeki uzun vadeli doygunluk baslangicta gorundugu kadar zararsiz degildi.\n\n[Owner.GetColonistPlural]'nin kutle merkezinde kararsiz mikro kara delikler olustu ve vucutlarinin siddetli bir sekilde patlamasina neden oldu. Geriye kalan tek sey kristalize karanlik maddeden yapilmis cansiz bir kabuktu. Taramalar iceride daha fazla aktivite belirtisi tespit etmedi.\n\nSon sayimimiz, §Y[Root.GetName]§! nufusunun yaklasik dortte birini bir anda kaybettigimizi gosteriyor. Onlarin yerine kati karanlik madde heykelleri cesitli pozlarda gezegeni dolduruyor."
+ strange_worlds.145.a.no_gestalt: "Talihsiz."
+ strange_worlds.145.a.gestalt: "Korkunc."
+
+ strange_worlds.155.name: "Igrenc Zararlilar"
+ strange_worlds.155.desc_homicidal: "§Y[Root.GetName]§!.\n\n'ye ozgu oldukca igrenc bir fauna turuyle karsilastik. Bu turler, ayni zamanda birincil yiyecek edinme yontemi olarak da hizmet veren bir savunma mekanizmasi gelistirmisler. Kati yiyecekleri kendi baslarina parcalamak icin gereken sindirim enzimlerinden yoksun olduklarindan, bagirsaklari calisan diger organizmalar tarafindan solundugunda kusmaya neden olan guclu ve itici bir gaz yayarlar. Disari atilan bu maddeler daha sonra ana besin kaynagi olarak tuketilir.\n\nBu igrenc yaratiklarin itlaf edilmesi beklenmedik bir §YEgzotik Gaz§! ve §YYiyecek§! elde edilmesini saglayacaktir."
+ strange_worlds.155.desc_normal: "§Y[Root.GetName]§!'deki [Owner.GetColonistPlural]'miz, gezegene ozgu bir fauna turuyle, yiyeceklerini toplamak icin oldukca... benzersiz bir yontemle karsilasti.\n\nBaslangicta utangac olsalar da, bu canlilar sonradan varligimiza alistilar ve dost canlisi dogalari sayesinde daha olgunlasmamis olanlar arasinda bile populer olduklarini kanitliyorlar [Root.Owner.GetSpeciesNamePlural].\n\nDogrudan bir tehlike olusturmamakla birlikte, ayni zamanda onlarin gorevi de goren bir savunma mekanizmasi gelistirdiler. Yiyecek elde etmenin birincil yontemi. Kati yiyecekleri kendi baslarina parcalamak icin gereken sindirim enzimlerinden yoksun olduklarindan, bagirsaklari calisan diger organizmalar tarafindan solundugunda kusmaya neden olan guclu ve itici bir gaz yayarlar. Disari atilan bu maddeler daha sonra ana besin kaynagi olarak tuketiliyor.\n\nGenel durum bulasici hastaliklarin yayilma riskini tasiyor ve yerel liderler [Owner.GetColonistPlural]'i tuhaf seylerden uzak durmaya cagiriyor."
+ strange_worlds.155.a: "Ne essiz bir ksenobiyoloji."
+ strange_worlds.155.b_purifiers: "Pis seyler."
+ strange_worlds.155.b_swarm: "Kazanilmis bir tat!"
+ strange_worlds.155.b_normal: "Onlari gordugunuz yerde vurun."
+
+ strange_worlds.160.name: "Igrenc Gelismeler"
+ strange_worlds.160.desc: "§Y[Root.GetName]§!'yi isyankar haserelerden kurtarmanin zor oldugu kanitlandi. Koloninin genc uyeleri resmi uyarilara ragmen hayvanlarla oynamaya devam ediyor.\n\nBunun sonucunda [Root.Owner.GetSpeciesOrganName] proteinlerimiz onlarin tercih ettigi besin kaynagi haline geldi. Kolonimiz, pis gazlardan kacinmayi bilen gezegen faunasinin geri kalanindan cok daha kolay bir hedef haline geldi. Bu yaratiklar bizim varligimiza daha da adapte olmuslar ve yemekten sonra yalniz basina dolasan herhangi bir [Owner.GetColonist]'ye karsi pusu taktikleri kullandiklarina tanik olmuslar.\n\nInanilmaz, bu durumun bazi faydalari da var. Bilim adamlarimiz, yaratiklarin yaydigi kusturucu dumanlarin, hayvanlari evcillestirerek ve onlari karantinaya alinmis tesislerde tutarak toplanabilecek degerli §YEgzotik Gaz§! parcaciklari icerdigini kesfetti.\n\nAncak koloninin cogunlugu, onlari basitce yok etmemizi onerdi."
+ strange_worlds.160.a: "Onlari tartisin."
+ strange_worlds.160.b: "Yeter artik. Onlari gordugunuz yerde vurun."
+
+ strange_worlds.165.name: "Bir Nefes Temiz Hava"
+ strange_worlds.165.desc: "§Y[Root.GetName]§! uzerindeki canlilar artik kitlesel kusmalara neden olmuyor.\n\nKsenobiyolojilerine uygun sentetik bir besin macununun gelistirilmesiyle, onlarin beslenme dongulerini duzenledik ve [Owner.GetColonistPlural].\n\n'deki firsatci pusularina son verdik. Onlari, halkin guvenli bir ortamda hayvanlarin keyfini cikarabilecegi, ozenle tasarlanmis bir yaban hayati rezervine yerlestirdik. Uzman idareciler §YEgzotik Gaz §!'yi daha fazla zarar vermeden cikarmak icin egitilmistir."
+ strange_worlds.165.a: "Hos bir rahatlama."
+ strange_worlds.165.a.evopred: "Bu kokuyu gelistirmedigimizden emin olun."
+
+ strange_worlds.170.name: "Oldurmek icin Vur"
+ strange_worlds.170.desc: "Resmi bir gorunce vur politikasini benimsediginden beri, §Y[Root.GetName]§!'deki rahatsiz edici turun en son koloni yakininda gorulmesinin uzerinden birkac ay gecti.\n\nBazi [Owner.GetColonistPlural] tuylu yaratiklarin varligini ozlese de, artik zorla kusma korkusu olmadan ozgurce seyahat edebildikleri icin genel olarak herkes daha mutlu.\n\nBilim adamlarimiz hayvanlarin vucutlarini topladi ve bir miktar §YEgzotik Gaz§! dogrudan ic organlarindan gelir."
+ strange_worlds.170.a: "Bunu istediler."
+
+ strange_worlds.185.name: "Bolgelerarasi Dusmanlik"
+ strange_worlds.185.desc: "§Y[Root.GetName]§!'den gelen raporlar, kirsal ve kentsel nufus arasinda bolgeler arasi dusmanligin endise verici bir sekilde ortaya ciktigini gosteriyor. Bu dusmanligi tetikleyen, keyfi cografi konumlari disinda gozle gorulur hicbir neden yok.\n\nYeni gocmenlere baslangicta dusmanca davraniliyor, ancak ilgili ilcelere atanmalarindan birkac hafta sonra kisa sure sonra aralarina kabul ediliyorlar. Buna dayanarak, bilim adamlarimiz bu garip davranisin bolgelere ozgu faktorlerden kaynaklandigina inaniyor.\n\nBiz bu konuyu arastirirken, daha fazla tirmanmayi onlemek icin durumu istikrara kavusturmamiz gerekiyor. Kirsal veya kentsel bolgeleri resmi olarak desteklemeyi veya barisi korumak icin ek yaptirimlar uygulamayi secebiliriz."
+ strange_worlds.185.a: "Kentsel bolgeleri destekleyin."
+ strange_worlds.185.b: "Kirsal bolgeleri destekleyin."
+ strange_worlds.185.c: "Ek yaptirim uygulayin."
+
+ strange_worlds.190.name: "Sudaki bir sey"
+ strange_worlds.190.desc_intro: "§Y[Root.GetName]§! ile ilgili kapsamli cevresel arastirmalarin ardindan, bilim adamlarimiz bolgeler arasi dusmanligin nedenini belirlediler.\n\nGezegen mantosunun derinliklerinde dev bir organizmanin curuyen cesedi yatiyor. Binlerce yil suren curumenin ardindan, uzun sure once olmus olan yaratigin omurilik sivisi gezegenin yeralti suyuna sizdi ve onu psiyonik bir bakteriyle bagladi. Bu zihin degistiren mikrop daha sonra [Owner.GetColonistPlural]'mizin sinir sistemlerine girdi ve muhtemelen orijinal hayvanin ozellikleri olan guclu bolgesel icguduleri tetikledi.\n\n"
+ strange_worlds.190.desc_non_psionic: "Su kaynagini bir dizi karmasik, benzersiz amaca yonelik yuksek kaliteli filtrelerden gecirerek bu sorunu cozebilmeliyiz.\n\n"
+ strange_worlds.190.desc_psionic: "Bu egzotik yabanci madde bizim dogal psionik yeteneklerimize mudahale ediyor.$strange_worlds.190.desc_non_psionic$"
+ strange_worlds.190.desc_outro_non_psionic: "Alternatif olarak bilim adamlarimiz, bakterilerin hucresel duzeyde genetiginin degistirilebileceginden ve bolgesel egilimlerin daha uretken amaclara yonlendirilebileceginden eminler."
+ strange_worlds.190.a: "Yeralti suyunu filtreleyin."
+ strange_worlds.190.b: "Bakterilerin genetigini degistirmeye calisin."
+
+ strange_worlds.195.name: "Acil Yetenekler"
+ strange_worlds.195.desc_intro: "Su filtreleme istasyonlarinin §Y[Root.GetName]§! uzerinde konuslandirilmasi buyuk bir basari oldu.\n\n"
+ strange_worlds.195.desc_psionic: "Hiper-bolgesel saldirganlik azaldi ve sadece psionik yeteneklerimize mudahale sona ermekle kalmadi, ayni zamanda §Y[Root.GetName]§! uzerindeki bireyler arasinda §YPsionic Ephapse§!'yi tesvik eden dogal probiyotiklerle daha da guclendirildi. Bu, ortak telepatik baglantimizi guclendirir ve uretkenligi artirirken daha da buyuk bir topluluk duygusunu tesvik eder."
+ strange_worlds.195.desc_non_psionic: "Asiri bolgesel saldirganlik azalmis olsa da, populasyon, §Y[Root.GetName]§! uzerindeki bireyler arasinda §YPsionic Ephapse§!'yi tesvik eden dogal probiyotikler biciminde bazi kalinti ancak potansiyel olarak yararli yan etkilerle kaldi. Bu, [Owner.GetColonistPlural]'imizin birbirleriyle telepatik duzeyde iletisim kurmasina olanak tanir, daha buyuk bir topluluk duygusunu tesvik eder ve uretkenligi artirir."
+ strange_worlds.195.a: "Cok Iyi."
+ strange_worlds.195.a_ct: "§Y[Root.GetName]§! uzerindeki tum acilirlar §YPsionic Ephapse§! alir"
+ strange_worlds.195.a.evopred: "Tatlar... §MGarip§!."
+ strange_worlds.195.a_ct.evopred: "Birincil turlerimiz §YPsionic Ephapse§! aliyor"
+
+ strange_worlds.200.name: "Bakteriyel Yeniden Siralama"
+ strange_worlds.200.desc: "Bakteriyel organizmanin §Y[Root.GetName]§! uzerindeki olumsuz etkilerini basariyla notralize ettik. [Owner.GetColonistPlural] arasindaki cekisme azaldi ve simdiden artan uretkenlik belirtileri gosteriyorlar.\n\nBilim adamlarimiz mikrobun genetik kodunu duzenlemede daha da ileri gidebileceklerinden eminler. Genomunun dogru dizilenmesiyle [Owner.GetColonistPlural]' performansimizin bir yonunu daha da gelistirebiliriz.\n\nAncak, ortaya cikan mikroorganizma dunya disina tasindiginda uzun sure hayatta kalamayacak. Bakterilerin cogalabilmesi icin mitokondri ile uzayli lesi arasindaki psiyonik baglantinin saglam kalmasi gerekiyor. Nedenini henuz tam olarak anlamis degiliz."
+ strange_worlds.200.a: "Ureme yeteneklerini gelistirin."
+ strange_worlds.200.b: "Gucu artirin."
+ strange_worlds.200.c: "Bilisi gelistirin."
+
+ strange_worlds.1000.name: "Mineralize Lav Tupleri"
+ strange_worlds.1000.desc: "§Y[From.GetName]§! iklimini kurutmak, gezegenin yeni ortaya cikan okyanus tabani boyunca genis bir lav tupleri agini ortaya cikardi.\n\nBu derin tunelleri olusturan magma akislari artik hareketsiz durumda ve geride §Y[From.GetName]§!'nin erimis cekirdeginin asiri isi ve basincinda uzun zaman once olusmus zengin bir mineral damari birakiyor.\n\nBu pirodukt birikintileri son derece yogun; Buradaki cikarma islemleri pahali ama oldukca kazancli olacak."
+
+ strange_worlds.1005.name: "Hidroaktif Yumurtalar"
+ strange_worlds.1005.desc: "§Y[From.GetName]§!'nin yasanabilir hale getirilmesi yerli fauna populasyonunda beklenmedik bir artisa neden oldu.\n\nBircok yerel turun ureme dongulerinin dogasi geregi cevredeki suyun varligiyla baglantili oldugunu kesfettik. Daha once aylarca topraga gomulen ve yumurtadan cikmaya yetecek kadar su ceken yumurtalar, artik manzarayi bolca kirletiyor. Gezegenin fauna sayilari logaritmik bir hizla hizla artiyor.\n\nBu canlilarin cogu son derece besleyicidir; §Y[From.GetName]§! icin bol miktarda besin kaynagi saglamanin yani sira son derece aktif bir ekosistemi inceleme firsatlari da saglayacaklar. Artik bu gezegene gelen ziyaretcilerin, dis dunyanin kirlenmesini onlemek icin yola ciktiklarinda kapsamli bir tarama surecinden gecmeleri gerekecek."
+ strange_worlds.1005.evopred: "Bu tempo tekrarlanabilir mi?"
+
+ strange_worlds.1010.name: "Buzda asili kaldi"
+ strange_worlds.1010.intro: "§Y[From.GetName]§! uzerindeki dunyalastirma cabalarimiz, yuzey buzunun icine gomulu sasirtici sayida yerli faunayi ortaya cikardi. Daha da sasirtici olani ise bu canlilarin bir sekilde hala hayatta olmalaridir. \n\nTurun son derece derin bir kis uykusunun ortasinda oldugu goruluyor; §Y[From.GetName]§!'nin uzun buzul caglarinda hayatta kalmak icin etkili bir yontem. Dunyalastirma surecinin neden oldugu erime, duraganliklarini zamanindan once sona erdirdi.\n\nBuzlu uykularindan uyanan yaratiklar, yiyecek toplama cabalarinda basit aletler kullanarak simdiden zeka belirtileri gosteriyorlar.\n\n"
+ strange_worlds.1010.desc_exterminate: "$strange_worlds.1010.intro$Gecikmeden yok edilecekler. Ortaya cikan biyokutleyi kendi amaclarimiz icin toplayacagiz."
+ strange_worlds.1010.desc_hunted: "$strange_worlds.1010.intro$Onlarin essiz fizyolojileri bize zengin bir besin kaynagi saglayacaktir."
+ strange_worlds.1010.desc_tolerated: "$strange_worlds.1010.intro$Ya bu turun dikkat cekici kis uykusu yeteneklerini inceleyebiliriz ya da canlilari biyokutle icin toplayabiliriz."
+ strange_worlds.1010.desc_protected: "$strange_worlds.1010.intro$Bu yasam formlarini korumaliyiz. Olaganustu kis uykusu kapasiteleri daha fazla calismayi gerektirmektedir."
+ strange_worlds.1010.a.purge: "Onlari temizleyin."
+ strange_worlds.1010.b.hunted: "Onlari avla."
+ strange_worlds.1010.c.study: "Onlari inceleyin."
+ strange_worlds.1010.d.purge: "Onlari temizleyin."
+ strange_worlds.1010.e.protect: "Onlari koruyun."
+
+ strange_worlds.1015.name: "Celik Daglari"
+ strange_worlds.1015.desc: "§Y[From.GetName]§! uzerinde yaklasmakta olan bir sorun dunyalastirma uzmanlarimiz tarafindan isaretlendi.\n\nGezegenin donmus dag siralarinin altinda genis, oldukca yogun demir ve karbon yataklari bulunur ve bunlarin tumu dunyalastirma sureci nedeniyle asiri isinmistir.\n\nArtik neredeyse erimis kaynaklari guvenli bir sekilde ortadan kaldirabiliriz. Alternatif olarak asiri isinmanin devam etmesine izin vererek kalici bir alasim kaynagi olusturmus oluruz. Elbette bu, yasanabilir yasam alani pahasina olacaktir."
+ strange_worlds.1015.a: "Kaynaklara oncelik verin."
+ strange_worlds.1015.b: "Hicbir sey yapma."
+
+ strange_worlds.1020.name: "Yanici Atmosfer"
+ strange_worlds.1020.desc: "§Y[From.GetName]§! uzerindeki dunyalastirmanin ongorulemeyen sonuclari oldu. Bizim bilmedigimiz sey, gezegenin ust topraginin yuksek konsantrasyonlarda §YUcucu Parcaciklar§! iceren ince parcacik karisimi olduguydu ve bu da bizim dunyalastirma surecimizin bozdugu ve gezegenin atmosferine ektigi bir seydi.\n\nMaalesef, havadaki bu yuksek enerjili parcaciklar yuzeyde istenmeyen yanma olaylarinin olusma riskini artiriyor. Gelecekteki herhangi bir koloni, yikici sonuclardan kacinmak icin kazalara ve catismalarin onlenmesine oncelik vermek zorunda kalacak.\n\nAncak tehlikeleri dikkatli bir sekilde yonetebilirsek, §Y[From.GetName]§! atmosferi bu nadir malzemeler acisindan zengin bir kaynak haline gelecektir."
+
+ strange_worlds.1025.name: "Mavi Lav"
+ strange_worlds.1025.desc: "§Y[From.GetName]§! gezegeninin kabugu, dunyalastirma surecinin bir sonucu olarak kaymis ve olagandisi bir dogal olaya yol acmistir.\n\nYer degistiren tektonik plakalar, gezegenin volkanlarinda bulunan §YAlasim§! zengin maden yataklariyla reaksiyona giren §YEgzotik Gaz§! ceplerinin yerini degistirerek patlamalarin canli mavi bir renk almasina neden olmustur. hue.\n\nBu olgunun degisken dogasi gezegeni biraz daha az misafirperver birakti ve sonuc olarak [Root.GetColonistPlural].\n\nBonus olarak, bu yanardaglarin etrafindaki dunya artik bizim yararlanabilecegimiz kaynaklar acisindan zengin."
+
+ strange_worlds.1030.name: "Surekli Yildirim"
+ strange_worlds.1030.desc: "§Y[From.GetName]§!.\n\n'de ortaya cikan bir hava durumu olgusunun raporlarini aldik. Gezegenin ana kayasindaki kristal birikintileri dunyalastirma sirasinda aciga cikti, surecte kullanilan kimyasallara tepki gosterdi ve isinlandi. Hava sicakliginda ortaya cikan dalgalanmalar, gezegen capinda surekli bir simsek firtinasi yaratti.\n\nBu benzersiz hava kosullari kacinilmaz olarak altyapi gelisimini etkileyecek ve isinlanmis kristallerin uzun vadeli yasanabilirlik acisindan sonuclari olacagi kesin. Ancak [Owner.GetScientistPlural]'miz, dunyalastirma tamamlandiktan sonra firtinalarin enerjisinden yararlanabileceginden emin.\n\nAlternatif olarak, [Owner.GetEngineerPlural]'miz kristal birikintilerindeki yuku guvenli bir sekilde notralize etmek icin de planlar hazirladi. Bu, firtinalari dagitmali ve onlari baska kullanimlar icin guvenli bir sekilde toplamamiza olanak saglamalidir."
+ strange_worlds.1030.a: "Bu firtinalardaki enerjiden yararlanin."
+ strange_worlds.1030.b: "Kristalleri notralize edin."
+
+ strange_worlds.1035.name: "Kis uykusuna yatanlar"
+ strange_worlds.1035.desc: "§Y[event_target:hibernator_planet.GetName]§! uzerindeki sapi oncesi populasyon uzerinde yapilan calismalar, onlarin dikkat cekici hazirda bekletme duzenlerine dair icgoruler uretti. Vucudun derin duraganlik uykusuna girisini ve bu uykudan cikisini tetikleyen ozel bir enzim tarafindan duzenlenirler. Bu durumda vucutlarindaki kimyasal reaksiyonlar neredeyse yok denecek kadar azalir.\n\nBiz bu enzimi cikardik ve sakinlestirici bilesik araciligiyla diger cesitli organizmalara basarili bir sekilde vermeyi basardik. Her durumda, daha once kis uykusuna yatamayan turler, hucre yaslanmasinin suresi boyunca onemli olcude azaltilan uzun bir uyku hali icine girmeyi basardi.\n\nBu olaganustu bulus, organik turler icin uzun mesafeli uzay yolculuklarinin fiziksel stresini buyuk olcude azaltacak olan yapay olarak gelistirilmis donma uykularinin onunu aciyor."
+
+ strange_worlds.1040.name: "Gokyuzu Mezarlari"
+ strange_worlds.1040.desc: "§Y[From.GetName]§! uzerinde dunyalastirmayi bitirdigimizde, gokten cesetler dusmeye basladi.\n\nBu kadar yukseklerden, bu antik karkaslar carpma aninda hamur haline geliyor. Ic organlarin arasinda, hepsi de gezegenin ust atmosferindeki ayni yogun bulutlardan yuvarlanan kucuk nesne kumeleri (sus aletleri ve tuhaf kalintilar) kesfettik.\n\nSadece bilinmeyen bir uzayli irk tarafindan son dinlenme yeri olarak kullanildigini varsayabilecegimiz bu kalin bulutlar, dunya olusturma degisikliklerimizin bir sonucu olarak simdi inceliyor ve daha once iceride asili kalan icerikleri serbest birakiyor. Bulut mezarlar tamamen bosalana kadar, atmosfer sakinlestikce bu kalintilarin dusmeye devam etmesini bekleyebiliriz."
+ strange_worlds.1040.a: "Korkunc ama potansiyel olarak kazancli."
+ strange_worlds.1040.b: "Sagliksiz. Bunlari derhal temizleyin."
+
+ strange_worlds.1050.name: "Yorunge Enkazi"
+ strange_worlds.1050.desc: "§Y[event_target:junk_moon_planet.GetName]§!'deki dunyalastirma muhendislerimiz, gezegenin yorungesinde donen cesitli uzay copleri ve kucuk enkazlar nedeniyle tehlikeli calisma kosullariyla karsi karsiyadir. Bu nesnelerin yuksek hacmi, yuzeye gidip gelen mekikler icin seyir tehlikesi olusturuyor.\n\nMalzemenin yogun yogunlugu goz onune alindiginda, bu parcalarin en buyugunu miknatislayarak yorungede donerken digerlerini cekmesi ve her seyi yavas yavas tek ve daha yonetilebilir bir varlik halinde birlestirmesi icin oneriler hazirladik. Etkili bir yapay ay yaratmanin mumkun olacagini dusunuyoruz.\n\nBu, dunyalastirma suresini artirsa da, mekiklerin yuzeye erisimini buyuk olcude kolaylastiracak ve daha buyuk yorunge enkazlarinin periyodik olarak gezegenin atmosferine girme riskini ortadan kaldiracaktir."
+ strange_worlds.1050.a: "Bize bir ay yap."
+ strange_worlds.1050.b: "Kendi kendine yanacak."
+
+ strange_worlds.1060.name: "Onemsiz Ay"
+ strange_worlds.1060.desc: "§Y[event_target:junk_moon_planet.GetName]§! yorungesindeki uzay copunu birlestirme cabalari basarili oldu.\n\nDaha buyuk parcalarin cogunu miknatislayarak, yavas yavas her seyi devasa tek bir hurda metal govdesinde topladik. Yogunlugu artik kendi kayda deger duzeyde yercekimsel cekime sahip oldugu noktaya yukseldi. Bu yeni olusturulan ay, o zamandan beri sabit bir yorungeye yerlesti.\n\n§Y[event_target:junk_moon_planet.GetName]§!'nin yuzeyine erisim, tehlikeli yorunge enkazi olmadan cok daha kolaydir ve artik onun atmosfere potansiyel girisi konusunda endiselenmemize gerek yok. Ustelik muhendislerimiz bu yeni ayin kendi maden istasyonunu destekleyebileceginden emin."
+ strange_worlds.1060.create_moon_ct: "[event_target:junk_moon_planet.GetName]'in yeni bir ayi var: Onemsiz Ay"
+
+ site_abandoned_bio_lab: "Antik Tesis"
+ abandoned_bio_lab_desc: "§Y[fromfrom.planet.GetName]§! taramalari, gezegenin en erisilemez bolgesinde izole edilmis bir tesis kesfetti. Yapi, herhangi bir enerji izi ve uzun sureli hava kosullarina iliskin isaretler olmadan, hareketsiz veya terk edilmis gibi gorunuyor. Arkeolojik bir kesif daha fazla bilgi saglayabilir."
+
+ strange_worlds.2000.name: "Terk edilmis Biyo Laboratuvari"
+ strange_worlds.2000.desc: "Tesisin ic kisminda cok sayida terk edilmis tibbi makine, tedavi odalari ve bir morg bulunmaktadir. Kadavra depolama bolmelerinde, hastalik ve deformasyon belirtileri tasiyan, kismen korunmus organik kalintilar bulduk. Guvenlik kapilarinin, gozetleme techizatinin ve nezaret hucrelerinin varligi §H[universal_macrophage_scientist.GetName]§! bazilarinin burada kendi istekleri disinda tutuldugu sonucuna varmasina neden oldu.\n\nBirkac ekipman parcasini kurtardik ama hemen hemen her sey belirgin sekilde curumus durumda. Bilgisayar sistemlerinde sinirli veri kaldi; bazi dosyalari kurtardik ancak bunlarin cevrilmesi gerekiyor."
+
+ strange_worlds.2005.name: "Antik Immunoloji Arastirmasi"
+ strange_worlds.2005.desc: "§H[universal_macrophage_scientist.GetName]§!, §Y[fromfrom.planet.GetName]§!.\n\n§LLab 17 - Ilerleme guncellemesi - Arastirma Lideri Gelebor\n\n tarihinde tesisten kurtarilan veri dosyalarindan biri icin kismi bir ceviri uretti.Yeni prototip ilk vaatleri verdi. Deneklerin bagisiklik sistemleri milyon kat artti ve tum patojenler yok edildi. Yan etkiler devam etti: Bunu olumcul mutasyonlar izledi, hayatta kalan olmadi. Tekrar deneyecegim. Evrensel Makrofaj elimizin altinda, bundan eminim.§!"
+
+ strange_worlds.2010.name: "Gelebor'un Secimi"
+ strange_worlds.2010.desc: "§H[universal_macrophage_scientist.GetName]§! terk edilmis laboratuvardan §Y[fromfrom.planet.GetName]§!.\n\n§LLab 17'deki baska bir dosyayi tercume etti - Dahili personel notu - Arastirma Lideri Gelebor\n\nMeslektaslarim, proje sonlandirma emri bugun geldi; efendinin sabri tukendi. Ve yine de hedefimize cok yaklastik! Evrensel Makrofaj herhangi bir bireyin kaprislerinden daha onemlidir. Hastaliksiz bir gelecek bizim olabilir! Boyle bir ilerleme icin birkac yasamin daha kucuk maliyeti nedir?\n\nEger daha fazla denek gondermezlerse - en son prototipi kendim uzerinde test edecegim. Bana katilir misin?§!"
+ strange_worlds.2010.a: "Dikkatli ilerleyin."
+
+ strange_worlds.2015.name: "Evrensel Makrofaj"
+ strange_worlds.2015.desc: "§H[universal_macrophage_scientist.GetName]§! biyo laboratuvarinin bilgisayarlarindan son gunluk girisini §Y[fromfrom.planet.GetName]§!.\n\n§LLab 17 - Nihai Rapor - Arastirma Gorevlisi Filidor\n\n'ye cevirdi.\n\nGelebor'un guveni oyleydi ki biz onu koru korune takip ettik.\n\nPrototipi kendi uzerimizde test ederken, bagisiklik sistemlerimiz baslangicta guclendirilmis; disaridaki patojenlere karsi neredeyse yenilmezdik. Daha sonra mutasyonlar basladi.\n\nOnce Gelebor oldu. Izlemesi zordu. Simdi tum ekip morgda dinleniyor ve ben de yakinda onlara katilacagim.\n\nBasarisiz olduk. Hayatimizi Gelebor'un kusurlu formulune emanet ettik. Evrensel Makrofaj cok iyi calisiyor; sonunda konagin kendisine saldiriyor. Buradaki her sey yok edilmeli.§!"
+ strange_worlds.2015.a: "Her seyi yok et."
+ strange_worlds.2015.b: "Gelebor'un isini tamamla. Soz veriyor."
+ strange_worlds.2015.b.mutation: "Biz Mutasyonun ustalariyiz. Isi bitirelim."
+ has_tr_mutation_finish_tt: "Bu secenek §Y$Mutation$§! Gelenek Agacini bitirdigimiz icin kullanilabilir."
+ strange_worlds.2015.c: "Bu hatali arastirmadan faydalanilabilir."
+
+ strange_worlds.2030.name: "Olumcul Mutasyonlar"
+ strange_worlds.2030.desc: "§Y[Root.GetName]§! uzerindeki vatandaslar, hucrelerin ve hayati organlarin isleyisini bozan ciddi fiziksel mutasyonlar yasiyor. Bazi durumlarda bu degisiklikler metabolik verimliligi arttirsa da, daha yaygin olarak olumlere neden oluyor.\n\nBu yan etkiler, §YEvrensel Makrofaj§!'nin orijinal arastirma notlarinda aciklananlarla mukemmel bir uyum sagliyor. Tum cabalarimiza ragmen formulun yol actigi olumcul mutasyonlarin kacinilmaz oldugu goruluyor. Bu teknolojiye artik guvenilemez. Formulun kalan tum kaynaklarini imha ediyoruz ve kullanimini durduracagiz."
+ strange_worlds.2030.ct: "§Y[Root.GetName]§! 100 £pop£ Pop kaybeder ve $@macrophage_kill_pop_every_x$ basina ek 100 £pop£ Pop kaybeder £pop£ Pop mevcut\nTum organik £pop£ §Y[Root.GetName]§! uzerindeki Pop'lar §YGeleboric Mutations§! alir ve fizyolojisinde buyuk olcude degisiklik olur."
+
+ site_anomalous_cube: "Anormal Kup"
+ anomalous_cube_desc: "§Y[Planet.GetName]§! uzerinde devasa bir metalik kup bulundu. Kesintisiz formu, gelismis teknolojik yetenekleri akla getiriyor, ancak kokeni veya islevi hakkinda spekulasyon yapmaya baslayamiyoruz. Bir arkeolojik kesif gezisi cevaplar saglayabilir."
+
+ strange_worlds.2035.name: "Dalgalanan Metal"
+ strange_worlds.2035.desc_intro: "[fromfrom.planet.GetName] uzerindeki dev gizemli kupun daha yakindan incelenmesi cevaplardan cok sorulari gundeme getirdi. Dis yuzeyleri mukemmel derecede puruzsuz, kesintisizdir ve tarayicilarimiz tarafindan asilmazdir. Kupun yanina yaklastigimizda, heybetli cephe bizim varligimiza tepki olarak hafifce dalgalaniyor gibiydi."
+ strange_worlds.2035.desc_lm: "$strange_worlds.2035.desc_intro$ §H[event_target:anomalous_cube_scientist.GetName]§! bunun bir §YLiving Metal§! formundan yapildigi sonucuna varmistir."
+ strange_worlds.2035.desc_no_lm: "$strange_worlds.2035.desc_intro$ §H[event_target:anomalous_cube_scientist.GetName]§! bunun daha once gordugumuz hicbir seye benzemeyen tuhaf bir metal turunden yapildigi sonucuna vardi."
+ strange_worlds.2035.a: "Sorusturmaya devam edin."
+
+ strange_worlds.2040.name: "Kupun icine"
+ strange_worlds.2040.desc: "§H[event_target:anomalous_cube_scientist.GetName]§!, [fromfrom.planet.GetName] uzerindeki metalik kupu incelerken, yuzeylerinden biri beklenmedik bir sekilde dalgalandi ve nesnenin ic kisminda bir aciklik olusturmak icin ayrildi. Iceri girdigimizde, hâlâ curumus bir yumusakcanin kabugunun bulundugu bir kumanda konsolu bulduk; Bir zamanlar icinde barindirdigi et artik soluk bir toza donusmus durumda.\n\nKonsolda, sanki icinde bir sey hareket ediyormus gibi ara sira gumburtuler ve donuk cinlamalar duyulabilen alisilmadik bir kap bulduk. Ancak konteynerin muhru karmasiktir ve §H[event_target:anomalous_cube_scientist.GetName]§! su ana kadar onu acamadi."
+ strange_worlds.2040.evopred: "Elbette tozu hâlâ kurtarabiliriz."
+
+ strange_worlds.2045.name: "Kesfedilen Ses Gunlukleri"
+ strange_worlds.2045.desc: "§H[event_target:anomalous_cube_scientist.GetName]§!, kupun merkezi konsolunda veri madenciligi yaparken iki kisa ses gunlugunu kurtarmayi ve sifresini cozmeyi basardi. Tek bir konusmacinin seslendirdigi bir dizi girtlaktan tiklama ve sert girtlaksi duraklamalar icerirler. §H[event_target:anomalous_cube_scientist.GetName]§! dil veri tabanimiza capraz referans vererek karsilastirilabilir bir antik dil buldu ve ilk ses kaydinin calisan bir cevirisini uretti:\n\n§L'Benim baskanligim, beni duymalisiniz. Bu savastan kacinmak icin hala zaman var. Hanedanlarinizin guveni tedbirsizce; [event_target:anomalous_cube_fallen_empire.GetName]'i yenemeyiz. Bizi yok edecekler!'\n\n'Yatistirmak tek secenegimiz. Sandigimda bir hediye, muhtemelen bir baris simgesi var: Yasayan metal ustaligimizin sirlari. Unutulmayi onlemenin tek yolu onu onlara teslim etmektir.'§!"
+ strange_worlds.2045.a: "Ikinci ses gunlugunu cevirin."
+
+ strange_worlds.2050.name: "Yasayan Metal Harikasi"
+ strange_worlds.2050.desc_intro: "Kupun komut konsolundaki ikinci ses gunlugu cevrildi.\n\n§L'Baskanligim, basarisiz oldum. Imhamiz yakin ve amansiz.\n\nAlti yuzlu uzay aracim sabote edildi. [fromfrom.planet.GetName]'e acil inis yapmayi deneyecegim. Hayatta kalsam bile baris jetonu teslim edilmeyecek. [event_target:anomalous_cube_fallen_empire.GetName] korktugumuz gibi saldiracak.'§!\n\n§H[event_target:anomalous_cube_scientist.GetName]§! kasadaki kilitleme mekanizmasinin kodunu basariyla cozdu. Icinde tuhaf bir metal kulcesi bulunur. Ozellikle sekillendirilebilir ve hiperaktiftir, her birkac saniyede bir kendisini karmasik yeni formlara donusturmek icin sonsuz bir sekilde yeniden sekillendirir."
+ strange_worlds.2050.desc_no_war_lm: "\nYasayan metale dair anlayisimizi ilerletmek icin bu merakimizi koruyabiliriz ya da onceki sahiplerinin amacladigi gibi yapabiliriz; onlarla olan konumumuzu iyilestirmek icin bunu [event_target:anomalous_cube_fallen_empire.GetName]'e hediye olarak teklif edin."
+ strange_worlds.2050.desc_no_war_no_lm: "\nBu olaganustu metali daha iyi anlamak icin bu merakimizi koruyabiliriz veya onceki sahiplerinin amacladigi gibi yapabiliriz; onlarla olan konumumuzu iyilestirmek icin bunu [event_target:anomalous_cube_fallen_empire.GetName]'e hediye olarak teklif edin."
+ strange_worlds.2050.desc_war_lm: "\nBu dikkat cekici parca ve onun geldigi kuboid kap, canli metal hakkindaki bilgimizi ilerletmek icin kullanilacak."
+ strange_worlds.2050.desc_war_no_lm: "\nBu dikkat cekici parca ve onun geldigi kuboid kap, metalik bilesikler ve yapilar hakkindaki bilgimizi ilerletmek icin kullanilacak."
+ strange_worlds.2050.a_no_war: "Bunu [event_target:anomalous_cube_fallen_empire.GetName]'e hediye edin."
+ strange_worlds.2050.b_fallen_not_defeated_no_war: "Bunu kendimiz icin saklayin."
+
+ strange_worlds.3005.name: "Supheli Peygamber"
+ strange_worlds.3005.desc: "Dis gorev ekibimiz §Y[event_target:pre_ftl_planet.GetName]§! yerel nufusunu gozlemlerken ilginc bir kesifle karsilasti.\n\nBaskent, kadim bir kehaneti gerceklestirmek icin yildizlardan indigi ve [event_target:pre_ftl_planet.Owner.GetSpeciesName]'e liderlik ettigi soylenen bir "Secilmis Kisi"nin dedikodulariyla calkalaniyor. yeni altin cag.\n\nTum personelimizin adi kayitli, dolayisiyla bu gezegeni ziyaret eden her kimse, daha fazla arastirmaya deger."
+ strange_worlds.3005.a: "Daha fazlasini ogrenin."
+
+ strange_worlds.3010.name: "Sahte Peygamber"
+ strange_worlds.3010.desc_intro: "Dis gorev ekibimizin §Y[event_target:pre_ftl_planet.GetName]§! tarihinde "Secilmis Kisi" ile ilgili arastirmasi onlarin gercek kimligini ortaya cikardi.\n\n"
+ strange_worlds.3010.desc_no_megacorp: "Bir §YNamaraian Gocebe§!, "yildizlardan inmis" oldugundan, [event_target:pre_ftl_planet.Owner.GetSpeciesName] mitolojisinin merkezi figuru kiligina giriyor."
+ strange_worlds.3010.desc_megacorp: "Bir §Y[event_target:caravaneer_fleet3_country.GetSpeciesName]§! karavani, "yildizlardan inmis" olan [event_target:pre_ftl_planet.Owner.GetSpeciesName] mitolojisinin merkezi figuru kiligina giriyor."
+ strange_worlds.3010.desc_outro: "\nGezegenin daha fazla arastirilmasi, baskentten biraz uzakta, erisilemez bir vadide saklanan kaza yapmis ve kullanilamaz durumdaki gemilerini ortaya cikardi. Hipersuruculerin eski modeline gore bir suredir buradalar.\n\nYorulup kaldiklarindan beri, yerel batil inanclari kendi cikarlari icin kullaniyor gibi gorunuyorlar. "Goksel bilgilerle" dolu hukumdarlari olarak atanan yerel halkin saygi ve ovgulerini memnuniyetle kabul ediyorlar.\n\nEger kontrol edilmezse, bu sarlatanin gezegendeki varligi gelismekte olan toplum icin muhtemelen agir sonuclar doguracaktir. En iyisi mudahale etmek olabilir."
+ strange_worlds.3010.a: "Onlari dolandirici olarak ifsa edin."
+ strange_worlds.3010.b: "Onlari kurtarmayi teklif et."
+
+ strange_worlds.3015.name: "Gercek Ortaya Cikti"
+ strange_worlds.3015.desc_no_megacorp: "§YNamaraian Nomad§!'yi, [event_target:pre_ftl_planet.Owner.GetSpeciesName] mitolojisinin "Secilmis Kisisi" kiligina girerek §Y[event_target:pre_ftl_planet.GetName]§! uzerinde basariyla tahttan indirdik."
+ strange_worlds.3015.desc_megacorp: "§Y[event_target:caravaneer_fleet3_country.GetSpeciesName]§!'yi, [event_target:pre_ftl_planet.Owner.GetSpeciesName] mitolojisinin "Secilmis Kisisi" kiligina girerek §Y[event_target:pre_ftl_planet.GetName]§! uzerinde basariyla gorevden aldik."
+ strange_worlds.3015.desc_outro: "\nYerel efsaneleri daha ayrintili bir sekilde arastirdiktan sonra, yonetici sinifi, sozde secilmis kisinin aslinda onlari kandirmak ve gezegeni bin yillik karanliga suruklemek icin gonderilen bir iblis olduguna ikna edebildik.\n\nKazaya ugrayan gemiyi basarili bir sekilde parcalara ayirdik ve yerel halkin bulmasi icin hicbir iz birakmadik. Bununla birlikte, bazi kisisel esyalar zaten kesfedilmisti ve bu ture, mevcut anlayislarinin otesinde bir teknolojiye dair bir fikir verdi."
+ strange_worlds.3015.a: "Talihsiz."
+
+ strange_worlds.3020.name: "Eve Gidiyorum"
+ strange_worlds.3020.desc_intro: "Dis gorev ekibimiz §Y[event_target:pre_ftl_planet.GetName]§! "Secilmis Kisi" ile ozel bir izleyici kitlesi kazanmayi basardi ve onlara gemilerini onarma ve uzaya geri gonderme hizmetlerimizi sunmayi basardi.\n\n"
+ strange_worlds.3020.desc_no_megacorp: "§YNamarain Nomad§!, §Y[event_target:pre_ftl_planet.GetName]§!'de mahsur kaldiktan sonra yanlislikla tanri olarak kabul edildiklerini ve o zamandan beri maskeleri kaldirilirsa zarar gorme korkusuyla yasadiklarini aciklayarak teklifi kabul etmeye cok istekliydi."
+ strange_worlds.3020.desc_megacorp: "§Y[event_target:caravaneer_fleet3_country.GetSpeciesName]§! teklifi kabul etmek icin fazlasiyla istekliydi ve §Y[event_target:pre_ftl_planet.GetName]§!'de mahsur kaldiktan sonra yanlislikla tanri olarak kabul edildiklerini ve o zamandan beri maskeleri kaldirilirsa zarar gorme korkusuyla yasadiklarini acikladi."
+ strange_worlds.3020.desc_outro: "\nOnlari arastirma noktamiza tasiyip gemilerini onardiktan sonra minnettar gezgin, bize veda etmeden once gemisinin envanterinin buyuk bir kismini bize hediye etti.\n\nOnlarin ayrilisiyla ortaya cikan guc boslugu, §Y[event_target:pre_ftl_planet.GetName]§!'de cesitli dini mezhepler arasinda kisa ama acimasiz bir mucadeleyi tetikledi ve bu mucadele artik azaldi."
+ strange_worlds.3020.a: "Buyuleyici."
+
+ strange_worlds.3025.name: "[event_target:nomad01_country.GetName]"
+ strange_worlds.3025.desc: "Selamlar [Owner.GetSpeciesName]. Filomuzdan ayrilan haydut Namarian'la ugrastiginizi anliyoruz.\n\nBize bir hizmette bulundunuz. Bu yanlis yola sapmis kisi surekli bir bas belasiydi, cilgin hirslari yolculugumuz icin risk olusturuyordu.\n\nLutfen bu hediyeyi tesekkur olarak kabul edin."
+ strange_worlds.3025.a: "Cok tesekkur ederim."
+
+ strange_worlds.3030.name: "[event_target:caravaneer_home_country.GetName]"
+ strange_worlds.3030.desc: "[Owner.GetSpeciesNamePlural] kayip §YRacket§! ile ilgilendi mi? Cok iyisin! Bu aptal bizim icin bas agrisindan baska bir seye neden olmadi. Onun sacmaliklarindan mi? Utanc verici. Bu besinci kez oluyor. Acikcasi? Gittikleri icin mutluyuz.\nIste, bunu al, sorunu ortadan kaldirdigin icin bir hediye. Bir kerelik anlasma, cok iyi deger."
+ strange_worlds.3030.a: "Cok tesekkur ederim."
+
+ strange_worlds.3040.name: "Geride Biraktiklarimiz"
+ strange_worlds.3040.desc: "§Y[event_target:pre_ftl_planet.GetName]§! uzerindeki gozlem noktamiz, yuzeyde yakin zamanda yapilan bir jeolojik arastirma sonrasinda erzak kasalarinin eksik oldugunu bildirdi.\n\nMalzemeler uzerindeki cografi konum belirleyicileri takip ederken, yerel bir koyun bu kaynaklari buldugunu ve kendilerine sahip ciktigini kesfettik.\n\nDepolama konteynerlerimizin kullanima sunulmasi, [event_target:pre_ftl_planet.Owner.GetSpeciesAdj] toplumu."
+ strange_worlds.3040.a: "Talihsiz."
+
+ strange_worlds.3045.name: "Gonderene Geri Don"
+ strange_worlds.3045.desc_common: "§Y[event_target:pre_ftl_planet.GetName]§! uzerindeki yanlis yerlestirilen envanterin yerel kultur uzerinde tuhaf bir etkisi oldugu anlasiliyor.\n\n[Root.GetPreFTLUpper] nufusu, kendi gozlem mekiklerimizin kaba taklitlerini insa etti. Bu "gemiler" acikca islevsiz olsa da, bu, arastirmacilarimizin arastirmalari sirasinda yerel halk tarafindan fark edildiginin kanitidir.\n\nYerel bir buyugun rehberliginde, [event_target:pre_ftl_planet.Owner.GetSpeciesName]'in jeolojik toprak analizi prosedurumuzun bir taklidini yaptigi gorulebilir: geride biraktigimiz yanlis yerlestirilmis sandiklarimizi kir ve kayalarla dolduruyor, onlari "gemilerine" yukluyor ve sabirla bekliyor."
+ strange_worlds.3045.desc_non_homicidal: "\n[event_target:pre_ftl_planet.Owner.GetSpeciesName], sureclerimizi taklit ederek daha fazla malzemenin ortaya cikacagi izlenimine sahip. Bu davranis daha genis bir toplumu etkilemeden once mudahale etmeliyiz."
+ strange_worlds.3045.desc_homicidal: "\nBu uygulama sonucta bosunadir, yalnizca olum beklemektedir."
+ strange_worlds.3045.a_normal: "Kasalarimizi gizlice kurtarin."
+ strange_worlds.3045.a_megacorp: "Varliklarimizi gizlice kurtarin."
+ strange_worlds.3045.b_normal: "Yiyecek kaynaklarini mineralleriyle degistirin."
+ strange_worlds.3045.b_megacorp: "Takas yapalim!"
+ strange_worlds.3045.c: "Bu ilkelleri itlaf edin."
+ strange_worlds.3045.ct: "Su anda §Y[event_target:pre_ftl_planet.GetName]§! gozlemleyen Gozlem gonderisi artik $@observation_outpost_crate_food_upkeep$ $i_food$ bakimiyla $@observation_outpost_crate_minerals_production$ $i_minerals$ uretiyor"
+
+ strange_worlds.3050.name: "Kirgin Devamsizlik"
+ strange_worlds.3050.desc: "§Y[event_target:pre_ftl_planet.GetName]§!'den kayip sandiklarimizi aldiktan sonra, "gemi" yukleme rituelleri kisa bir sure devam etti, ta ki ofkeli [event_target:pre_ftl_planet.Owner.GetSpeciesName] yerliler koylerinin yaslilarina saldirip onlari kule cevirmeden once onlari derme catma mekige atana kadar.\n\nHer ne kadar Nufus onceki rutinlerine geri dondugunde, kulturleri "gokyuzu insanlarina" karsi kalici bir kizginligi surduruyor."
+ strange_worlds.3050.a: "Gerektigi gibi not edildi."
+
+ strange_worlds.3060.name: "Iptal Edilen Hizmet"
+ strange_worlds.3060.desc: "[Root.GetPreFTLLower] [event_target:pre_ftl_planet.Owner.GetSpeciesName] toplumu ilerledikce, gozlem noktamizdan mineraller icin erzak alisverisimizi durdurduk.\n\nIlginc bir deney olmasina ragmen, uygarliklarina devam eden mudahale, yalnizca varligimizi onlara zamanindan once ifsa etme riskini tasiyor."
+ strange_worlds.3060.a: "Makul bir onlem."
+ strange_worlds.3060.ct: "Gozlem noktasi artik Mineral uretmiyor ve artik Yiyecek bakimi gerektirmiyor"
+
+ strange_worlds.3070.name: "Yorunge Anomalisi"
+ strange_worlds.3070.desc: "Yercekimsel bir anormallik gozlem noktamizi §Y[event_target:pre_ftl_planet.GetName]§! uzerinden devirerek yorungeden cikardi ve kisa sureligine gezegenin alt atmosferine dusmesine neden oldu.\n\nMurettebatimiz zarar gormemis ve orijinal yorungemiz geri getirilmis olsa da, istasyonun yuzeyden uzay araci tarafindan tespit edilmis olabilecegine dair endiseler var. [event_target:pre_ftl_planet.Owner.GetSpeciesNamePlural].\n\nYerlilere maruz kalip kalmadigimizi ve bunun toplumlarini ne olcude etkileyecegini yalnizca zaman gosterecek."
+ strange_worlds.3070.a: "Gozlemlere devam edin."
+
+ strange_worlds.3075.name: "Cennete Giden Merdivenler"
+ strange_worlds.3075.desc_common: "Ilkel goruntu yakalama teknolojisi, gozlem noktamizi §Y[event_target:pre_ftl_planet.GetName]§! uzerinde alcak yorungedeyken kaydetmeyi basardi. Gorgu taniklarinin ifadelerinin yani sira, bu fotograflar bazi uluslara daha fazla arastirma yapmak icin "cennete giden merdivenler" insa etme konusunda ilham kaynagi oldu.\n\nBu acikca nafile bir caba olsa da, ulus devletler arasindaki rekabet istikrari bozucu bir etkiye sahip. Ilk "merdiveni" tamamlama yarisinda, ulusal gurur ve kaynak kitliginin korukledigi eski gerilimler alevleniyor."
+ strange_worlds.3075.desc_non_homicidal: "\nEger onlarin varligimiza dair kanitlarini gecersiz kilabilirsek, durum kontrolden cikmadan once gerilimleri etkisiz hale getirebiliriz. [Owner.GetSpeciesHandName].\n\nAlternatif olarak, [Root.GetPreFTLUpper] siyasi gucler arasindaki bu diplomatik tavir, her ne kadar siddet iceren bir tirmanma riski tasisa da, ilginc bir sosyolojik vaka calismasi olabilir."
+ strange_worlds.3075.desc_homicidal: "\nYaklasan kaos mukemmel bir arastirma firsati yaratmalidir."
+ strange_worlds.3075.a: "Varligimizin itibarsiz kaniti."
+ strange_worlds.3075.b: "Gozlemlere devam edin."
+ strange_worlds.3075.b_ct: "£society£ §YSociety§! Gozlem noktasindan elde edilen arastirma ciktisi ikiye katlanir"
+
+ strange_worlds.3080.name: "Gercek Orada"
+ strange_worlds.3080.desc: "Operatorlerimiz, §Y[event_target:pre_ftl_planet.GetName]§!.\n\n'deki varligimiza dair kanitlari basarili bir sekilde gecersiz kildi. Goruntulerin curutulmesi ve gorgu taniklarinin guvenilirliginin yok edilmesiyle, "cennete giden merdivenler"in insasi durduruldu. Algilanan aptalliklarindan utanan bir zamanlar bolunmus olan uluslar, rasyonel arastirma ve bilimsel yontem arayisina yoneldiler.\n\nYeni bir bilim adami dalgasi "Gokyuzu Kalesi" mitlerini curutmek icin bir araya gelirken, merdivenlerin insaat alanlari yuksek ogrenim merkezleri olarak yeniden tasarlandi."
+ strange_worlds.3080.a: "$FASCINATING$"
+ strange_worlds.3080.a_ct: "[event_target:pre_ftl_country.GetName] bir sonraki caga dogru %50 ilerleme kaydeder\n[event_target:pre_ftl_country.GetName] Materyalist olur."
+
+ strange_worlds.3085.name: "Buyuk Merdiven Savaslari"
+ strange_worlds.3085.desc: ""Cennete giden merdivenler" insa etme cabalari sirasinda, §Y[event_target:pre_ftl_planet.GetName]§! [Root.GetPreFTLLower] ulkeleri arasindaki gerilimler, topyekun kuresel bir catismaya yol acti. Her gecen gun azalan kaynaklar icin savasan ve "Buyuk Merdiven Savaslari" olarak bilinen son iki yillik katliam nihayet sona erdi.\n\nBaris anlasmasinin temel sartlari, ortak dusmanlari "Gokyuzu Kalesi"ne karsi birlesik bir cephe olusturmaktir. [event_target:pre_ftl_planet.Owner.GetSpeciesNamePlural] savasin harap ettigi dunyalarini yeniden insa ederken, artan paranoyalari ve bilinmeyene karsi nefretleri, onlarla gelecekteki etkilesimlerini daha zorlu hale getirecek."
+ strange_worlds.3085.a: "Sonrasi icin sorunlar."
+ strange_worlds.3085.a_ct: "Gozlem noktasindan gelen £society£ §YSociety§! Arastirma ciktisi normale donuyor"
+
+ create_hibernators_pops_ct: "§Y$trait_seasonal_dormancy$§! ozelligi ile $@hibernators_pops_created|*0$ £job_pre_sapient£ Pre-Sapient Pop'lar olusturun"
+
+ pm_bleeding_planet: "Kanayan Gezegen"
+ pm_bleeding_planet_desc: "Dunyanin kendisi kaniyor. Kolonistlerin altindaki zemini bozarken dikkatli olunmasi tavsiye edilir.\n"
+
+ pm_contruction_coagulate: "Insaat Pihtilasmasi"
+ pm_contruction_coagulate_desc: "Kolonilesme varliginda toprak bile kaniyor, viskoz sizinti tehlikeli de olsa dogal bir yapistirici gorevi goruyor.\n"
+
+ pm_hemosymbiosis: "Hemosimbiyoz"
+ pm_hemosymbiosis_desc: "Bu gezegenin icinden gelen tuhaf sizinti, daha fazla gelismeyi etkiliyor. Insa sureleri ve madencilik cabalari, koloni buyumesi pahasina bu maddeden faydalanir.\n"
+
+ pm_parasitic_production: "Parazit Uretimi"
+ pm_parasitic_production_desc: "Bu gezegendeki parazit yasam formlari yeniden tasarlandi ve tum isciler icin uretkenlik artirildi.\n"
+
+ pm_frying_fauna: "Kizartma Faunasi"
+ pm_frying_fauna_desc: "Bu dunyanin megafaunasi optimize edilmis kosullar altinda gelisiyor. Essiz sindirim enzimleri alasim rafinasyonunda faydalidir."
+
+ pm_frying_fauna_machine: "$pm_frying_fauna$"
+ pm_frying_fauna_machine_desc: "$pm_frying_fauna_desc$"
+
+ pm_frying_fauna_2: "$pm_frying_fauna$"
+ pm_frying_fauna_2_desc: "Elektrikli hasat makineleri, bu dunyanin megafaunasini surekli bir besin kaynagina donusturuyor."
+
+ pm_frying_fauna_2_machine: "$pm_frying_fauna$"
+ pm_frying_fauna_2_machine_desc: "$pm_frying_fauna_2_desc$"
+
+ pm_catalytic_excrement: "Katalitik Diski"
+ pm_catalytic_excrement_ct: "Bu dunyanin megafaunasi optimize edilmis kosullar altinda gelisiyor. Essiz sindirim enzimleri alasim rafinasyonunda faydalidir."
+
+ pm_strange_sandstorm: "Garip Kum Firtinalari"
+ pm_strange_sandstorm_ct: "Gezegenin kumlariyla ilgili benzersiz olaylar bu koloninin faaliyetlerini etkiliyor."
+
+ pm_perpetual_lightning: "Surekli Yildirim"
+ pm_perpetual_lightning_desc: "Bir dunyalastirma anomalisi sirasinda aciga cikan isinlanmis kristaller, gezegende surekli bir simsek firtinasi icin mukemmel hava ortamini yaratti."
+
+ pm_dark_matter_geyser: "Karanlik Madde Gayzeri"
+ pm_dark_matter_geyser_desc: "Gezegen karanlik madde pis havasinda boguluyor."
+
+ pm_population_quarantine: "Nufus Karantinasi"
+ pm_population_quarantine_desc: "Karanlik madde taslasmasinin etkileri arastirilirken nufus karantina altinda."
+
+ pm_dark_matter_statue: "Karanlik Madde Heykelleri"
+ pm_dark_matter_statue_desc: "Katilasmis Karanlik Maddenin taslasmis kabuklari gezegenin her yerine dagilmis halde bulunabilir. Eski bir halkin bu korkunc kalintilari bir miktar arastirma firsati sunuyor."
+
+ pm_raining_corpses: "Yagan Cesetler"
+ pm_raining_corpses_desc: "Bir zamanlar uzayli bir irk tarafindan mezarlik alani olarak kullanilan yogun bulutlar artik inceliyor ve bulut mezarlarinin icindekiler gezegen yuzeyine dusuyor."
+ pm_raining_corpses_tt: "£minor_artifacts£ $minor_artifacts$, $WORKERS$ £job£ Islerinden"
+ pm_raining_corpses_no_ancrel: "$pm_raining_corpses$"
+ pm_raining_corpses_no_ancrel_desc: "$pm_raining_corpses$"
+ pm_raining_corpses_no_ancrel_tt: "£consumer_goods£ $consumer_goods$, £pop_cat_worker£'den $pop_cat_worker$ £job£ Isler"
+
+ pm_revolting_pests: "Igrenc Zararlilar"
+ pm_revolting_pests_desc: "Bu gezegenin hayvanlari buyuleyici ama igrenc. Bu canlilara yakin olunmasi onerilmez."
+
+ pm_gaseous_fauna: "Gazli Fauna"
+ pm_gaseous_fauna_desc: "Yerli faunanin evcillestirilmis bir turu, gezegen nufusu icin hem eglence hem de toplanabilir gaz salgilari saglar."
+ pm_gaseous_fauna_ct: "Tum £pop£ Populer urunler §G$@gaseous_fauna_exotic_gases_production$§! $i_exotic_gases$"
+
+ pm_urban_privilege_regular: "Kentsel Ayricalik"
+ pm_urban_privilege_regular_desc: "Yerel bir anlasmazlikta kentsel bolgelerin tarafini tutmak, kirsal bolgeleri gergin hale getirdi."
+ pm_urban_privilege_broken_shackles: "$pm_urban_privilege_regular$"
+ pm_urban_privilege_broken_shackles_desc: "$pm_urban_privilege_regular_desc$"
+
+ pm_rural_privilege_regular: "Kirsal Ayricalik"
+ pm_rural_privilege_regular_desc: "Yerel bir anlasmazlikta kirsal bolgelerin tarafini tutmak kentsel bolgeleri gergin hale getirdi."
+ pm_rural_privilege_broken_shackles: "$pm_rural_privilege_regular$"
+ pm_rural_privilege_broken_shackles_desc: "$pm_rural_privilege_regular_desc$"
+
+ pm_peacekeeper_deployment: "Baris Muhafizi Konuslandirilmasi"
+ pm_peacekeeper_deployment_desc: "Bolgedeki anlasmazliklari cozerken ek barisi koruma cabalari da suruyor."
+
+ bacterial_drive_modifier_desc: "Genetigi degistirilmis bakteri takviyeleri iceren su kaynaklari, nufusun tek bir ortak hedefe yonelik olaganustu bagliligina ilham veriyor"
+
+ pm_bd_reproduction: "Bakteriyel Tahrik: Ureme"
+ pm_bd_reproduction_desc: "$bacterial_drive_modifier_desc$"
+
+ pm_bd_strength: "Bakteriyel Tahrik: Guc"
+ pm_bd_strength_desc: "$bacterial_drive_modifier_desc$"
+
+ pm_bd_creativity: "Bakteriyel Gudu: Yaraticilik"
+ pm_bd_creativity_desc: "$bacterial_drive_modifier_desc$"
+
+ ladder_wars_pre_ftl: "Merdiven Savaslarinin Mirasi"
+ ladder_wars_pre_ftl_desc: "Savasin yiktigi bu dunya yeniden insa edilirken, artan paranoyalari, baskalariyla etkilesimi herkes icin zorlu hale getiriyor."
+
+ living_metal_mega_construction_insight: "Yasayan Metal Mega Insaat Icgorusu"
+ living_metal_mega_construction_insight_desc: "Kurtardigimiz Yasayan Metal eseri bize mega yapilarin gelistirilmesi konusunda inanilmaz bilgiler kazandirdi."
+ living_metal_mega_construction_insight_ct: "Living Metal Mega Insaat Fermani temel maliyeti: §G-%50§!"
+
+ d_coagulated_landscape: "Pihtilasmis Manzara"
+ d_coagulated_landscape_desc: "Yapiskan bir sizinti gezegenin yuzeyinden disari firliyor ve neredeyse delinmesi imkansiz bir tehlikeli madde olusturacak sekilde donuyor. Bu, guvenli bir sekilde insa etmek icin cok az alan birakir."
+
+ d_shimmering_structure: "Piriltili Yapi"
+ d_shimmering_structure_desc: "Kaynagi bilinmeyen buyuk, parildayan bir yapi."
+
+ d_geothermal_hotspot: "Jeotermal Sicak Nokta"
+ d_geothermal_hotspot_desc: "Bu gezegen hem enerji hem de arastirma firsatlari saglayan olaganustu bir jeotermal alana sahiptir."
+
+ d_ancient_cloaking_array: "Kadim Gizleme Dizisi"
+ d_ancient_cloaking_array_desc: "Bu koloni, eski bir uzayli gizleme dizisinin varligindan yararlaniyor. Dusmanlarin saldirmasi kolay olmayacak. Somurgeciler burada kendilerini guvende hissedebilirler."
+
+ d_psionic_sands: "Psiyonik Kumlar"
+ d_psionic_sands_desc: "Bu gezegendeki kumlarin tamaminda yuksek konsantrasyonlarda Zro mevcut. Onlarla iletisim kurmak mumkundur."
+
+ d_mountains_of_steel: "Celik Daglari"
+ d_mountains_of_steel_desc: "Dunyalastirmanin asiri sicaklarinda sekillenen bu genis ve inatci daglar, zengin kaynak yataklari olarak hizmet ediyor."
+
+ d_lava_tubes: "Lav Tupleri"
+ d_lava_tubes_desc: "Magma burada derin, mineral bakimindan zengin tuneller olusturup akiyor. Bu pir urunler kazancli madencilik firsatlari sunuyor."
+ d_lava_tubes_ct: "$t$£energy£ [miner.GetIcon] [miner.GetName] Isler icin Bakim Maliyeti: §R+$@lava_tubes_mining_job_upkeep$§!"
+ d_lava_tubes_ct_short: "§R+$@lava_tubes_mining_job_upkeep$§! £energy£ [miner.GetIcon] [miner.GetName] Isleri icin Bakim Maliyeti"
+
+ d_hydroactive_eggs: "Hidroaktif Yumurtalar"
+ d_hydroactive_eggs_desc: "Buradaki dogal ortamda suyun kolaylikla bulunmasi, yerli faunanin oldukca yuksek ureme oranlarina yol acmaktadir."
+
+ d_explosive_atmosphere: "Patlayici Atmosfer"
+ d_explosive_atmosphere_desc: "Ucucu zerrelerin havadaki yogunlasmasi bu gezegenin atmosferini son derece yanici hale getiriyor."
+ d_explosive_atmosphere_ct: "$t$£volatile_motes£ §Y$volatile_motes$§!, [mote_harvester.GetIcon]$mote_harvester$'dan Isler: §G+%50§!"
+ d_explosive_atmosphere_ct_short: "§G+50%§! £volatile_motes£ §Y$volatile_motes$§!, [mote_harvester.GetIcon]$mote_harvester$ Islerinden"
+
+ d_blue_lava: "Mavi Lav"
+ d_blue_lava_desc: "Dunyalastirma sureci, gezegenin derinliklerindeki zengin gaz ve alasim birikintileri arasinda bir reaksiyona neden oldu ve dunyanin yuzeyini buyuleyici mavi lavlarla birakti."
+
+ d_crystaline_growths: "Kristal Buyume"
+ d_crystaline_growths_desc: "Bu gezegende kullanilmak uzere toplanabilecek cok sayida kristal olusum var."
+
+ d_bogplants: "Bogbitkiler"
+ d_bogplants_desc: "Super asidik batakliklar, beslenirken egzotik gaz salgilayan essiz bir bitki ortusu turune ev sahipligi yapar."
+
+ d_liquid_dark_matter: "Sivi Karanlik Madde"
+ d_liquid_dark_matter_desc: "Garip bir gayzer, sivi karanlik madde havuzunun icine coktu."
+
+ d_space_junk_hazards: "Uzay Copu Tehlikeleri"
+ d_space_junk_hazards_desc: "Yorungede donen uzay enkazi, gezegenin atmosferine dustugunde mekik erisimi ve yuzey yapilari icin tehlike olusturur."
+
+ trait_inner_darkness: "Ic Karanlik"
+ trait_inner_darkness_desc: "Vucutlari Karanlik Maddedeki doygunlugun ardindan gelisti; artik eser miktarda baryonik olmayan parcaciklari duzenli araliklarla disari atiyorlar, ancak beklenen omurleri daha hizli yanacak."
+ trait_inner_darkness_tt: "£sr_dark_matter£ $produced_per_pop_group_unit$ £pop£ Begendim: §G+$@inner_darkness_dark_matter_production$§!"
+
+ trait_geleboric_mutations: "Geleborik Mutasyonlar"
+ trait_geleboric_mutations_desc: "Deneylere verilen talihsiz tepkiler bu turun fizyolojisini buyuk olcude degistirdi."
+
+ trait_psionic_ephapse: "Psiyonik Efaz"
+ trait_psionic_ephapse_desc: "Zihni degistiren bakterilere uzun sure maruz kaldiktan sonra bu turun sindirim sistemi, etkilenen bireyler arasinda telepatik iletisimi destekleyen psiyonik probiyotikler uretiyor."
+ trait_psionic_ephapse_modifier_tooltip: "Tur §Y$trait_psionic$§! veya §Y$trait_latent_psionic$§!:\n$bureaucrat_jobs_bonus_workforce_mult$ ise: §G+5%§!\n$researcher_jobs_bonus_workforce_mult$: §G+5%§!"
+
+ sand_caretaker_name: "Kum Bekcisi"
+ sand_caretaker_name_plural: "Kum Bekcileri"
+ sand_whisperer_name: "Kum Fisildayan"
+ sand_whisperer_name_plural: "Kum Fisildayanlar"
+
+ job_sand_whisperer: "Kum Fisildayan"
+ job_sand_whisperer_plural: "Kum Fisildayanlar"
+ job_sand_whisperer_desc: "Psiyonik kumlarla iletisim kurarken $job_sand_whisperer_plural$ onlardan az miktarda Zro toplayabilir."
+
+ job_sand_caretaker: "Kum Bekcisi"
+ job_sand_caretaker_plural: "Kum Bekcileri"
+ job_sand_caretaker_desc: "Psiyonik kumlarla iletisim kurarken $job_sand_caretaker_plural$ onlardan az miktarda Zro toplayabilir."
+
+ job_drone_sand_whisperer: "$job_sand_whisperer$ insansiz hava araci"
+ job_drone_sand_whisperer_plural: "$job_sand_whisperer_plural$ insansiz hava araci"
+ job_drone_sand_whisperer_desc: "$job_sand_whisperer_desc$"
+
+ job_drone_sand_caretaker: "$job_sand_caretaker$ insansiz hava araci"
+ job_drone_sand_caretaker_plural: "$job_sand_caretaker_plural$ insansiz hava araci"
+ job_drone_sand_caretaker_desc: "$job_sand_caretaker_desc$"
+
+ mod_job_sand_whisperer_add: "$job_sand_whisperer$ Isler"
+ mod_job_sand_whisperer_per_pop: "§G+1§!£job_sand_whisperer£ $job_sand_whisperer$ $VALUE$ £pop£ Pops basina is"
+ mod_job_sand_whisperer_per_pop_short: "\n§G+1§!£job_sand_whisperer£ $job_sand_whisperer$ $VALUE$ £pop£ basina is"
+
+ mod_job_drone_sand_whisperer_add: "$job_drone_sand_whisperer$ Isler"
+ mod_job_drone_sand_whisperer_per_pop: "§G+1§!£job_sand_whisperer£ $job_drone_sand_whisperer$ $VALUE$ £pop£ Pops basina is"
+ mod_job_drone_sand_whisperer_per_pop_short: "\n§G+1§!£job_sand_whisperer£$job_drone_sand_whisperer$ $VALUE$ £pop£ basina is"
+
+ mod_job_sand_caretaker_add: "$job_sand_caretaker$ Isler"
+ mod_job_sand_caretaker_per_pop: "§G+1§!£job_sand_whisperer£ $job_sand_caretaker$ $VALUE$ £pop£ Pops basina is"
+ mod_job_sand_caretaker_per_pop_short: "\n§G+1§!£job_sand_whisperer£ $job_sand_caretaker$ $VALUE$ £pop£ basina is"
+
+ mod_job_drone_sand_caretaker_add: "$job_drone_sand_caretaker$ Isler"
+ mod_job_drone_sand_caretaker_per_pop: "§G+1§!£job_sand_whisperer£ $job_drone_sand_caretaker$ $VALUE$ £pop£ Pops basina is"
+ mod_job_drone_sand_caretaker_per_pop_short: "\n§G+1§!£job_sand_whisperer£ $job_drone_sand_caretaker$ $VALUE$ £pop£ basina is"
+
+ job_space_junk_collector: "Uzay Cop Toplayicisi"
+ job_space_junk_collector_plural: "Uzay Cop Toplayicilari"
+ job_space_junk_collector_desc: "Yorungesel uzay copu periyodik olarak bu gezegenin atmosferine giriyor. Giriste yanmayan her sey toplanip geri donusturulebilir."
+
+ job_drone_space_junk_collector: "$job_space_junk_collector$ insansiz hava araci"
+ job_drone_space_junk_collector_plural: "$job_space_junk_collector_plural$ insansiz hava araci"
+ job_drone_space_junk_collector_desc: "$job_space_junk_collector_desc$"
+
+ mod_job_space_junk_collector_add: "$job_space_junk_collector$ Isler"
+ mod_job_space_junk_collector_per_pop: "§G+1§!£job_space_junk_collector£ $job_space_junk_collector$ $VALUE$ £pop£ Pops basina is"
+ mod_job_space_junk_collector_per_pop_short: "\n§G+1§!£job_space_junk_collector£ $job_space_junk_collector$ $VALUE$ £pop£ basina is"
+
+ mod_job_drone_space_junk_collector_add: "$job_drone_space_junk_collector$ Isler"
+ mod_job_drone_space_junk_collector_per_pop: "§G+1§!£drone_space_junk_collector£ $job_drone_space_junk_collector$ $VALUE$ £pop£ Pops basina is"
+ mod_job_drone_space_junk_collector_per_pop_short: "\n§G+1§!£drone_space_junk_collector£$ job_drone_space_junk_collector$ $VALUE$ £pop£ basina is"
+
+ mod_planet_deposits_produces_mult: "Mevduatlardan elde edilen kaynaklar"
+
+ mod_planet_jobs_complex_drone_society_research_produces_mult: "£society_research£ $society_research$ basina $pop_group_unit$ $pop_cat_complex_drone_plural$ £job£ Isler"
+
+ mod_planet_districts_hab_energy_upkeep_mult: "Enerji Bolgesi Bakimi"
+
+ mod_planet_broken_shackles_scavenger_produces_mult: "£job_broken_shackles_scavenger£ $job_broken_shackles_scavenger$ Cikti"
+
+ tech_enhanced_cryosleep_sedatives: "Gelistirilmis Kriyosleep Sedatifleri"
+ tech_enhanced_cryosleep_sedatives_desc: "Nadir bir enzime dayali sakinlestiriciler, gelismis dondurarak uykuyu mumkun kilarak, organik turlerin uzun mesafeli uzay yolculuguna karsi toleransini buyuk olcude artirir."
+
+ tech_universal_marcophage: "Evrensel Makrofaj"
+ tech_universal_marcophage_desc: "Bu guclu immunoloji guclendiriciler, hastaliklari gecmiste birakiyor ve organik populasyonlarin daha dolu, daha saglikli yasamlar yasamasina olanak taniyor. Ciddi yan etkilere neden olabilir."
+
+ MOD_POP_ORGANIC_RESETTLEMENT_COST_MULT: "Organik Pop Yeniden Yerlesim Maliyeti"
+
+ MOD_LEADER_ORGANIC_LIFESPAN_MULT: "Organik Liderin Omru"
+
+ explorer_gestalt: "kasif drone"
+ explorer_gestalt_plural: "kasif dronlari"
+ explorer_non_gestalt: "izci ekibi"
+ explorer_non_gestalt_plural: "izci ekipleri"
+
+ ADD_TERRAFORMING_TOTAL_DAYS_PERCENT: "Dunyalastirma suresi §G+$PERCENT|%0$§! artirildi"
+
+ pc_junk: "Onemsiz Ay"
+ pc_junk_desc: "Hurda metal, uydu kalintilari ve yeniden ele gecirilen mega yapi parcalarindan olusan buyuk bir miknatislanmis uzay copu kutlesi."
+ NAME_JUNK_MOON: "$pc_junk$"
+
+ opinion_gift_given: "Verilen Hediye"
+
+ planet_broken_shackles_scavenger: "Copcu Isleri"
+
+ pre_ftl_regresses_one_age_effect: "[event_target:pre_ftl_country.GetName] onceki yasa geriler"
+ pre_ftl_progresses_one_age_effect: "[event_target:pre_ftl_country.GetName] bir sonraki caga ilerliyor"

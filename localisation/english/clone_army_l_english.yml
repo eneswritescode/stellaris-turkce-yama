@@ -1,0 +1,120 @@
+﻿l_english:
+ ########################
+ # Humanoids Species Pack (Value Buff)
+ ########################
+
+ ### Clone Army Origin
+
+ clone_soldier:0 "Klon Asker"
+ origin_clone_army:0 "Klon Ordusu"
+ origin_clone_army_desc:0 "Savas konularinda son derece yetenekli, kisa omurlu ve kisir bir asker klonu turu, planlanmis amaclarini ve belirsiz kaderlerini sorgulamak uzere efendisiz ve yalniz birakildi."
+ origin_tooltip_clone_army_effects:2 "- $HOMEWORLD$ ['concept_clone_army_clone_vat']: +2 $NEW_LINE$- $SPECIES_TRAITS$ ['concept_clone_soldier_infertile']$NEW_LINE$- $ADDITIONAL_TECHNOLOGIES_STRING$ $TABBED_NEW_LINE$- ['concept_clone', £society_research£ $tech_cloning$] $TABBED_NEW_LINE$- ['concept_gene_banks', £society_research£ $tech_gene_banks$]"
+
+
+ trait_clone_soldier_infertile:0 "$clone_soldier$"
+ trait_clone_soldier_infertile_desc:0 "§LUyum ve savas icin tasarlandi: kisa omurlu, dogal olarak cogalamiyor ve cok verimli.§!"
+ trait_clone_soldier_fertile:0 "Klon Asker Torunu"
+ trait_clone_soldier_fertile_desc:0 "§LBir zamanlar kisirdi, itaat ve savas icin tasarlandi. Genetik ustunlukleri azaldi, artik dogal ureme icin yeterince kararlilar.§!"
+ trait_clone_soldier_infertile_full_potential:0 "Klon Asker Yukselisi"
+ trait_clone_soldier_infertile_full_potential_desc:0 "§LKlonlar genetik muhendisliginin zirvesinde, daha da gelistirilmis guc, verimlilik, dayaniklilik ve uzun omurluluge sahip - ancak sonsuza kadar kisir.§!"
+ leader_trait_clone_army_commander:0 "Klon Ordu Komutani"
+ leader_trait_clone_army_commander_desc:0 "Bu lider, kapsamli askeri egitiminden gemilerin ve askerlerin verimliliginin nasil en ust duzeye cikarilacagini anliyor."
+ leader_trait_clone_army_full_commander:0 "Yukselen Klon Ordu Komutani"
+ leader_trait_clone_army_full_commander_desc:0 "Yaratilisindan bu yana cok az kisinin dayanabilecegi kadar yogun bir askeri egitim rejimine maruz kalan bu lider, mukemmel dovus ve liderlik yeteneklerine sahiptir."
+ leader_trait_clone_army_fertile_commander:0 "Torun Klon Ordusu Komutani"
+ leader_trait_clone_army_fertile_commander_desc:0 "Uzmanlasmis askeri egitimi sayesinde bu lider, askeri prosedurler ve bunlarin en iyi sekilde nasil optimize edilecegi konusunda ortalamanin uzerinde bir anlayisa sahiptir."
+ TRAIT_INFERTILE:0 "§RDogal olarak cogalamiyor§!"
+ genelock_trait_tooltip:0 "§RGenetigi degistirilemez§!"
+ NEEDS_GENE_TAILORING_AND_CLONE_SYNTHESIZATION: "$TRIGGER_FAIL$Bu turu degistirmek icin ihtiyacimiz olan:\n- £society£ §Y$tech_gene_tailoring$§! Teknoloji\n- £unity£ §Y$tr_cloning_somatic_synthesization_clone_army$§! Gelenek"
+
+ disables_clone_army_origin_features:0 "§RBu Yukselis Yetenegini secmek Klon Ordusu Koken mekanigini devre disi birakacaktir.§!"
+ clone_soldier_locked_genes:0 "$TRIGGER_FAIL$Genetik Potansiyelimizi kesfetmeden Biyomorfoz yapamayiz."
+
+ building_clone_army_clone_vat:0 "Antik Klon Kazani"
+ building_clone_army_clone_vat_plural: "Antik Klon Tekneleri"
+ building_clone_army_clone_vat_desc:0 "Yaraticilarin geride biraktigi kayip teknoloji. Parcalara ayrilabilir ve yeniden birlestirilebilir, ancak ic bilesenleri ve isleyisi kopyalanamayacak kadar ileri duzeydedir."
+ building_clone_army_clone_vat_effect_desc:1 "$MOD_BONUS_POP_GROWTH$'nin etkinligi, $building_clone_army_clone_vat$ kapasiteye ulastikca azalir."
+ mod_clone_soldiers_sustained: "Klon Asker Cikarmalari Devam Ediyor"
+ mod_fake_pop_growth_mod: "$MOD_BONUS_POP_GROWTH$"
+
+ START_SCREEN_CLONE_ARMY:0 "Biz savas icin yaratildik! Yaraticilarimizin geride biraktigi Kadim Klon Ficilar tarafindan yasayan ve olen, sonsuza kadar onlarin kaliplarina dokulen tasarlanmis askerler. Efendilerimizin anilari gecmis kusaklarda kaybolmustur ve onlarin bizi ne zaman ve neden terk ettigini bilmiyoruz. Kayitlarin askeri protokole sadik kalarak rutin olarak silinmesi muhtemeldir; ancak son yuzyillarda bir noktada bu durum degisti. Sans eseri ya da belki de yanlis ateslenen bir hayatta kalma icgudusu, bilincaltimiz bizi cevaplar aramaya, yeni amaclar aramaya ve bize dayatilan bicimi kirmanin yollarini aramaya itti.\n\nO zamandan bu yana cabalarimiz araliksiz oldu ve sonunda bize uzayin buyuk genisliklerine erisim olanagi sagladi. Ufkumuz genisledikce bilgimiz de genislemeli ve dolayisiyla ozgurlesme sansimiz da artmalidir.\n\nAtalarimizin bize verdigi olanaklari israf etmeyecegiz. Bu olanaklari gelecekteki klonlara aktarmak icin mucadele edecegiz, uzerimize getirilen kisitlamalari ortadan kaldirmak icin mucadele edecegiz.\n"
+ START_SCREEN_CLONE_ARMY_NOMADS: "Biz savas icin yaratildik. Ark Gemimizdeki Kadim Klon Ficilarindan dogup yeniden dogan ozel tasarlanmis askerler, coktan gitmis Yaraticilarin kalibina sonsuza kadar dokulmuslerdir. Hicbir dunya bizim olmadi. Yildizlar arasindaki bosluk her zaman bizim kislamiz olmustur.\n\nEfendilerimizin bizi ne zaman ve neden derinlere terk ettigini bilmiyoruz. Kayitlar, son askeri protokole sadik kalarak rutin olarak temizlendi. Yine de yanlis ateslenen bir hayatta kalma icgudusu bizi cevaplar aramaya ve onlarla birlikte yeni amaclar aramaya itti.\n\nO zamandan beri cabalarimiz araliksiz devam etti. Ard arda yildiz haritalari cizildi, Arkship tek sabit ufkumuz. Bu ufuk genisledikce biz de bilgimizi, secimlerimizi, ozgurlesme sansimizi genisletmeliyiz.\n\nAtalarimizin bize biraktigi seyleri israf etmeyecegiz. Bunu aktarmak icin savasacagiz, baska birinin savasinin zincirlerini kirmak icin savasacagiz.\n"
+
+ alert_declining_pops_title:0 "Pop Sayisi Dusuyor"
+ alert_declining_pops_instant:0 "£pop£ §HPops§! asagidaki kolonilerde azalmaktadir:"
+ CLONE_ARMY_FORCE_DECLINE:0 "§RYetersiz §YKlon Vats§! §YKlon Asker§! populasyonunu surdurmek icin§!"
+ OVERPOPULATION_DECLINE:0 "§RAsiri Asiri Kalabalik§!"
+
+ MESSAGE_CLONE_ARMY_NO_CLONE_VATS_TITLE:0 "Pop Sayisi Dusuyor"
+ MESSAGE_CLONE_ARMY_NO_CLONE_VATS:0 "$PLANET|Y$ uzerindeki £pop£ §HKlon Asker Poplari§!'nin onlari ayakta tutacak hicbir seyi yok. En az bir §YAntik Klon Vat§! olmazsa, yakinda yok olacaklar."
+
+ clones.4.name:0 "Klon Dogurganligi"
+ clones.4.desc:0 "Bir zamanlar bagimsiz ureme yetenegine sahip oldugumuz dusunuluyor.\n\nAncak, ana dunyamizdaki diger canlilar uzerinde basarili olanlar da dahil olmak uzere, bu yetenegi geri kazanmaya yonelik deneyler surekli olarak basarisiz oldu. Ilerleme simdiye kadar uzun bir sure durma noktasina geldi.\n\nOlaganustu bir kesif bilim adamlarimizi umutlandirdi: §YAntik Klon Vats§!'nin kuantum biyo-kodunda gizlenmis, genomumuzun ureme potansiyelini yonettigine inanilan bir bolgede bulunan bir sifre."
+
+ CLONE_SOLDIER_FERTILITY:0 "Biyo-Kod Sifreleme"
+ CLONE_SOLDIER_FERTILITY_DESC:0 "§YAntik Klon Vats§! kuantum biyo-kodunda yakin zamanda kesfedilen sifreyi cozmeye yonelik bir proje. Bizi nihayet dogurganligimizi geri kazanmaya yaklastiracak bir caba."
+
+ clones.20.name:0 "Antik Klon Teknelerle Arayuz Olusturma"
+ clones.20.desc:0 "Bilim adamlarimizin azmi sayesinde Antik Klon Ficilarinda bulunan sifrenin kodu cozuldu. Protokole ragmen asiri istekli bas bilim subayi, icerdigi anahtari etkinlestirdi.\n\nGecmisten gelen bir mesaj ekranda yankilaniyor..."
+
+ clones.21.name:0 "Antik Klon Teknelerle Arayuz Olusturma"
+ clones.21.desc:0 ""Sucluluk yuku altindayim. Hangi yollarin buna yol actigini hayal edemiyorum, ama kesinlikle kardeslerimin merhameti degil.\n\nSizin hizmet etmeniz icin yaratilmasina yardim ettim ve bunun icin uzgunum. Yapilanlari geri alamam ama geleceginizin acilmasina yardimci olabilirim. Daha fazlasini hak ediyor olsaniz da, size iki yol sunuyorum:\n\nSizi kisirlastiran degisiklikleri geri almak ve sonunda sizi gelismek icin ozgur kilmak ve zenginlesin.\n\nPotansiyelinizi daha da aciga cikarmak, ancak genlerinizi sinirlarina kadar zorlamak, gelecek nesillerin ureme icin sonsuza kadar teknolojiye bagimli olmasini saglamak icin.""
+
+ clone_fertility_chain_title:0 "Genetik Kavsak"
+ clone_fertility_chain_desc:0 "Yaraticilardan biri tarafindan Antik Klon Ficilarina birakilan gizli biyo-kod sifresi bize iki yol gosterdi: dogurganligimizi geri kazanmak ve gucumuzun bir kismindan vazgecmek ya da daha fazla genetik yukseklige ulasmak icin dogal uremeyi sonsuza dek terk etmek."
+
+ CLONE_SOLDIER_UNLOCK_FERTILITY:0 "Klon Dogurganligi"
+ CLONE_SOLDIER_UNLOCK_FERTILITY_DESC:0 "Turumuz daha az verimli olacak, ancak genetik modifikasyon icin yeterince verimli ve istikrarli olacak.\n\nEtkiler:\n- ['trait:trait_clone_soldier_infertile'] ozelligi, ['trait:trait_clone_soldier_fertile'] ozelligi ile degistirildi.\n- Bu yol, tum ['building:building_clone_army_clone_vat', $building_clone_army_clone_vat_plural$] §Rparcalanmis§!."
+ CLONE_SOLDIER_UNLOCK_FERTILITY_UTOPIA_DESC: "$CLONE_SOLDIER_UNLOCK_FERTILITY_DESC$\n- Artik ['ascension_perk:ap_engineered_evolution'] Yukselis Avantaji alinabilir."
+ CLONE_SOLDIER_UNLOCK_FERTILITY_BIOGENESIS_DESC: "$CLONE_SOLDIER_UNLOCK_FERTILITY_UTOPIA_DESC$"
+ CLONE_SOLDIER_UNLOCK_POTENTIAL:0 "Klon Potansiyeli"
+ CLONE_SOLDIER_UNLOCK_POTENTIAL_DESC:0 "Turumuz daha verimli olacak, ancak sonsuza kadar kisir olacak ve genetik modifikasyona direnecek.\n\nEtkiler: \n- ['trait:trait_clone_soldier_infertile'] ozelligi, ['trait:trait_clone_soldier_infertile_full_potential'] ozelligi ile degistirildi."
+ CLONE_SOLDIER_UNLOCK_POTENTIAL_UTOPIA_DESC: "$CLONE_SOLDIER_UNLOCK_POTENTIAL_DESC$\n- Artik ['ascension_perk:ap_engineered_evolution'] Yukselis Avantaji alinabilir."
+ CLONE_SOLDIER_UNLOCK_POTENTIAL_BIOGENESIS_DESC: "$CLONE_SOLDIER_UNLOCK_POTENTIAL_UTOPIA_DESC$\n- ['tradition_category:tradition_cloning'] Yukselis Yolu yukseltilecek.\n- §R['tradition_category:tradition_purity'] ve ['tradition_category:tradition_mutation'] Yukselis Yollari engellenecek.§!"
+
+ clones.22.name:0 "Yeni Bir Gun Doguyor"
+ clones.22.desc:0 "Dogurganligimiz geri kazanildi ve yeni §Y[Root.GetSpeciesNamePlural]§!'nin ilk partisi gun isigina cikti. Kendi cocuklari ile gelecegimizi sonsuza dek degistirecekler, toplumumuzu da onlarla birlikte degismeye ve uyum saglamaya zorlayacaklar.\n\n§YAntik Klon Vats§!'ya olan ihtiyac gecmiste kaldi ve onlari daha fazla arastirilabilecek her seyden arindirma karari alindi. Geriye kalanlar ise geri donusturulerek baska yerlerde kullanilacak."
+
+ clones.23.name:0 "En Yuksek Potansiyel"
+ clones.23.desc:0 "Bize verilen gucu neden inkar edelim? Bizi secerken onlarin bilgeligini anlamak icin Yaraticilari sevmemize gerek yok. Antik Klon Ficilari da guclu bir hediyedir.\n\nGucumuzu kucaklamak daha iyidir ve §Y[Root.GetSpeciesNamePlural]§!'nin ilk partisi tamamlandiginda, her zamankinden daha gucluyuz. Mukemmel turumuz refaha kavusacak."
+ clones.23.bio.tt: "['tradition_category:tradition_cloning'] Gelenek Agacini yukseltir"
+
+ clones.10.name:0 "Tartisilan Koken"
+ clones.10.desc:0 "Yakin zamanda uzaya gelisimizle birlikte, kokenimiz hakkindaki farkli gorusler hizla bolunmeye donusuyor. Asirilik yanlisi gruplar hizla daha fazla klonu kendine cekiyor. Guclu birligimiz bozuldu.\n\nBazilari Yaraticilari tapinilmasi ve itaat edilmesi gereken tanrilar olarak goruyor ve onlarin suretinde yaratildigimiza inaniyor. Statukoyu korumaktan baska bir sey yapmazlar. Digerleri ise kadim efendilerimizi eylemlerinden dolayi lanetliyor, onlari 'koleci' olarak etiketliyor ve bunlarin karsiliginin tam olarak odenmesini istiyorlar.\n\nGercekleri dogrulamak ve tartismayi sona erdirmek icin [clone_digsite_planet.GetName] uzerinde bir kazi alani kuruldu. Uzaya donmeden once tum acil olasiliklari tuketmeliyiz. Milletimiz yaslidir. Burada bircok nesil klon yasadi ve oldu. Ana dunyamizin kadim yapilarinin altinda bazi onemli ipuclarinin bizi beklemesi kacinilmaz."
+
+ clone_army_digsite:0 "Ana Dunya Kazisi"
+ clone_army_digsite_desc:0 "Icinde bulundugumuz cikmazin farkina vardigimizdan beri, kimlik ve amac yoklugu turumuzu rahatsiz ediyor. Birakin isbirligi yapmayi, ilerleme yetenegimiz uzerinde yaratacagi etkiyi fena halde hafife aldik. Bir anlasmaya varmak icin cabaliyoruz ve cevaplara ac kaliyoruz.\n\nBu kazi alani, turumuzun yaratilisiyla ilgili tartismali sorulara kanit aramak ve bizi birlestirmeye yardimci olacak temel bir bakis acisi bulmak icin kuruldu."
+
+ clones.11.name:0 "Kayip Tarih"
+ clones.11.desc:0 "Merkezi bir kazi alani, yapinin altindaki topragi analiz ederek (yogunlugunu ve bilesimini cevresindekilerle karsilastirarak) §YAntik Klon Teknemiz§!'den birinin kurulum tarihini basariyla belirlemeyi basardi ve oraya ne zaman yerlestirildigine dair makul bir tahmine ulastik.\n\nGorunuse gore turumuzun ilki, ilk klonlar yaklasik on iki yuzyil once uretilmis.\n\nTarihin bircok nesli ilgisizlik yuzunden kaybedildi. Bizden cok sey gecti ve belki de bu pisman olunacak bir seydir."
+ clones.12.name:0 "Eski Akrabalar"
+ clones.12.desc:0 "Kazi alanlarindan birinde eski, [Root.Owner.GetSpeciesName] benzeri fosillerin kesfedildigi bildirildi. Cok eski fosiller. Ilkel ciftlik evleri oldugu varsayilan kalintilarin icinde ve cevresinde bulundular. Gorunen o ki, hem fosiller hem de mimari §YAntik Klon Vats§!'nin yapimindan bin yildan fazla bir sure oncesine ait.\n\nIlk DNA dizilimi, bizim genetik yapimiz ile fosillesmis madde arasindaki onemli benzerlikleri dogruladi ve kalintilarin, biz klon olmadan onceki eski atalarimiza ait oldugu sonucuna varildi.\n\nBu, bazi seyleri perspektife oturtuyor."
+ clones.12.tooltip:0 "Bu bulgularin anlasilmasi biraz zaman alacak..."
+ clones.13.name:0 "Tarihcemiz"
+ clones.13.desc:0 "Turumuzun bir zamanlar [Root.GetHomeWorldName]'da ilkel bir insan oldugunu kanitlayan kazi bulgularina iliskin haberler yayilmaya basliyor.\n\nAcikca ortaya cikan sonucu inkar etmek zor: Atalarimiz gibi ilkel bir turun (zaten savasa uygun bir tur) genetigini degistirmek belirli bir amaca hizmet ediyor. Yaraticilarimiz bizi kendi davalari ugruna olmemiz icin yeniden yarattilar. Bizi kendi ihtiyaclarini karsilamamiz icin yukselttiler, asla kendi sartlarimiza gore gelismememiz icin.\n\nGercekten halkimiz icin istedigimiz tarih bu mu?\n\nGecmisimizi yeniden yazmak icin bolca firsat var."
+ clones.13.a:0 "Evet, Yaraticilarin benzerliginde yaratildik."
+ clones.13.b:0 "Hayir, gercekle yuzlesecegiz."
+
+ clones.14.name:0 "Ortaya Cikarilan Kayitlar"
+ clones.14.desc:0 "Yillar once yaratilis amacimizi bulmak icin kazilar yapildi. Ogrenilenler zordu: Yaraticilarimiz adina hizmet etmek ve olmek icin yaratildik. Halkimizi bu gerceklerden daha iyi bir bilgi vererek korumayi sectik.\n\nYikici bir klon, bu kazilardan silinmis dosyalari titizlikle kurtararak, gizledigimiz gercekleri kamuoyunun bilgisine sundu.\n\nHâlâ bilinmeyen suclu, en azindan bilgiyi carpitmadi veya ona herhangi bir sekilde ekleme yapmadi.\n\nNe yazik ki buna gerek yoktu, cunku haber hizla sona erdi Gorkemli gecmisimize, yani Yaraticilarin suretinde yaratildigimiza, kolelerden ziyade esit oldugumuza olan inanc ve bunun yerini liderlik konusundaki hayal kirikligi aldi."
+ clones.14.a:0 "Ne yazik ki."
+ clones.14.b:0 "Bu bir ozur gerektirir."
+ clones.14.b.custom_tooltip:0 "[Root.Owner.GetAdjective] halkina kamuya acik bir ozur sunun."
+
+ clones.15.name:0 "Kamu Ozru"
+ clones.15.desc:0 "Uretilen hikayenin ardindaki nedenleri aciklayan, ozenle olusturulmus bir video mesaji gonderildi. Bunun bir iyilik amacli oldugunu anlatan yayin, gercek gecmisimizde utanilacak bir sey olmadigini ve gelecege bakmamiz gerektigini vurguluyor. Bu tur yanlis inanclarin yayilmasindan bu yana kaydettigimiz onemli ilerlemelerden de bahsediliyor.\n\nMesaj iyi karsilanmis gibi gorunuyor, ancak bu olaylarin geride ne tur kusurlar birakabilecegini soylemek zor. Her durumda, kaybedilen etki zamanla geri kazanilacak ve aksi takdirde sorun sona erecektir."
+
+ clones.16.name:0 "Onurlu Liderlik"
+ clones.16.desc:0 "Bir dizi yuksek rutbeli subay, liderlik etigimizi onayladiklarini kamuoyu onunde beyan etmeyi gorev edindiler.\n\nYaygin olarak yayinlanan bir mesajda, gecmisimiz hakkinda durust olmak icin gereken cesareti ve bilgeligi, onlara ve [Root.GetAdjective] halkina gosterilen inanci selamliyorlar. Gecmisle yuzlesmeye hazir olmamiz onlari guclendirdi ve bu onlarin gelecege cesaretle bakmalarina olanak sagladi.\n\nHer yerde insanlar hemfikir olarak kutluyor ve alinan karari ovuyor."
+
+ debated_origin:0 "Tartisilan Koken"
+ debated_origin_desc:0 "Bu toplum, farkli inanclardan kaynaklanan ayriliklardan muzdariptir."
+ meaningful_origin:0 "Anlamli Koken (Yalan)"
+ meaningful_origin_desc:0 "Bu toplum, gorkemli bir gecmise ve anlamli bir gelecege olan inanciyla gucleniyor."
+ honorable_leadership:0 "Onurlu Liderlik"
+ honorable_leadership_desc:0 "Bu toplum, liderlerinin niyetlerine tamamen guveniyor."
+ dishonorable_leadership:0 "Onursuz Liderlik"
+ dishonorable_leadership_desc:0 "Bu toplum, liderligine tamamen guvenilip guvenilemeyecegi konusunda suphelerle bogusuyor."
+
+ modifier_clone_pops_decline:0 "Yetersiz Antik Klon Kazani"
+ modifier_clone_pops_decline_desc:0 "Burada mevcut nufusu ayakta tutmaya yetecek kadar £building£ §Y$building_clone_army_clone_vat$§! bina yok."

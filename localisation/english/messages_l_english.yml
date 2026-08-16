@@ -1,0 +1,570 @@
+﻿l_english:
+ ####################################
+ # Constructions
+ ####################################
+ MESSAGE_CONSTRUCTION_MESSAGE_TYPE_TITLE:1 "Insaat Tamamlandi"
+ MESSAGE_BUILDING_CONSTRUCTION:1 "$PLANET|Y$ yuzey insaati kuyrugunu tamamladi."
+ MESSAGE_BUILDING_CONSTRUCTION_MESSAGE_TYPE_TITLE:2 "Insaat Tamamlandi"
+ MESSAGE_CONSTRUCTION_FINISH:0 "$PLANET|Y$ Gezegeni insaat kuyrugunu tamamladi."
+ MESSAGE_CONSTRUCTION_FINISH_SPACEPORT:0 "$PLANET|Y$ Uzay Istasyonu insaat kuyrugunu tamamladi."
+ MESSAGE_CONSTRUCTION_FINISH_STARBASE:0 "$SYSTEM|Y$ Yildiz Ussu insaat kuyrugunu tamamladi."
+ MESSAGE_CONSTRUCTION_FINISH_ARKSHIP: "$SYSTEM|Y$'deki Arkship insaat kuyrugunu tamamladi."
+ MESSAGE_ORDER_FINISH_COLONIZE_PLANET:0 "$SYSTEM|Y$ sisteminde $COLONY|Y$ kolonisini kurduk."
+ MESSAGE_SPACEPORT_CONSTRUCTION_MESSAGE_TYPE_TITLE:0 "Insaat Tamamlandi"
+ MESSAGE_STARBASE_CONSTRUCTION_MESSAGE_TYPE_TITLE:1 "Yildiz Ussu Insaati Tamamlandi"
+ MESSAGE_ARKSHIP_CONSTRUCTION_MESSAGE_TYPE_TITLE: "Gemi Insaati Tamamlandi"
+ MESSAGE_ARMY_RECRUITMENT_TITLE:0 "Askere alim tamamlandi"
+ MESSAGE_ARMY_RECRUITMENT:0 "$PLANET|Y$'da ordularin askere alimi tamamlandi."
+ MESSAGE_POP_CONSTRUCTION_MESSAGE_TYPE_TITLE:0 "$MESSAGE_CONSTRUCTION_MESSAGE_TYPE_TITLE$"
+ MESSAGE_POP_CONSTRUCTION_FINISH:0 "$PLANET|Y$'da pop insaati tamamlandi."
+
+ ####################################
+ # Fleet Orders
+ ####################################
+ MESSAGE_FLEET_ORDER_FINISH_BUILD_ORBITAL_STATION:1 "§Y$FLEET$§! $PLANET|Y$ yorungesindeki $SHIPCLASS|H$ gemisinin insasini tamamladi."
+ MESSAGE_FLEET_ORDER_ANOMALY:1 "§Y$FLEET$§! $PLANET|Y$ uzerinde bir §HAnomaly§! buldu."
+ MESSAGE_FLEET_ORDER_FINISH_BUILD_SPACE_STATION:1 "§Y$FLEET$§! $STAR|Y$'da bir $SHIPCLASS|Y$ gemisinin insasini tamamladi."
+ MESSAGE_FLEET_ORDER_ANALYZE_FAIL:1 "§Y$FLEET$§! FTL izini analiz edemedi."
+ MESSAGE_FLEET_ORDER_ANALYZE_FINISH:1 "§Y$FLEET$§! FTL izini analiz etti."
+ MESSAGE_FLEET_SYSTEM_FULLY_SURVEYED:0 "$SYSTEM|Y$ sistemi tamamen arastirildi."
+ MESSAGE_FLEET_ORDER_FINISH_MESSAGE_TYPE_TITLE:0 "Filo Siparisi Tamamlandi"
+ MESSAGE_SYSTEM_SURVEYED_TITLE:1 "Sistem Incelendi"
+ AUTO_EXPLORE_CANCELED_MESSAGE_TYPE_TITLE:0 "Filo Siparisi Iptal Edildi"
+ AUTO_EXPLORE_CANCELED_MESSAGE_TYPE_KEY: "$AUTO_EXPLORE_CANCELED_MESSAGE_TYPE_TITLE$ (Otomatik Kesif)"
+ MESSAGE_FLEET_ORDER_AUTO_EXPLORE_CANCELED:3 "§Y$FLEET$§! Bilim Gemisi Otomasyon siparisini iptal etti. Yurutulecek baska gorevlere ulasamiyor veya bulamiyor."
+ AUTO_EXPLORE_FALLBACK_MESSAGE_TYPE_TITLE: "Bilim Gemisi Hedefleri Bekliyor"
+ MESSAGE_FLEET_ORDER_AUTO_EXPLORE_FALLBACK: "§Y$FLEET$§!'nin gerceklestirilecek kullanilabilir gorevi yok. Otomatik kalacak ve yeni gorevler ortaya ciktiginda devam edecek."
+ FLEET_BUILD_ORDER_CANCELED_MESSAGE_TYPE_TITLE:0 "$AUTO_EXPLORE_CANCELED_MESSAGE_TYPE_TITLE$"
+ FLEET_BUILD_ORDER_CANCELED_MESSAGE_TYPE_KEY: "$FLEET_BUILD_ORDER_CANCELED_MESSAGE_TYPE_TITLE$ (Insaat)"
+ MESSAGE_FLEET_BUILD_ORDER_CANCELED_MESSAGE:1 "$FLEET|Y$, $SYSTEM|Y$ icinde bir $STATION|H$ olusturamadi. Kaynaklar iade edildi."
+ MESSAGE_BYPASS_EXPLORED:0 "Solucan deligi kesfedildi"
+ BYPASS_EXPLORED_MESSAGE:0 "$SYSTEM1|Y$ icindeki Solucan deligi arastirildi. $SYSTEM2|Y$ sistemine baglanir."
+ MESSAGE_ESN_ARRIVED_TITLE:0 "Deneysel Altuzay Navigasyonu"
+ MESSAGE_ESN_ARRIVED:0 "$FLEET_NAME|Y$, $SYSTEM|Y$ sistemine ulasti"
+ MESSAGE_ESN_ABORTED_TITLE:0 "Deneysel Altuzay Navigasyonu iptal edildi"
+ MESSAGE_ESN_ABORTED:0 "$FLEET_NAME|Y$'nin siparisi iptal edildi. $SYSTEM|Y$ sistemi kullanilamaz hale geldi."
+
+ ####################################
+ # Misc Fleet
+ ####################################
+ MESSAGE_FLEET_REPARATIONS_DONE_MESSAGE_TYPE_TITLE:0 "Onarimlar Tamamlandi"
+ MESSAGE_REPARATIONS_DONE:0 "$FLEET|Y$ filosu tamamen onarildi."
+ MESSAGE_FLEET_UPGRADE_DONE_MESSAGE_TYPE_TITLE:0 "Filo Yukseltildi"
+ MESSAGE_UPGRADE_DONE:0 "$FLEET|Y$ filosu tamamen yenilendi."
+ MESSAGE_EMERGENCY_FTL_CASUALTIES_TITLE:0 "Acil FTL Kayiplari"
+ EMERGENCY_FTL_CASUALTIES_DESC:1 "Filo zayiat verdi.\n\nKayip gemiler: $LOST$\nGemi hasarli: $NEAR_LOST$"
+
+ ####################################
+ # Diplomacy
+ ####################################
+ RIVALRY_INVALID_TITLE:0 "Rekabet Gecersiz Kildi"
+ RIVALRY_INVALID_DESC:0 "$COUNTRY|Y$ artik imparatorlugumuz icin gecerli bir rakip degil"
+ MESSAGE_MADE_FIRST_CONTACT_WE:0 "§H$STAR$§! sisteminde §H$WHO$§! ile karsilastik!"
+ MESSAGE_MADE_FIRST_CONTACT_THEM:0 "§H$STAR$§! sisteminde §H$WHO$§! ile iletisim kuruldu!"
+ ACTION_DECLARE_WAR_VOTE_PASSED:0 "§H[Actor.GetAllianceName]§! savas ilani oyu gecti ve simdi §H[Recipient.GetName]§! ile §Ysavasta§!!"
+ ACTION_DECLARE_WAR_VOTE_FAILED:0 "§H[Recipient.GetName]§!'ye karsi savas ilanina yonelik oylama basarisiz oldu."
+ ACTION_OFFER_TRADE_DEAL_VOTE_PASSED: "§H[Actor.GetAllianceName]§!, §H[Recipient.GetName]§! ile onerilen ticaret anlasmasi lehine oy kullandi."
+ ACTION_OFFER_TRADE_DEAL_VOTE_FAILED: "§H[Actor.GetAllianceName]§!, §H[Recipient.GetName]§! ile onerilen ticaret anlasmasina karsi oy kullandi."
+ ACTION_INVITE_TO_ALLIANCE_VOTE_PASSED:0 "§H[Actor.GetAllianceName]§!, §H[Recipient.GetName]§!'yi Ittifak'a davet etme yonunde oy kullandi."
+ ACTION_INVITE_TO_ALLIANCE_VOTE_FAILED:0 "§H[Recipient.GetName]§!'yi §H[Actor.GetAllianceName]§!'ye davet etme oyu basarisiz oldu."
+ ACTION_KICK_FROM_ALLIANCE_VOTE_PASSED:0 "§H[Actor.GetAllianceName]§!, §H[Recipient.GetName]§!'nin Ittifak'tan atilmasi yonunde oy kullandi."
+ ACTION_KICK_FROM_ALLIANCE_VOTE_FAILED:0 "§H[Recipient.GetName]§!'yi §H[Actor.GetAllianceName]§!'den atma oyu basarisiz oldu."
+ ACTION_KICK_FROM_FEDERATION_VOTE_PASSED:0 "§H[Actor.GetAllianceName]§!, §H[Recipient.GetName]§!'nin Federasyondan atilmasi yonunde oy kullandi."
+ ACTION_KICK_FROM_FEDERATION_VOTE_FAILED:0 "§H[Recipient.GetName]§!'yi §H[Actor.GetAllianceName]§!'den atma oyu basarisiz oldu."
+ ACTION_INVITE_TO_FEDERATION_VOTE_PASSED:0 "§H[Actor.GetAllianceName]§!, §H[Recipient.GetName]§!'yi Federasyona davet etme yonunde oy kullandi."
+ ACTION_INVITE_TO_FEDERATION_VOTE_FAILED:0 "§H[Recipient.GetName]§!'yi §H[Actor.GetAllianceName]§!'ye davet etme oyu basarisiz oldu."
+ ACTION_ASK_TO_JOIN_ALLIANCE_VOTE_PASSED:0 "§H[Recipient.GetAllianceName]§!, §H[Actor.GetName]§!'yi Ittifak'a davet etme yonunde oy kullandi."
+ ACTION_ASK_TO_JOIN_ALLIANCE_VOTE_FAILED:0 "§H[Actor.GetName]§!'yi §H[Recipient.GetAllianceName]§!'ye davet etme oyu basarisiz oldu."
+ ACTION_FORM_FEDERATION_VOTE_PASSED:0 "§H[Actor.GetAllianceName]§! bir Federasyon kurulmasi yonunde oy kullandi."
+ ACTION_FORM_FEDERATION_VOTE_FAILED:0 "Federasyon kurma oylamasi basarisizlikla sonuclandi."
+ ACTION_RELEASE_SUBJECT_PASSED:0 "§H[Actor.GetName]§! bizi Denek olmaktan kurtardi."
+ ACTION_OFFER_PEACE_VOTE_PASSED:0 "§H[Actor.GetAllianceName]§!, §H[Recipient.GetName]§! ile bir baris teklifinin imzalanmasini kabul etme yonunde oy kullandi."
+ ACTION_OFFER_PEACE_VOTE_FAILED:0 "§H[Actor.GetAllianceName]§!, §H[Recipient.GetName]§! ile baris teklifini imzalamayi reddetme yonunde oy kullandi."
+
+ MESSAGE_TRADE_DEAL_END_MISSING_RESOURCE_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Kaynaklarimiz Eksik"
+ MESSAGE_TRADE_DEAL_END_MISSING_RESOURCE_THEM_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Kaynaklari Yok"
+ MESSAGE_TRADE_DEAL_END_CANCELLED_ACTION_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Ticaret Islemi Gecerli Degil"
+ TRADE_DEAL_END_CANCELLED_ACTION_KEY: "Ticaret Anlasmasi Sona Erdi, Imparatorlugumuz Icin Gecersiz"
+ MESSAGE_TRADE_DEAL_END_CANCELLED_ACTION_THEM_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Ticaret Islemi Gecerli Degil"
+ TRADE_DEAL_END_CANCELLED_ACTION_THEM_KEY: "Ticaret Anlasmasi Sona Erdi, Diger Imparatorluklar Icin Gecersiz"
+ MESSAGE_TRADE_DEAL_END_CANCELLED_SPECIMEN_TITLE: "Ticaret Anlasmasi Sona Erdi, Numune Eksik"
+ TRADE_DEAL_END_CANCELLED_SPECIMEN_KEY: "Ticaret Anlasmasi Sona Erdi, Imparatorlugumuz Icin Eksik"
+ MESSAGE_TRADE_DEAL_END_CANCELLED_SPECIMEN_THEM_TITLE: "$TRADE_DEAL_END_CANCELLED_SPECIMEN_TITLE$"
+ TRADE_DEAL_END_CANCELLED_SPECIMEN_THEM_KEY: "Ticaret Anlasmasi Sona Erdi, Diger Imparatorluk Icin Kayip"
+ MESSAGE_TRADE_DEAL_END_CLOSED_BORDERS_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Sinirlarimizi Kapattik"
+ MESSAGE_TRADE_DEAL_END_CLOSED_BORDERS_THEM_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Sinirlari Kapattilar"
+ MESSAGE_TRADE_DEAL_END_GUARANTEE_ALLIANCE_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Ittifaka Girdik"
+ MESSAGE_TRADE_DEAL_END_GUARANTEE_ALLIANCE_THEM_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Ittifaka Girdiler"
+ MESSAGE_TRADE_DEAL_END_SUPPORT_INDEPENDENCE_TITLE:0 "Bagimsizliklarini Desteklemeyi Durdurduk"
+ MESSAGE_TRADE_DEAL_END_SUPPORT_INDEPENDENCE_THEM_TITLE:0 "Bagimsizligimizi Desteklemeyi Durdurdular"
+ MESSAGE_TRADE_DEAL_END_SUBJECT_ACCESS_TITLE:0 "Ticaret Anlasmasi Bitti, tabi olduk"
+ MESSAGE_TRADE_DEAL_END_SUBJECT_ACCESS_THEM_TITLE:0 "Ticaret Anlasmasi Sona Erdi, Tebaa Oldu"
+ MESSAGE_TRADE_DEAL_END_CANCELED_TITLE:0 "Ticaret Anlasmasi Iptal Edildi"
+ MESSAGE_TRADE_DEAL_END_TIMEOUT_TITLE:1 "Ticaret Anlasmasi Suresi Sona Erdi"
+ MESSAGE_CANCEL_SUBJECT_INTEGRATION_TITLE:0 "Entegrasyon Iptal Edildi"
+ ACTION_REQUEST_WAR_PROPOSAL_FAILED_ACTOR:0 "§H[Third_party.GetName]§! ile ilgili savas onerimiz reddedildi."
+ ACTION_REQUEST_WAR_PROPOSAL_FAILED_ALLIANCE:0 "§H[Actor.GetName]§!'nin §H[Third_party.GetName]§! ile ilgili savas teklifi reddedildi."
+ ACTION_REQUEST_WAR_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan §H[Third_party.GetName]§! ile ilgili savas teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_PROPOSE_INVITE_PROPOSAL_FAILED_ACTOR:0 "§H[Third_party.GetName]§! numarali davet teklifimiz reddedildi."
+ ACTION_PROPOSE_INVITE_PROPOSAL_FAILED_ALLIANCE:0 "§H[Actor.GetName]§! adli kisinin §H[Third_party.GetName]§! tarihindeki davet teklifi reddedildi."
+ ACTION_PROPOSE_INVITE_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan §H[Third_party.GetName]§! tarihinde gonderilen davet teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_OFFER_PEACE_PROPOSAL_FAILED_ACTOR:1 "§H[Recipient.GetName]§!'ye yaptigimiz baris teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_OFFER_PEACE_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§!'den gelen baris teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_OFFER_PEACE_DIPLOMACY_VIEW_PROPOSAL_FAILED_ACTOR:0 "$ACTION_OFFER_PEACE_PROPOSAL_FAILED_ACTOR$" # Should never be shown in-game
+ ACTION_OFFER_PEACE_DIPLOMACY_VIEW_PROPOSAL_FAILED_RECIPIENT:0 "$ACTION_OFFER_PEACE_PROPOSAL_FAILED_RECIPIENT$" # Should never be shown in-game
+ ACTION_MAKE_CLAIMS_DIPLOMACY_VIEW_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§! ile ilgili hak talebinde bulunma girisimimiz zaman asimina ugradi ve otomatik olarak reddedildi." # Should never be shown in-game
+ ACTION_MAKE_CLAIMS_DIPLOMACY_VIEW_PROPOSAL_FAILED_RECIPIENT:0 "§H[Actor.GetName]§! tarafindan talepte bulunma girisimi zaman asimina ugradi ve otomatik olarak reddedildi." # Should never be shown in-game
+ ACTION_FORM_DEFENSIVE_PACT_PROPOSAL_FAILED_ACTOR:1 "§H[Recipient.GetName]§! ile Savunma Pakti olusturma teklifimiz zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_DEFENSIVE_PACT_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! ile Savunma Pakti olusturma teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_NON_AGGRESSION_PACT_PROPOSAL_FAILED_ACTOR:1 "§H[Recipient.GetName]§! ile Saldirmazlik Pakti olusturma teklifimiz zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_NON_AGGRESSION_PACT_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! ile Saldirmazlik Pakti olusturma teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_COMMERCIAL_PACT_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§! ile Ticari Anlasma olusturma teklifimiz zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_COMMERCIAL_PACT_PROPOSAL_FAILED_RECIPIENT:0 "§H[Actor.GetName]§! ile Ticari Anlasma olusturma teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_RESEARCH_AGREEMENT_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§! ile Arastirma Anlasmasi olusturma teklifimiz zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_RESEARCH_AGREEMENT_PROPOSAL_FAILED_RECIPIENT:0 "§H[Actor.GetName]§! ile Arastirma Anlasmasi olusturma teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_GUARANTEE_INDEPENDENCE_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'nin bagimsizligini garanti altina alma teklifimiz reddedildi."
+ ACTION_GUARANTEE_INDEPENDENCE_PROPOSAL_FAILED_RECIPIENT:0 "Bagimsizligimizi garanti altina almak icin §H[Actor.GetName]§! tarafindan yapilan teklif zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_MIGRATION_PACT_PROPOSAL_FAILED_ACTOR:1 "§H[Recipient.GetName]§! ile Gecis Anlasmasi olusturma teklifimiz zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_FORM_MIGRATION_PACT_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarihinden itibaren Gecis Anlasmasi olusturma teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_INVITE_TO_ALLIANCE_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'ye ittifaka katilma davetimiz reddedildi."
+ ACTION_INVITE_TO_ALLIANCE_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! adli kisinin bir ittifaka katilma daveti zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_KICK_FROM_ALLIANCE_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'yi Ittifak'tan atma teklifimiz reddedildi."
+ ACTION_KICK_FROM_ALLIANCE_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§!'nin bizi Ittifak'tan atma teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_KICK_FROM_FEDERATION_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'yi Federasyondan atma teklifimiz reddedildi."
+ ACTION_KICK_FROM_FEDERATION_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§!'nin bizi Federasyondan atma teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_INVITE_TO_FEDERATION_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'ye Ittifak'a katilma davetimiz reddedildi."
+ ACTION_INVITE_TO_FEDERATION_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! adresinden Ittifak'a katilma daveti zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_ASK_FOR_FEDERATION_ASSOCIATION_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetAllianceName]§! ile iliski durumu talebimiz reddedildi."
+ ACTION_ASK_FOR_FEDERATION_ASSOCIATION_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan §H[Recipient.GetAllianceName]§! ile iliski durumuna iliskin istek zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_DEMAND_SUBJUGATION_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'yi boyunduruk altina alma talebimiz reddedildi."
+ ACTION_DEMAND_SUBJUGATION_PROPOSAL_FAILED_RECIPIENT:0 "§H[Actor.GetName]§!'den gelen boyun egdirme talebi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_DEMAND_SUBSIDIARY_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'nin bagli ortakligimiz olmasi yonundeki devralma talebimiz reddedildi."
+ ACTION_DEMAND_SUBSIDIARY_PROPOSAL_FAILED_RECIPIENT:0 "§H[Actor.GetName]§! adli kisinin devralma talebi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_DEMAND_PROTECTORATE_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'ye Koruyuculuk statusu verme teklifimiz reddedildi."
+ ACTION_DEMAND_PROTECTORATE_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan yapilan Koruyuculuk statusu teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_DEMAND_TRIBUTARY_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§! adli kisiye Harac statusu verme teklifimiz reddedildi."
+ ACTION_DEMAND_TRIBUTARY_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan verilen Harac durumu teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_DEMAND_THRALL_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'ye Thrall statusu verme teklifimiz reddedildi."
+ ACTION_DEMAND_THRALL_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan yapilan Thrall statusu teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_DEMAND_DOMINION_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'ye Hakimiyet statusu verme teklifimiz reddedildi."
+ ACTION_DEMAND_DOMINION_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan yapilan Hakimiyet statusu teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_DEMAND_SIGNATORY_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'ye Imzaci statusu verme teklifimiz reddedildi."
+ ACTION_DEMAND_SIGNATORY_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan gonderilen Imzaci statusu teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_DEMAND_SATELLITE_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'ye Uydu statusu verme teklifimiz reddedildi."
+ ACTION_DEMAND_SATELLITE_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan sunulan Uydu durumu teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_ASK_TO_BECOME_SUBJUGATED_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§! Konusu olma talebimiz reddedildi."
+ ACTION_ASK_TO_BECOME_SUBJUGATED_PROPOSAL_FAILED_RECIPIENT:0 "§H[Actor.GetName]§! tarafindan boyun egdirilme istegi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_ASK_TO_BE_RELEASED_SUBJECT_PROPOSAL_FAILED_ACTOR:1 "§H[Recipient.GetName]§! galaktik baris anlasmasiyla boyun egdirmeden kurtulma talebimiz reddedildi."
+ ACTION_ASK_TO_BE_RELEASED_SUBJECT_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§!'nin boyun egdirilmesinden kurtulma talebi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_ASK_TO_JOIN_FEDERATION_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetAllianceName]§!'ye katilma istegimiz reddedildi."
+ ACTION_ASK_TO_JOIN_FEDERATION_PROPOSAL_FAILED_ALLIANCE:0 "§H[Actor.GetName]§!'nin §H[Recipient.GetAllianceName]§!'ye katilma istegi reddedildi."
+ ACTION_ASK_TO_JOIN_FEDERATION_PROPOSAL_FAILED_RECIPIENT:0 "§H[Actor.GetName]§! tarafindan §H[Recipient.GetAllianceName]§!'ye katilma istegi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_ASK_TO_JOIN_ALLIANCE_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetAllianceName]§!'ye katilma istegimiz reddedildi."
+ ACTION_ASK_TO_JOIN_ALLIANCE_PROPOSAL_FAILED_RECIPIENT:0 "§H[Actor.GetName]§! tarafindan §H[Recipient.GetAllianceName]§!'ye katilma istegi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_ASK_TO_BECOME_RELEASED_VASSAL_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'den tahliye talebimiz reddedildi."
+ ACTION_ASK_TO_BECOME_RELEASED_VASSAL_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! adresinden iptal edilme istegi zaman asimina ugradi ve otomatik olarak reddedildi."
+ ACTION_OFFER_TRADE_DEAL_PROPOSAL_FAILED_ACTOR:0 "§H[Recipient.GetName]§!'ye yaptigimiz ticari anlasma teklifimiz reddedildi."
+ ACTION_OFFER_TRADE_DEAL_PROPOSAL_FAILED_RECIPIENT:1 "§H[Actor.GetName]§! tarafindan yapilan ticari anlasma teklifi zaman asimina ugradi ve otomatik olarak reddedildi."
+
+ MESSAGE_MAKE_RIVAL_TITLE:0 "$RIVALRY$"
+ MESSAGE_RECALL_EMBASSY_TITLE:0 "Buyukelcilik Geri Cagirildi"
+ MESSAGE_END_RIVALRY_TITLE:0 "$RIVALRY$ Sona erdi"
+ MESSAGE_EMBASSY_TITLE:1 "Elcilik Kur"
+ MESSAGE_DECLARE_WAR_TITLE:0 "Savas Bildirgesi"
+ MESSAGE_OFFER_PEACE_TITLE:0 "Baris Teklifi"
+ MESSAGE_INVITE_TO_ALLIANCE_TITLE:0 "Ittifak"
+ MESSAGE_KICK_FROM_ALLIANCE_TITLE:0 "Ittifak Uyesi Atildi"
+ MESSAGE_KICK_FROM_FEDERATION_TITLE:0 "Federasyon Uyesi Tekmelendi"
+ MESSAGE_ASK_TO_JOIN_ALLIANCE_TITLE:0 "Ittifaka Katilin Istegi"
+ MESSAGE_LEAVE_ALLIANCE_TITLE:0 "Ittifak Uyesi Sol"
+ DIPLO_ACTION_LEAVE_ALLIANCE_DESC:0 "$COUNTRY|Y$, $ALLIANCE|Y$'dan ayrildi"
+ DIPLO_ACTION_LEAVE_FEDERATION_DESC:0 "$COUNTRY|Y$, $ALLIANCE|Y$'dan ayrildi"
+ MESSAGE_DEMAND_SUBJUGATION_TITLE:1 "Zapti Talep Etme"
+ MESSAGE_ASK_TO_BECOME_SUBJUGATED_TITLE:1 "Fesih Talebi"
+ MESSAGE_ASK_TO_BE_RELEASED_SUBJECT_TITLE:0 "Konu Yayin Talebi"
+ MESSAGE_FORM_FEDERATION_TITLE:0 "Form Federasyonu"
+ MESSAGE_INVITE_TO_FEDERATION_TITLE:0 "Federasyon"
+ MESSAGE_ASK_TO_JOIN_FEDERATION_TITLE:0 "Federasyon Istegine Katilin"
+ MESSAGE_LEAVE_FEDERATION_TITLE:0 "Federasyondan Ayril"
+ MESSAGE_OFFER_TRADE_DEAL_TITLE:0 "Ticaret Anlasmasi Teklifi"
+ MESSAGE_DEMAND_TRADE_DEAL_TITLE:0 "Ticaret Anlasmasi Talebi"
+ MESSAGE_REQUEST_WAR_TITLE:0 "Savas Talebi"
+ MESSAGE_PROPOSE_INVITE_TITLE:0 "Teklifi Davet Et"
+ MESSAGE_ASK_TO_BECOME_RELEASED_SUBJECT_TITLE:0 "Yayin Konusu Istegi"
+ MESSAGE_RELEASE_SUBJECT_TITLE:0 "Surum Konusu"
+ MESSAGE_WARNING_NOT_ACTIVE_IN_WAR_TITLE:0 "Savasta Aktif Degil Uyari!"
+ MESSAGE_NOT_ACTIVE_IN_WAR_TITLE:0 "Savasta Aktif Degil"
+ MESSAGE_DIPLOMATIC_INSULT_TITLE:0 "Diplomatik Hakaret"
+ MESSAGE_INTEGRATE_SUBJECT_TITLE:0 "Konu Entegrasyonu Basladi"
+ MESSAGE_CANCEL_SUBJECT_INTEGRATION_NOTIFICATION:0 "Konu Entegrasyonu Basladi"
+ MESSAGE_FORM_DEFENSIVE_PACT_TITLE:0 "Savunma Pakti"
+ MESSAGE_BREAK_DEFENSIVE_PACT_TITLE:0 "Savunma Pakti Sona Erdi"
+ MESSAGE_FORM_NON_AGGRESSION_PACT_TITLE:0 "Saldirmazlik Pakti"
+ MESSAGE_BREAK_NON_AGGRESSION_PACT_TITLE:0 "Saldirmazlik Pakti Bozuldu"
+ MESSAGE_FORM_COMMERCIAL_PACT_TITLE:0 "Ticari Anlasma"
+ MESSAGE_BREAK_COMMERCIAL_PACT_TITLE:0 "Ticari Anlasma Bozuldu"
+ MESSAGE_FORM_RESEARCH_AGREEMENT_TITLE:0 "Arastirma Anlasmasi"
+ MESSAGE_BREAK_RESEARCH_AGREEMENT_TITLE:0 "Arastirma Anlasmasi Bozuldu"
+ MESSAGE_FORM_MIGRATION_PACT_TITLE:0 "Goc Anlasmasi"
+ MESSAGE_BREAK_MIGRATION_PACT_TITLE:0 "Goc Anlasmasi Bozuldu"
+ MESSAGE_GUARANTEE_INDEPENDENCE_TITLE:0 "Bagimsizlik Garantili"
+ MESSAGE_BREAK_GUARANTEE_TITLE:0 "Garanti Iptal Edildi"
+ MESSAGE_SUPPORT_INDEPENDENCE_TITLE:0 "Bagimsizlik Desteklendi"
+ MESSAGE_BREAK_SUPPORT_TITLE:0 "Destek Iptal Edildi"
+ MESSAGE_OPEN_BORDERS_TITLE:0 "Sinirlar Acildi"
+ MESSAGE_CLOSE_BORDERS_TITLE:0 "Sinirlar Kapali"
+ MESSAGE_FORM_SOCIETAL_ENLIGHTENMENT_PACT_TITLE:0 "Toplumsal Aydinlanmaya Davet"
+ MESSAGE_BREAK_SOCIETAL_ENLIGHTENMENT_PACT_TITLE:0 "Toplumsal Aydinlanma Sona Erdi"
+ MESSAGE_FORM_OPEN_TECHNOLOGICAL_ENLIGHTENMENT_PACT_TITLE:0 "Teknolojik Aydinlanma Daveti"
+ MESSAGE_BREAK_OPEN_TECHNOLOGICAL_ENLIGHTENMENT_PACT_TITLE:0 "Teknolojik Aydinlanma Sona Erdi"
+ MESSAGE_FORM_PRE_FTL_TRADE_PACT_TITLE:0 "Ticari Anlasma"
+ MESSAGE_BREAK_PRE_FTL_TRADE_PACT_TITLE:0 "Ticari Anlasma Sona Erdi"
+
+ ACTION_MAKE_RIVAL_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!'yi §H$RIVAL$§!.\n\n ilan etti. Bu, diplomatik iliskilerini onemli olcude kotulestirecek."
+ ACTION_END_RIVALRY_NOTIFICATION:2 "§H[From.GetName]§! $RIVALRY$'lerini §H[Root.GetName]§!.\n\n ile sonlandirdi. Uzlasma yolunda olabilirler."
+ ACTION_EMBASSY_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n adresine bir elcilik gonderdi. Bu, zamanla iliskilerini gelistirecektir."
+ ACTION_RECALL_EMBASSY_NOTIFICATION:2 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n'den buyukelciligini geri cagirdi.\n\nBu, yaklasan dusmanliklarin bir isareti mi?"
+ ACTION_DECLARE_WAR_NOTIFICATION:3 "§H[From.GetName]§!, §H[Root.GetName]§!!\n\n'ye savas ilan etti. Simdi hangi Imparatorlugun daha guclu oldugunu gorecegiz."
+ ACTION_OFFER_PEACE_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§! ile baristi."
+ ACTION_INVITE_TO_ALLIANCE_NOTIFICATION:2 "§H[Root.GetName]§! §H[From.GetAllianceName]§!.\n\n'ye katildi. Artik dusmanlarina karsi birlik halinde duracaklar."
+ ACTION_LEAVE_ALLIANCE_NOTIFICATION:2 "§H[From.GetName]§! §H[From.GetAllianceName]§!.\n\n'den ayrildi. Bu bizim icin firsati temsil edebilir..."
+ ACTION_DEMAND_SUBJUGATION_NOTIFICATION:3 "§H[From.GetName]§! boyun egdirildi §H[Root.GetName]§!.\n\nGuvenlik karsiliginda ozgurluklerinden vazgectiler."
+ ACTION_ASK_TO_BECOME_SUBJUGATED_NOTIFICATION:3 "§H[Root.GetName]§! boyun egdirildi §H[From.GetName]§!.\n\nGuvenlik karsiliginda ozgurluklerinden vazgectiler."
+ ACTION_FORM_FEDERATION_NOTIFICATION:2 "§H[From.GetAllianceName]§! bir $FEDERATION$.\n\n formuna oy verdi. Galaksiye birlikte tek vucut olarak gitmeyi sectiler."
+ ACTION_INVITE_TO_FEDERATION_NOTIFICATION:2 "§H[Root.GetName]§! §H[From.GetAllianceName]§!.\n\n'ye katildi. Artik dusmanlarina karsi birlik halinde duracaklar."
+ ACTION_ASK_TO_JOIN_FEDERATION_NOTIFICATION:2 "§H[From.GetName]§! §H[Root.GetAllianceName]§!.\n\n'ye katildi. Artik dusmanlarina karsi birlik halinde duracaklar."
+ ACTION_ASK_TO_LEAVE_FEDERATION_NOTIFICATION:0 "$ACTION_LEAVE_FEDERATION_NOTIFICATION$"
+ ACTION_LEAVE_FEDERATION_NOTIFICATION:2 "§H[From.GetName]§! §H[Root.GetAllianceName]§!.\n\n'den ayrildi. Bu bizim icin firsati temsil edebilir..."
+ ACTION_KICK_FROM_FEDERATION_NOTIFICATION:1 "§H[From.GetAllianceName]§!, §H[Root.GetName]§!'nin Federasyondan atilmasi yonunde oy kullandi."
+ ACTION_ASK_TO_BE_RELEASED_SUBJECT_NOTIFICATION:2 "§H[Root.GetName]§!, §H[From.GetName]§!.\n\n'ye bagimsizlik verdi. Gorunuse gore konularinin kontrolunu surduremeyecek kadar zayiflardi."
+ ACTION_RELEASE_SUBJECT_NOTIFICATION:2 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n'ye bagimsizlik verdi. Gorunuse gore konularinin kontrolunu surduremeyecek kadar zayiflardi."
+ ACTION_INSULT_NOTIFICATION:2 "§H[From.GetName]§! hakarete ugradi §H[Root.GetName]§!.\n\nCatisma yaklasiyor gibi gorunuyor..."
+ ACTION_INTEGRATE_SUBJECT_NOTIFICATION:2 "§H[From.GetName]§! entegre olmaya basladi §H[Root.GetName]§!.\n\nYakinda, [Root.GetAdj] bagimsizliginin son kalintilari da ortadan kaldirilacak."
+ ACTION_CANCEL_SUBJECT_INTEGRATION_NOTIFICATION:2 "§H[From.GetName]§! entegre olmayi durdurdu §H[Root.GetName]§!.\n\nOyle gorunuyor ki [Root.GetSpeciesNamePlural] degerinden daha fazla sorun yaratabilir."
+ MESSAGE_TYPE_RELICS_GAINED_INTEGRATION_TITLE:0 "Entegrasyondan kazanilan kalintilar"
+ MESSAGE_RELICS_GAINED_INTEGRATION:0 "§H[From.GetName]§!'nin sahip oldugu tum kalintilari entegre ettikten sonra kazandik."
+ ACTION_FORM_DEFENSIVE_PACT_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile Savunma Pakti imzaladi. Artik birbirlerini tum dusmanlara karsi savunacaklar."
+ ACTION_BREAK_DEFENSIVE_PACT_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile Savunma Paktini bozdu. Gorunuse gore yalniz kalmanin daha iyi olduguna inaniyorlar."
+ ACTION_FORM_NON_AGGRESSION_PACT_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile Saldirmazlik Pakti imzaladi. Bu barisin devam edip etmeyecegini gorecegiz."
+ ACTION_BREAK_NON_AGGRESSION_PACT_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile Saldirmazlik Paktini bozdu.\n\nGorunuse gore baristan bikmislar..."
+ ACTION_FORM_COMMERCIAL_PACT_NOTIFICATION:0 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile bir Ticari Anlasma imzaladi. Artik birlikte gelismeye calisiyorlar."
+ ACTION_BREAK_COMMERCIAL_PACT_NOTIFICATION:0 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile Ticari Anlasmalarini bozdu. Mali cikarlari farklilasmis gibi gorunuyor..."
+ ACTION_FORM_RESEARCH_AGREEMENT_NOTIFICATION:0 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile bir Arastirma Anlasmasi imzaladi. Birbirlerinden cok sey ogrenebilirler."
+ ACTION_BREAK_RESEARCH_AGREEMENT_NOTIFICATION:0 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile Arastirma Anlasmasini bozdu. Gorunuse gore artik sirlarini paylasmak istemiyorlar..."
+ ACTION_FORM_MIGRATION_PACT_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile bir Goc Anlasmasi imzaladi. Nufuslari artik iki imparatorluk arasinda serbestce hareket edebilir."
+ ACTION_BREAK_MIGRATION_PACT_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n ile Goc Anlasmasini bozdu. Gorunuse gore acik sinirlarindan pismanlik duymaya basladilar."
+ ACTION_GUARANTEE_INDEPENDENCE_NOTIFICATION:1 "§H[From.GetName]§! artik §H[Root.GetName]§!.\n\n'nin bagimsizligini garanti edecek. Artik onlari tum saldirilara karsi savunacaklar."
+ ACTION_BREAK_GUARANTEE_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n'nin bagimsizligini garanti etmeyi birakti. Bu bizim icin firsati temsil edebilir..."
+ ACTION_SUPPORT_INDEPENDENCE_NOTIFICATION:1 "§H[From.GetName]§! artik §H[Root.GetName]§!.\n\n'nin bagimsizligini destekleyecek. Efendileri pek memnun olmamali..."
+ ACTION_BREAK_SUPPORT_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n'nin bagimsizligini desteklemeyi birakti. Gorunuse gore [Root.GetName] bir ozne olarak kalmaya mahkum."
+ ACTION_OPEN_BORDERS_NOTIFICATION:1 "§H[From.GetName]§! sinirlarini §H[Root.GetName]§!.\n\n filolarina acti. Bu onlarin diplomatik iliskilerini gelistirecektir."
+ ACTION_CLOSE_BORDERS_NOTIFICATION:1 "§H[From.GetName]§! sinirlarini §H[Root.GetName]§!.\n\n filolarina kapatti. Bu durum diplomatik iliskilerini daha da kotulestirecek."
+
+ MESSAGE_OFFER_FEDERATION_ASSOCIATION_TITLE:0 "Federasyon Dernek Teklifi"
+ ACTION_OFFER_FEDERATION_ASSOCIATION_NOTIFICATION:2 "§H[Root.GetName]§!'ye §H[From.GetAllianceName]§!.\n\n tarafindan Ortaklik Durumu verildi. Gorunuse gore daha yakin iliskiler arzuluyorlar."
+ MESSAGE_ASK_FOR_FEDERATION_ASSOCIATION_TITLE:0 "Federasyon Ortaklik Talebi"
+ ACTION_ASK_FOR_FEDERATION_ASSOCIATION_NOTIFICATION:2 "§H[Root.GetName]§!'ye §H[From.GetAllianceName]§!.\n\n tarafindan Ortaklik Durumu verildi. Gorunuse gore daha yakin iliskiler arzuluyorlar."
+ MESSAGE_REVOKE_FEDERATION_ASSOCIATION_TITLE:0 "Federasyon Birliginin Iptal Edilmesi"
+ ACTION_REVOKE_FEDERATION_ASSOCIATION_NOTIFICATION:2 "§H[Root.GetName]§!'nin Ortaklik Durumu §H[From.GetAllianceName]§!.\n\n tarafindan iptal edildi. Bu, yaklasan dusmanliklarin bir isareti mi?"
+ MESSAGE_END_FEDERATION_ASSOCIATION_TITLE:0 "Federasyon Birligi Sona Erdi"
+ ACTION_END_FEDERATION_ASSOCIATION_NOTIFICATION:2 "§H[From.GetName]§!, Ortaklik Statulerini §H[Root.GetAllianceName]§!.\n\n ile sonlandirmaya karar verdi. Bu, yaklasan dusmanliklarin bir isareti mi?"
+ DIPLO_ACTION_END_FEDERATION_ASSOCIATION_DESC:0 "§H$COUNTRY$§!, Ortaklik Statulerini §H$ALLIANCE$§!.\n\n ile sonlandirmaya karar verdi. Bu, yaklasan dusmanliklarin bir isareti mi?"
+
+
+ MESSAGE_DIPLOMACY_TITLE:0 "Diplomasi"
+
+ ACTION_FORM_FEDERATION_PROPOSAL_FAILED_RECIPIENT:0 "$ACTION_INVITE_TO_ALLIANCE_PROPOSAL_FAILED_RECIPIENT$"
+ ACTION_FORM_FEDERATION_PROPOSAL_FAILED_ACTOR:0 "$ACTION_INVITE_TO_ALLIANCE_PROPOSAL_FAILED_ACTOR$"
+
+ ####################################
+ # War
+ ####################################
+ SURRENDER_OUR_SIDE:0 "Savas liderimiz kayitsiz sartsiz teslim oldu, ateskes saglandi. Dusmanin taleplerini yerine getirmesi icin alti aya kadar suresi var."
+ SURRENDER_THEIR_SIDE:0 "Savas liderleri kayitsiz sartsiz teslim oldu, ateskes saglandi. Taleplerimizi karara baglamak icin artik alti ayimiz var."
+ WAR_END_VICTORY:0 "Bu savasi biz kazandik."
+ WAR_END_DEFEAT:0 "Bu savasi kaybettik."
+ WAR_END_STATUS_QUO:0 "Savas Statuko ile sona erdi."
+ WAR_END_TRADE_DEAL: "Savas muzakerelerle sona erdi."
+ MESSAGE_OUR_SURRENDER_TITLE:0 "Teslim oluyoruz."
+ MESSAGE_THEIR_SURRENDER_TITLE:0 "Teslim oluyorlar."
+ MESSAGE_VICTORY_TITLE:1 "§GZafer§!"
+ VICTORY_KEY: "Zafer"
+ MESSAGE_DEFEAT_TITLE:1 "§RYenilgi§!"
+ DEFEAT_KEY: "Yenilgi"
+ MESSAGE_ALLIED_ENTERED_WAR:1 "$ATTACKER|Y$, muttefikimiz $CALLER|Y$'a savas ilan etti.\n\nSonuc olarak, su anda $ATTACKER|Y$ ile §Ysavasta§!!"
+ MESSAGE_GUARANTEED_ENTERED_WAR:0 "Garantili saldiri altinda"
+ MESSAGE_GUARANTEER_ENTERED_WAR_DESC:1 "$ATTACKER|Y$, bagimsizligini garanti ettigimiz $CALLER|Y$'a savas ilan etti.\n\nSonuc olarak, su anda $ATTACKER|Y$ ile §Ysavasta§!!"
+ MESSAGE_GUARANTEER_ENTERED_WAR_TITLE:0 "Garantor Savasa Girdi"
+ MESSAGE_ALLIED_ENTERED_WAR_TITLE:0 "Muttefik Savasa Girdi"
+ MESSAGE_OVERLORD_ENTERED_WAR_TITLE:0 "Derebeyi Savasa Girdi"
+ MESSAGE_OVERLORD_ENTERED_WAR_DESC:1 "$ATTACKER|Y$, Derebeyimiz $CALLER|Y$'a savas ilan etti.\n\nSonuc olarak, su anda $ATTACKER|Y$ ile §Ysavasta§!!"
+ MESSAGE_SUBJECT_ENTERED_WAR_TITLE:0 "Konu Savasa Girdi"
+ MESSAGE_SUBJECT_ENTERED_WAR_DESC:1 "$ATTACKER|Y$, $SUBJECT_TYPE$, $CALLER|Y$'a savas ilan etti.\n\nSonuc olarak, su anda $ATTACKER|Y$ ile §Ysavasta§!!"
+ MESSAGE_OVERLORD_DECLARED_WAR:0 "Derebeyi Savas Ilan Etti"
+ MESSAGE_OVERLORD_DECLARED_WAR_DESC:1 "Derebeyimiz, $CALLER|Y$, $DEFENDER|Y$'a savas ilan etti.\n\nSonuc olarak, su anda $DEFENDER|Y$ ile §Ysavasta§!!"
+ MESSAGE_FEDERATION_DECLARED_WAR:0 "Federasyon Baskani Savas Ilan Etti"
+ MESSAGE_FEDERATION_DECLARED_WAR_DESC:1 "Federasyon Baskanimiz $CALLER|Y$, $DEFENDER|Y$'a savas ilan etti.\n\nSonuc olarak, su anda $DEFENDER|Y$ ile §Ysavasta§!!"
+ MESSAGE_SUPPORTED_DECLARED_WAR:1 "Konu Savas Ilan Edildi"
+ MESSAGE_SUPPORTED_DECLARED_WAR_DESC:1 "Bagimsizligini destekledigimiz $CALLER|Y$, $DEFENDER|Y$'a savas ilan etti!"
+ MESSAGE_OFFENSIVE_PACT_DECLARED_WAR:0 "Taarruz Savasina katildi"
+ MESSAGE_OFFENSIVE_PACT_DECLARED_WAR_DESC:1 "Saldiri savasinda desteklemeyi kabul ettigimiz $CALLER|Y$, $DEFENDER|Y$'a savas ilan etti!"
+ MESSAGE_WAR_ENDED:0 "Savas Sona Erdi"
+ MESSAGE_WAR_ENDED_DESC_1:2 "$ATTACKER|Y$ ve $DEFENDER|Y$ arasindaki savas, $DEFENDER|Y$'in ucuncu bir tarafca zapt edilmesi veya ilhak edilmesi nedeniyle sona erdi."
+ MESSAGE_WAR_ENDED_DESC_2:3 "$ENEMY|Y$ ile olan savasimiz, onlarin $OVERLORD|Y$ tarafindan zapt edilmesi veya ilhak edilmesi nedeniyle sona erdi. Ateskese girmedik."
+ MESSAGE_WAR_ENDED_DESC_3:2 "$OVERLORD|Y$ tarafindan zaptedildigi icin $ENEMY|Y$'a karsi savasi biraktik."
+ MESSAGE_VASSAL_ENTER_WAR:0 "Konu Savasa Giriyor"
+ MESSAGE_VASSAL_ENTER_WAR_DESC_1:1 "$VASSAL|Y$, muttefiklerimizden birinin vasal'i $ENEMY|Y$'a karsi savasa girdi."
+ MESSAGE_VASSAL_ENTER_WAR_DESC_2:1 "Vasalimiz $VASSAL|Y$, $ENEMY|Y$'a karsi savasa girdi."
+ MESSAGE_ENEMY_VASSAL_ENTER_WAR:0 "Dusman Konusu Savasa Giriyor"
+ MESSAGE_ENEMY_VASSAL_ENTER_WAR_DESC:1 "$ENEMY|Y$, dusmanlarimizdan birinin tebaasi bize karsi savasa girdi."
+ MESSAGE_ENEMY_LEAVES_WAR:0 "Dusman Savastan Cekiliyor"
+ MESSAGE_ENEMY_LEAVES_WAR_DESC:3 "$ENEMY|Y$, $OVERLORD|Y$ tarafindan zaptedildigi veya ilhak edildigi icin savastan ayrildi."
+ TOAST_TRUCE_IS_OVER_TITLE: "Ateskesin Suresi Doldu"
+ TOAST_TRUCE_IS_OVER_DESC: "§Y$ENEMY$§! ile ateskesimiz sona erdi."
+ MESSAGE_TRADE_DEAL_JOIN_WAR_TITLE:1 "Savasa katilma teklifi kabul edildi"
+ MESSAGE_TRADE_DEAL_JOIN_WAR_DEFENSE_DESC:1 "$CALLER|Y$ ile basarili gorusmelerin ardindan $ATTACKER|Y$'a karsi savunmalarina katiliyoruz."
+ MESSAGE_TRADE_DEAL_JOIN_WAR_OFFENSE_DESC:1 "$CALLER|Y$ ile basarili gorusmelerin ardindan $DEFENDER|Y$'a karsi savaslarina katiliyoruz."
+ ####################################
+ # Fleet Detected
+ ####################################
+ MESSAGE_FLEET_DETECTED_WE:0 "$WHO|Y$'dan §H$FLEET$§!, §Y$TARGET$ Sistemi§!'ye dogru dogrudan rotada tespit edildi!"
+ MESSAGE_FLEET_DETECTED_MESSAGE_TYPE_TITLE:0 "Filo Algilandi"
+ MESSAGE_OBJECT_DETECTED_WE:0 "§Y$TARGET$ Sistemi§!'ye dogru dogrudan rotada tanimlanamayan bir nesne tespit edildi!"
+ MESSAGE_OBJECT_DETECTED_MESSAGE_TYPE_TITLE:0 "Tanimlanamayan Nesne Algilandi"
+
+ ####################################
+ # Fleet Evade
+ ####################################
+ MESSAGE_FLEET_EVADE_HOSTILE:0 "$FLEET$ $SYSTEM|H$'da dusmanca bir $HOSTILE|R$ filosuyla karsilasti ve su anda onlardan kacmaya calisiyor!"
+ MESSAGE_FLEET_EVADE_HOSTILE_FLEET_TYPE:0 "$TYPE$ $NAME|H$"
+ MESSAGE_FLEET_EVADE_HOSTILE_MESSAGE_TYPE_TITLE:0 "Dusman Filosundan Kacmak"
+
+ ####################################
+ # Leaders
+ ####################################
+ FLEET_LEADER_DEATH:1 "$CLASS|H$ $LEADER|Y$, $SHIP|Y$ yok edildiginde oldu."
+ ALIVE_FLEET_LEADER_DEATH: "$CLASS|H$ $LEADER|Y$, $SHIP|Y$ gemisini calistirirken oldu."
+ ARMY_LEADER_DEATH:1 "Bizim $CLASS|H$, $LEADER|Y$, $ARMY|Y$'a komuta ederken oldu."
+ PLANET_LEADER_DEATH:1 "$CLASS|H$, $LEADER|Y$'imiz $PLANET|Y$'da oldu."
+ COUNTRY_LEADER_DEATH:1 "$CLASS|H$, $LEADER|Y$'imiz oldu!"
+ SYSTEM_LEADER_DEATH: "$CLASS|H$, $LEADER|Y$'imiz $SYSTEM|Y$ sisteminde oldu"
+ SPY_LEADER_DEATH: "$CLASS|H$, $LEADER|Y$'imiz $TARGET|Y$'dayken oldu."
+ HEIR_DEATH:1 "Bizim §H$HEIR$§!, $HEIRNAME|Y$ oldu!"
+ RULER_ELECTED:0 "Yeni bir hukumdar secildi! $TITLE$ $LEADER|Y$, $TIME|Y$ tarihinde gerceklesecek olan bir sonraki secime kadar hukum surecek."
+ RULER_ELECTED_UNTIL_DEATH:1 "$TITLE$ $LEADER|Y$ yeni Hukumdar olarak secildi ve olene kadar hukum surecek."
+ RULER_ELECTED_HEIR:1 "Veraset sirasina gore, $TITLE$ $LEADER|Y$ yeni Hukumdardir."
+ MESSAGE_LEADER_DEATH_TITLE:0 "Lider Oldu"
+ MESSAGE_LEADER_RETIRED_TITLE:0 "Lider Emekli"
+ MESSAGE_RULER_ELECTED_TITLE:0 "Hukumdar Secildi"
+ MESSAGE_RULER_ELECTED_UNTIL_DEATH_TITLE:1 "Hukumdar Olumune Kadar Secildi"
+ MESSAGE_RULER_ELECTED_HEIR_TITLE:0 "Hukumdarlik Basarili"
+ MESSAGE_ELECTION_MESSAGE_TYPE_TITLE:0 "Secim"
+ MESSAGE_DEMOCRATIC_ELECTION_DESC:0 "Yeni bir $TITLE$ secmek icin kampanya suruyor.\nSonuc $DATE|Y$ tarihinde aciklanacak."
+ MESSAGE_OLIGARCHIC_ELECTION_DESC:0 "Yeni bir $TITLE$ atanmasina iliskin muzakereler suruyor.\nKarar $DATE|Y$ tarihinde aciklanacak."
+ ELECTION_CLICK_FOR_MORE_INFO:0 "Daha fazla bilgi icin tiklayin"
+ LEADER_DEATH_AGE:0 "$CLASS|Y$ $LEADER|Y$, $AGE|Y$ yasinda oldu."
+ LEADER_RETIRED_DESC:0 "$CLASS|Y$ $LEADER|Y$, $AGE|Y$ yasinda emekli oldu."
+ TOOLTIP_KILL_LEADER:0 "$CLASS|Y$ $LIDER|Y$ §Rdies§!"
+ TOOLTIP_FIRE_LEADER: "$CLASS|Y$ $LEADER|Y$ §Rkovuldu§!"
+ MESSAGE_LEADER_EXPERIENCE_TITLE:0 "Lider Tecrube Kazandi"
+ LEADER_EXPERIENCE_NOTIFICATION_DESC:0 "§T$CLASS|Y$ $LEADER|Y$ savastan deneyim kazandi\n\n$STATS$§!"
+ MESSAGE_LEADER_LEVEL_UP_TITLE:1 "Lider Seviyesi Yukseltme"
+ LEADER_LEVEL_UP_DESC:0 "$CLASS|Y$ $LEADER|Y$ seviye atladi\n\nBeceri: $LEVEL|Y$\n"
+ LEADER_LEVEL_UP_NEXT_LEVEL_DESC:0 "$CLASS|Y$ $LEADER|Y$ seviye atladi\n\nBeceri: $LEVEL|Y$\nSonraki Seviye icin deneyim gerekli: $EXP|Y0$"
+
+ LEADER_ADMIRAL_BASE_EXPERIENCE:0 "§TFilo Katilimi: $VAL|0H$ deneyimi§!"
+ LEADER_ADMIRAL_HOSTILE_KILLED_EXPERIENCE:0 "§TDusman Kuvvetleri Yok Edildi: $VAL|0H$ deneyim§!"
+ LEADER_ADMIRAL_FRIENDLY_LOST_EXPERIENCE:0 "§TDost Kuvvetlerin Kaybi: $VAL|0H$ deneyim§!"
+
+ LEADER_GENERAL_BASE_EXPERIENCE:0 "§TKara Etkilesimi: $VAL|0H$ deneyim§!"
+ LEADER_GENERAL_HOSTILE_KILLED_EXPERIENCE:0 "§TDusman Kuvvetleri Yok Edildi: $VAL|0H$ deneyim§!"
+ LEADER_GENERAL_FRIENDLY_LOST_EXPERIENCE:0 "§TDost Kuvvetlerin Kaybi: $VAL|0H$ deneyim§!"
+
+ LEADER_COMMANDER_BASE_EXPERIENCE:0 "§TEtkilesim: $VAL|0H$ deneyim§!"
+ LEADER_COMMANDER_HOSTILE_KILLED_EXPERIENCE:0 "§TDusman Kuvvetleri Yok Edildi: $VAL|0H$ deneyim§!"
+ LEADER_COMMANDER_FRIENDLY_LOST_EXPERIENCE:0 "§TDost Kuvvetlerin Kaybi: $VAL|0H$ deneyim§!"
+
+ MESSAGE_NEW_HEIR_TITLE:0 "§HYeni Varis§!"
+ NEW_HEIR_KEY: "Yeni Varis"
+ NEW_HEIR_TEXT:0 "§Y$HEIR$§! Imparatorlugumuzun yeni varisi ve mevcut hukumdarimiz oldugunde tahta gececek."
+ MESSAGE_LEADER_POOL_REFRESHED_MESSAGE_TYPE_TITLE:0 "$RECRUITABLE_LEADERS$ Yenilendi"
+ LEADER_POOL_REFRESHED_TITLE:0 "$RECRUITABLE_LEADERS$ yenilendi. Artik ise alim icin yeni Liderler mevcut."
+ LEADER_POOL_REFRESHED_INSTRUCTION:0 "Liderler Gorunumunu acmak icin tiklayin"
+
+ ####################################
+ # Technology
+ ####################################
+ MESSAGE_TECHNOLOGY_RESEARCH_FINISH:0 "$TECHNOLOGY|H$ arastirmasini tamamladik."
+ MESSAGE_TECHNOLOGY_ORDER_FINISH_MESSAGE_TYPE_TITLE:0 "Arastirilan teknoloji"
+
+ ####################################
+ # Debris
+ ####################################
+ MESSAGE_DEBRIS_ANALYZED_FINISH:0 "$SYSTEM|Y$ icindeki enkazi analiz ettik."
+ MESSAGE_DEBRIS_ANALYZED_FINISH_BONUS:1 "£$AREA_KEY$£ §Y$AREA$ Arastirma§!: §G+$VAL|0$§! puan"
+ MESSAGE_DEBRIS_ANALYZED_FINISH_TECH_PROGRESS:1 "$TECH|Y$: §G+$VAL|%0$§! ilerleme"
+ MESSAGE_DEBRIS_ANALYZED_FINISH_MESSAGE_TYPE_TITLE:0 "Enkaz Analizi"
+
+ MESSAGE_DEBRIS_SCAVENGED_FINISH:0 "$SYSTEM|Y$ icindeki enkazi temizlemeyi bitirdik."
+ MESSAGE_DEBRIS_SCAVENGED_FINISH_RESOURCE:0 "£$RESOURCE_KEY$£ §Y$NAME$§!: §G+$VAL$§!"
+ MESSAGE_HARVEST_RESOURCES_FINISH_RESOURCE: "$MESSAGE_DEBRIS_SCAVENGED_FINISH_RESOURCE$"
+ MESSAGE_DEBRIS_SCAVENGED_FINISH_MESSAGE_TYPE_TITLE:0 "Enkaz Temizlendi"
+
+ MESSAGE_DEBRIS_SCAVENGED_AND_ANALYZED_FINISH:0 "$SYSTEM|Y$ icindeki kalintilari temizlemeyi ve analiz etmeyi bitirdik."
+ MESSAGE_DEBRIS_SCAVENGED_AND_ANALYZED_FINISH_MESSAGE_TYPE_TITLE:0 "Enkaz Temizlendi ve Analiz Edildi"
+
+ ####################################
+ # Anomaly
+ ####################################
+ MESSAGE_ANOMALY_DETECTED_TYPE_TITLE:0 "anormallik"
+
+ ####################################
+ # No Access
+ ####################################
+ MESSAGE_WORMHOLE_CLOSED_NO_ACCESS:0 "$FROM|Y$'daki solucan deligi $TARGET|Y$ yonune acilirken kapatildi cunku $WHO|Y$ sinirlari icerisinde."
+ MESSAGE_FLEET_LEAVE_SYSTEM_NO_ACCESS:0 "$FLEET|Y$, $FROM|Y$'dan $RETURN|Y$'ye donmek zorunda kaldi cunku burasi $WHO|Y$ sinirlari icinde."
+ MESSAGE_WORMHOLE_CLOSED_NO_ACCESS_TITLE:0 "Solucan deligi Kapali"
+ MESSAGE_FLEET_LEAVE_SYSTEM_NO_ACCESS_TITLE:0 "Erisim Yok"
+
+ ####################################
+ # Revolt
+ ####################################
+ MESSAGE_REVOLT:1 "$PLANET|Y$ gezegenindeki nufus isyan ediyor!"
+ MESSAGE_PLANET_REVOLT_TITLE:0 "Isyan!"
+
+ ####################################
+ # Planet Destruction
+ ####################################
+ MESSAGE_PLANET_DESTROYED:0 "Gezegen Yikildi"
+ MESSAGE_PLANET_DESTROYED_DESC:0 "$PLANET|Y$ $WEAPON_DESC$, $ADJ$ Colossus'taki $WEAPON_NAME|R$."
+
+ ####################################
+ # Terraforming
+ ####################################
+ MESSAGE_TERRAFORMATION_FINISH:1 "$PLANET|Y$, $PLANET_CLASS|Y$'a donusturuldu."
+ MESSAGE_TERRAFORMATION_CANCELED:0 "$PLANET|Y$ uzerindeki dunyalastirma sureci kesintiye ugradi!"
+ MESSAGE_TERRAFORM_MESSAGE_TYPE_TITLE:0 "Dunyalastirma"
+
+ ####################################
+ # Trade
+ ####################################
+ MESSAGE_TRADE_DEAL_END_NO_ENERGY:0 "$WITH|Y$ ile ticaret anlasmamiz sona erdi cunku bunu surdurmek icin Enerji Kredimiz yok."
+ MESSAGE_TRADE_DEAL_END_NO_ENERGY_THEM:0 "$WITH|Y$, ticaret anlasmamizi sona erdirdi cunku bunu surdurmek icin Enerji Kredileri yok."
+ MESSAGE_TRADE_DEAL_END_MISSING_RESOURCE:0 "$WITH|Y$ ile ticaret anlasmamiz sona erdi cunku bunu surdurmek icin $RESOURCE|Y$'a sahip degiliz."
+ MESSAGE_TRADE_DEAL_END_MISSING_RESOURCE_THEM:0 "$WITH|Y$, ticaret anlasmamizi sona erdirdi cunku bunu surdurmek icin $RESOURCE|Y$'ye sahip degiller."
+ MESSAGE_TRADE_DEAL_END_CANCELLED_ACTION:0 "$WITH|Y$ ile ticaret anlasmamiz sona erdi cunku $ACTION|Y$ Ticaret Eylemimiz artik gecerli degil."
+ MESSAGE_TRADE_DEAL_END_CANCELLED_ACTION_THEM:0 "$WITH|Y$, $ACTION|Y$ Ticaret Eylemi artik gecerli olmadigindan ticaret anlasmamizi sona erdirdi."
+ MESSAGE_TRADE_DEAL_END_CANCELLED_SPECIMEN: "$WITH|Y$ ile olan ticaret anlasmamiz, ticareti yapilan Orneklerimizden birinin kaybolmasi nedeniyle sona erdi."
+ MESSAGE_TRADE_DEAL_END_CANCELLED_SPECIMEN_THEM: "$WITH|Y$, ticareti yapilan Orneklerden biri kayboldugu icin ticaret anlasmamizi sona erdirdi."
+ MESSAGE_TRADE_DEAL_TITLE:0 "Ticaret Anlasmasi"
+ MESSAGE_TRADE_DEAL_END_TIMEOUT:2 "$WITH|Y$ ile ticaret anlasmamiz zaman asimina ugradi.\n\nTicaret yaptik:\n$OUR_OFFER$\n\nTicaret yaptilar:\n$THEIR_OFFER$"
+ MESSAGE_TRADE_DEAL_END_CLOSED_BORDERS:0 "Sinirlarimizi kapattigimiz icin $WITH|Y$ ile ticaret anlasmamiz sona erdi."
+ MESSAGE_TRADE_DEAL_END_CLOSED_BORDERS_THEM:0 "$WITH|Y$ ile ticaret anlasmamiz, sinirlarini bize kapatmalari nedeniyle sona erdi."
+ MESSAGE_TRADE_DEAL_END_SUBJECT_ACCESS:0 "$WITH|Y$ ile ticaret anlasmamiz artik erisimimizi kontrol etmeyen ozneler haline geldigimizden sona erdi."
+ MESSAGE_TRADE_DEAL_END_SUBJECT_ACCESS_THEM:0 "$WITH|Y$ ile olan ticaret anlasmamiz, artik erisimlerini kontrol edemeyen ozneler haline geldikleri icin sona erdi."
+ MESSAGE_TRADE_DEAL_END_CANCELED_FLEET:0 "$WITH|Y$ ile ticaret anlasmamiz, fetih anlasmasi iptal edildigi icin sona erdi.\n\nTicaret yaptik:\n$OUR_OFFER$\n\nTicaret yaptilar:\n$THEIR_OFFER$"
+ MESSAGE_TRADE_DEAL_END_GUARANTEE_ALLIANCE:0 "$WITH|Y$ ile garanti ticaret anlasmamiz ittifaka katildigimiz icin sona erdi."
+ MESSAGE_TRADE_DEAL_END_GUARANTEE_ALLIANCE_THEM:0 "$WITH|Y$, bir ittifaka katildiklari icin garanti ticaret anlasmamizi sona erdirdi."
+ MESSAGE_TRADE_DEAL_END_SUPPORT_INDEPENDENCE_VASSALAGE:1 "$WITH|Y$ ile ticaret anlasmamiz sona erdi cunku tabi olduk ve artik onlarin bagimsizligini destekleyemeyiz."
+ MESSAGE_TRADE_DEAL_END_SUPPORT_INDEPENDENCE_VASSALAGE_THEM:1 "$WITH|Y$, tabi olduklari ve artik bagimsizligimizi destekleyemeyecekleri icin ticaret anlasmamizi sona erdirdi."
+ MESSAGE_TRADE_DEAL_END_SUPPORT_INDEPENDENCE_ALLIANCE:0 "$WITH|Y$ ile ticaret anlasmamiz sona erdi cunku bir ittifaka katildik ve artik onlarin bagimsizligini garanti edemiyoruz."
+ MESSAGE_TRADE_DEAL_END_SUPPORT_INDEPENDENCE_ALLIANCE_THEM:0 "$WITH|Y$ bir ittifaka katildiklari ve artik bagimsizligimizi garanti edemeyecekleri icin ticaret anlasmamizi sona erdirdi."
+
+ ####################################
+ # Special Project
+ ####################################
+ MESSAGE_UPLIFTING_FAILED_TITLE:0 "Uplift Ozel Projesi Basarisiz Oldu"
+ MESSAGE_UPLIFTING_FAILED:1 "$PLANET|Y$'da $SPECIES|Y$'i Yukseltme projemiz basarisiz oldu."
+ MESSAGE_SPECIES_MODIFICATION_FAILED_TITLE:0 "Turleri Degistirme Ozel Projesi Basarisiz Oldu"
+ MESSAGE_SPECIES_MODIFICATION_FAILED:3 "$PLANETS|Y$ gezegenlerindeki $POPS|Y$ Pop'larini $TEMPLATE|Y$ sablonuyla eslesecek sekilde degistirme projemiz basarisiz oldu."
+ MESSAGE_SPECIAL_PROJECT_AVAILABLE_TITLE:0 "Ozel Proje Mevcut"
+ SPECIAL_PROJECT_AVAILABLE:0 "Arastirmaya Acik Ozel Proje."
+
+
+ ####################################
+ # Event
+ ####################################
+ MESSAGE_EVENT_MESSAGE_TYPE_TITLE:0 "Etkinlik"
+
+ ####################################
+ # Invasion
+ ####################################
+ MESSAGE_INVASION_TITLE:0 "Istila Bitti"
+ INVASION_ATTACKER_WIN_KEY: "$MESSAGE_INVASION_TITLE$ (Istila Basarili)"
+ INVASION_ATTACKER_LOSE_KEY: "$MESSAGE_INVASION_TITLE$ (Istila Basarisiz)"
+ INVASION_DEFENDER_WIN_KEY: "$MESSAGE_INVASION_TITLE$ (Savunma Basarili)"
+ INVASION_DEFENDER_LOSE_KEY: "$MESSAGE_INVASION_TITLE$ (Savunma Basarisiz)"
+ MESSAGE_INVASION_ATTACKER_WIN:1 "$PLANET|Y$'i basariyla isgal ettik!"
+ MESSAGE_INVASION_ATTACKER_LOSE:0 "$PLANET|H$ istilamiz basarisiz oldu."
+ MESSAGE_INVASION_DEFENDER_WIN:1 "$PLANET|Y$'da isgalcileri basariyla savusturduk!"
+ MESSAGE_INVASION_DEFENDER_LOSE:1 "$PLANET|Y$'daki isgalcileri savusturmayi basaramadik."
+ MESSAGE_RETREAT_CASUALTIES_TITLE:0 "Geri Cekilen Ordular Kaybedildi"
+ RETREAT_CASUALTIES_DESC:1 "$PLANET|Y$\n$LOST$'den geri cekilmeye calisirken $TOTAL|Y$ ordularimizdan $NUM|Y$'i kaybettik"
+ MESSAGE_LOST_ARMY:0 "$NUMBER$. $NAME|R$"
+
+
+ ####################################
+ # Subject changes
+ ####################################
+ MESSAGE_SUBJECT_TYPE_CHANGED_TITLE:0 "Konu Durumu Degistirildi"
+ MESSAGE_SUBJECT_CHANGED_DESC:0 "$REASON$$SUBJECT|Y$ artik $OVERLORD|Y$ altinda bir $NEW_TYPE|Y$"
+ MESSAGE_SUBJECT_CHANGE_REASON_preset_protectorate_me:0 "Teknolojideki ilerlemelerimiz nedeniyle,"
+ MESSAGE_SUBJECT_CHANGE_REASON_preset_protectorate:0 "Teknolojideki ilerlemeler nedeniyle,"
+
+ ####################################
+ # Triggered Modifiers
+ ####################################
+ MESSAGE_TRIGG_MOD_LOST_TITLE:0 "Kosullu Etki Kaybi"
+ TRIGG_MOD_LOST:1 "'$NAME|H$' Kosullu Etkisi artik aktif degil."
+ MESSAGE_TRIGG_MOD_GAINED_TITLE:0 "Kazanilan Kosullu Etki"
+ TRIGG_MOD_GAINED:1 "$NAME|H$\n\n$DESC$"
+
+ ####################################
+ # Combat Stats
+ ####################################
+ MESSAGE_COMBAT_STATS_TITLE:0 "Filo Savas Istatistikleri"
+
+ ####################################
+ # Edicts
+ ####################################
+ MESSAGE_INVALIDATED_EDICT_TITLE:0 "Ferman Iptal Edildi"
+ COUNTRY_EDICT_BECAME_INVALID:1 "$EDICT|Y$ Fermani gerekli kosullari artik karsilamadigi icin gecersiz kilindi."
+ MESSAGE_EXPIRED_EDICT_TITLE:0 "Fermanin Suresi Doldu"
+ COUNTRY_EDICT_EXPIRED:0 "Imparatorlugumuzu etkileyen $EDICT|Y$ Fermani'nin suresi doldu."
+ PLANET_EDICT_EXPIRED:0 "$PLANET$'yi etkileyen $EDICT|Y$ Fermaninin suresi doldu."
+
+#####################################
+# Megastructures
+#####################################
+
+ MESSAGE_MEGASTRUCTURE_BUILT_TITLE:0 "Mega Yapi Insa Edildi"
+ MESSAGE_MEGASTRUCTURE_BUILT:4 "$SYSTEM|Y$ sisteminde $MEGASTRUCTURE|H$ insaati tamamlandi."
+ MESSAGE_MEGASTRUCTURE_UPGRADED_TITLE:0 "Mega Yapi Yukseltildi"
+ MESSAGE_MEGASTRUCTURE_UPGRADED:3 "$SYSTEM|Y$ sisteminde $MEGASTRUCTURE|H$ yukseltmesi tamamlandi."
+ MESSAGE_ALIEN_MEGASTRUCTURE_BUILT_TITLE:0 "Uzaylilarin Devasa Yapisi Insa Edildi"
+ MESSAGE_ALIEN_MEGASTRUCTURE_BUILT:1 "$COUNTRY|Y$, $SYSTEM|Y$ sistemindeki $MEGASTRUCTURE|H$ insaatini tamamladi."
+
+ #####################################
+# Casus Belli
+#####################################
+ MESSAGE_NEW_CASUS_BELLI_HOLDER_TITLE:1 "Yeni Casus Belli"
+ MESSAGE_NEW_CASUS_BELLI_HOLDER:1 "Artik $CASUS_BELLI|H$ Casus Belli'yi $COUNTRY|H$'a karsi kullanabiliriz"
+
+ MESSAGE_NEW_CASUS_BELLI_TARGET_TITLE:1 "Casus Belli'nin Hedefi"
+ MESSAGE_NEW_CASUS_BELLI_TARGET:1 "$COUNTRY|H$ artik $CASUS_BELLI|H$ Casus Belli'yi bize karsi kullanabilir!"
+ MESSAGE_NEW_CASUS_BELLI_TRIAL_OF_ADVANCEMENT_TARGET:0 "§HEmpire§!'nin tum §Hkonsey disi§! uyeleri artik $CASUS_BELLI|H$ Casus Belli'yi bize karsi kullanabilir!"
+
+ MESSAGE_LOST_CASUS_BELLI_TITLE:0 "Casus Belli Kayip"
+ MESSAGE_LOST_CASUS_BELLI:1 "$COUNTRY|H$ uzerinde $CASUS_BELLI|H$ Casus Belli'yi artik kullanamiyoruz"
+
+ #####################################
+# Claims
+#####################################
+ MESSAGE_NEW_CLAIM_ON_SYSTEM_TITLE:1 "Yabanci Imparatorluk Sistemimizi Iddia Ediyor"
+ MESSAGE_NEW_CLAIM_ON_SYSTEM:2 "Hakli olarak bize ait olmasina ragmen $COUNTRY|Y$, $SYSTEM|Y$ sistemi uzerinde cesurca hak iddia etti!"
+
+#####################################
+# Star Destroyed
+#####################################
+ MESSAGE_STAR_DESTROYED:0 "Sistem Yok Edildi"
+ MESSAGE_STAR_DESTROYED_DESC:1 "$ADJ$ §RStar-Eater§! tarafindan tetiklenen devasa bir supernova $PLANET|Y$ sistemini yok etti."

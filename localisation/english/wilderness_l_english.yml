@@ -1,0 +1,762 @@
+﻿l_english:
+####################################
+# Events
+####################################
+
+# introduction event
+ progress.2.desc.wilderness: "[Root.GetName], [from.GetName] hakkinda sasirtici bir kesif yapti: [from.GetPlanetMoon] uzayli yasamiyla dolu! Ilk defa, bizim disimizda ortaya cikan yasam formlariyla karsilastik.\n\nBu kesif, sonunda bizim, yani [root.owner.capital_scope.GetName] gezegeninin evrende yalniz olmadigimizi dogruluyor. [from.GetName]'da bulunan uzayli yaratiklarin hicbiri akilli olmasa da, bu tur varliklarla karsilasmamiz muhtemelen an meselesi..."
+
+# Colonization Events
+ wilderness.1010.name: "[from.GetName] Uyanir"
+ wilderness.1010.desc.intro: "Dunyayi sekillendiren sporlarimiz, ilk kez yabanci bir dunyayi kolonilestirmek icin benligimizin bir parcasini vererek amacina ulasti."
+ wilderness.1010.desc.same: "[from.GetName] ve [root.GetHomeWorldName] olmak... Simdiden bize cok tanidik geliyor: Bir zamanlar yabanci olan gunesin altinda pek cok yeni bicim almasina ragmen, var olmanin rahat bir yolu. Buradaki sartlara kolaylikla uyum sagladik." #e.g. 'becoming Mars as well as Earth...''
+ wilderness.1010.desc.similar_cold: "Kendimizi [from.GetClassAdj] §Y[from.GetName]§!'e uyacak sekilde uyarlamanin zorluklari olacak, ancak basa cikmanin tanidik yollarini zaten bulduk. Dallar uzar, yasam alanlari oyulur ve ac agizlar avlanir." #e.g. 'Adapting our self to suit arctic Pluto...'
+ wilderness.1010.desc.similar_dry: "[root.GetHomeWorldName] gezegeni olarak her zaman kurak atmosferde buyuduk. Ayni sekilde biz de [from.GetClassAdj] §Y[from.GetName]§! olma mucadelesine girecegiz. Zaten nemi aramanin ve korumanin yeni yollarini bulduk ve bu zorlu yeni jeolojiye karsi cikmak yerine onunla calismayi ogrendik." #e.g. 'the challenge of becoming savannah Mars'
+ wilderness.1010.desc.similar_wet: "Nasil ki [root.GetHomeWorldName] sularinda ve sulari arasinda gelistiysek, [from.GetClassAdj] §Y[from.GetName]§! olarak da gelisecegiz. Mineraller, akintilar ve hatta aldigimiz gun isigi miktari bile burada tuhaf geliyor ama biz zaten ihtiyacimiz olani cikarmanin yollarini bulduk." #e.g. 'we flourish as oceanic Neptune'
+ wilderness.1010.desc.diff_cold: "§Y[from.GetName]§! olmanin zorlayici olacagini biliyorduk. Aslina bakilirsa, bizi [root.capital_scope.GetClassAdj] gezegeni [root.GetHomeWorldName] yapan seylerin bir kismi burada coktan yok oldu, ancak geriye kalanlar guclu ve uyum saglamaya basladi. Bu alisilmadik ortam, yasami surduren temel kaynaklara ulasmayi daha da zorlastiriyor; ancak bu soguk manzaraya tutunarak yasamin zaten bir yolunu buldugunu goruyoruz." #e.g. 'becoming Earth'
+ wilderness.1010.desc.diff_dry: "Burasi bizim icin temel bir korkuyu cagristiriyor: O kadar sicak ve kuru ki, The Scorch'un icgudusel anilarini uyandiriyor. Ancak burada uyum saglayabilir ve gelisebilirsek... §Y[from.GetName]§! olmak kendimizde de yeni bir seyler uyandirabilir. Nemin oldugu yerde onu depolamanin yollarini bulduk. Golgenin az oldugu yerlerde kendimizinkini saglamanin yollarini bulduk."
+ wilderness.1010.desc.diff_wet: "§Y[from.GetName]§! olma cabamiz zorlu olacak, ancak kendimizi curumeye ve su baskinina karsi hazirladik. Suyu idare etme konusunda daha yetenekli olan kisimlarimiz artik suyu daha savunmasiz olanlara dogru itiyor. Buranin kendine has akintilarini benimsedik." #e.g. 'Our effort to become Mars'
+ wilderness.1010.desc.other: "Kendimizi §Y[from.GetName]§! olacak sekilde sekillendirirken, benligimizin gelisip sonecek kisimlarini belirleriz. Bu [from.GetClassAdj] varolusu, daha once bildiklerimizle pek cok ortak noktayi paylasiyor, ama ayni zamanda pek cok tuhaf sey de var; bu yuzden gozlemliyor ve deney yapiyoruz." #e.g. 'shape ourselves to become Luna'
+ wilderness.1010.desc.outro: "Ust yapilarimiz, besinlerimiz ve DNA'miz bizden once burada var olan hayata uyum saglamaya ve karismaya basladi. [from.GetName] uyaniyor."
+ wilderness.1010.a: "Yakinda dunyalarimiz bir olacak."
+
+# Terraforming Events
+ terra.25.desc.wilderness: "§Y[From.GetName]§!'yi uyandirmaya yonelik uzun projemiz umdugumuz kadar basarili olmadi. Biyokutle yeniden ayarlayicilarimizdan birindeki bir kirilma, vadileri tikayan ve belirli yasanabilir bolgeler uzerinde yapiskan bir kabuk olusturan kucuk bir §YTerraforming Residue§! tufanini serbest birakti.\n\nBizim icin dogasi geregi tehlikeli olmasa da, irin benzeri malzemenin bu fazlaligi, daha hareketli elementlerimizden bazilarinin bir sure mucadele edebilecegi anlamina geliyor."
+ terra.80.desc.wilderness: "Gelecekteki benligimizi §Y[From.GetName]§! atmosferindeki ve topragindaki baska bir radyasyon katmanindan kurtardik. Ancak dikkatli [Root.GetTerraformerPlural]'muz mudahale etmek ve bu dunyanin bir kismini gecici olarak izole etmek zorunda kaldi. Radyoaktif ortamlarda gelisen, bulunmasi zor bir yerli turu rahatsiz etmis gibiyiz. Ne yazik ki, bizim eylemlerimiz nedeniyle solmaya basladi.\n\nDaha da ilginc olani, bu turun onceden haber almis gibi gorunmesi: Bagimsiz dusunceye ulasmanin esigindeler. Simdi, [From.GetName] tehlikeli cevresel mirasinin sonuncusunu da temizlemeye hazir oldugundan, bu yeni yasam bicimiyle nasil basa cikacagimiza karar vermeliyiz."
+ terra.80.b.wilderness: "Bu dunya onlarindir. Uyanmalarina izin vermeliyiz."
+ terra.80.d.wilderness: "Bunlari tuketelim."
+
+ wilderness.2000.name: "Planli Bir Uyanis"
+ #wilderness.2000.desc.reg: "We feel the tremendous potential of [from.GetName]. It seems proper to both fear and delight in the awesome power we are about to exert there: shaping this [from.GetPlanetMoon] with our will and the tools we have developed; laying the pattern for its eventual awakening.\n\nWe have long relied on natural processes to grow and sustain the [root.GetName]. But these trials also cost us dearly, and taught us much. Now we shall see what wonders emerge when a habitable world skips its own evolution and gains the wisdom of hard-earned growth and decay."
+ wilderness.2000.desc.barren: "[from.GetName]'in issizligina tanik olmak belki aci verici ama bu cok uzun surmeyecek. Bu galaksideki yasam su ana kadar bu corak dunyayi gormezden gelmeyi uygun gordu, ancak simdi biz [root.GetName], bunu duzeltmek icin gerekli araclari ve bilgiyi kullaniyoruz.\n\nSu ana kadar ogrendiklerimize ragmen, [from.GetName]'nin restorasyonunda goz korkutucu bir gorevle karsi karsiyayiz. Irademiz ve kesfettigimiz iklimi degistiren araclar sayesinde, daha once hayat olmayan yerde yasam cok yakinda var olacak."
+ wilderness.2000.desc.tomb_detox: "[from.GetName]'da bildigimiz hayat sona ermis olsa da, artik dunyaya ikinci bir sans vermeye haziriz. [from.GetName]'nin yeniden [root.GetName] formunda yasama ev sahipligi yapmasi icin atmosferini, su yollarini ve topragini eski haline getirme calismalarina basladik."
+ wilderness.2000.desc.gaia: "Evrim potasi biz [root.GetName]'da harikalar yaratti. Ancak simdi [from.GetPlanetMoon] [from.GetName] icin cok daha fazlasini verme firsatimiz var. Onceki benligimizin zorlukla kavrayabilecegi araclari ve bilgiyi kullanarak, [from.GetName]'u, uyanisi kesinlikle baska hicbir seye benzemeyen bir yer haline getirmeye basladik.\n\n[from.GetName]'nin temelleri, bir gun flora ve faunamizin canli yasam donguleri tarafindan tazelenen besinlerle dolu olacak. Vadiler, sirtlar ve yaylalar yiyecek arama, avlanma ve barinma icin bol miktarda alan sunacak. Burada hayat gelisecek."
+ wilderness.2000.a: "Haydi baslayalim."
+
+ wilderness_pre_sapient_defence_army: "Preapient Suru"
+ seq_wilderness_pre_sapient_defence_army: "Ortakyasar Surusu $R$" # e.g. 'Symbiont Herd IV'
+ wilderness_pre_sapient_defence_army_plural: "Preapient Suruler"
+ wilderness_pre_sapient_defence_army_desc: "Kiskirtilincaya kadar uysal kalan, bu sirada akraba olarak tanidiklarini savunmak icin en temel icgudulerin disinda hicbir yukten kurtulan, son derece bolgesel yaratiklar."
+ wilderness_pre_sapient_assault_army: "Presapient Suru"
+ seq_wilderness_pre_sapient_assault_army: "Sembiyont Surusu $R$" # e.g. 'Symbiont Horde IV'
+ wilderness_pre_sapient_assault_army_plural: "Onceden Hazirlanmis Suruler"
+ wilderness_pre_sapient_assault_army_desc: "Vahsi yaratiklar, dusman olarak gordukleri herkesi vahsice yok etmeye yetecek kadar kurnazliga ve dayanikliliga sahipti."
+
+####################################
+# Origins
+####################################
+ origin_wilderness: "Vahsi doga"
+ origin_wilderness_desc: "§RUYARI: ['concept_purity_ascension'] haric tum Yukselis Yollarini engeller.§!\n\nBu varlik akilli bir ekosferden baska bir sey degildir: gezegensel olcekte bir gestalt bilinci olusturmak icin uzun zamandan beri bir araya gelen cok sayida farkli yasam formu."
+ origin_tooltip_wilderness_effects: "- Tur Ozelligi: ['trait:trait_wilderness']\n- Tum standart £building£ ['concept_buildings'], £district£ ['concept_districts'] ve £zone£ ['concept_district_specialization'] ogelerini ozel yapim olanlarla degistirir\n- Koloni Gemi Kolonizasyonunu ['concept_terraforming'] ile degistirir\n- Yenilerin kilidini acar Kaynak: £biomass£ ['concept_biomass'] \n- Anadunya:$TABBED_NEW_LINE$- Boyut: £planetsize£ 18$TABBED_NEW_LINE$- ['concept_scorched_plains', £blocker£ $d_scorched_plains$]"
+ trait_wilderness: "Vahsi doga"
+ trait_wilderness_desc: "§LBu tur, dusunceleri ve uretken ciktilari acisindan cevresinden ayirt edilemez hale getirilmis karsilikli bir varligin parcasi olarak var olur.§!"
+ WILDERNESS_NATURAL_WORLDS_DECLINE: "§R§YVahsi Doga§! dogal olmayan dunyalarda hayatta kalamaz.§!"
+ WILDERNESS_DEAD_WORLD: "$TRIGGER_FAIL$§YWilderness§! Wilderness disindaki imparatorluklarda hayatta kalamaz."
+ country_virtual_jobs: "Bu Imparatorlukta calisilan tum isler otomatik olarak doldurulur."
+
+ concept_wilderness_trait: "$trait_wilderness$"
+ concept_wilderness_trait_desc: "- $MOD_LOGISTIC_GROWTH_MULT$: §R-100%§!\n- §RTasinamiyor veya yeniden yerlestirilemiyor§! $NEW_LINE$- §RDogal olarak cogalamiyor§!\n\n§L$trait_wilderness_desc$§!"
+
+ PRESCRIPTED_adjective_zhardmehka: "Olgunlasanlar"
+ PRESCRIPTED_ship_prefix_zhardmehka: "ZMV"
+ PRESCRIPTED_species_name_zhardmehka: "Zhard-Krellin"
+ PRESCRIPTED_species_name_plural_zhardmehka: "Zhard-Krellinler"
+ PRESCRIPTED_species_adjective_zhardmehka: "Zhard-Krelline"
+ PRESCRIPTED_planet_name_zhardmehka: "Tellon"
+ PRESCRIPTED_system_name_zhardmehka: "Tattla"
+ PRESCRIPTED_ruler_name_zhardmehka: "$FUN3_CHR_Obanva$ $FUN3_CHR_uvi-Livve$"
+ PRESCRIPTED_ruler_title_zhardmehka: "avatar"
+
+ START_SCREEN_WILDERNESS_INTRO: "Hafizamiz var oldugundan beri, [root.GetHomeWorldName], [root.GetHomeWorldName] gezegeniydi. Buradaki her govde, filiz ve enzim benligin bir parcasidir: buyume, curume ve yirticilik arasindaki denge. Caglar boyunca [root.GetHomeWorldName] otesindeki galaksiyi sadece belli belirsiz algilayabildi. Ancak yildizlar uzun suredir huzursuz.\n\n[root.GetHomeWorldName] uzerindeki goklerde bir savas gerceklesti. Buyuk gemiler yuzeyine enkaz yagdirdi; uzayli eserleri hizla yeniden kullanildi. Sonra super parlama geldi..."
+ START_SCREEN_WILDERNESS_DEFAULT: "[root.GetHomeWorldName] bunu kor edici, kavurucu bir isik olarak hissetti. Milyarlarca ortakyasamimiz yangin firtinalari ve radyasyon tarafindan kavruldu ve supuruldu. Butun bir kita yasamdan arindirildi."
+ START_SCREEN_WILDERNESS_COLD: "[root.GetHomeWorldName] bunu kor edici, kavurucu bir isik olarak hissetti. Yildiz radyasyonu [root.GetHomeWorldName] koklerini kavururken, buzullar siddetli sellere donustu. Butun bir kita sular altinda kaldi."
+ START_SCREEN_WILDERNESS_DRY: "[root.GetHomeWorldName] bunu kor edici, kavurucu bir isik olarak hissetti. Kum tepeleri eriyip cam haline geldi ve sert ruzgarlar kaya yuzeylerimizi supurdu. Butun bir kita tamamen corak hale geldi."
+ START_SCREEN_WILDERNESS_WET: "[root.GetHomeWorldName] bunu kor edici, kavurucu bir isik olarak hissetti. Yildiz radyasyonu [root.GetHomeWorldName] koklerini kavururken goller kaynadi ve buz tabakalari eridi. Butun bir kita kaybedildi."
+ START_SCREEN_WILDERNESS_OUTRO: "Aci bizi uyandirdi. Ilk defa kirilganligimizin farkina vardik. Galaksi tehlikeli ama ayni zamanda harikalari da barindiriyor. Ogrendiklerimizi kullanarak filizlenip yayacagiz. Kendimizi yildizlara goturecegiz."
+
+####################################
+# Authorities
+####################################
+ auth_mutualistic_intelligence: "Karsilikli Zeka"
+ auth_mutualistic_intelligence_plural: "Karsilikli Zekalar"
+ auth_mutualistic_intelligence_desc: "$auth_mutualistic_intelligence_plural$ gezegensel olcekte dagitilmis bilinc olarak ortaya cikiyor. Hepsi cevrelerinin kolektif iradesine gore hareket eden, cesitli biyotalardan elde edilen simbiyotik turlerden olusurlar.\n\nSecilmis ortakyasarlar, uzmanlasmis gorevlerde yari ozerk olarak calisabilirler, ancak cogu, karsilikli cevreleriyle duzenli temasa baglidir. Izole edilirlerse, sonunda yok olmadan once vahsi ve icgudusel davranislara geri donecekler."
+ tt_auth_mutualistic_intelligence: "§Y$auth_mutualistic_intelligence$§! (§Y$auth_hive_mind$§!) Yetkisine Sahiptir"
+
+ gov_wilderness: "$gov_hive_mind$"
+ gov_wilderness_desc: "Bu hukumet, nufusun $RT_WILDERNESS$'nun ihtiyaclarini ve arzularini yerine getirmenin otesinde hicbir bireysel araciya sahip olmadigi tek bir bilinc olarak faaliyet gostermektedir."
+ RT_WILDERNESS: "Vahsi doga"
+ RT_WILDERNESS_FEMALE: "$RT_WILDERNESS$"
+
+####################################
+# Buildings
+####################################
+ building_colony_shelter_wilderness: "Gezegen Dallari"
+ building_colony_shelter_wilderness_desc: "Organizmalarin cok hucreli bir siniri bu dunyanin dort bir yaninda orulur ve Vahsi Doga icin istikrarli bir varlik saglar."
+
+ building_capital_wilderness: "Gezegensel Kok Paketi"
+ building_capital_wilderness_desc: "Koordinasyonlarini ve uretkenliklerini gelistirmek icin hareketli ortakyasamlarla uyum icinde olan basit organizmalardan olusan genisleyen, canli bir kutle."
+ building_major_capital_wilderness: "Gezegensel Kok Kompleksi"
+ building_major_capital_wilderness_desc: "Ortakyasarlarin son derece yerellestirilmis bir alanda yasayabilecegi, calisabilecegi ve ureyebilecegi kadar yogun, yogunlastirilmis bir canli kitle."
+ building_system_capital_wilderness: "Gezegensel Kok Baglanti Noktasi"
+ building_system_capital_wilderness_desc: "Uyum icinde calisan cesitli yasam formlarinin muazzam bir birligi, o kadar genis ki kendi ideal mikro iklimini yaratiyor."
+ requires_building_wilderness_capital: "§RGezegende §Y$building_capital_wilderness$§! gerektirir.§!"
+ requires_building_wilderness_major_capital: "§RGezegende §Y$building_major_capital_wilderness$§! gerektirir.§!"
+ requires_building_wilderness_system_capital: "§RGezegende §Y$building_system_capital_wilderness$§! gerektirir.§!"
+
+ building_imperial_capital_wilderness: "Imparatorluk Kompleksi"
+ building_imperial_capital_wilderness_desc: "Wilderness, Galaktik Imperium'u bu devasa ve karmasik yapinin icinden yonetiyor. Galaksinin kaderinin belirlendigi yer burasidir."
+
+ building_tendril_cradle_1: "Dal Besigi"
+ building_tendril_cradle_1_desc: "Kisa, koklu ipliklerden olusan bir kume bu bolgeden uzanarak yakindaki malzemeleri yakin bolgedeki onemli organlara dogru cekiyor."
+ building_tendril_cradle_2: "Disli Aciklik"
+ building_tendril_cradle_2_desc: "Uzun dallar arazi boyunca uzaniyor ve islenip yeniden dagitilmadan once kaynaklari komsu alanlardan cekiyor."
+ building_tendril_cradle_3: "Tasimakoku Yuvasi"
+ building_tendril_cradle_3_desc: "Orgulu kokler yuzeyin altinda titresir ve kayar, biyokutleyi katmanli kanallardan uzaktaki biyotik merkezlere dogru mekik dokur."
+ building_tendril_cradle_4: "Gezegensel Iplik Yuregi"
+ building_tendril_cradle_4_desc: "Devasa lojistik dallar gezegenin govdesi boyunca yayiliyor, Wilderness'in kaynaklarini yorulmak bilmeyen bir eszamanlilikla cekiyor, hizlandiriyor ve yonlendiriyor."
+
+ planet_research_buildings: "Gezegen Arastirma Binalari"
+ mod_planet_research_buildings_upkeep_mult: "$planet_research_buildings$ Bakim"
+ building_brain_node_1: "Arastirma Buyumesi"
+ building_brain_node_1_desc: "Eglenceli, kesfedici ortakyasarlarin calismalari genel arastirmanin temelini olusturur."
+ mod_planet_building_brain_node_1_build_speed_mult: "$building_brain_node_1$ Olusturma Hizi"
+ building_brain_node_2: "Arastirma Korusu"
+ building_brain_node_2_desc: "Daha gelismis eserler ve olgularin incelenmesini kolaylastiran, merakli davranisi tesvik etmeye benzersiz bir sekilde adanmis bir yasam alani."
+ mod_planet_building_brain_node_2_build_speed_mult: "$building_brain_node_2$ Olusturma Hizi"
+ building_brain_node_3: "Egzotik Arastirma Muhafazasi"
+ building_brain_node_3_desc: "Bu genisleyen muhafazalar, cok sayida ekstremofil ortakyasamin her turlu egzotik ve tehlikeli malzemeyi denemesine olanak tanir."
+ mod_planet_building_brain_node_3_build_speed_mult: "$building_brain_node_3$ Olusturma Hizi"
+ building_brain_node_4: "Gelismis Arastirma Muhafazasi"
+ building_brain_node_4_desc: "Egzotik teknolojinin ve simbiyontlarla yetistirilen genis muhafazanin bu birlesimi, cesitli sanal alan ortamlarinda son teknoloji arastirmalari kolaylastirir."
+ mod_planet_building_brain_node_4_build_speed_mult: "$building_brain_node_4$ Olusturma Hizi"
+
+ building_commensal_clearing_1: "Ortak Takas"
+ building_commensal_clearing_1_desc: "Bu dinginlik adalari, her turden hareketliligin Vahsi Dogada toplanmasina, dinlenmesine ve kendilerini yeniden yonlendirmesine olanak tanir."
+ building_commensal_clearing_2: "Kommensal Korusu"
+ building_commensal_clearing_2_desc: "Ortakyasarlarin kitlesel toplantilari icin ideal, korunakli mekanlar. Burada etkilesimleri, dagitilmis benligin daha iyi anlasilmasini saglar."
+ building_commensal_clearing_3: "Commensal Vadisi"
+ building_commensal_clearing_3_desc: "Yogun ve cok cesitli ortakyasam topluluklari bu bozulmamis olusumlar boyunca goc ederek birbirleri arasindaki baglari guclendirir."
+ building_commensal_clearing_4: "Kommensal Biyom"
+ building_commensal_clearing_4_desc: "Genis, birbirine bagli yasam alanlari, her biri karsilikli birligin hayati bir kivilcimi olan sayisiz karsilasmaya ev sahipligi yapiyor."
+
+ building_massive_growth_1: "Besleyici Dell"
+ building_massive_growth_1_desc: "Kucuk olcekli jeolojik heykeller, yil boyunca guvenilir mahsul buyumesi icin ideal bir mikro iklim saglar."
+ building_massive_growth_2: "Besleyici Caliliklar"
+ building_massive_growth_2_desc: "Genis, yari gecirgen bir golgelik, bu caliliga surekli olarak zengin ve lezzetli yiyecekler uretmek icin ihtiyac duydugu tum cevre korumasini saglar."
+ building_massive_growth_3: "Kontur Megaplantasyonu"
+ building_massive_growth_3_desc: "Yari suda yasayan mikroorganizmalar ve fauna icin bir siginak olan bu genis teraslar, bol miktarda protein maddesi ve tahil sagliyor."
+ building_massive_growth_4: "Silvikultur Plantasyonu"
+ building_massive_growth_4_desc: "Yaprakli megaflora tarafindan korunan calilik duzenlemeleri, tum besin agina hizmet edecek yuksek verimde gida urunu saglar."
+
+ building_bioelectric_stimulator_1: "Kloroplastik Aklimator"
+ building_bioelectric_stimulator_1_desc: "Mercek benzeri kabarcik kumeleri, gunes isinlarini zengin bir alg corbasi yoluyla iceriye dogru odakliyor, bu enerjiyi daha sonra kullanmak uzere donusturuyor ve depoluyor."
+ building_bioelectric_stimulator_2: "Kloroplastik Hizlandirici"
+ building_bioelectric_stimulator_2_desc: "Fotosentez yapan alglerle dolu camsi kabarciklar, daha siki biyokimyasal baglar olusturmak icin gunes enerjisini kullanir ve kendi kendine desarji azaltir."
+ building_bioelectric_stimulator_3: "Kloroplastik Mercek Dizisi"
+ building_bioelectric_stimulator_3_desc: "Gunes kollektorleriyle yuklu karsi dengeli dallar, talebe ve kapasiteye gore yukselip alcalabilir, bu da cok yonlu ve guvenilir bir guc merkezi saglar."
+ building_bioelectric_stimulator_4: "Kloroplastik Kist"
+ building_bioelectric_stimulator_4_desc: "Bu camsi, yosun dolu keseler, enerjiye en cok ihtiyac duyulan yere goc edebilir ve cogalabilir, bu da mesafe boyunca guc kaybini neredeyse ortadan kaldirir."
+
+ building_churning_tunnels_1: "Tas Delik"
+ building_churning_tunnels_1_desc: "Kristale yakin sertlige sahip bitki maddesi, mevcut maden cikarma sahalarinin icine ve cevresine zorlanarak, faydali minerallerin daha fazla veriminin alinmasina neden oluyor."
+ building_churning_tunnels_2: "Tas Filtreler"
+ building_churning_tunnels_2_desc: "Yari gecirgen biyofilm kolonileri, aksi takdirde sivi madencilik operasyonlarindan kaynaklanan sizintilarda kaybolacak degerli mineralleri toplar."
+ building_churning_tunnels_3: "Tas Kesici"
+ building_churning_tunnels_3_desc: "Guclu ogutme plakalari ve kerpetenleri, daha kolay mineral cikarimi icin toprak maddesinin kimyasal bir bulamaca donusturulmesine yardimci olur."
+ building_churning_tunnels_4: "Tas Hamamlar"
+ building_churning_tunnels_4_desc: "Maseratorlerin, biyokimyasal ajanlarin ve biyofilmlerin bir araya gelmesi, minerallerin zengin bir damar oldugu her yerde yerinde cikarilmasina olanak tanir."
+
+ building_natural_furnace_0: "Eritme Havuzu"
+ building_natural_furnace_0_desc: "Termofilik ortakyasarlar, bu dogal isi kaynaginin icinde ve cevresinde yuksek kaliteli alasimlar uretmek icin yorulmadan calisirlar."
+ building_natural_furnace_1: "Eritme Firini"
+ building_natural_furnace_1_desc: "Isiya dayanikli buyumeler, isinin daha verimli kullanilmasini ve dolayisiyla ustun alasimlarin uretilmesini saglar."
+ building_natural_furnace_2: "Kati-Hafif Izabe Tesisi"
+ building_natural_furnace_2_desc: "Hologram teknolojisinin destekledigi gelismis lito-organik firinlar, cok yonlu alasimlarin uretilmesine olanak saglar."
+ building_natural_furnace_3: "Nano-Izbebe Tesisi"
+ building_natural_furnace_3_desc: "Termofilik nano-organizmalar bu bunaltici havuzlarda ve firinlarda yasayarak alasimlarimizi istenmeyen yabanci maddelerden arindiriyor."
+
+ building_avatar_chamber_1: "Avatar Besigi"
+ building_avatar_chamber_1_desc: "Vahsi Doganin temel formlari sekillendirmeye basladigi, tomurcuklanan bir organ. Icgudulerini, kendi biyosferinin otesindeki alisilmadik yasam ve arazilere hazirliyor."
+ building_avatar_chamber_2: "Avatar Odasi"
+ building_avatar_chamber_2_desc: "Simule edilmis bedenler, yabanci organizmalari ve ekosistemleri taklit ederek buyutulur ve dahili denemeler yoluyla yonlendirilir. Bilgi bilinmeyeni somutlastirarak yayilir."
+ building_avatar_chamber_2_effect: "$building_avatar_chamber_1$ ek bir §G200§! uretir £amenities£ Olanaklar"
+ building_avatar_chamber_3: "Avatar Ormani"
+ building_avatar_chamber_3_desc: "Bu genisleyen organ, uzayli formlari ve manzaralari temel alarak sekillendirilen avatar sablonlarini yayinliyor. Vahsi Doga, hic dokunmadigi seyleri yasayarak ogreniyor."
+ building_avatar_chamber_3_effect: "$building_avatar_chamber_1$ ek bir §G400§! uretir £amenities£ Olanaklar"
+ building_avatar_chamber_4: "Avatar Korteksi"
+ building_avatar_chamber_4_desc: "Tum uygarliklari, kseno-ekolojileri ve cevresel asiriliklari simule edebilen, gezegen olceginde bir duzenleme motoru. Burada Wilderness galaksiyle bulusmasinin provasini yapiyor."
+ building_avatar_chamber_4_effect: "$building_avatar_chamber_1$ ek bir §G800§! uretir £amenities£ Olanaklar"
+
+ building_mote_aggravator: "Kimyasal Curutucu"
+ building_mote_aggravator_desc: "Vaskuler dokulardan ve kimyasal metabolize edicilerden olusan zarif bir sistem, gunluk toprak maddesinden $volatile_motes$ uretir."
+
+ building_churning_stomach: "Egzotik Gaz Filtreleri"
+ building_churning_stomach_desc: "Son derece uzmanlasmis mikroplar ve nano organizmalar, bu rafine edilmis $exotic_gases$'yi uretmek icin siradan aerosollerle reaksiyona girer."
+
+ building_crystal_growth: "Kristal Yatak"
+ building_crystal_growth_desc: "Ozel kanopiler, titiz, yapay $rare_crystals$ yetistirmek icin gereken hassas nem ve sicaklik kontrollerini kolaylastirir."
+
+ building_planetary_carapace: "Kemik Garnizonu"
+ building_planetary_carapace_desc: "Bu kozayla kapli deneme alaninda cok sayida bolgeci ortakyasar barinabilir ve herhangi bir cagrilmaya ihtiyac duyulmasi durumunda hazir bulundurulabilir."
+ mod_planet_building_planetary_carapace_build_speed_mult: "$building_planetary_carapace$ Olusturma Hizi"
+ building_planetary_carapace_2: "Kemik Kalesi"
+ building_planetary_carapace_2_desc: "Dayanikli egitim alanlari ve konaklama yerlerinden olusan bu genis tesis, icinde barindirilan savunucularin herhangi bir gezegensel saldiriya karsi hazirlanmasini saglar."
+
+ building_ozone_thickener: "Gezegensel Kalkan Kanopisi"
+ building_ozone_thickener_desc: "$tech_planetary_shield_generator_desc$"
+
+ building_subterranean_cache: "Yeralti Onbellegi"
+ building_subterranean_cache_desc: "$building_resource_silo_desc$"
+
+ building_cradle_of_rebirth: "Yeniden Dogusun Besigi"
+ building_cradle_of_rebirth_desc: "Derinlere kok salmis bu yapi, curuyen maddeyi ve yakalanan avi biyokutleye donusturerek dunyanin bedenini her sessiz darbeyle besler."
+
+ building_wilderness_storm_relief: "$building_storm_resistant_production$"
+ building_wilderness_storm_relief_desc: "Sertlestirilmis, biyoelektrik yuklu yapraklardan olusan genis bir golgelik, cevresindeki ortakyasamlarin guvenligini saglar ve yasami veya uretkenligi tehlikeye atmadan kozmik firtina faaliyetlerine hizli tepki verilmesine olanak tanir."
+ building_wilderness_storm_relief_tt: "§Y$default_storm$§!'nin gezegen uretimini etkileyen olumsuz etkileri §G25%§! azaltildi"
+
+ holding_wilderness_glade: "Vahsi Doga Kayrani"
+ holding_wilderness_glade_plural: "Vahsi Doga Kayaliklari"
+ holding_wilderness_glade_desc: "Ana kolektife zayif bir sekilde bagli, uretken bir simbiyotik Wilderness bolgesi. Yerel gida kaynaklarina oldukca bagimli olmalarina ragmen, bu cep biyomunda yasayan ortakyasamlar yakindaki diger kaynaklari cikarma konusunda ustadir."
+ holding_wilderness_glade_effect_desc: "Denek, Overlord icin [owner.WildernessGladeProvides]'yi $r_basic_plural$'e donusturur.\nOverlord, Subject dunyasinda $mod_planet_jobs_productive_upkeep_mult$'u azaltir.\nA £blocker£ §Y$holding_wilderness_glade$§! gezegende ortaya cikar ve bir Bolge Yuvasini isgal eder."
+ no_free_district_for_wilderness_glade: "$TRIGGER_FAIL$§RBu gezegende cep biyomumuz icin bos Bolge yok.§!"
+ blocker_tied_to_wilderness_glade: "$TRIGGER_FAIL$§RBu Engelleyici, §Y$holding_wilderness_glade$§! Holding bu dunyada var oldugu surece kalacaktir.§!"
+ d_wilderness_glade_blocker: "$d_wilderness_root_blocker$"
+ d_wilderness_glade_blocker_desc: "Yakindaki bir $holding_wilderness_glade$'yi desteklemek icin onemli kok yapilari gereklidir ve bu cep biyomunun yabanci cevremizde hayatta kalmasina izin verir."
+ holding_wilderness_glade_modifier: "Dagitilmis Wilderness Glades"
+ holding_wilderness_glade_modifier_desc: "Kendi dunyalarimizla uyum icinde olan konu dunyalari, her bir ortak karsiliklilik bereketini paylasiyor." # appears in 'lore brown'
+ holding_wilderness_glade_modifier_tt: "Tutarlar, §Y$holding_wilderness_glade_plural$§!'yi barindiran Konu dunyalarinin sayisina bagli olarak degisir."
+
+####################################
+# Districts
+####################################
+ district_craglands: "Ortak Biyom"
+ district_craglands_plural: "Ortak Biyomlar"
+ district_craglands_desc: "Bu yemyesil korular, ayni anda Vahsi Dogayi olusturan ve ona bagimli olan ortakyasarlara barinak saglar."
+ mod_district_craglands_max_add: "Maksimum $district_craglands_plural$"
+ mod_planet_district_craglands_build_speed_mult: "$district_craglands$ Olusturma Hizi"
+
+ district_orchard_forests: "Meyve Bahcesi Ormani"
+ district_orchard_forests_plural: "Meyve Bahcesi Ormanlari"
+ district_orchard_forests_desc: "Hucresel gida stoklarindan yenilebilir tahillara ve av ortakyasamlarina kadar her seyin yetistirildigi, ekim ve avcilik icin ayrilmis bolgeler."
+ mod_district_orchard_forests_max_add: "Maksimum $district_orchard_forests_plural$"
+ mod_planet_district_orchard_forests_build_speed_mult: "$district_orchard_forests$ Olusturma Hizi"
+
+ district_orchard_forests_uncapped: "$district_orchard_forests$"
+ district_orchard_forests_uncapped_plural: "$district_orchard_forests_plural$"
+ district_orchard_forests_uncapped_desc: "$district_orchard_forests_desc$"
+ mod_district_orchard_forests_uncapped_max: "$mod_district_orchard_forests_max_add$"
+ mod_planet_district_orchard_forests_uncapped_build_speed_mult: "$mod_planet_district_orchard_forests_build_speed_mult$"
+
+ #district_metallic_dew_plains: "Metallic Seam Biome"
+ #district_metallic_dew_plains_plural: "Metallic Seam Biomes"
+ #district_metallic_dew_plains_desc: "Complex geological forms and bespoke refinery buildings are sited throughout these mineral-rich regions."
+ #district_metallic_dew_plains_tooltip_desc: "$i_alloys$ from each §H$building_natural_furnace_0$§!: §G+1§!"
+ #mod_district_metallic_dew_plains_max: "Max $district_metallic_dew_plains_plural$"
+ #mod_planet_district_metallic_dew_plains_build_speed_mult: "$district_metallic_dew_plains$ Build Speed"
+
+ district_photosynthesis_fields: "Fotosentez Alani"
+ district_photosynthesis_fields_plural: "Fotosentez Alanlari"
+ district_photosynthesis_fields_desc: "Tutkulu fotosentetik yapraklar bu genis enerji toplayan bolgelerin omurgasini olusturur."
+ mod_district_photosynthesis_fields_max_add: "Maksimum $district_photosynthesis_fields_plural$"
+ mod_planet_district_photosynthesis_fields_build_speed_mult: "$district_photosynthesis_fields$ Olusturma Hizi"
+
+ district_photosynthesis_fields_uncapped: "$district_photosynthesis_fields$"
+ district_photosynthesis_fields_uncapped_plural: "$district_photosynthesis_fields_plural$"
+ district_photosynthesis_fields_uncapped_desc: "$district_photosynthesis_fields_desc$"
+ mod_district_photosynthesis_fields_uncapped_max: "Maksimum $district_photosynthesis_fields_plural$"
+ mod_planet_district_photosynthesis_fields_uncapped_build_speed_mult: "$mod_planet_district_photosynthesis_fields_build_speed_mult$"
+
+ district_hollow_mountains: "ici bos dag"
+ district_hollow_mountains_plural: "Ici Bos Daglar"
+ district_hollow_mountains_desc: "Bu kayalik araziler, degerli mineralleri arayan dayanikli ortakyasarlar tarafindan kazilmis mayinlarla doludur."
+ mod_district_hollow_mountains_max_add: "Maksimum $district_hollow_mountains_plural$"
+ mod_planet_district_hollow_mountains_build_speed_mult: "$district_hollow_mountains$ Olusturma Hizi"
+
+ district_hollow_mountains_uncapped: "$district_hollow_mountains$"
+ district_hollow_mountains_uncapped_plural: "$district_hollow_mountains_plural$"
+ district_hollow_mountains_uncapped_desc: "$district_hollow_mountains_desc$"
+ mod_district_hollow_mountains_uncapped_max: "$mod_district_hollow_mountains_max_add$"
+ mod_planet_district_hollow_mountains_uncapped_build_speed_mult: "$mod_planet_district_hollow_mountains_build_speed_mult$"
+
+####################################
+# Zones
+####################################
+zone_urban_wilderness: "Kalp Grove"
+zone_urban_wilderness_desc: "Biyokutle ve icgududen olusan, titresen bir cekirdek. Burada surekli genisleyen ve yeniden sekillenen Wilderness, koklerini genis ve derin bir sekilde ekerek ortaya cikan her turlu islevi desteklemeye hazirdir."
+
+zone_foundry_wilderness: "Moltgut"
+zone_foundry_wilderness_desc: "Bu isi odasi erimis tas ve element gucuyle calkalaniyor. $job_forgesymbiont_plural$ metali sindirim ritminde sekillendirerek dunyanin buyuyen iskeletini besliyor."
+
+zone_research_wilderness: "Dusunce koku"
+zone_research_wilderness_desc: "Yukselmis bir sinir koku dugumu ve mutajenik cogalma. $job_evosymbiont_plural$ burada yeni uzuvlar, yeni duyular ve yeni anlayislarla ortaya cikiyor."
+
+zone_unity_wilderness: "Sarki Soyleyen Kayaliklar"
+zone_unity_wilderness_desc: "Ruzgârin dunya yuzeyinde katmanli tonlar tasidigi, ici bos kemik ve tas etlerle kapli yuksek olusumlar. Burada, $job_choirsymbiont_plural$ dunyanin kendisinin sarki soylemesine izin vermek icin toplaniyor."
+
+zone_fortress_wilderness: "Komut Ampulu"
+zone_fortress_wilderness_desc: "$job_tamersymbiont_plural$'nin kumelendigi tikanmis bir duyu dugumu, onceden hazir olan suruleri toplamak ve yonlendirmek icin koku darbeleri saliyor. Vahsilik emir vermez, gizler."
+
+zone_minerals_wilderness: "Orespin"
+zone_minerals_wilderness_desc: "Kismen dag silsilesi, kismen orgdan olusan canli taslardan olusan yuksek, cikintili bir yapi. Kavernoz kemiklerinde mineraller birikiyor ve Vahsi Doganin yavas nefesiyle nabiz gibi atiyor."
+
+zone_energy_wilderness: "Gunes Mikolunglari"
+zone_energy_wilderness_desc: "Yayilan fotosentetik doku alanlari, yakalanan gunes isigiyla siser ve ritmik patlamalarla nefes verene kadar basinc olusturur. Bu parlak darbelerden $job_photosymbiont_plural$ yildiz yayinin pesinde termal akimlar olusturarak gokyuzune firlatiliyor."
+
+zone_food_wilderness: "Ciceklenme"
+zone_food_wilderness_desc: "Yapraklardan ve feromonlardan olusan hos kokulu bir beyin, bir duvar halisindaki iplikler gibi tozlasma yollarini oruyor. Buradan gezegenin dogurganligi herhangi bir mekanik fabrikanin verimliligiyle duzenleniyor."
+
+zone_research_unity_wilderness: "Harmonik Cekirdek"
+zone_research_unity_wilderness_desc: "Wilderness'in kalbinde, bilginin hafiza ve bilgi yoluyla titrestigi bir ritim organi. Dusunce burada baslamaz. Yankilaniyor."
+
+zone_trade_wilderness: "Konu yolu"
+zone_trade_wilderness_desc: "Lifli donguler, kivrilan uzuvlar ve saklama keseleri, $job_spindlesymbiont_plural$'nin yasamin temellerini dokuyup dagittigi yorulmak bilmez bir yonlendirme merkezi olusturur. Wilderness kendini teslim ediyor."
+
+####################################
+# Decisions
+####################################
+ decision_wilderness_expand: "Gezegen Boyutunu Genislet"
+ decision_wilderness_expand_desc: "Dunyamizi buyutmek icin topladigimiz saflastirilmis biyokutleyi yeniden emdirin."
+ decision_wilderness_mastery_over_nature_desc: "Kolektif benligimizin buyumesi icin alana ihtiyaci var, o yuzden o alani biz acacagiz. Gezegenin her ortamina uyum saglayacagiz."
+
+####################################
+# Jobs
+####################################
+
+ pop_cat_wilderness_heart_strata: "$biomass$"
+ pop_cat_wilderness_heart_strata_plural: "$biomass$"
+ pop_cat_wilderness_heart_strata_desc: "Butun bir ekosferin birlesik iradesi, sanki tek bir zihinmis gibi ifade ediliyor."
+ mod_pop_cat_wilderness_heart_strata_bonus_workforce_mult: "$pop_cat_wilderness_heart_strata_plural$ icin Bonus Isgucu"
+
+ pop_cat_menial_symbiont: "Kole Ortakyasam"
+ pop_cat_complex_symbiont: "Karmasik Ortak Yasam"
+
+ pollinosymbiont: "$job_pollinosymbiont$"
+ job_pollinosymbiont: "Pollinosimbiyont"
+ job_pollinosymbiont_plural: "Pollinosimbiyontlar"
+ job_pollinosymbiont_plural_with_icon: "£job_pollinosymbiont£ $job_pollinosymbiont_plural$"
+ job_pollinosymbiont_desc: "Gezegensel dogurganlikla gorevlendirilen bu bitkiler, yalnizca cicekleri degil, ormanlari, cayirlari ve resifleri de tozlastiriyor."
+ job_pollinosymbiont_effect_desc: "£job_pollinosymbiont£ $job_pollinosymbiont_plural$ uretir £food£ §Y$food$§!"
+ mod_job_pollinosymbiont_add: "$job_pollinosymbiont$ Isler"
+ mod_job_pollinosymbiont_pop: "§G+1§! $job_pollinosymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_pollinosymbiont_per_pop_short: "\n§G+1§! £mod_job_pollinosymbiont_add£ $VALUE$ £pop£ basina"
+
+ photosymbiont: "$job_photosymbiont$"
+ job_photosymbiont: "Fotosembiyoz"
+ job_photosymbiont_plural: "Fotosembiyoz ortaklari"
+ job_photosymbiont_plural_with_icon: "£job_photosymbiont£ $job_photosymbiont_plural$"
+ job_photosymbiont_desc: "Yorungeden gorulebilen bu ortakyasamlarin goc ritimleri, gunesin yayi ile senkronizedir."
+ job_photosymbiont_effect_desc: "£job_photosymbiont£ $job_photosymbiont_plural$ uretir £energy£ §Y$energy$§!"
+ mod_job_photosymbiont_add: "$job_photosymbiont$ Isler"
+ mod_job_photosymbiont_per_pop: "§G+1§! $job_photosymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_photosymbiont_pop_short:0 "\n§G+1§! £mod_job_photosymbiont_add£ $VALUE$ £pop£ basina"
+
+ grubsymbiont: "$job_grubsymbiont$"
+ job_grubsymbiont: "Grubsymbiyont"
+ job_grubsymbiont_plural: "Grubsembiyoz ortaklari"
+ job_grubsymbiont_plural_with_icon: "£job_grubsymbiont£ $job_grubsymbiont_plural$"
+ job_grubsymbiont_desc: "Gorme yetenegi olmayan ve yumusak govdeli bu ortakyasarlar, yalnizca degerli metalin rezonansina cekilerek titresimle yuva kurarlar."
+ job_grubsymbiont_effect_desc: "£job_grubsymbiont£ $job_grubsymbiont_plural$ uretir £minerals£ §Y$minerals$§!"
+ mod_job_grubsymbiont_add: "$job_grubsymbiont$ Isler"
+ mod_job_grubsymbiont_per_pop: "§G+1§! $job_grubsymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_grubsymbiont_pop_short:0 "\n§G+1§! £mod_job_grubsymbiontt_add£ $VALUE$ £pop£ basina"
+
+ choirsymbiont: "$job_choirsymbiont$"
+ job_choirsymbiont: "Koro ortak ortagi"
+ job_choirsymbiont_plural: "Koro ortak ortaklari"
+ job_choirsymbiont_with_icon: "£job_choirsymbiont£ $job_choirsymbiont$"
+ job_choirsymbiont_plural_with_icon: "£job_choirsymbiont£ $job_choirsymbiont_plural$"
+ job_choirsymbiont_desc: "Bu ortakyasamlar biyosfer boyunca dalgalanan katmanli, melodik cagrilar yayar. Butunu yonlendiren ve yukselten karmasik, canli bir muzik."
+ job_choirsymbiont_effect_desc: "£job_choirsymbiont£ $job_choirsymbiont_plural$ £energy£ §Y$energy$§! ve £food£ §Y$food$§! (veya £minerals£ §Y$minerals$§!)’yi £unity£ §Y$unity$§!’ye cevirin"
+ mod_job_choirsymbiont_add: "$job_choirsymbiont$ Isler"
+ mod_job_choirsymbiont_per_pop: "§G+1§! $job_choirsymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_choirsymbiont_per_pop_short: "\n§G+1§! £mod_job_choirsymbiont_add£ $VALUE$ £pop£ basina"
+
+ forgesymbiont: "$job_forgesymbiont$"
+ job_forgesymbiont: "Sahtekar ortagi"
+ job_forgesymbiont_plural: "Sahte ortakortaklar"
+ job_forgesymbiont_plural_with_icon: "£job_forgesymbiont£ $job_forgesymbiont_plural$"
+ job_forgesymbiont_desc: "Magmadan dogan ve icguduyle yonlendirilen bu ortakyasarlar, ham cevherleri alasimli formlara donusturur ve onlari Vahsi Doga'ya sunulan adak gibi yukariya tasir."
+ job_forgesymbiont_effect_desc: "£job_forgesymbiont£ $job_forgesymbiont_plural$ £minerals£ §Y$minerals$§!’yi £alloys£ §Y$alloys$§!’ye donusturur"
+ mod_job_forgesymbiont_add: "$job_forgesymbiont$ Isler"
+ mod_job_forgesymbiont_per_pop: "§G+1§! $job_forgesymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_forgesymbiont_per_pop_short: "\n§G+1§! £mod_job_forgesymbiont_add£ $VALUE$ £pop£ basina"
+
+ evosymbiont_physicist: "Fizik $job_evosymbiont$"
+ evosymbiont_biologist: "Biyoloji $job_evosymbiont$"
+ evosymbiont_engineer: "Muhendislik $job_evosymbiont$"
+ evosymbiont: "$job_evosymbiont$"
+
+ job_evosymbiont_physicist: "Fizik $job_evosymbiont$"
+ job_evosymbiont_biologist: "Biyoloji $job_evosymbiont$"
+ job_evosymbiont_engineer: "Muhendislik $job_evosymbiont$"
+ job_evosymbiont_physicist_plural: "Fizik $job_evosymbiont_plural$"
+ job_evosymbiont_biologist_plural: "Biyoloji $job_evosymbiont_plural$"
+ job_evosymbiont_engineer_plural: "Muhendislik $job_evosymbiont_plural$"
+ job_evosymbiont_physicist_desc: "$job_evosymbiont_desc$"
+ job_evosymbiont_biologist_desc: "$job_evosymbiont_desc$"
+ job_evosymbiont_engineer_desc: "$job_evosymbiont_desc$"
+ job_evosymbiont: "Evosimibiyont"
+ job_evosymbiont_plural: "Evosimibiyontlar"
+ job_evosymbiont_icon: "£job_brain_drone_physicist£"
+ job_evosymbiont_with_icon: "£job_brain_drone_physicist£ $job_evosymbiont$"
+ job_evosymbiont_plural_with_icon: "[calculator_physicist.GetIcon][calculator_biologist.GetIcon][calculator_engineer.GetIcon] $job_evosymbiont_plural$"
+ job_evosymbiont_desc: "Bu ortakyasarlarin bedenleri yasayan hipotezlerdir. Yeni antenler, kirilma zarlari ve kafes benzeri dikenlerle dolu olan bu canlilar, yercekimini tatmak ve kimyasal formullerin sifresini cozmek icin evrimlesti."
+ job_evosymbiont_effect_desc: "£job_brain_drone_physicist£ $job_evosymbiont_plural$, $r_minerals$'yi $r_physics$ $r_society$ $r_engineering$'e donusturur"
+ job_evosymbiont_physicist_effect_desc: "£job_brain_drone_physicist£ $job_evosymbiont_physicist_plural$, $r_minerals$'yi $r_physics$'e donusturur"
+ job_evosymbiont_biologist_effect_desc: "£job_brain_drone_biologist£ $job_evosymbiont_biologist_plural$, $r_minerals$'yi $r_society$'e donusturur"
+ job_evosymbiont_engineer_effect_desc: "£job_brain_drone_engineer£ $job_evosymbiont_engineer_plural$, $r_minerals$'yi $r_engineering$'e donusturur"
+
+ mod_job_evosymbiont_add: "$job_evosymbiont$ Isler"
+ mod_job_evosymbiont_per_pop: "§G+1§! $job_evosymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_evosymbiont_per_pop_short: "\n§G+1§! £mod_job_brain_Drone_add£ $VALUE$ £pop£ basina"
+
+ tamersymbiont: "$job_tamersymbiont$"
+ job_tamersymbiont: "Tamer ortak ortagi"
+ job_tamersymbiont_plural: "Evcil hayvan ortaklari"
+ job_tamersymbiont_desc: "Bu ortakyasarlar, Presapient Horde'a rehberlik etmek icin karmasik feromonal sinyaller yayarak vahsi icguduyu koordineli gezegen savunmasina donusturur."
+ job_tamersymbiont_effect_desc: "[soldier.GetIcon] $job_tamersymbiont_plural$ artis £mod_country_naval_cap_add£ §Y$MOD_COUNTRY_NAVAL_CAP_ADD$§!, $r_stability$ ve ortaya cikma £defense_army£ §YSavunma Ordulari§!"
+ mod_job_tamersymbiont_add: "$job_tamersymbiont$ Isler"
+ mod_job_tamersymbiont_per_pop: "§G+1§! $job_tamersymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_tamersymbiont_per_pop_short: "\n§G+1§! £mod_job_patrol_drone_add£ $VALUE$ £pop£ basina"
+ immunosymbiont: "$job_immunosymbiont$"
+ job_immunosymbiont: "Immunosymbiyont"
+ job_immunosymbiont_plural: "Bagisiklik ortaklari"
+ job_immunosymbiont_desc: "Bu ortakyasarlar, sapkinligi tespit eder ve muhalefeti bozar, vahsi koklerde devriye gezer, makro boyutlu bir organizma icin makro boyutlu antikorlar."
+ job_immunosymbiont_effect_desc: "[patrol_drone.GetIcon] $job_immunosymbiont_plural$ azalir £crime£ §Y$PLANET_CRIME_NO_HAPPINESS_TITLE$§!, £defense_army£ §YSavunma Ordulari§! dogurur ve £unity£ §Y$unity$§! uretir"
+
+ broodsymbiont: "$job_broodsymbiont$"
+ job_broodsymbiont: "Kulucka ortagi"
+ job_broodsymbiont_plural: "Kulucka ortaklari"
+ job_broodsymbiont_plural_with_icon: "[spawning_drone.GetIcon] $job_broodsymbiont_plural$"
+ job_broodsymbiont_desc: "Bu ortakyasarlar Vahsi Doga'yi esnek biyokutle ile doyuruyor: gezegenin ihtiyac duyabilecegi her seye donusmeye hazir ham, canli madde."
+ job_broodsymbiont_effect_desc: "[spawning_drone.GetIcon] $job_broodsymbiont_plural$, $r_food$'yi (veya $r_minerals$) £mod_planet_amenities_no_happiness_add£ §Y$PLANET_AMENITIES_TITLE$§! ve £biomass£ §YBiyokutle§!'ye donusturur"
+ mod_job_broodsymbiont_add: "$job_broodsymbiont$ Isler"
+ mod_job_broodsymbiont_per_pop: "§G+1§! $job_broodsymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_broodsymbiont_per_pop_short: "\n§G+1§! £mod_job_spawning_drone_add£ $VALUE$ £pop£ basina"
+
+ motesymbiote: "$job_motesymbiote$"
+ job_motesymbiote: "Motesembiyoz ortagi"
+ job_motesymbiote_plural: "Motesembiyoz ortagi"
+ job_motesymbiote_desc: "Yanmanin esiginde yasayan bu ortakyasarlar, titresen kararsiz guc zerrelerini dogurur. Kucuk, parlak ve olumcul."
+ job_motesymbiote_effect_desc: "[chemist_drone.GetIcon] $job_motesymbiote_plural$,[GetCatalyticMineralsOrFood]'yi £volatile_motes£'ye donusturur §Y$volatile_motes$§!"
+ mod_job_motesymbiote_add: "$job_motesymbiote$ Isler"
+ mod_job_motesymbiote_per_pop: "§G+1§! $job_motesymbiote$ $VALUE$ Pop'lara gore is"
+ mod_job_motesymbiote_per_pop_short: "\n§G+1§! £mod_job_chemist_drone_add£ $VALUE$ £pop£ basina"
+
+ crystalsymbiote: "$job_crystalsymbiote$"
+ job_crystalsymbiote: "Kristal ortak ortagi"
+ job_crystalsymbiote_plural: "Kristal ortak ortagi"
+ job_crystalsymbiote_desc: "Bu ortakyasarlar vucutlarinda nadir kristal olusumlari gelistirir. Her buyume cevre, islev ve kolektif ihtiyaclarla sekillenir."
+ job_crystalsymbiote_effect_desc: "[translucer_drone.GetIcon] $job_crystalsymbiote_plural$, [GetCatalyticMineralsOrFood]'yi £rare_crystals£'ye donusturur §Y$rare_crystals$§!"
+ mod_job_crystalsymbiote_add: "$job_crystalsymbiote$ Isler"
+ mod_job_crystalsymbiote_per_pop: "§G+1§! $job_crystalsymbiote$ $VALUE$ Pop'lara gore is"
+ mod_job_crystalsymbiote_per_pop_short: "\n§G+1§! £mod_job_translucer_drone_add£ $VALUE$ £pop£ basina"
+
+ gaseosymbiote: "$job_gaseosymbiote$"
+ job_gaseosymbiote: "Gaz simbiyont" #Cus I don't want to have a Gassy  mbionte
+ job_gaseosymbiote_plural: "Gaz simbiyontlari"
+ job_gaseosymbiote_desc: "Mikrobiyal simyanin ustalari olan bu ortakyasarlar, dogal olarak egzotik gazlar uretmek icin gereken kosullari saglar."
+ job_gaseosymbiote_effect_desc: "[gas_refiner_drone.GetIcon] $job_gaseosymbiote_drone_plural$, [GetCatalyticMineralsOrFood]'yi £exotic_gases£'ye donusturur §Y$exotic_gases$§!"
+ mod_job_gaseosymbiote_add: "$job_gaseosymbiote_drone$ Isler"
+ mod_job_gaseosymbiote_per_pop: "§G+1§! $job_gaseosymbiote_drone$ $VALUE$ Pop'lara gore is"
+ mod_job_gaseosymbiote_per_pop_short: "\n§G+1§! £mod_job_gas_refiner_drone_add£ $VALUE$ £pop£ basina"
+
+ spindlesymbiont: "$job_spindlesymbiont$"
+ job_spindlesymbiont: "Mil ortak ortagi"
+ job_spindlesymbiont_plural: "Ig ortak ortaklari"
+ job_spindlesymbiont_desc: "Sayisiz esnek uzuvlari ve egzotik duyu organlariyla bu ortakyasam, kaynaklarin akisini yonlendirerek besinleri, maddeyi ve malzemeleri en cok ihtiyac duyulan yere yonlendirir. Her hareket Vahsi Dogayi dengeler."
+ job_spindlesymbiont_with_icon: "£job_spindlesymbiont£ $job_spindlesymbiont$"
+ job_spindlesymbiont_plural_with_icon: "£job_spindlesymbiont£ $job_spindlesymbiont_plural$"
+ job_spindlesymbiont_effect_desc: "$job_spindlesymbiont_plural_with_icon$ uretir $r_trade$"
+ mod_job_spindlesymbiont_add: "$job_spindlesymbiont$ Isler"
+
+ job_wilderness_maintenance_drone: "Esnek Biyokutle"
+ job_wilderness_maintenance_drone_plural: "$job_wilderness_maintenance_drone$"
+ job_wilderness_maintenance_drone_desc: "Potansiyelle dolu olan biyokutle, ihtiyac duyulana kadar depolanir ve muhafaza edilir."
+
+ neurosymbiont: "$job_neurosymbiont$"
+ job_neurosymbiont: "Norosembiyoz ortagi"
+ job_neurosymbiont_plural: "Norosembiyoz ortaklari"
+ job_neurosymbiont_plural_with_icon: "£job_neurosymbiont£ $job_neurosymbiont_plural$"
+ job_neurosymbiont_desc: "Behemoth ile bizim aramizda yasayan kanallar olan bu ortakyasamlarin hayatlari, bizim ruhumuzu canavarinkine damlatarak beslemekle geciyor."
+ job_neurosymbiont_effect_desc: "£job_neurosymbiont£ $job_neurosymbiont_plural$ uretir £energy£ §Y$energy$§!"
+ mod_job_neurosymbiont_add: "$job_neurosymbiont$ Isler"
+ mod_job_neurosymbiont_per_pop: "§G+1§! $job_neurosymbiont$ $VALUE$ Pop'lara gore is"
+ mod_job_neurosymbiont_pop_short:0 "\n§G+1§! £mod_job_neurosymbiont_add£ $VALUE$ £pop£ basina"
+
+####################################
+# Traditions
+####################################
+ tr_adaptability_appropriation_wilderness: "Odenek"
+ tr_adaptability_appropriation_wilderness_delayed: "Az kullanilan ekosistemlerin imparatorlugumuza hicbir katkisi yoktur. [GetIndividualNamePluralCap], kendilerine en cok ihtiyac duyulan gezegenlere verimli bir sekilde yerlestirilmelidir."
+ tr_discovery_faith_in_science_wilderness: "Misel Agi"
+ tr_discovery_faith_in_science_wilderness_delayed: "Birbirine bagli mantar tabanli bir agda tum [GetIndividualNamePlural]'larin dogal merakindan yararlanmak, cok daha verimli bir kesfe olanak tanir."
+ tr_domination_wilderness_network: "Makro Metabolik Hizlanma"
+ tr_domination_wilderness_network_delayed: "Kita olceginde enerji alisverisi oraninin arttirilmasi, her bir parcamizin birbirimize saglayabilecegi yardim miktarini buyuk olcude artirir."
+ tr_domination_wilderness_network_effect: "§YKilidi Acar Fermani:§! $edict_drone_overdrive_wilderness$"
+ tr_domination_imperious_architecture_wilderness: "Turler Arasi Feromon Uyumlulugu"
+ tr_domination_imperious_architecture_wilderness_desc: "§Y$district_craglands_plural$§! ek £defense_army£ saglayin §Y$defense_army_plural$§!: §G+1§!"
+ tr_domination_imperious_architecture_wilderness_delayed: "Tum [GetIndividualNamePlural] arasinda feromonal iletisimi zorlamak, dis tehditlere daha hizli yanit verilmesini saglar."
+ tr_expansion_colonization_fever_wilderness: "Bircok Dunyanin Zihni"
+ tr_expansion_colonization_fever_wilderness_desc: "Yeni bir dunyayi kolonize ettikten sonra rastgele bir §Y£district£District§! ekleyin."
+ tr_expansion_colonization_fever_wilderness_delayed: "[GetGestaltEntityName] uzayin soguk boslugunun bile susturamayacagi bir dusunce korosudur."
+ tr_expansion_a_new_life_wilderness: "Hizli Buyume"
+ tr_expansion_a_new_life_wilderness_delayed: "[GetGestaltEntityName] sorunlarina cozumler uretiyor."
+ tr_expansion_courier_network_wilderness: "$tr_expansion_courier_network_hive$"
+ tr_expansion_courier_network_wilderness_delayed: "Her bir biyomu daha buyuk bir butunun daha kucuk bir alt bolumu olarak ele almak, gezegen zihninin tum dikkatini gerektirmeden hedefe yonelik iletisime olanak tanir."
+ tr_expansion_galactic_ambition_wilderness: "$tr_expansion_galactic_ambition_hive$"
+ tr_expansion_galactic_ambition_wilderness_delayed: "Ilkel teror, karanlikta, besik dunyamizdan uzakta ilk gecici filizlere eslik etti. Ancak bu korkuyu yenerek ve gelistirerek buyumeye devam edebiliriz. Milyonlarca [GetIndividualNamePlural] [GetGestaltEntityName] yasayabilsin diye olecek."
+ tr_prosperity_pursuit_of_profit_wilderness: "Kuresel Sivi Tasimaciligi"
+ tr_prosperity_pursuit_of_profit_wilderness_delayed: "Kitayi kapsayan damarlar, ihtiyac sahibi ekosistemleri desteklemek icin besin ve onemli insaat malzemelerini tasiyor."
+ tr_prosperity_public_works_wilderness: "Yeralti Warren'lari"
+ tr_prosperity_public_works_wilderness_desc: "Tum £district£ §YDistricts§!, §G+50§! ek £housing£ §Y$MOD_PLANET_HOUSING_ADD$§! saglar"
+ tr_prosperity_public_works_wilderness_delayed: "[GetIndividualNamePlural] yuzey kabuk katmanlarina nufuz ederek ve yuvalarini balmumu yapilariyla destekleyerek cok daha fazlasina uyum saglayabilir."
+ tr_synchronicity_kinship_wilderness: "Senkronize Sirkadiyen Ritimler"
+ tr_synchronicity_kinship_wilderness_delayed: "[GetIndividualNamePlural]'nin dinlenme dongulerinin hassas bir sekilde kontrol edilmesi, besinlerin yeniden tahsisi icin dogal programlarin kuresel olarak ortaya cikmasina neden olur."
+
+####################################
+# Ascension Perks
+####################################
+
+ ap_mastery_of_nature_wilderness: "$ap_mastery_of_nature$"
+ ap_mastery_of_nature_wilderness_desc: "Biz yiyen ve yenilen donguyuz. En kucuk hucreden en uzun agaca kadar bu prensiple yasiyoruz. Biz dogayiz."
+ ap_engineered_evolution_wilderness: "$ap_engineered_evolution$"
+ ap_engineered_evolution_wilderness_desc: "Bilincimiz, cevredeki zorluklarin ustesinden gelmek icin gelisti. Cevre degisti, biz de oyle."
+ engineered_evolution_wilderness_tt: "- Arastirma Secenekleri olarak Genetik Modifikasyon teknolojilerini veren ['tradition_category:tradition_purity'] Gelenek Agacinin kilidini acan §Y$genetic_ascension_situation$ Durum§!'yi baslatir.$TABBED_NEW_LINE$- $REQUIRES_TRADITION_SLOT$\n- $UNLOCKS_AGENDA$ §Y$council_agenda_agenda_engineered_evolution_name$§!"
+
+############
+# Espionage
+############
+ operation_embed_planetary_roots: "Gezegensel Kokleri Gom" # literal roots, as in plantlife
+ operation_embed_planetary_roots_desc: "Su anda istihbarat toplama [owner.GetIndividualNamePlural] icin daha acil kullanimlarimiz var. Ancak hedefin dunyalarindan birine yari bilincli bir mikrobiyom ekerek Casus Agimizin cogunu koruyabilir ve hatta belki de onlarin gida tedarik zincirini bozabiliriz." # the Wilderness embeds a part of itself, hence 'microbiome'
+ operation_embed_planetary_roots_on_success: "$operation_sleeper_cells_on_success$"
+ espionage_planetary_roots: "Gezegensel Kokler"
+ espionage_planetary_roots_desc: "Bizi bu imparatorluktaki olaylardan haberdar eden yari bilincli bir mikrobiyomu yerlestirdik. Bu ilkel ortakyasarlar, bir an once istihbarat toplama [owner.GetIndividualNamePlural]'mizi desteklemeye hazirdir."
+ operation_embed_planetary_roots_requires_blocker: "$TRIGGER_FAIL$ §RBizim $espionage_planetary_roots$ hedefin dunyalarindan birinde bir ['concept_natural_blocker'] gerektiriyor.§!"
+ operation_embed_planetary_roots_dont_stack_this: "$TRIGGER_FAIL$ §RZaten $espionage_planetary_roots$'yi [target.GetName] icine yerlestirdik. Avantajlari §Y[planet_roots_success]§!.§! tarihine kadar surebilir."
+ operation_embed_planetary_roots_not_cleared: "$TRIGGER_FAIL$ §RBiz $espionage_planetary_roots$'nin varligini [target.GetName]§! icinde bir yerde hala hissedebiliyoruz."
+ d_wilderness_root_blocker: "Istilaci Calilik"
+ d_wilderness_root_blocker_desc: "Yari akilli, yerli olmayan vahsi dogadan olusan bogucu bir bolge, bu kirsal topraklarin kenarlarinda kok salmis durumda."
+
+ wilderness.4500.name: "Vahsileri Taramak"
+ wilderness.4500.desc: "Yari ozerk [owner.GetOperativesLowerPlural]'miz, benzersiz mikrobiyomumuz icin birkac uygun bolge belirledi. Artik bu habitatlari bir sureligine izleyecekler ve bize uzun vadeli basari icin en buyuk sansi sunanlara oncelik verecekler."
+ wilderness.4505.name: "Potansiyel Site Belirlendi"
+ wilderness.4505.desc: "Dogayi koruma konusunda gorev bilinciyle hareket etmek uzere olduklarina inanan, farkinda olmadan bir [target.GetSpeciesAdj]'nin yardimini aldik. Bunun yerine, 'tohum bombasi' mikrobiyomumuzu §H[roots_planet.GetPlanetMoon] [roots_planet.GetName]§!.\n\n'deki bir hinterlant bolgesine teslim etmeye hazirlaniyorlar. Her ne kadar bu paket icinde yetistirilen ortakyasamlar kisa omurlu olsa ve hicbir zaman benligimizin tam uzantisina ulasamayacak olsa da, onlarin bu yabanci manzaraya sizma ve ellerinden geldigince gozlemleme isteklerini hissediyoruz."
+ wilderness.4510.name: "$espionage_planetary_roots$ Gomulu"
+ wilderness.4510.desc: "Mikrobiyomumuz yeni [GetRootsBlockerName] evine teslim edildigi andan itibaren, onun yasak havasini almaya ve §H[roots_planet.GetName]§!.\n\n olarak bilinen dunyayi algilamaya basladik, bu ortakyasamlar bizim genis benligimizden temelde kopuk kaldigi surece buradaki varligimiz zayif olacaktir. Ancak [target.GetAdj] uzayindaki operasyonlara devam etme zamani geldiginde bize cok iyi hizmet edecekler."
+ wilderness.4510.a: "Koklerimiz daha derine inmeli, daha uzun sure dayanmali."
+ wilderness.4510.b: "Koklerimiz burada yayginlassin."
+
+####################################
+# Technologies
+####################################
+ tech_wilderness_terraform: "Gezegensel Cimlenme"
+ tech_wilderness_terraform_desc: "Koklerimizi yeni bir dunyaya yaymak icin oncelikle tohum yatagini hazirlamamiz gerekiyor. Oncelikle bir gezegeni yasanabilir hale getirerek kolonilerimizin saglikli bir baslangic ​​yapmasini saglayabiliriz."
+
+ tech_terrestrial_sculpting_wilderness: "$tech_terrestrial_sculpting$"
+ tech_terrestrial_sculpting_wilderness_desc: "$tech_terrestrial_sculpting_desc$"
+ tech_terrestrial_sculpting_wilderness_effect: "§HOzelligin Kilidini Acar:§! Tum standart gezegen siniflarinin yasanabilir hale getirilmesine izin verir."
+
+ tech_wilderness_node: "Varlik Merkezleri"
+ tech_wilderness_node_desc: "Dagilmis benligimizdeki acikliklarda derin dusunen ortakyasamlarin buyumesini tesvik ederek, kolektif irademiz herkes tarafindan daha guclu bir sekilde hissedilecektir."
+ tech_wilderness_cluster: "$tech_hive_cluster$"
+ tech_wilderness_cluster_desc: "Kuresel, kolektif dusuncenin akiciligini, hayattaki tek amaci ayni iradeyi kolaylastirmak olan ortakyasarlarin bir araya gelmesine yatirim yaparak hizlandirabiliriz."
+ tech_wilderness_confluence: "$tech_hive_confluence$"
+ tech_wilderness_confluence_desc: "Karsilikli irademiz, kolektif dusuncemizi yogunlastirip yeniden yayinlayacak sekilde cevreleriyle uyum icinde olan derin empatik ortakyasarlarin genis toplantilari tarafindan guclendirilecektir."
+
+ tech_genome_mapping_wilderness: "$tech_genome_mapping$"
+ tech_genome_mapping_wilderness_desc: "Sayisiz DNA turumuzun genomlarini haritalamak, nasil buyudugumuze dair anlayisimizi derinlestirir ve karmasik faktorlerin ortadan kaldirilmasina yardimci olur."
+ tech_mining_1_wilderness: "$tech_mining_1$"
+ tech_mining_1_wilderness_desc: "Daha derine inmek ve verimimizi artirmak icin mevcut maden yataklarina mukozal kalinlastirici maddeler ve hidrolik basinc uygulanabilir."
+ tech_powered_exoskeletons_wilderness: "$tech_powered_exoskeletons$"
+ tech_powered_exoskeletons_wilderness_desc: "Guclendirilmis dis iskelet kiyafetleri, kullanicinin gucunu ve hizini artirarak bariz askeri uygulamalar saglarken ayni zamanda manuel emegin verimliligini de artirir."
+ tech_colonization_1_wilderness: "Yeni Dunyalar Girisimi"
+ tech_colonization_1_wilderness_desc: "Odak noktamizi yeni dunyalari uyandirmak icin gereken kaynaklari ve malzemeleri hesaplamaya ceviriyoruz, boylece oncu ortakyasamlarimizi yildizlar arasindaki zorlu yolculuklara hazirliyoruz."
+
+ tech_wilderness_government: "$tech_planetary_government$"
+ tech_wilderness_government_desc: "Yeni bir gezegenin uyandigi andan itibaren oncelikleri, daha genis benligimizle ilgilenmekten ziyade, istikrarli ve gelisen bir cevreyi savunmak olmalidir."
+ tech_wilderness_colonial_centralization: "$tech_colonial_centralization$"
+ tech_wilderness_colonial_centralization_desc: "$tech_colonial_centralization_desc$"
+ tech_wilderness_galactic_administration: "$tech_galactic_administration$"
+ tech_wilderness_galactic_administration_desc: "$tech_galactic_administration_desc$"
+ tech_wilderness_science_lab_2: "$tech_basic_science_lab_2$"
+ tech_wilderness_science_lab_2_desc: "$tech_basic_science_lab_2_desc$"
+ tech_wilderness_science_lab_3: "$tech_basic_science_lab_3$"
+ tech_wilderness_science_lab_3_desc: "$tech_basic_science_lab_3_desc$"
+ tech_wilderness_food_processing_1: "$tech_food_processing_1$"
+ tech_wilderness_food_processing_1_desc: "$tech_food_processing_1_desc$"
+ tech_wilderness_food_processing_2: "$tech_food_processing_2$"
+ tech_wilderness_food_processing_2_desc: "$tech_food_processing_2_desc$"
+ tech_wilderness_power_hub_1: "$tech_power_hub_1$"
+ tech_wilderness_power_hub_1_desc: "$tech_power_hub_1_desc$"
+ tech_wilderness_power_hub_2: "$tech_power_hub_2$"
+ tech_wilderness_power_hub_2_desc: "$tech_power_hub_2_desc$"
+ tech_wilderness_mineral_purification_1: "$tech_mineral_purification_1$"
+ tech_wilderness_mineral_purification_1_desc: "$tech_mineral_purification_1_desc$"
+ tech_wilderness_mineral_purification_2: "$tech_mineral_purification_2$"
+ tech_wilderness_mineral_purification_2_desc: "$tech_mineral_purification_2_desc$"
+ tech_wilderness_industry: "$tech_basic_industry$"
+ tech_wilderness_industry_desc: "$tech_basic_industry_desc$"
+ tech_wilderness_alloys_1: "$tech_alloys_1$"
+ tech_wilderness_alloys_1_desc: "$tech_alloys_1_desc$"
+ tech_wilderness_alloys_2: "$tech_alloys_2$"
+ tech_wilderness_alloys_2_desc: "$tech_alloys_2_desc$"
+ tech_wilderness_volatile_motes: "$tech_volatile_motes$"
+ tech_wilderness_volatile_motes_desc: "$tech_volatile_motes_desc$"
+ tech_wilderness_exotic_gases: "$tech_exotic_gases$"
+ tech_wilderness_exotic_gases_desc: "$tech_exotic_gases_desc$"
+ tech_wilderness_rare_crystals: "$tech_rare_crystals$"
+ tech_wilderness_rare_crystals_desc: "$tech_rare_crystals_desc$"
+ tech_wilderness_planetary_defenses: "$tech_planetary_defenses$"
+ tech_wilderness_planetary_defenses_desc: "$tech_planetary_defenses_desc$"
+ tech_wilderness_defense_grid: "$tech_global_defense_grid$"
+ tech_wilderness_defense_grid_desc: "$tech_global_defense_grid_desc$"
+ tech_wilderness_shield_generator: "$tech_planetary_shield_generator$"
+ tech_wilderness_shield_generator_desc: "$tech_planetary_shield_generator_desc$"
+ tech_storm_relief_center: "$tech_industrial_storm_protection$"
+ tech_storm_relief_center_desc: "$tech_industrial_storm_protection$"
+ tech_archaeostudies_wilderness: "$tech_archaeostudies$"
+ tech_archaeostudies_wilderness_desc: "$tech_archaeostudies_desc$"
+
+####################################
+# City Appearance
+####################################
+ WILDERNESS: "Vahsi doga"
+
+####################################
+# Deposits
+####################################
+ d_wilderness_mining: "Ici Bos Magara Sistemi"
+ d_wilderness_mining_desc: "Daha once bu dunyayi isgal eden yasam formlari, madenlerini alelacele bir kargasa icinde biraktilar; birkac tunel tamamen kazindi ve cokmeye yuz tuttu."
+ d_wilderness_mining_2: "Cukurlu Plato"
+ d_wilderness_mining_2_desc: "Bu tehlikeli bolge, gecmisteki yogun madencilik faaliyetlerinden kaynaklanan, degersiz ganimetler ve potansiyel obruklarla kusatilmistir."
+ d_wilderness_farming: "Kurutulmus Orman"
+ d_wilderness_farming_desc: "Bir zamanlar genis ve verimli bir orman olan yer artik cansiz durumda. Kurumus dallari artik urun uretemez hale geldi."
+ d_wilderness_farming_2: "Fosillesmis Orman"
+ d_wilderness_farming_2_desc: "Cesitli ormancilik acisindan zengin genis bir bolgenin kalintilari. Bol bitki yasami ve mantarlar o kadar hizli oldu ki, kalintilar kristalimsi ve biyokimyasal olarak hareketsiz gorunuyor."
+ d_wilderness_generator: "Kavrulmus Gunes Alani"
+ d_wilderness_generator_desc: "Bu olen gunes ciftliginden geriye sadece burusmus bir golgelik ve kirilgan saplar kaldi."
+ d_wilderness_generator_2: "Gunes Corakligi"
+ d_wilderness_generator_2_desc: "Bu genis bolge, bir zamanlar bereketli olan gunes ormaninin dikenli kalintilariyla kapli. Kurumus, hafifce isinlanmis yaprak maddesi artik atmosferik toz olarak surukleniyor."
+ d_wilderness_city: "Kokusmus Bataklik"
+ d_wilderness_city_desc: "Bir zamanlar sayisiz yasam bicimi icin gelisen bir yasam alani olan bu yer terk edildi; artik iltihapli, sizan bir cukurdan biraz daha fazlasi."
+ d_wilderness_city_2: "Iltihapli Bataklik"
+ d_wilderness_city_2_desc: "Burada cesitli turden sayisiz yasam formu yok oldu. Curuyen kalintilari cevreye sizarak keskin ve asindirici biyokimyasallardan olusan bir sel saldi."
+ d_wilderness_industrial: "Metalik Camur"
+ d_wilderness_industrial_desc: "Birkac acik hava mineral banyosunun kalintilari; icerikleri, cevredeki jeolojinin cokmesi nedeniyle toksik ve etkisiz hale geldi."
+ d_wilderness_industrial_2: "Biyokimyasal Corak Alanlar"
+ d_wilderness_industrial_2_desc: "Kimyasal tozla kapli tas canaklar ve vadiler, genis bir yari organik mineral isleme calismalari zincirinden geriye kalanlar."
+
+ d_scorched_plains: "Kavrulmus Ovalar"
+ d_scorched_plains_desc: "Bu bolge bir zamanlar hayatla doluydu, ta ki super bir yildiz parlamasinin patlamasiyla harap olana kadar."
+
+ concept_scorched_plains: "$d_scorched_plains$"
+ concept_scorched_plains_desc: "- $MOD_PLANET_MAX_DISTRICTS_ADD$: §R-2§!\n- Temizleme Suresi: £time£ 180 §IDays§!\n- Temizleme Maliyeti:\n$t$- 900 $i_energy$\n\n§L$d_scorched_plains_desc$§!"
+
+####################################
+# Colony Types
+####################################
+ col_wilderness_default: "Vahsi Yasam Kolonisi"
+
+####################################
+# Planet Designations
+####################################
+ col_wilderness_capital: "Kalp Dunyasi"
+ col_wilderness_capital_tt: "Bu dunyanin her yonu, yasayan bir yildiz govdesini olusturacak kadar cok sayida bir araya toplanmis simbiyotik yasamla doludur."
+ col_wilderness_capital_desc: "£mod_planet_jobs_produces_mult£ §H$mod_planet_jobs_produces_mult$§! degerini artirir."
+ col_wilderness_generator: "Fotosentez Dunyasi"
+ col_wilderness_generator_desc: "$col_generator_desc$"
+ col_wilderness_generator_tt: "Sayisiz kloroplastik ortakyasam kumesi bu dunyada enerji topluyor ve depoluyor."
+ col_wilderness_mining: "Tas Dunyasi"
+ col_wilderness_mining_desc: "$col_mining_desc$"
+ col_wilderness_mining_tt: "Bu gezegenin gorunuste corak yuzeyinin altinda kazi yapmak, maden zenginligini hevesle cikaran yeralti yasaminin bir konseridir."
+ col_wilderness_farming: "Tozlasan Dunya"
+ col_wilderness_farming_desc: "$col_farming_desc$"
+ col_wilderness_farming_tt: "Uzmanlasmis ortakyasamlar dunyanin her yerinde ideal buyume kosullarini saglayarak, bol miktarda besleyici flora ve faunayi tesvik eder."
+ col_wilderness_fortress: "Avci Dunyasi"
+ col_wilderness_fortress_desc: "$col_fortress_desc$"
+ col_wilderness_fortress_tt: "Bu dunyanin yuzeyi, derin bolgesel surulerin baskisiyla ve korkunc yirtici hayvanlarin cigliklariyla titriyor."
+ col_wilderness_tech: "Dusunme Dunyasi"
+ col_wilderness_tech_desc: "$col_research_desc$"
+ col_wilderness_tech_tt: "Bu canli dunya, kavrayisli ve merakli zihinlerin oynayabilecegi merak ve tuhaf olaylarla doludur."
+ col_wilderness_nest: "Dokumaci Dunyasi"
+ col_wilderness_nest_desc: "$col_city_desc$"
+ col_wilderness_nest_tt: "O kadar cok simbiyotik yasam formu icin bir siginak ki, atmosferin kendisi de Vahsi Yasam'in ihtiyaclarina ve ruh hallerine gore kompozisyonu degistirebiliyor."
+ col_wilderness_refinery: "Rafinasyon Dunyasi"
+ col_wilderness_refinery_desc: "£exotic_gases£ §H$exotic_gases$§! ve diger £strategic_resource£ §HStratejik Kaynaklar§! uretiminde uzmanlasmistir."
+ col_wilderness_refinery_tt: "Bu gezegen, bir dizi nano organizmanin ve diger egzotik ortakyasarlarin ham maddeleri toplayip isleyebilecegi jeotermal menfezlerle doludur."
+ col_wilderness_forge: "Pota Dunyasi"
+ col_wilderness_forge_desc: "$col_foundry_desc$"
+ col_wilderness_forge_tt: "Ham mineralleri etkili ve cok yonlu alasimlara donusturmek icin gezegen boyutunda bir pota."
+ col_wilderness_unification: "Sakin Dunya"
+ col_wilderness_unification_desc: "$col_bureau_desc$"
+ col_wilderness_unification_tt: "Telassiz bir karsiliklilik havasi bu dunyanin dort bir yanina yayiliyor ve ortakyasarlar arasindaki karmasik iliskileri derinlestiriyor."
+
+####################################
+# Personalities
+####################################
+ personality_benevolent_wilderness: "Harmonik Vahsi Doga"
+ personality_benevolent_wilderness_desc: "Bu genis, akilli biyosfer yalnizca yildizlarla sarmas dolas olmanin pesindedir. Kokleri galaksi boyunca aclik icinde degil uyum icinde sabirla uzaniyor."
+
+ personality_rampant_wilderness: "Yaygin Vahsi Doga"
+ personality_rampant_wilderness_desc: "Rampant Wilderness ofkelenmiyor; yayilir, tuketir ve dayanir. Canli ya da olu her sey sonsuz buyume ve curume dongusunde yeniden ele gecirilir."
+
+####################################
+# Policies
+####################################
+
+ policy_symbiont_policy: "$policy_drone_policy$"
+ policy_symbiont_policy_desc: "Karsilikci toplulugumuz son derece yetenekli ve uretkendir, ancak sinirsiz degildir. Kaynaklarimizin nasil ve nerede en iyi sekilde kullanilacagina karar vermeliyiz."
+
+ symbiont_policy_balanced: "$drone_policy_balanced$"
+ symbiont_policy_balanced_name: "$symbiont_policy_balanced$"
+ symbiont_policy_balanced_desc: "Wilderness kendisini ham kaynaklarin ve nihai urunlerin uretimine esit sekilde adamistir.\n\n§EKaynak uretimine ikramiye veya ceza yoktur.§!"
+
+ symbiont_policy_worker: "$drone_policy_worker$"
+ symbiont_policy_worker_name: "$symbiont_policy_worker$"
+ symbiont_policy_worker_desc: "Wilderness, ilgili ortakyasamlarin daha uzmanlasmis, uretilmis ciktilar pahasina daha uretken hale gelmesiyle ham kaynaklarin cikarilmasina oncelik veriyor.\n\n"
+
+ symbiont_policy_thinker: "$drone_policy_thinker$"
+ symbiont_policy_thinker_name: "$symbiont_policy_thinker$"
+ symbiont_policy_thinker_desc: "Wilderness, ham kaynaklarin cikarilmasi pahasina daha uretken hale gelerek, nihai urunlerin uretimine oncelik veriyor.\n\n"
+
+####################################
+# Edicts
+####################################
+ edict_capacity_subsidies_wilderness: "$edict_capacity_subsidies$"
+ edict_capacity_subsidies_wilderness_desc: "Bu Ferman, fotosentetik ortakyasamlarimizi yuzeyimizde gunesi takip ederek enerji cikisini artiran gocmen suruler olusturmaya tesvik ediyor."
+ edict_mining_subsidies_wilderness: "$edict_mining_subsidies$"
+ edict_mining_subsidies_wilderness_desc: "Bu Ferman, koklerimizi guclendirerek, oyuk acan ortakyasamlarimizin daha az yapisal cokus riskiyle kazmalarina olanak taniyor."
+ edict_farming_subsidies_wilderness: "$edict_farming_subsidies$"
+ edict_farming_subsidies_wilderness_desc: "Bu Ferman, beslenme ciktimizi artirmak icin topragimizdaki yuksek enerjili kimyasallarin agresif bir sekilde seyreltilmesini saglar."
+ edict_forge_subsidies_wilderness: "$edict_forge_subsidies$"
+ edict_forge_subsidies_wilderness_desc: "Litotrofik alg havuzlarimizi besinlerle doyurmak, mevsimsel cogalmalara ve alasim yan urunlerinin hasadinin artmasina olanak tanir."
+ edict_research_subsidies_wilderness: "$edict_research_subsidies$"
+ edict_research_subsidies_wilderness_desc: "$edict_research_subsidies_desc$"
+ edict_clearing_motes_wilderness: "$edict_clearing_motes$"
+ edict_clearing_motes_wilderness_desc: "Ortakyasam diyetlerinin ucucu zerrelerle desteklenmesi, hem organik hem de inorganik maddelerin sindirimine olanak tanir. Holobiont'umuz cevremizi yiyerek ona uyum saglayacaktir."
+ edict_learning_campaign_wilderness: "$edict_learning_campaign$"
+ edict_learning_campaign_wilderness_desc: "Ortakyasamlarimiza ek besinler saglayarak uretkenligi arttirabiliyoruz."
+ edict_war_drone_campaign_wilderness: "Savas Sembiyot Harekati"
+ edict_war_drone_campaign_wilderness_desc: "Yirtici hayvanlarimiza ve suru ortakyasamlarimiza ek besinler tahsis ederek onlarin guclerini artirabilir ve savasa hazirlikli olmalarini saglayabiliriz."
+ edict_scientific_revolution_wilderness: "$edict_scientific_revolution$"
+ edict_scientific_revolution_wilderness_desc: "$edict_scientific_revolution_desc$"
+ edict_drone_overdrive_wilderness: "Sembiyont Asiri Hizi"
+ edict_drone_overdrive_wilderness_desc: "Daha fazla kaynaga ihtiyac duyuldugundan biyomlarimiz daha rekabetci hale getirilecek."
+
+####################################
+# Colonization Rules
+####################################
+COLONIZATION_IMPOSSIBLE_WILDERNESS_TECH: "§RKendi dunyamizdan cok farkli gezegenleri £society£ §H$tech_ecological_adaptation$§!.§! olmadan kolonilestiremeyiz."
+
+####################################
+# Agendas
+####################################
+ council_agenda_agenda_purity_perfection_wilderness_name: "$council_agenda_agenda_purity_perfection_name$"
+ council_agenda_agenda_purity_perfection_wilderness_desc: "Ortakyasamlarimizin genetik orkestrasini essiz bir hassasiyetle yonetecegiz."
+ agenda_purity_perfection_wilderness_finish: "$council_agenda_agenda_purity_perfection_wilderness_name$"
+ agenda_purity_perfection_wilderness_finish_desc: "$council_agenda_agenda_purity_perfection_wilderness_desc$"
+
+ council_agenda_agenda_superior_colonies_wilderness_name: "Ustun Filizler"
+ council_agenda_agenda_superior_colonies_wilderness_desc: "$council_agenda_agenda_superior_colonies_desc$"

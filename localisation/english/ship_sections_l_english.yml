@@ -1,0 +1,133 @@
+﻿l_english:
+ ####################################
+ # Alpha Naming Convention - WILL LIKELY BE CHANGED IF SECTIONS ARE REDESIGNED
+ #
+ # Mid sections have a flavor-name fitting to number of weapon/utility slots followed by the key-word "Core"
+ # Front sections have a flavor-name followed by the key-word "Breaker"
+ # Rear sections have a flavor-name followed by the key-word "Bulwark"
+ #
+ ####################################
+
+
+ ####################################
+ # Juggernaut
+ ####################################
+
+ CORE_JUGGERNAUT_SECTION:0 "ezici guc"
+
+ ####################################
+ # Titan
+ ####################################
+
+ TITAN_BOW:0 "Titan Yay"
+ TITAN_MID:0 "Titan Cekirdegi"
+ TITAN_STERN:1 "Titan Kic"
+ BIO_TITAN_BOW: "$TITAN_BOW$"
+ BIO_TITAN_MID: "$TITAN_MID$"
+ BIO_TITAN_STERN: "$TITAN_STERN$"
+
+ ####################################
+ # Battleship
+ ####################################
+ BATTLESHIP_BOW_L1M1S2:1 "Genis Kenar Yay"
+ BATTLESHIP_BOW_L1S4:1 "Titan Kirici"
+ BATTLESHIP_BOW_L2:1 "Topcu Yayi"
+ BATTLESHIP_BOW_M1S2SHB:1 "Hangar Yayi"
+ BATTLESHIP_BOW_M2S4:1 "Omurga Montajli Yay"
+ BATTLESHIP_BOW_M3S2:1 "Ruh Kirici"
+ BATTLESHIP_MID_L2S4:1 "Nova Cekirdek"
+ BATTLESHIP_MID_L1M4:1 "Firtinagetiren Cekirdegi"
+ BATTLESHIP_MID_L2M2:1 "Genis Taraf Cekirdek"
+ BATTLESHIP_MID_L3:1 "Topcu Cekirdegi"
+ BATTLESHIP_MID_M4SHB:1 "Hangar Cekirdegi"
+ BATTLESHIP_MID_S4LHB:1 "Tasiyici Cekirdek"
+ BATTLESHIP_STERN_M1S2:1 "Aeon Siper"
+ BATTLESHIP_STERN_L1:1 "Topcu Kic"
+ BATTLESHIP_STERN_M2:1 "Genis Kenar Kic"
+ BATTLESHIP_STERN_S4:1 "Zenith Siperligi"
+
+ ####################################
+ # Colonizer
+ ####################################
+ COLONIZER_MID_M1S1:1 "Koloni Gemisi"
+ COLONIZER_MID_S3:0 "Tohum Cekirdegi"
+ COLONIZER_MID_MU1:0 "Gaia Cekirdegi"
+
+ ####################################
+ # Constructor
+ ####################################
+ CONSTRUCTOR_MID_M1S1:1 "Insaat Gemisi"
+ CONSTRUCTOR_MID_S3:0 "Gelistirici Cekirdegi"
+ CONSTRUCTOR_MID_MU1:0 "Kaynastirici Cekirdegi"
+
+ ####################################
+ # Corvette
+ ####################################
+ CORVETTE_MID_M1S1:3 "Torpido Botu"
+ CORVETTE_MID_S3:1 "Durdurucu"
+ CORVETTE_MID_S1:1 "Degistirici Cekirdegi"
+ CORVETTE_MID_S2PD1:0 "Gozcu Gemisi"
+
+ ####################################
+ # Cruiser
+ ####################################
+ CRUISER_BOW_L1:1 "Topcu Yayi"
+ CRUISER_BOW_M1S2:3 "Torpido Yayi"
+ CRUISER_BOW_M2:1 "Genis Kenar Yay"
+ CRUISER_MID_S2HB:1 "Hangar Cekirdegi"
+ CRUISER_MID_L1M1:1 "Topcu Cekirdegi"
+ CRUISER_MID_M3:1 "Genis Taraf Cekirdek"
+ CRUISER_MID_M2S2:3 "Torpido Cekirdegi"
+ CRUISER_STERN_M1:1 "Genis Kenar Kic"
+ CRUISER_STERN_S2:1 "Savas Gemisi Kic"
+
+ ####################################
+ # Destroyer
+ ####################################
+ DESTROYER_BOW_M1S2:1 "Savas helikopteri yayi"
+ DESTROYER_BOW_S3:1 "Kazik Gemisi Yayi"
+ DESTROYER_BOW_L1:1 "Topcu Yayi"
+ DESTROYER_STERN_PD2:0 "Gozcu Gemisi Kic"
+ DESTROYER_STERN_S2:0 "Durdurucu Geminin Kic Tarafi"
+ DESTROYER_STERN_M1:1 "Savas Gemisi Kic"
+
+ ####################################
+ # Science
+ ####################################
+ SCIENCE_MID_M1S1:1 "Bilim Gemisi"
+ SCIENCE_MID_S3:0 "Oncu Cekirdek"
+ SCIENCE_MID_MU1:0 "Icgoru Cekirdegi"
+
+ ####################################
+ # Science
+ ####################################
+ LIGHT_MILITARY_STATION_SECTION:0 "Isik Istasyonu Bolumu"
+ PD_MILITARY_STATION_SECTION:0 "Nokta Savunma Istasyonu Bolumu"
+ MEDIUM_MILITARY_STATION_SECTION:0 "Orta Istasyon Bolumu"
+ MISSILE_MILITARY_STATION_SECTION:0 "Fuze Istasyonu Bolumu"
+ HEAVY_MILITARY_STATION_SECTION:0 "Agir Istasyon Bolumu"
+ HANGAR_MILITARY_STATION_SECTION:0 "Hangar Istasyon Bolumu"
+ LIGHT_LARGE_MILITARY_STATION_SECTION:0 "Isik Istasyonu Bolumu"
+ MEDIUM_LARGE_MILITARY_STATION_SECTION:0 "Orta Istasyon Bolumu"
+ HEAVY_LARGE_MILITARY_STATION_SECTION:0 "Agir Istasyon Bolumu"
+ HANGAR_LARGE_MILITARY_STATION_SECTION:0 "Hangar Istasyon Bolumu"
+ OUTPOST_STATION_SECTION:0 "Sinir Karakolu Cekirdegi"
+
+ ####################################
+ # Other
+ ####################################
+ MISSILE_DEFAULT:1 "Torpido Bolumu"
+ DEFAULT_CONSTRUCTION_SECTION:1 "Insaat Gemisi"
+ DEFAULT_COLONIZATION_SECTION:1 "Koloni Gemisi"
+ DEFAULT_SCIENCESHIP_SECTION:1 "Bilim Gemisi"
+ DEFAULT_ORBITAL_STATION_SECTION:0 "Yorunge Istasyonu Cercevesi"
+ DEFAULT_MINING_STATION_SECTION:0 "Maden Istasyonu Cercevesi"
+ DEFAULT_RESEARCH_STATION_SECTION:0 "Arastirma Istasyonu Cercevesi"
+ DEFAULT_WORMHOLE_STATION_SECTION:0 "Solucan Deligi Istasyon Cercevesi"
+ DEFAULT_MILITARY_STATION_SECTION:0 "Temel Askeri Platform"
+ DEFAULT_TRANSPORT_SECTION:1 "Nakliye Gemisi"
+ SHIP_COLOSSUS_SECTION:0 "Devasa"
+ GHOST_SHIP_SECTION:0 "Hayalet Gemi Cercevesi"
+ lost_swarm_adult:0 "Keciboynuzu"
+ lost_swarm_adult_cap: "$lost_swarm_adult$"
+ lost_swarm_adult_plural:0 "Cekirgeler"

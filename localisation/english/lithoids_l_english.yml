@@ -1,0 +1,72 @@
+﻿l_english:
+
+ LITHOIDS_TITLE: "Lithoids Tur Paketi" # Do not translate
+ DLC_LITHOIDS_RECOMMENDATION_DESC:2 "§SLithoids§!, kendine ozgu mekaniklere sahip, kaya temelli bir tur olarak oynamaniza izin veren bir tur paketidir."
+ DLC_LITHOIDS_RECOMMENDATION_THEME_REC:1 "Bu imparatorlugun yapisi, ozune kadar kayalik temasina uygun oldugu icin §SLithoids§!'i oneriyoruz."
+ DLC_LITHOIDS_RECOMMENDATION_MINERALS_REC:1 "Bu imparatorlugun yapisi ya mineral uretimini etkilediginden ya da onlardan bonus kazandigindan §SLithoids§!'yi oneriyoruz."
+
+ vo_lithoid_voice:0 "Litoit"
+ lithoid:0 "Litoit"
+
+ MESSAGE_TERRAVORE_CONSUME_WORLD_TITLE:0 "Dunyayi Tuket"
+ MESSAGE_TERRAVORE_CONSUME_WORLD_MINERALS_TEXT:0 "$PLANET|Y$ tuketimi suru icin mineral saglar."
+ MESSAGE_TERRAVORE_CONSUME_WORLD_ALLOYS_TEXT:0 "$PLANET|Y$ tuketimi suru icin alasimlar saglar."
+ MESSAGE_TERRAVORE_CONSUME_WORLD_POP_TEXT:0 "$PLANET|Y$ tuketimi suru icin bedenler saglar."
+
+ situation_terravore_consume_planet: "[Target.GetName] tuketin"
+ situation_terravore_consume_planet_type: "Dunyayi Tuket"
+ situation_terravore_consume_planet_monthly_change_tooltip: "$situation_monthly_change_tooltip_approaches_dependent$"
+ situation_terravore_consume_planet_desc: "Biz ziyafet cekiyoruz: Baska bir dunyanin topragini tattik; acligimiz henuz doymadi."
+ terravore_consume_finish_tooltip: "[Target.GetName]'yi kirik ve bos birakarak tuketin."
+ approach_devour: "yutmak"
+ approach_restraint: "Kisitlama"
+ string_terravore_progress: "Gezegen Tuketimi"
+ terravore_devour_effect: "Her §Y6§! ayda £minerals£§H$minerals$§!, £alloys£§H$alloys$§! veya £pop£§HPops§! kazanarak dunyayi tuketin."
+ terravore_restraint_effect: "Dogamiza aykiri olsa da dunyayi tuketmekten vazgecin."
+ stage_feed_feed_feed: "Besle... Besle... BESLE."
+ being_devoured_modifier: "Yutulmak"
+ being_devoured_modifier_desc: "Bu dunya yerel Terravore tarafindan yok ediliyor. Gunleri sayili."
+# Calamitous Birth
+
+ lithoid_crater_effect: "£pop£ §HLithoid Olmayan Poplar§! icin yasanabilirlik: §R-%50§!"
+
+
+# Selective Kinship
+ civic_selective_kinship: "Secici Akrabalik"
+ civic_selective_kinship_desc: "Belirsiz bir evrende yalnizca akrabaya guvenilebilir. Bu medeniyet esit olarak tanimladigi turler konusunda secicidir."
+
+ wrong_species_class: "Bu Tur Sinifina tam vatandaslik haklarina izin vermiyoruz."
+ selective_kinship_must_citizen: "$TRIGGER_FAIL$Bir Tur Sinifini Paylasmak, bu ture §YVatandaslik§! verildigi anlamina gelir."
+ triggered_selective_kinship: "Paylasilan Akraba"
+ triggered_selective_kinship_hates: "Korkunc Uzayli"
+ mod_citizen_pop_same_species_class_happiness: "Gezegeni ayni §YTur Sinifi§! ile paylasirken Vatandas Mutlulugu"
+ mod_citizen_pop_different_species_class_happiness: "Diger §YTur Siniflarina baski yaparken Vatandas Mutlulugu§!"
+ mod_citizen_pop_political_power: "Vatandasin Siyasi Gucu"
+ civic_tooltip_selective_kinship_effects: "Paylasilan ['concept_species_class'] ile Imparatorluklarin Gorusu: §G+100§!\nDiger Imparatorluklarin Gorusu: §R-50§!\n$mod_refugee_attraction$ bizim §YTur Sinifimiz ile§!: §G+30%§!\n$mod_refugee_attraction$ digerleriyle §YTur Siniflari§!: §R-20%§! \n£pop£ §HPops§! bizim §YTur Siniflarimizdan§! Tam Vatandasliga sahiptir\nDiger £pop£ §HPops§! Tam Vatandasliktan men edilmistir"
+ councilor_selective_kinship: "Kin icin Konusmaci"
+ councilor_selective_kinship_female: "$councilor_selective_kinship$"
+ councilor_selective_kinship_desc: "$TITLE$ hakli vatandaslarimizin sesini guclendiriyor."
+
+# Void Hive
+
+ civic_void_hive: "Gecersiz Kovan"
+ civic_void_hive_desc: "Bu Hive Mind, alani kendi etki alanlarindan bir digeri haline getirdi. Ozel olarak gelistirilen drone'lar, yasam dongulerinin tamamini, hicbir dunya atmosferine girmeden gecirebilecek yetenektedir."
+ civic_tooltip_void_hive_effects: "- Her dort ayda bir, sahip oldugumuz bir sistemdeki rastgele kullanilmamis bir depozito uzerinden §YMadencilik§! ve §YArastirma Istasyonlari§! otomatik olarak olusturulur.\n- Belirli bir kaynagin kullanilmasina yonelik teknolojinin eksikligi, o kaynaktan elde edilen ciktiyi §R-%75§!.\n- Dogrudan §YMadencilik§! ve §YArastirma olusturmakla azaltir Istasyonlar§!, §R10§! $r_unity$ tutarinda ek Olusturma Maliyetine sahip olacaktir."
+ reduce_gas_output: "Verimsiz $exotic_gases$ Cikarma"
+ reduce_gas_output_desc: "$exotic_gases$'yi gerekli teknoloji olmadan cikariyoruz."
+ reduce_gas_output_tt: "$mod_station_gatherers_exotic_gases_produces_mult$ §R-75%§!"
+ reduce_crystal_output: "Verimsiz $rare_crystals$ Cikarma"
+ reduce_crystal_output_desc: "$rare_crystals$'yi gerekli teknoloji olmadan cikariyoruz."
+ reduce_crystal_output_tt: "$mod_station_gatherers_rare_crystals_produces_mult$ §R-75%§!"
+ reduce_motes_output: "Verimsiz $volatile_motes$ Cikarma"
+ reduce_motes_output_desc: "$volatile_motes$'yi gerekli teknoloji olmadan cikariyoruz."
+ reduce_motes_output_tt: "$mod_station_gatherers_volatile_motes_produces_mult$ §R-75%§!"
+ reduce_zro_output: "Verimsiz $sr_zro$ Cikarma"
+ reduce_zro_output_desc: "$sr_zro$'yi gerekli teknoloji olmadan cikariyoruz."
+ reduce_zro_output_tt: "$mod_station_gatherers_sr_zro_produces_mult$ §R-75%§!"
+ reduce_dark_matter_output: "Verimsiz $sr_dark_matter$ Cikarma"
+ reduce_dark_matter_output_desc: "$sr_dark_matter$'yi gerekli teknoloji olmadan cikariyoruz."
+ reduce_dark_matter_output_tt: "$mod_station_gatherers_sr_dark_matter_produces_mult$ §R-75%§!"
+ reduce_living_metal_output: "Verimsiz $sr_living_metal$ Cikarma"
+ reduce_living_metal_output_desc: "$sr_living_metal$'yi gerekli teknoloji olmadan cikariyoruz."
+ reduce_living_metal_output_tt: "$mod_station_gatherers_sr_living_metal_produces_mult$ §R-75%§!"

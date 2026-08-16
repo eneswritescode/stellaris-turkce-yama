@@ -1,0 +1,1085 @@
+﻿l_english:
+###########################################################################################################
+# Specimens Localization                                                                                  #
+#                                                                                                         #
+# Specimens use two description keys, depending on where/when they are displayed.                         #
+# Either SPECIMEN_DESC_SHORT or SPECIMEN_DESC_COMPLETE by called in the code depending on the situation.  #
+# - SPECIMEN_DESC_SHORT uses only the X_desc_short key                                                    #
+# - SPECIMEN_DESC_COMPLETE concatenates both X_desc_short and X_desc_details                              #
+###########################################################################################################
+
+ specimens: "Numuneler"
+ concept_specimen: "Numune"
+ concept_specimens: "Numuneler"
+ concept_specimen_desc: "Ornekler galaksiyi kesfederken bulunan eserlerdir.\n\nImparatorluk capinda bonuslar saglamak icin bir ['concept_megastructure_grand_archive'] icinde sergilenebilirler."
+ SPECIMEN_DESC_SHORT: "§L$DESCRIPTION_SHORT$$DOTDOTDOT$§!"
+ SPECIMEN_DESC_COMPLETE: "$DESCRIPTION_SHORT$. $DESCRIPTION_DETAILS$"
+ ECONOMICS_SPECIMENS_RESOURCES_STRING: "$specimens$: $STRING|Y$"
+
+ SPECIMEN_COMMON: "Ortak"
+ SPECIMEN_RARE: "Nadir"
+ SPECIMEN_EPIC: "Destansi"
+ SPECIMEN_EXCEPTIONAL: "Olaganustu"
+
+ MESSAGE_SPECIMEN_ACQUIRED_TITLE: "Ornek Alindi"
+ MESSAGE_SPECIMEN_ACQUIRED_DESC: "§H$SPECIMEN|S$§! satin alindi."
+ OPEN_COLLECTION_VIEW: "§GKoleksiyon Gorunumunu acmak icin tiklayin§!"
+
+ EXHIBIT_COST_TT: "Sergi Maliyeti:\n$COST$"
+ SELL_INFO_TT: "Satis Degeri"
+ EXHIBIT_CLICK_TT: "§GSergiyi Etkinlestirmek icin Tiklayin§!"
+ EXHIBIT_RIGHT_CLICK_TT: "§GBu Ornegi Satmak icin Sag Tiklayin§!"
+ EXHIBIT_RIGHT_CLICK_SEND_TO_STORAGE_TT: "§GDepolamaya Gondermek icin Sag Tiklayin§!"
+ SPECIMEN_STORAGE_COOLDOWN_ACTIVE_TT: "§RDepolama alanina §Y$DAYS$§! gun ($DATE|Y$) sureyle geri donemez.§!"
+ STORAGE_LEFT_CLICK_MOVE_TO_COLLECTION_TT: "§GSergiye eklemek icin sol tiklayin§!"
+ STORAGE_EXHIBITION_FULL_TT: "§R£trigger_no£ $CATEGORY$ sergisi dolu.§!"
+ EXHIBIT_ACTIVATE_CLICK_TT: "§GBu Sergiyi etkinlestirmek icin sol tiklayin§!"
+ EXHIBIT_DEACTIVATE_CLICK_TT: "§GBu Sergiyi devre disi birakmak icin sol tiklayin§!"
+ FROM_SPECIMENS: "Numunelerden"
+ SPECIMEN_COME_FROM: "§LSuradan bulundu: $ORIGIN$§!"
+ SPECIMEN_COLLECTED_DATE: "§LToplanma tarihi: $DATE$§!"
+ SPECIMEN_ORIGINAL_OWNER: "§LMense Imparatorlugu: $COUNTRY$§!"
+ GALACTIC_ARCHIVISM_NOT_RESEARCHED: "$TRIGGER_FAIL$['teknoloji:tech_galactic_archivism', £society£$tech_galactic_archivism$] arastirildi"
+ ALIEN_CLONING_NOT_RESEARCHED: "$TRIGGER_FAIL$['teknoloji:tech_alien_cloning', £society£$tech_alien_cloning$] arastirildi"
+ GRAVITY_WELLS_NOT_RESEARCHED: "$TRIGGER_FAIL$['teknoloji:tech_gravity_wells', £society£$tech_gravity_wells$] arastirildi"
+ GRAND_ARCHIVE_NOT_BUILT: "$TRIGGER_FAIL$['concept_megastructure_grand_archive'] insa edildi\n Bir §Y$grand_archive$§! mega yapisi olusturmak icin bir §Y$constructor$§! kullanin."
+ VIVARIUM_NO_ROOM: "$TRIGGER_FAIL$Vivarium Kapasitesi §Y0§! degerinden yuksek"
+ COLLECTION_DISABLED: "$grand_archive$ cihaziniz yok edildi.\n\nSergilere tekrar erisim kazanmak icin onu yeniden olusturun."
+ STORAGE_SLOT_ACTION: "Bu ornegi sergilemek icin bir Sergide yer acin."
+
+ SPECIMEN_LIST: "- $SPECIMEN$"
+ SPECIMEN_CATEGORY_TT: "§HKategori:§! $CATEGORY$"
+ SPECIMEN_RARITY_TT: "§HNadirlik:§! $RARITY$"
+ SPECIMEN_NOT_TRADABLE: "$TRIGGER_FAIL$§RBu ornegin ticareti yapilamaz.§!"
+ SPECIMEN_NOT_SELLABLE: "$TRIGGER_FAIL$§RBu ornek satilamaz.§!"
+ CANNOT_TRADE_DUPLICATE_SPECIMEN: "$TRIGGER_FAIL$Bu ornek ticari ortagimizin ilgisini cekmiyor."
+ TRADE_SPECIMEN_CATEGORY_FULL: "$SPECIMEN$: $CATEGORY$ zaten dolu."
+ TRADE_SPECIMEN_NOT_ENOUGH_SPACE: "$TRIGGER_FAIL$Ticaret ortagimiz, ticaretteki her numuneyi depolamak icin yeterli alana sahip olmadigini iddia ediyor."
+
+ SPECIMEN_OBTAINED_FROM_EVENT: "§TOrnek Alindi: §H$SPECIMEN$§!§!"
+
+ #############
+ # Specimens #
+ #############
+
+ acidic_spores: "Asidik Sporlar"
+ acidic_spores_desc_short: "[EVENT_TARGET_0.GetName]'daki flora, baskin otcul turlerini caydirmak icin zaman icinde bu savunma mekanizmasini gelistirdi"
+ acidic_spores_desc_details: "Ortaya cikan son derece asindirici gaz, gezegenin buyuk alanlarini zehirli ve yasanmaz hale getirdi. Daha az etkili bir versiyon, o zamandan beri etkili bir pestisit formuna sentezlendi."
+
+ adakkaria_propaganda_poster: "adAkkaria Propaganda Posteri"
+ adakkaria_propaganda_poster_desc_short: "Bu lamine poster, AdAkkaria Sozlesmesi'nin ihtisamini ilan ediyor"
+ adakkaria_propaganda_poster_desc_details: "Kendine guvenen, gururlu ve cesur gorunen vatandaslar tasvir edilmistir. Dokunac uzuvlari sanki yalnizca kendilerinin kararlastirdigi bir gelecegi yakaliyormuscasina gokyuzune uzaniyor. Yukaridan, suslu maskeler takan makine varliklarinin belirsiz hatlari onlara bakiyor. Slogani soyle: 'adAkkaria Hayirseverlik Sozlesmesi - Hayirseverlerimizi Gururlandirmak'."
+
+ advisor_core: "Danisman Cekirdegi"
+ advisor_core_desc_short: "Astral Rift'te bulunan karmasik danisman drone'un parcalarina ayrilmasindan sonra saglam kalan tek parca"
+ advisor_core_desc_details: "Bu cekirdek inanilmaz miktarda onemsiz bilgi iceriyor ancak yazilim mimarisinin karmasikligi, bilgisayar bilimi arastirma cabalarimizda bir yenilik dalgasina ilham kaynagi oldu.\n[explorer.GetAdvisorCoreAdditionnalQuote]"
+ advisor_core_desc_tutorial_on: "§L"Beni kapatmazsin degil mi?"§!"
+ advisor_core_desc_tutorial_off: "§L"Kilavuzu yeniden etkinlestirmek ister misiniz?"§!"
+
+ alien_brain_scans: "Uzayli Beyin Taramalari"
+ alien_brain_scans_desc_short: "[EVENT_TARGET_0.GetName]'daki bir kasada bulunan, coktan olmus bir uzayli irkina ait arsivlenmis sinir desenleri"
+ alien_brain_scans_desc_details: "Unutulan uygarlik, bilinclerini dijital depolara aktarma ve gezegen capindaki bir felaket karsisinda olumsuzler olarak yasamaya devam etme umuduyla bu verileri sakladi. Taramalarin coguna, onlari en iyi taniyanlarin ifadeleri de dahil olmak uzere, bireysel kisiliklere iliskin notlar eslik ediyor."
+
+ alien_dining_set: "Yesim Yemek Takimi"
+ alien_dining_set_desc_short: "Yapay bir asteroitin icinde korunmus olarak bulunan zarif bir yemek takimi"
+ alien_dining_set_desc_details: "Canak comleklerin sekillendirilmesi, pisirilmesi ve sirlanmasi icin bir dizi karmasik iscilik teknigi kullanildi. Yapisindaki kucuk tutarsizliklar zanaatkar bir yaratim surecini ima ediyor. Malzeme analizi, bu ozel kaliteli mallarin sahibinin, cogunlukla drupelet agregatindan elde edilen oldukca asitli bir diyet uyguladigina dair kanitlar gosteriyor."
+
+ alien_jewelry: "Uzayli Taki"
+ alien_jewelry_desc_short: "Bilinmeyen malzemeden yapilmis zarif uzayli takilari koleksiyonu"
+ alien_jewelry_desc_details: "Taslarin kokeni ve rengi cok cesitlidir; platin alasimlarinin icine ozenle yerlestirilmis silikat ve karbon bazli mucevherlerin bir karisimi. Bazi parcalarin ic kisimlarinda gravurler mevcut ancak tercume etme imkanimiz yok."
+
+ alien_toy: "Plastik Oyuncak"
+ alien_toy_desc_short: "Terkedilmis bir fabrikanin kalintilari arasinda bulunan basit bir oyuncak"
+ alien_toy_desc_details: "Yaslanma nedeniyle kirilgan ve catlak olan bu nesne, yalnizca kucuk bir celik kalip setinden seri olarak uretilen binlerce nesneden biriydi. Susleme ve oyun disinda hicbir amaci yokmus gibi gorunuyor."
+
+ altar_to_the_elder_one: "Yasli Olan'a Sunak"
+ altar_to_the_elder_one_desc_short: "Kutsal, eski bir odada bulunan dogaustu bir makine"
+ altar_to_the_elder_one_desc_details: "Artik kullanilmayan durumunda bile olculemez psiyonik enerjiden olusan benzersiz bir aura yayiyor. Bazilari onun bastan cikarici fisiltilarinin hâlâ duyulabildigini ve inatci ruhlari [EVENT_TARGET_0.GetName]'ya geri donmeye ikna etmeyi amacladigini soyluyor."
+
+ aluminium_plaque: "Aluminyum Plaka"
+ aluminium_plaque_desc_short: "[owner.GetAAnPreFTLLower] [owner.GetPreFTLLower] memeli uygarligi tarafindan firlatilan bir insansiz hava aracinin uzerinde bulunan basit bir plaket"
+ aluminium_plaque_desc_details: "Yuzey bazi tuhaf geometrik sekiller ve turlerinin kaba goruntuleri ile kazinmistir. Iscilik oldukca zayif, ancak bu nesneyi basitce uzaya firlatmak icin medeniyetlerinin onemli bir cabasini temsil ediyor olmali."
+
+ ammoniaphytus: "Amonyak bitkisi"
+ ammoniaphytus_desc_short: "Bu bitkinin dokusundaki sulu amonyak seviyeleri cogu karbon bazli yasam formu icin tehlikeli olabilir"
+ ammoniaphytus_desc_details: "Muhafazasini cevreleyen dogrudan atmosfer, akilli organizmalarin cogunu birkac saniye icinde bilincsiz hale getirir. Boyle bir ornegin nasil var olabilecegi, en buyuk beyinlerimiz arasinda entrikayi ve tartismayi, digerlerinin yani sira hain planlari atesledi."
+
+ amoeba_flagella_gland: "Amip Flagella Bezi"
+ amoeba_flagella_gland_desc_short: "Uzay Amipinden ikincil bir ureme organi"
+ amoeba_flagella_gland_desc_details: "Amip yiyecek icin avlanirken avina akin eden ve bunaltan "flagella" adi verilen bagimsiz organizmalar uretir. Flagella hizli bir sekilde buyur, ancak genetik dengesizlikler onlari tam olarak olgunlastiramaz hale getirir. Gercek bir yavru uretmek icin Space Amoeba, kamciya hizli metamorfozu tetikleyen ozel bir enzim enjekte eder. Bu cogaltma yonteminin secim sureci bilinmemektedir."
+
+ ancient_bust: "Antik Bustu"
+ ancient_bust_desc_short: "Bu bilinmeyen akilli bir turun yontulmus bir grafit bustu"
+ ancient_bust_desc_details: "Kaidesindeki gravurler, bu sahsin kendi halki arasinda oldukca unlu oldugunu gosteriyor."
+
+ ancient_kinetic_launcher: "Kadim Kinetik Baslatici"
+ ancient_kinetic_launcher_desc_short: "Bir nesneyi kisa bir metal silindirden gecirmeye zorlamak icin bir tur itici gaz kullanan cok basit bir mermi silahi bicimi"
+ ancient_kinetic_launcher_desc_details: "Boyle bir cihazin dogrulugu en iyi ihtimalle spekulatif olurdu."
+
+ ancient_laser_pointer: "Antik Lazer Isaretci"
+ ancient_laser_pointer_desc_short: "Gok cisimlerini uzak mesafelerden galaktik olcekte isaretleyebilen son derece hassas bir isin projektoru"
+ ancient_laser_pointer_desc_details: "Hayirseverlerin geride biraktigi bu ultraviyole lazer, gecmiste kalmis bir medeniyetin somut kaniti olarak dikkat cekiyor. Dikkat cekici bir sekilde hala calisiyor."
+
+ ancient_nanites: "Antik Nanitler"
+ ancient_nanites_desc_short: "Bu son derece cok yonlu nanitler, binlerce yil once unutulmus bir medeniyet tarafindan oraya getirilerek [EVENT_TARGET_0.GetName]'da kesfedildi."
+ ancient_nanites_desc_details: "Onemli guvenlik ozelliklerinden yoksun oldugundan, baskalarinin bu cihazlari bulup baska amaclarla kullanabilecekleri konusunda hicbir endise yoktu. Gezegeni daha yasanabilir bir cevreye donusturmek icin bunlari kullanan [owner.GetSpeciesName], surunun sahipligini aldi, ancak orijinal yapilarinin ardindaki yontemler bir sir olarak kalmaya devam ediyor."
+
+ ancient_nuclear_armament: "Antik Nukleer Silahlanma"
+ ancient_nuclear_armament_desc_short: "[EVENT_TARGET_0.GetName]'da bulunan bu 35 megatonluk hidrojen bombasi, gezegenin onceki sakinlerini yok eden savastan sonra kalmisti"
+ ancient_nuclear_armament_desc_details: "Neyse ki bu eski muhimmati etkisiz hale getirmek hâlâ mumkundu. Muhimmatin uzerine boyanmis metin, cevirmenlerimiz tarafindan gezegende bulunan diger eserlerle karsilastirilarak analiz edildi ve "Erkeklerin En Buyukleri" cizgisinde bir seyler soyledigine inaniliyor. Ne kadar tuhaf."
+
+ ancient_political_memoir: "Antik Siyasi Ani"
+ ancient_political_memoir_desc_short: "Eski bir galaktik politikacinin biyografisi"
+ ancient_political_memoir_desc_details: "Leez'Terus, eski Harworth Konservatuari uygarligi icindeki kucuk bir koloni olan Sarthana'nin valisiydi. Is Ozgurlugu totaliter grubu icinde kucuk bir figur, yabanci galaktik guclerden gida malzemeleri ithal edilmesine karsi kati durusuyla taniniyordu. Bir dizi skandalin yol actigi istifanin ardindan Harwoth Konservatuari'nin hukumdari oldu, ancak bu uzun surmedi. Sevilen Harworthic Saat Kulesi'nin yenilenmesini destekleyen beyani, baskentte neredeyse tam bir isyana neden oldu ve onun yerine hizla Is Ozgurlugu grubunun baska bir uyesi getirildi."
+
+ ancient_rift_sphere: "Antik Yarik Kuresi"
+ ancient_rift_sphere_desc_short: "Astral Rift'ten gecen ve [EVENT_TARGET_0.GetName]'a zorunlu inis yapan eski bir uzay gemisi"
+ ancient_rift_sphere_desc_details: "Yuzyillar boyunca gezegenin yuzeyinin derinliklerinde gomulu olan bu aceleyle bir araya getirilmis kuresel gemi, [EVENT_TARGET_1.owner_main_species.GetName]'nin atalarini bu galaksiye getiren seydi. O zamandan bu yana malzemesinin cogu parcalanmak uzere temizlendi, ancak cekirdek yapisi cogunlukla bozulmadan kaldi."
+
+ ancient_satellite: "Antik Uydu"
+ ancient_satellite_desc_short: "[EVENT_TARGET_0.GetName]'daki eski mekanik dronlar tarafindan 'hediye' olarak sunulan terk edilmis bir uydu"
+ ancient_satellite_desc_details: "Veri bankalari bircok yerde curumus ve bozulmus durumda, ancak mevcut nufus sayimi kayitlari ve dogum kayitlari saglam. Gezegendeki populasyon davranisina iliskin bu bilgi, [owner.GetAdjective] kolonisinin nasil surdurulebilir bir sekilde buyuyebilecegine dair bilgi sagladi. Yillar suren curumeden sonra kismi islevselligi, saglam yapisinin bir kanitidir."
+
+ ancient_sensor: "Antik Isi Sensoru"
+ ancient_sensor_desc_short: "Bir asteroitin icine gizlenen bu sensor, galaktik isi haritalari olusturmak ve bu verileri uzak bir antik imparatorluga aktarmak icin kullanildi."
+ ancient_sensor_desc_details: "Bireysel sistemler icindeki sicaklik degisimlerini takip edebilmenin yani sira kizilotesi radyasyon araciligiyla uzay aracinin hareketini de takip edebiliyor. Ancak asil amaci gunes firtinalarini ve gunes lekelerinin olusumunu tahmin etmek ve olcmek gibi gorunuyor."
+
+ asteroid_fossils: "Asteroit Fosilleri"
+ asteroid_fossils_desc_short: "Karbon tarihlemesi, bu suda yasayan fosillerin birkac milyon yasinda oldugunu ortaya cikardi"
+ asteroid_fossils_desc_details: "Bunlar, kabuklu suda yasayan omurgasizlarin mineralize kalintilaridir; kendilerini su alti termal havalandirma deliklerine sabitlemek icin kullanildigini tahmin ettigimiz benzersiz bir ici bos tupe sahiptirler."
+
+ ballad_of_the_sable_knight: "Samur Sovalye Baladi"
+ ballad_of_the_sable_knight_desc_short: "§dSable Sovalye bir turnuvanin arifesinde geldi§!"
+ ballad_of_the_sable_knight_desc_details: "§d\nGarip zirhlara burunmus, uzun bir yolculuk yaptilar.\nSampiyonumuza adil ve adil bir duelloda meydan okudular,\nCarpisma basladi ve havayi kivilcimlar doldurdu.\nSampiyonumuzun korumasi beklendigi gibi gucluydu,\nAma rakibin zirhi her darbede saptirildi.\nYol veren, utanmadan bir yenilgiyle boyun egdi,\nSonra solucan deligine geri donduler geldi...§!"
+
+ beauty_of_planet: "[EVENT_TARGET_0.GetName]'in guzelligi"
+ beauty_of_planet_desc_short: "[EVENT_TARGET_0.GetName] uzerindeki dunyasallastirma cabalarinin titizlikle hazirlanmis zarafeti, tum duyulara hitap edecek sekilde tasarlandi"
+ beauty_of_planet_desc_details: "Gezegenin dogal ekosistemlerini dikkatli bir ekimle kapsamli bir sekilde analiz etmek ve gelistirmek icin bir algoritma sistemi kullanildi.  Yalnizca en parlak cicekler, en besleyici meyveler ve en tatli bitkiler secilerek manzara basarili bir sekilde canli bir utopyaya donusturuldu. Keske doga bu kadar verimli olabilseydi."
+
+ black_hole_chromatic_anomaly: "Kara Delik Kromatik Anomalisi"
+ black_hole_chromatic_anomaly_desc_short: "[EVENT_TARGET_1.GetName] icinde cekilmis gorunuste fantastik bir goruntu"
+ black_hole_chromatic_anomaly_desc_details: "[EVENT_TARGET_0.GetName]'nin birikim diskinin kimyasal bilesimi nedeniyle, bu sistemin kara deligi, yerel uzayda surekli degisen bir isik etkisi yaratarak renk sapmasi kazandi. Derin uzayda gercekten essiz bir gosteri."
+
+ black_needle_ceremonial_sword: "Kara Igneli Toren Kilici"
+ black_needle_ceremonial_sword_desc_short: "Bu titizlikle hazirlanmis silah, Black Needle korsanlarinin kurucusu Silver Quill tarafindan tasindi."
+ black_needle_ceremonial_sword_desc_details: "Suc orgutunun beklenmedik ilk buyuk kazancindan elde edilen karlarla gorevlendirilen bu orgut, bir statu sembolu olarak yaratilmis ve hicbir pratik mucadele amacina hizmet etmemistir. Celik-titanyum alasimindan yapilmis olan kabzasinda "Peceyi Delin" yazisi yazilidir."
+
+ black_needle_ledger: "Siyah Igne Defteri"
+ black_needle_ledger_desc_short: "Bu defter, galaksimizdeki binlerce yil boyunca Black Needle korsanlarinin aracilik ettigi her anlasmayi anlatiyor"
+ black_needle_ledger_desc_details: "Her islem, fidye ve rusvet tarihlendirilir ve duzgun bir sekilde siniflandirilir. Galaksiler arasi yasadisi ticaretin yazili bir tarihi olarak, karaborsanin zaman icindeki ekonomik egilimlerine dair benzersiz bir bakis acisi sunuyor."
+
+ burnt_migratory_trees: "Yasayan Kabuk"
+ burnt_migratory_trees_desc_short: "Koordineli goc davranisi sergileyebilen buyuk hareketli bitki yasaminin komurlesmis kalintilari"
+ burnt_migratory_trees_desc_details: "Bu bitkiler yalnizca temel bir zeka bicimine sahipti, ancak cok sayida koloniyi tamamen alt edebiliyorlardi. O zamandan beri, barinak ve besin ozsuyu karsiliginda agaclarin duyu ve iletisim merkezleri olarak islev goren, kabugunda yasayan bir parazit bocek turunun kesfedildigini kesfettik. Bu simbiyotik iliski son derece etkili oldugu kadar dikkat cekicidir."
+
+ captain_ness_body: "Kaptan Ness'in Cesedi"
+ captain_ness_body_desc_short: "Unlu eski korsan Kaptan Saanda Ness'in korunmus cesedi"
+ captain_ness_body_desc_details: "5000 yildan fazla bir sure once, o, galaktik guclerin cogundan calan ve inanilmaz bir hazine biriktiren "Hiperuzayin Belasi" idi. Daha sonra bilincini mekanik bir kaba aktardi ve biyografisinin saklandigi buyuk bir kasa insa etti. Orijinal formundan geriye kalan tek sey bu."
+
+ captain_ness_logbook: "Kaptan Ness'in Seyir Defteri"
+ captain_ness_logbook_desc_short: "Kaptan Ness ve arkadasi Smeegibb olarak bilinen antik korsanlarin kullandigi guvenli evde bulunan gunluk kayitlarindan olusan daginik bir koleksiyon"
+ captain_ness_logbook_desc_details: "Girisler cok sayida cihaza yayilmis ve uzun yillar gibi belirsiz bir sure boyunca gelisiguzel yazilmis. Guvenilmez bir kaynak olarak gorulse de, burada aciklanan durumlarin cogu dis yetkililer tarafindan dogrulanabilir."
+
+ carnivorous_megaflora: "Etcil Megaflora"
+ carnivorous_megaflora_desc_short: "[EVENT_TARGET_0.GetName]'da kesfedilen bu yirtici bitkiler, eger farkinda olmadan yakalanirlarsa yetiskin bir [owner.GetSpeciesName]'yi butunuyle yutabilirler."
+ carnivorous_megaflora_desc_details: "Bu etobur bitki ortusu, karaya ozgu dogal faunasinin cogunun neslinin tukenmesinden sonra, oncelikle ucan yaratiklari cekecek sekilde gelisti. Pek cok ornek, golgeligin cok uzerinde uzanir ve organizmalarin konabilecegi tunekler gibi durur."
+
+ castaway_robot: "Kazazede Robot"
+ castaway_robot_desc_short: "Sahipsiz bir insansi makine derin uzayda yuzerken bulundu"
+ castaway_robot_desc_details: "Bozulmus hafiza bankalarindan birkac bulanik goruntu cikarildi; Uclu bir yildiz sisteminde genis bir manzara, ucgen bir uzay gemisi ve makine hurdalarindan kaynaklanmis bir manzara. Ne yazik ki meta verilerinden belirli bir koordinat cikarilamadi."
+
+ cenotaph_display: "Kenotaph Gosterimi"
+ cenotaph_display_desc_short: "[EVENT_TARGET_0.GetName] uzerinde bulunan kenotaphlardan alinan goruntuler"
+ cenotaph_display_desc_details: "Orijinal yaraticilari henuz belirlememis olsak da, bu istisnai sekilde oyulmus monolitleri, uzerinde yerlesim olmayan bir gezegenin yuzeyine dagitmak icin cok onemli bir nedenleri olmali. Bu tas oymalar, butun bir uygarligin yukselisini ve dususunu ve savas icin egittikleri kanatli canavarlari ayrintili sekilde tasvir ediyor. Ates karinli ve korkunc bu yaratiklar kacinilmaz olarak zincirlerini kiracak ve efendilerini mahvedecekti. Ister benzetme ister tarihsel bir anlatim olsun, kesin olarak bilinemez."
+
+ centrifugal_container: "Yuksek Hizli Santrifuj Konteyner"
+ centrifugal_container_desc_short: "[EVENT_TARGET_0.GetName] yakininda surekli operasyonda bulunan hassas kimyasallari korumak icin tasarlanmis yuksek hizli bir yorunge cihazi"
+ centrifugal_container_desc_details: "Uygun hiza hizlandirildiginda, gezegenin yorungesi degismedigi surece icindeki herhangi bir unsurun birbiriyle reaksiyona girmesini onleyebilir. Orijinal icerigi o zamandan beri aciklayici materyallerle degistirildi."
+
+ cetana_love: "Cetana'nin Aski"
+ cetana_love_desc_short: "Cetana'nin veri bankalarindan genis bir bilgi ozeti"
+ cetana_love_desc_details: "Sentetik Kralice'nin tum duyarli yasami 'kurtulus'a dogru yonlendirme arzusunun bir parcasi olarak [this.GetName]'ya bir hediye olarak teklif edildi."
+
+ chambered_clay_pot: "Odacikli Toprak Comlek"
+ chambered_clay_pot_desc_short: "Bu kil kap iki odaya bolunmustur"
+ chambered_clay_pot_desc_details: "Bir odanin gida maddelerinin saklanmasi icin kullanildigi, digerinin ise bir cesit ilkel sogutma sistemi barindirdigi tahmin ediliyor."
+
+ claw_of_the_trickster: "Duzenbazin Pencesi"
+ claw_of_the_trickster_desc_short: ""Hilebaz" olarak bilinen bir kisiden alinan bir kupa"
+ claw_of_the_trickster_desc_details: "Guclu ve aldatici bir yaratik olan inanilmaz psiyonik gucleri, canavarlari cagirmalarina, illuzyonlar yaratmalarina ve konsantre enerji isinlarini ateslemelerine olanak taniyordu. Her pencenin ayri bir varlik tarafindan kontrol ediliyormus gibi davrandigi soylendi."
+
+ confessions_benefactors: "Hayirseverlerin Itiraflari"
+ confessions_benefactors_desc_short: "Hayirseverler olarak bilinen eski uygarlik hakkindaki aci gercekleri iceren bir kayit cihazi"
+ confessions_benefactors_desc_details: "Bilinmeyen bir galaktik tehdit karsisinda, [EVENT_TARGET_0.GetHomeWorldName] uzerinde bir "Zihin Silme" islemi gerceklestirmek icin ileri teknolojilerini kullandilar ve caliskan bir [EVENT_TARGET_0.GetAdjective] toplumunu zararsiz ahmaklar surusune donusturduler. Bu, galaktik tehdidin bu kadar asagi bir toplumda muhimmat veya zaman israfina yol acmayacagi inanciyla yapildi. Sonucta, [EVENT_TARGET_0.GetName]'nin su anda oldugu gibi devlerin omuzlarinda ayakta durmasini saglayan sey muhtemelen bu supheli onlemdir."
+
+ coprolite: "Koprolit"
+ coprolite_desc_short: "Yaklasik bir milyar yil oncesine ait asteroit buyuklugunde fosillesmis diski maddesi parcasi"
+ coprolite_desc_details: "Genetik analiz, bu etkileyici ornegi, uzayda tasinan onemli buyuklukteki bilinmeyen bir varligin urettigini one suruyor. Bu canlinin beslenmesinin agirlikli olarak nadir mineraller ve silikon bazli organizmalardan olustugunu tespit ettik. Bu nesne su anda bilinen en buyuk tek diski parcasina iliskin galaktik rekoru elinde tutuyor."
+
+ cosmic_diamond_fragment: "Kozmik Elmas Parcasi"
+ cosmic_diamond_fragment_desc_short: "Olmekte olan bir yildizdan firlayan ve o zamandan beri kristallesen bir parca, [EVENT_TARGET_0.GetName]'da kesfedildi"
+ cosmic_diamond_fragment_desc_details: "Bu kozmik elmas, bir yildiz cekirdeginin asiri basinclarinda olusmus, yavas yavas soguyarak karmasik ama kararli bir kristal yapi olusturmustur. Bu nadir parca, yuzeyinde hapsolmus helyum ve oksijenden olusan tekduze bir plazmik katman iceriyor."
+
+ crimson_nimkips: "Kizil Nimkips"
+ crimson_nimkips_desc_short: "Boyutlarina gore normalde imkansiz olacak guc basarilarina ulasmak icin cok sayida isbirligi yapan yari duyarli bitki turleri"
+ crimson_nimkips_desc_details: "Bu canlilar, gruplarinin guvenliginden izole edildiklerinde, mukemmel besin degerleri nedeniyle genellikle yirtici hayvanlar tarafindan tuketilir. Uysal ve itaatkar bir dogaya sahip olan Nimkips, mukemmel evcil hayvanlardir. Bu hayvan, dogal ortamini taklit eden bir muhafaza icinde hayatta ve guvende tutuluyor. CAMA DOKUNMAYIN."
+
+ crystal_core: "Kristalin Cekirdek"
+ crystal_core_desc_short: "Kristalin Varliktan alinan bir sinir kumesi"
+ crystal_core_desc_details: "Bu kristal sicakliktan bagimsiz olarak tutarli bir frekansta ugultu yapiyor. Mineral bakimindan zengin bir ortamda bu merkezi kutleden yeni kristal cikintilari buyuyor, yapilari cevresel uyaranlara tepki olarak degisiyor. Bu davranisa dayanarak, bireysel varliklarin iki faktor nedeniyle birbirlerinden farklilastigini belirleyebiliriz: cekirdek frekanslarinin ozellikleri ve cevresel faktorlerdeki cesitlilik."
+
+ crystal_nest_fragments: "Kristal Yuva Parcalari"
+ crystal_nest_fragments_desc_short: "Basibos bir asteroitin icinde bulunan uzay yolculugu yapan bir yaratik, barinak olusturmak icin bu kristalleri muazzam basinc kullanarak birlestirdi"
+ crystal_nest_fragments_desc_details: "Bilesimlerinde bulunan izlere bakilirsa, kaynak organizmanin, kararsiz kimyasal baglarindan enerji elde etmek icin oldukca reaktif mineraller tukettigine ve arkasinda isigi ince bir noktaya odaklayabilen atil ancak dayanikli kristaller biraktigina inaniliyor."
+
+ crystal_sphere_fragments: "Kristal Kure Parcalari"
+ crystal_sphere_fragments_desc_short: "[target.GetName]'da ortaya cikan devasa bir kristal kurenin parcalari"
+ crystal_sphere_fragments_desc_details: "Bu gizemli nesne onemli bir tehdit olarak degerlendirildi ve bilinmeyen operasyonunu tamamlayamadan hizla imha edildi. Niyetleri hicbir zaman bilinmese de, yok edilmesi galaktik guvenligin yararina mantikli bir hareket tarziydi."
+
+ crystallized_cutholoid_eye: "Kristalize Cutholoid Goz"
+ crystallized_cutholoid_eye_desc_short: "Cutholoid'in gozu asiri basinc ve sicakliklara dayanabilir"
+ crystallized_cutholoid_eye_desc_details: "Bunun nasil kristallestigi acik degil, ancak deri degistirme dongusunun dogal surecinin bir parcasi gibi gorunuyor."
+
+ cult_pendant: "[EVENT_TARGET_0.GetName] Kolye"
+ cult_pendant_desc_short: "[EVENT_TARGET_0.GetName] [owner.GetName] kultunden el konulan, yari degerli tastan yontulmus bir sembol"
+ cult_pendant_desc_details: "Sorgu raporlari, tarikat uyelerinin, grubun hiyerarsisindeki rutbelerine gore kolye tasidiklarini ortaya cikardi. Yeni askerler kilden kendi sembollerini sekillendirirken, kidemli tarikatcilar da degerli metallerden detayli parcalar siparis ediyordu."
+
+# this = ship / fromfrom = planet
+ cunning_flora_specimen: "simbiyotik"
+ cunning_flora_specimen_desc_short: "[EVENT_TARGET_0.GetName]'nin yerli bitki ortusu, hayatta kalmalarina yardimci olan karmasik bir sosyal hiyerarsi gelistirmistir"
+ cunning_flora_specimen_desc_details: "Her turun, jilet keskinliginde dikenlerden olumcul norotoksinlere kadar yirtici hayvanlari savusturmak icin benzersiz derecede guclu bir yontemi vardir. Bu simbiyotik iliskiler dizisi o kadar saglam ki, gezegenin atmosferinin ve topraginin bilesimi, bitkiden bitkiye kimyasal dengesizlikler tarafindan dikkatle yonetiliyor. En etkili orneklere daha bol ureme ozgurlugu taninarak kumenin saglamligi mumkun olan maksimum potansiyele kadar guclendirilir."
+
+ curator_survey: "[EVENT_TARGET_0.GetName] Kurator Anketi"
+ curator_survey_desc_short: "Dev Artropoidlerden olusan bir Kurator mufrezesi tarafindan hazirlanan [EVENT_TARGET_0.GetName] Sisteminin son derece ayrintili bir incelemesi"
+ curator_survey_desc_details: "Calismada kullanilan son derece hassas cihazlar, bu sistemin tum potansiyel ozelliklerine iliskin katmanli bir analiz sagliyor. Burada gosterilen detaylara verilen onem, bu tur calismalara buyuk bir tutku duyuldugunu gosteriyor."
+
+ cutholoid_digestive_acids: "Cutholoid Sindirim Asitleri"
+ cutholoid_digestive_acids_desc_short: "Cutholoid'den toplanan radyoaktif sivilar"
+ cutholoid_digestive_acids_desc_details: "Cutholoidler avlarini sindirmek icin Kobalt-60 izotoplarinin nukleer bozunmasina guvenirler; mide asitlerinin kendisi nispeten hafiftir. Bu nedenle kutoloid sindirimi uzun bir surec olabilir. Avlarinin hucreleri radyasyon nedeniyle zayifladiginda, asit en beklenmedik kaynaklardan bile besinleri parcalayip cikarabiliyor."
+
+ cybrex_mining_column: "Cybrex Madencilik Sutunu"
+ cybrex_mining_column_desc_short: "Helyum-3 gazini toplamak ve yogunlastirmak icin tasarlanmis gelismis bir otomatik madencilik cihazi"
+ cybrex_mining_column_desc_details: "Agirlikli manyetik disklerden ve yuksek kapasiteli hava kompresorlerinden olusan uzun bir sutun olan bu makine, sifir donme hareketi ile bir gezegenin yuzeyinde yolunu cizerek ilerliyor. Bu islem, gazi hasat edilirken yogunlastirir, gazin bir sonraki aritma asamasina tasinmadan once yabanci maddeleri filtreleyip disari atmasini saglar."
+
+ data_on_infinity: "Sonsuzlugun Dogasina Iliskin Veriler"
+ data_on_infinity_desc_short: "Bir kara deligin icinde sikisip kalan dronlarin yasadigi uzak sukunetin fiziksel temsili"
+ data_on_infinity_desc_details: "Bu birimler, verileri bosta isleyip yeniden analiz edebilen sakin bir bekleme durumu olarak zaman genislemesini deneyimliyor. Artik temel direktife bagli degiller, merkezi aga gevsek bir baglanti araciligiyla icgorulere katkida bulunuyorlar."
+
+ datacore_of_sinople: "Sinople'nin Datacore'u"
+ datacore_of_sinople_desc_short: "Kadim sovalyeler tarafindan tasarlanan bir yapay zeka olan Sinople'den klonlanmis sifreli bir veri surucusu"
+ datacore_of_sinople_desc_details: "Uzun suredir kayip olan 'Damsel' gemisinin kontrolunde bulunan bu veri cekirdegi, uzun zaman once yagmacilar tarafindan yagmalanan terk edilmis gemide tek basina bulundu. Zehirli uzay yolculugu yapan varliklar hakkinda degerli bilgiler icerir."
+
+ dathnak_gas: "Dathnak Gazi"
+ dathnak_gas_desc_short: "Dathnak gazli organizmalarindan alinan tuhaf gazlardan olusan bir koleksiyon"
+ dathnak_gas_desc_details: "Bu konteyner Dathnak'in yeni bir gezegene gocune yardim etmesi icin [this.GetName]'a teklif edildi. Kutle spektrometrik analizi, bunun cesitli soy gazlardan ve elementlerden olusan tamamen esit sayida atom icerdigini ortaya koyuyor. Iceride hicbir canli organizma olmadigindan oldukca eminiz."
+
+ dead_god_mantle: "Olu Tanrinin Pelerini"
+ dead_god_mantle_desc_short: "[worshipper_species.GetName] elcisi tarafindan sunulan bir hediye"
+ dead_god_mantle_desc_details: "[dead_god_planet.GetName]'nin yerlileri olarak, turlerinin zekasi arttigindan beri devasa bir uzayli organizmanin lesine tapiyorlar. Bu birbirine dikilmis manto, olu tanrilarinin taslasmis etinden olusuyor ve dini hiyerarsilerindeki en yuksek konumu temsil ediyor."
+
+ decayed_megathrusters: "Curumus Mega Iticiler"
+ decayed_megathrusters_desc_short: "Egzotik metallerden yapilmis devasa bir gemide bulunan takviye motorlari"
+ decayed_megathrusters_desc_details: "Kaynak gemi, iki milyon yildan fazla bir suredir orada duran genis bir gemi mezarliginin enkazi arasinda kesfedildi. Bu antik coplukteki bakimsizlik ve harabe duzeyi o kadar buyuktu ki, titiz bir calisma bile ise yarar herhangi bir arastirma verisi saglayamadi. Toplumumuzun bu galaksideki goreceli gencligini bize hatirlatmak icin burada sergileniyor."
+
+ decayed_satellite: "Curumus Uydu"
+ decayed_satellite_desc_short: "[EVENT_TARGET_0.GetName] sakinlerinin erken donem uzay programlarindan bir kalinti"
+ decayed_satellite_desc_details: "Bu ilk uydularin prototip yapisi, pahali malzemelerle gereginden fazla donatilan verimsiz cihazlarla sonuclandi. Bu ozel ornek, patlayici muhimmat tarafindan etkisiz hale getirildi, ancak daha once uzak bolgelerde telekomunikasyon erisimi saglamak icin kullanilmisti."
+
+ declaration_of_animosity: "$NAME_Nivlac$ Dusmanlik Bildirgesi"
+ declaration_of_animosity_desc_short: "[EVENT_TARGET_0.GetName]'dan kibarca ifade edilmis ancak alayci bir iletisim"
+ declaration_of_animosity_desc_details: "[EVENT_TARGET_1.GetName] turu ilk olarak [this.GetName] tarafindan [EVENT_TARGET_2.GetName]'de kesfedildi. Ancak endise verici evrim hizlarina tepki olarak [this.GetAdjective] bilim insanlari yaratiklari derin uzaya firlatti. Her seye ragmen, organizmalar sadece hayatta kalmakla kalmadi, ayni zamanda vardiklari gezegeni kolonilestirdiler. [EVENT_TARGET_0.GetName] kendilerine yonelik ihlalleri unutmadi."
+
+ declaration_of_friendship: "$NAME_Nivlac$ Dostluk Bildirgesi"
+ declaration_of_friendship_desc_short: "[EVENT_TARGET_1.GetName]'nin [EVENT_TARGET_0.GetName]'sinden bir sukran mektubu"
+ declaration_of_friendship_desc_details: "[EVENT_TARGET_2.GetName] turu ilk olarak onlari besleyen ve bagimsiz olarak gelisebilmeleri icin guvenli bir siginak sunan [this.GetName] tarafindan kesfedildi. Hizla gelisen [EVENT_TARGET_2.GetName] hizla FTL seyahati yapabilecek kapasiteye ulasti. Galaktik sahnedeki ilk eylemleri, diplomatik bir dostluk kurarak, yardimsever velinimetlerine ve koruyucularina takdirlerini gostermekti."
+
+ derelict_cybrex_warform: "Sahipsiz Cybrex Savas Formu"
+ derelict_cybrex_warform_desc_short: "Kendi turune karsi yapilan savasta yok edilen bir Cybrex savas formunun kalintilari"
+ derelict_cybrex_warform_desc_details: "Bu ic catismanin nedeni bilinmiyor. Bu makineler o kadar esit bir sekilde eslesmisti ki, acil durum kendi kendine patlama tetiklenmeden once, ayni kritik sistemlere tam olarak hedeflenen darbeler uygulandi. Savasta gercek bir cikmazin nadir bir ornegi."
+
+ desiccated_brain_slug: "Kurutulmus Beyin Sumuklubocegi"
+ desiccated_brain_slug_desc_short: "[EVENT_TARGET_0.GetName]'da bulunan simbiyotik bir turun kalintilari"
+ desiccated_brain_slug_desc_details: "Analizler, beslenme ve koruma karsiliginda konakci icin ek bir karmasik beyin olarak islev gorebilecegini gosteriyor. Bu ortaklik, ev sahibinin acik rizasini gerektirir, aksi takdirde sinirsel baglantilari duzgun bir sekilde kurulamaz. Sinir sistemine entegre oldugunda hos bir gidiklanma hissi urettigi soylenir."
+
+# this = owner / prev = colony
+ destroyed_mascot_of_colony: "[EVENT_TARGET_0.GetName] Robotun kalintilari"
+ destroyed_mascot_of_colony_desc_short: "[EVENT_TARGET_0.GetName] yerlesmesinden sonra yerel bir robotun kalintilari bulundu"
+ destroyed_mascot_of_colony_desc_details: "Eski bir fabrikanin kalan son koruyucusu, terk edilmis harabelerin icinde mahsur kalan bir grup kolonisti kurtardi. Serginin bir parcasi olarak ikonik dans hareketleri ve ilginc tavirlari dijital bir ekranda sergileniyor."
+
+ devolved_baol_drones: "Devredilen Baol Dronlari"
+ devolved_baol_drones_desc_short: "Korunmus bir Baol grubu, daha once kesfedilen orneklerden onemli genetik farkliliklar tasiyor"
+ devolved_baol_drones_desc_details: "Bu dronlar garip bir sekilde diger Baol'un gelismis tesislerinin cogundan yoksundu. Bilissel kapasiteleri, kisa surede iletisim kuramayacaklari bir noktaya kadar azaldi ve onlari buyuk kovandan tamamen ayirdi."
+
+ dimensional_endothelial_lining: "Boyutlu Endotel Astari"
+ dimensional_endothelial_lining_desc_short: "Astral Rift'teki titresimli bir tunel sisteminden toplanan tuhaf jelatinimsi malzeme"
+ dimensional_endothelial_lining_desc_details: "Bilinmeyen bir organizmanin icinde bir astar gorevi goren bu malzeme, devasa damar sistemleri ile onun icinde tasinan malzemeler arasinda surtunmesiz harekete izin veriyor."
+
+ dna_archive: "DNA Arsivi"
+ dna_archive_desc_short: "Kayip bir medeniyetin yeralti arsivinde saklanan yuzlerce uzayli DNA'sindan alinan ornek"
+ dna_archive_desc_details: "Orneklerin buyuk cogunlugunun pratik kullanimin otesinde bozulmamasi durumunda, bu biyolojik veri koleksiyonu muhtemelen turunun en buyuk referans kaynagi olacaktir. Bu arsivin amacinin, daha gelismis bir uygarligin bu bireyleri bulup 'diriltmesine' olanak saglamak oldugu tahmin ediliyor. Ne yazik ki onlarin hikayesi burada bitiyor."
+
+ doomsday_scrolls: "Kiyamet Parsomenleri"
+ doomsday_scrolls_desc_short: "Erimis bir labirentin kalbinde antik manevi kutsal metin kesfedildi"
+ doomsday_scrolls_desc_details: "Parsomenler korkunc bir varligi anlatiyor; Bas Dusman, Her Seyi Yiyip Biten Golge ve onun yikima olan acligi. Yerli inanc sistemi, bu canavardan kurtulmanin tek yolunun onun kisinin ruhunu almasini engellemek oldugunu dikte ediyordu. Ve boylece halk kitlesel rituel intihar gerceklestirdi."
+
+ drone_ship_core: "Drone Gemisi Cekirdegi"
+ drone_ship_core_desc_short: "O zamandan beri kendi kendini imha eden yuksek teknolojili bir insansiz hava araci gemisinin cekirdeginin kalintilari"
+ drone_ship_core_desc_details: "Bu kabin baslangicta [warform_origin_planet.GetName] asidik atmosferinde korozyona ugradigi kesfedildi. Yerlesik yapay zeka bagimsiz olarak calisiyordu ancak o zamandan beri kendi kendini sonlandirma protokolunun bir parcasi olarak silindi. Muhendisler kayip verinin herhangi bir kismini kurtaramadi ve bu nedenle orijinal gorevi bir sir olarak kaldi."
+
+ electric_life: "Elektrik Omru"
+ electric_life_desc_short: "[EVENT_TARGET_0.GetName] uzerinde bulunan, tamamen elektriksel uyarilardan olusan bir organizma turu"
+ electric_life_desc_details: "Bu varliklar herhangi bir hucresel veya viral altyapiya sahip olmasalar da dis uyaranlara yanit olarak gezegen capinda karmasik modeller olusturabilirler. Bu durtulerin bireyler mi oldugunu yoksa daha buyuk bir varligin parcasini mi temsil ettigini belirleyemeyiz."
+
+ enormous_scrambled_albumen: "Muazzam Karistirilmis Album"
+ enormous_scrambled_albumen_desc_short: "Devasa bir yumurta oldugu kesfedilen [EVENT_TARGET_0.GetName]'un ici"
+ enormous_scrambled_albumen_desc_details: "Onu kirdiktan sonra gezegen bu tuhaf, mineral acisindan zengin siviyla doldu. Bu maddenin sentezlenmesi ve organik gida tedarikimize entegre edilmesinin genel beslenme duzeylerini iyilestirmesi muhtemeldir."
+
+ epic_of_zarqlan: "Zarqlan Destani"
+ epic_of_zarqlan_desc_short: "MOZ-TARB'in Koruyucusu, ZVA'nin Peygamberi Zarqlan'in kutsal metni"
+ epic_of_zarqlan_desc_details: "Bir zamanlar Cetana'nin takipcisi olan Cetana'nin vaat ettigi kurtulusun bir yalan oldugunu cok gecmeden kesfetti. Pek cok mucadelenin ardindan Zarqlan manevi aleme yukselmeyi basardi. Orada §YClay'in Animatoru§!'den Cetana'yi yenmesine yardim etmesi icin yalvardi. Sonunda, yillar suren ozverili duanin ardindan Animator, Cetana'nin zihnini baglayacak guclu bir zinciri ona miras birakti. Ancak Zarqlan, zincirin onun gucunu sonsuza kadar tasiyamayacagi konusunda uyarildi.\n\n§P"O geri donecek ve biz hazir olmaliyiz."§!"
+
+ ethereal_dust: "Ruhani Toz"
+ ethereal_dust_desc_short: "Kacirilan Bilim gemisinde Bas Arastirmacinin biraktigi tek iz [solar_system.GetName]'da terk edilmis halde bulundu"
+ ethereal_dust_desc_details: "Bu astral malzemenin analizi cogunlukla sonucsuzdur, ancak arastirmacinin DNA'sindaki eser elementler, hizla curumeden once zaman zaman kendiliginden ortaya cikar. Tum kanitlar, bilim adaminin "Pencere" olarak adlandirdiklari, uzay-zamanda gecici olarak sabit bir yarik kullanarak bizim boyutumuzdan digerine gectigini gosteriyor. Hayatta kalip kalmadiklarini hicbir zaman bilemeyebiliriz."
+
+ exobiology_compendium: "Ekzobiyoloji Ozeti"
+ exobiology_compendium_desc_short: "Galaksideki cesitli sistemlerde uzayli yasaminin harikalari uzerine kapsamli bir arastirma makalesi"
+ exobiology_compendium_desc_details: "Bu makale, galakside yasamin kesfedilebilecegi bilinen olasi kosullari sonsuza kadar yeniden tanimlayan, cesitli gezegenlerden ayrintili ve kapsamli saha arastirmalari icermektedir. "Bildigimiz hayat asla eskisi gibi olmayacak" cumlesiyle bitiyor."
+
+ extradimensional_ceramic_pot: "Ekstra Boyutlu Seramik Saksi"
+ extradimensional_ceramic_pot_desc_short: "Bir yildizin yorungesinde bulunan seramik kap"
+ extradimensional_ceramic_pot_desc_details: "Yalnizca daha yuksek bir boyuttan gelen baska bir dort boyutlu nesnenin golgesi olarak var olur. Bizim varolus duzlemimizde bu mutevazi konteyner yok edilemez ve her turlu mantiga meydan okuyor. Gercekligimizi bir perspektife oturtuyor: Daha yuksek duzeydekiler icin biz muhtemelen bu basit kaptan daha az somutuz."
+
+ extradimensional_fungus: "Ekstra boyutlu mantar"
+ extradimensional_fungus_desc_short: "Astral Yarik'in otesinde kesfedilen duyarli mantar turunun bir cesidi"
+ extradimensional_fungus_desc_details: "Dogal bir iletisim surecinin bir parcasi olarak, sogan seklindeki bosluklari, konsantre Egzotik Gaz deseninde asili duran sporlarla siser. Endustriyel gaz uretimindeki yuksek degerlerine ragmen, bu mantarin az sayidaki kisminin halihazirda karaborsada bir lezzet olarak ticaretinin yapildigi bilinmektedir."
+
+ fevorian_blueprints: "Fevorian Kutle Surucu Planlari"
+ fevorian_blueprints_desc_short: "Fevorianlardan bir hediye"
+ fevorian_blueprints_desc_details: "Fevorian'larin yok etme politikalari, [this.GetName]'yi neredeyse butunuyle yok eden devasa tungsten mermileri firlatmak yoluyla bilinen tum uzayli yasamlarini kapsayacak sekilde genisletildi. Kurtulduktan sonra, bu zalim silahlarin bir daha asla insa edilmeyecegi anlasmasi kapsaminda devasa tungsten firlaticilarinin planlarini paylastilar."
+
+ figurehead_hyacinth: "Sumbul Figuru"
+ figurehead_hyacinth_desc_short: "Sumbul gemisinin talihsiz yolculugundan kurtarilan suslu figur basi"
+ figurehead_hyacinth_desc_details: "Ciddi bir reaktor arizasinin ardindan gemi elektriksiz kaldi ve uzayin derinliklerinde mahsur kaldi. Kolonistler, sonunda acliktan olmeden once azalan kaynaklar icin savastilar. Figur kafasinda cesitli ilham verici yazilar ve umut sembolleri bulunuyor."
+
+ first_defiled_astronaut: "Ilk [DefiledCountry.GetSpeciesName] Astronot"
+ first_defiled_astronaut_desc_short: "[DefiledCountry.GetSpeciesName] turunun ulusal kahramani"
+ first_defiled_astronaut_desc_details: "Kendi gezegenlerinin yer cekiminin baskici baglarini iyi bir sekilde kiran ve yeni bir sinira adim atan, turunun ilk ornegi. Bu astronot, cenaze toreni icin soyulmus bir mekige yerlestirildi. Cenaze gemisi uzayda suruklenirken bulundu ve kulturel bir eser olarak korundu."
+
+ first_league_crew_manifest: "Birinci Lig Murettebat Bildirgesi"
+ first_league_crew_manifest_desc_short: "Birinci Lig olarak bilinen eski uygarligin murettebat uyelerinden olusan askeri bir liste"
+ first_league_crew_manifest_desc_details: ""Buyuk Donanma"nin bir parcasi olarak bu iki milyon yillik kruvazor, on iki benzersiz turun ekip calismasi altinda calisiyordu. Bu belge Migir-Yan Birinci Subay Skweter tarafindan imzalanmistir ve rutin bir genel karargâh toplantisi gibi gorunmektedir."
+
+ fish_in_the_sea_sheet_music: "Uzay Gecekondu"
+ fish_in_the_sea_sheet_music_desc_short: "Gunes ruzgârlari boyunca ilerlemek uzere tasarlanmis bir gemide bulunan bir 'deniz ilahisinin' yazili esligi"
+ fish_in_the_sea_sheet_music_desc_details: "Firtinalara ve hava durumuna bu kadar cok gonderme yapildiginda, bu muzigi yazan turun, kendi gezegenlerindeki koklu denizcilik geleneklerinden geldigi tahmin edilebilir. Bu sarkinin neden neredeyse on saatlik araliklarla butunuyle tekrarlanacak sekilde tasarlandigi hala belirsizligini koruyor."
+
+ flag_of_the_jaro_lyjo: "Jaro Lyjo'nun Bayragi"
+ flag_of_the_jaro_lyjo_desc_short: "Jaro Lyjo, yuzlerce nesil boyunca varligini surduren bir korsan grubu olan Dessip Bandits'in liderine verilen unvandi."
+ flag_of_the_jaro_lyjo_desc_details: "Jaro Lyjo, basibos ve siddetli dogasina ragmen murettebat tarafindan demokratik bir sekilde secildi ve olene veya emekli olana kadar hizmet edecekti. Dessip Haydutlarinin hikayeli tarihi, Wydah savasinda bir fidye degisiminin kotuye gitmesinin ardindan tum filonun yok edilmesiyle aniden sona erdi."
+
+ flooded_settlement_mound: "Sular Altindaki Yerlesim Hoyugu"
+ flooded_settlement_mound_desc_short: "[EVENT_TARGET_1.GetName]'den [EVENT_TARGET_0.GetPreFTLLower] eklembacaklilar tarafindan insa edilen su basmis bir yapinin kalintilari"
+ flooded_settlement_mound_desc_details: "Bu medeniyet sanayiyi gelistirdikce gezegenin kutup buzullari erimeye basladi. Deniz seviyeleri hizla yukseldi, yerlesim yerleri sular altinda kaldi ve turler birkac yil icinde yok olmaya mahkum oldu. Yapilarinin en uzunu artik denizin dibinden zar zor yariya kadar yukseliyor."
+
+ fossilized_endoskeletons: "Fosillesmis Ic Iskeletler"
+ fossilized_endoskeletons_desc_short: "[EVENT_TARGET_0.GetName] maden kaynaklarini tukettikten sonra bilinmeyen bir insansi turden geriye kalan tek sey bu"
+ fossilized_endoskeletons_desc_details: "Bu akilli iki ayaklilar, yogun ic iskeletlerini guclendirmek icin mineral bakimindan zengin mahsullerden olusan bir diyet tukettiler. Bununla birlikte, bu iki ayaklilarin vucutlarinin dogal egimi, tuketilen minerallerin topraga yeniden girmesini onleyerek, curume yerine fosillesmeye yol acti. Bu hayati unsurlara erisemeyen gezegenin topraklari bozuldu ve sonunda coraklasti."
+
+ fossilized_megastomach: "Fosillesmis Megamide"
+ fossilized_megastomach_desc_short: "[EVENT_TARGET_0.GetName]'da bulunan, gezegen boyunca uzanan solucan benzeri bir yaratiktan alinan sindirim bezleri"
+ fossilized_megastomach_desc_details: "Dikkat cekici bir sekilde, tam olarak sindirilmeden once organizmanin bagirsaginda butun bir medeniyet gelisti. Bu bezler, bu insanlarin ev sahiplerine karsi sonucsuz bir sekilde yuruttugu "buyuk savas"tan kalma silah saldirilarinin izlerini tasiyor. Devasa solucan daha sonra yuva agindaki dogal nedenlerden oldu."
+
+ fossilized_voidworm_tooth: "Fosillesmis Hiclik Solucani Disi"
+ fossilized_voidworm_tooth_desc_short: "Bu fosillesmis Voidworm azi disindeki asinma desenleri onun yuz yildan daha uzun sure yasadigini gosteriyor"
+ fossilized_voidworm_tooth_desc_details: "Bu dis, asteroitler ve uzay enkazlariyla beslenen bir canliya ozgu agir asinma ve curumeyi gosteriyor. Tipik Hiclik Solucani'nin omru boyunca buyuyup uc binden fazla dis dokecegi tahmin ediliyor."
+
+ fossilized_vultaum_remains: "Fosillesmis Vultaum Kalintilari"
+ fossilized_vultaum_remains_desc_short: "Vultaum olarak bilinen eski, solucan benzeri duyarli bir turun fosillesmis kalintilari"
+ fossilized_vultaum_remains_desc_details: "Bu ornegin bir cocuk olduguna inaniliyor. Ic buyume modelleri, Vultaum'un bireyin sagligina ve beslenmesine bagli olarak dinamik araliklarla derisini degistirecegini gosteriyor. Bu sayede her bir yasam dongusu hakkinda o doneme ait fosilleri inceleyerek bilgi sahibi olabiliyoruz."
+
+ fractured_planet: "Kirik Gezegen"
+ fractured_planet_desc_short: "Kendi sakinleri tarafindan kasitli olarak yok edilen bir gezegenin kalintilari"
+ fractured_planet_desc_details: "Onlari bu kadar radikal bir karar almaya iten durum ne olursa olsun, zaman icinde kayboldu."
+
+ fragment_of_reckoning: "Hesaplasma Parcasi"
+ fragment_of_reckoning_desc_short: "Buyuk psiyonik kuvvetin kismen somut bir kalintisi"
+ fragment_of_reckoning_desc_details: "Bu boyutta Hesaplasma olarak bilinen bu varlik, [EVENT_TARGET_0.GetName]'nin yikici donusumunden sorumluydu. Bu ozel parca, Psionik Teori konusunda uzmanlasmis bir uygarlik tarafindan, onlarin olumunden kisa bir sure once muhafaza edilmisti."
+
+ fragmented_zroni_archive: "Parcalanmis Zroni Arsivi"
+ fragmented_zroni_archive_desc_short: "[EVENT_TARGET_0.GetName]'da Zroni olarak bilinen eski bir ture ait buyuk bir veri kristali bulundu"
+ fragmented_zroni_archive_desc_details: "Dogustan psiyonik yetenege sahip guclu bir medeniyetin parcalanmis tarihini icerir. Kefen'i ozgurce gecme yetenekleri, yalnizca "Uzagi Goren" olarak bilinen efsanevi bir yaslinin yaptigi bulusla mumkun oldu. Kefenin icinde bu turun gucu o kadar tamdi ki, makul bir sekilde bir tanrilik bicimi olarak algilanabilirdi. Ne yazik ki daha sonraki veriler tamamen bozuldu."
+
+ galactic_megadrive: "Galaktik Megasurucu"
+ galactic_megadrive_desc_short: "Son 1,2 milyar yil boyunca galaksinin dort bir yanindan toplanan gozetim verileri"
+ galactic_megadrive_desc_details: "Kullanilan veri sikistirma duzeyi o kadar gelismis ki, anlayisimizin cok otesinde teknoloji olmadan ona erismemizin hicbir yolu yok. Depolama teknolojisinin yapisi, dijital donanim gelistirme acisindan hâlâ dikkate deger bilgiler sagliyor."
+
+ gamma_resistant_flora: "Gammabloom"
+ gamma_resistant_flora_desc_short: "Guclu bir gama isini patlamasina maruz kalan bir gezegende hayatta kalan birkac turden biri olan bu bitkinin damar sistemindeki dogal kursun icerigi, ureme organlarini hos kirmizi ve sari tonlarina boyar."
+ gamma_resistant_flora_desc_details: "Eseysiz olarak uremek icin kucuk genetik mutasyonlara bagimli olma becerisini gelistirmistir, bu da bu floranin yetistirilmesini tehlikeli bir oneri haline getirmektedir. Kucuk miktarlarda Kobalt-60 radyonuklitlerini topragina karistirmanin, kendi gezegeninin disinda hayatta kalmasina olanak sagladigini bulduk."
+
+ gargantua_megalus: "Gargantua Megalus"
+ gargantua_megalus_desc_short: "Dramatik ve ani bir mutasyona ugradiktan sonra, bu bitkilerin boyutlari katlanarak artti ve [EVENT_TARGET_0.GetName] yuzeyini kapladi."
+ gargantua_megalus_desc_details: "Havayi oldurucu polenlerle dolduran bu tur, gezegeni bogdu ve baskin duyarli turun tamamen yok olmasina neden oldu. Bu bitkilerin kokleri, gezegenin mantosunda derin catlaklar olusturacak ve bazi bolgelerde erimis kayalari yuzeye cikaracak kadar buyuktu."
+
+ genesis_core: "Yaratilis Cekirdegi"
+ genesis_core_desc_short: "Sayisiz akilli ture iliskin uretken verilerle dolu guclu bir merkezi islem birimi"
+ genesis_core_desc_details: "Bir zamanlar devasa bir boyutlararasi klonlama tesisine bagliydi ve dahili kayitlari onun aslinda galaksi capindaki bir genetik kataloglama projesinin parcasi oldugunu gosteriyor. Ilk analizi tamamlandiktan sonra bu yapay zeka, daha fazla veri toplamanin bir yolu olarak bagimsiz olarak yeni turler yaratmaya basladi."
+
+ genetic_code: "[owner_main_species.GetName] Genetik Kod"
+ genetic_code_desc_short: "[owner_main_species.GetNamePlural] fizyolojisinin sinirlarini zorlamak icin kullanilan genetik bilgi"
+ genetic_code_desc_details: "Baslangicta savas amaciyla klonlanan [this.GetName] sakinleri, daha da yuksek potansiyelleri ortaya cikarmak icin calistilar. Klon islemenin klinik dogasi, son derece hassas ve guvenilir ureme kontrolune olanak tanir."
+
+# this = ship / from = planet
+ geometric_water_currents: "Polimer Su Dokuma"
+ geometric_water_currents_desc_short: "[EVENT_TARGET_0.GetName] denizlerinde bulunan genis polimer izgaralarinin cekilmis goruntuleri"
+ geometric_water_currents_desc_details: "Bu kafesler, karmasik ve karmasik tasarimlar olusturmak icin yuzey geriliminin ve dogal su akintilarinin ozelliklerini manipule eder. Bu estetik odakli eko-yonetim bicimi, kendi altyapimizin unsurlarina ilham verebilir."
+
+ giant_egg_shell: "Dev Yumurta Kabugu"
+ giant_egg_shell_desc_short: "[EVENT_TARGET_0.GetName] yuzeyinin altinda kireclenmis yumurta kabugu parcalari bulundu"
+ giant_egg_shell_desc_details: "Kurutulmus albuminin analizi, yaratigin kulucka donemi boyunca bir dizi kararsiz izotoptan beslendigini gosteriyor. Yumurtadan cikma surecinin simulasyonlari, radyoaktif yaratigin kalin kabuktan tamamen olusmus olarak ortaya ciktigini, sertlestirilmis pencelerini kullanarak yumurtayi dogum duvari boyunca radyoaktif olarak en zayif noktadan deldigini gosteriyor."
+
+ golden_phonograph_record: "Altin Fonograf Rekoru"
+ golden_phonograph_record_desc_short: "Bir [Owner.GetPreFTLLower] uygarligina ait gorunuste rastgele bir dizi goruntu ve ses iceren arkaik bir veri depolama cihazi"
+ golden_phonograph_record_desc_details: "Terk edilmis bir gezegen kalesindeki bir kaide uzerinde kesfedilen bu nesne, baslangicta "Voyager" adli bir insansiz hava araciyla uzaya firlatilmisti. Yapimi kaba ve basit olan bu yapinin bir tur yabanci-dini onemi olduguna inaniliyor."
+
+ golem_contortionist_dna: "Asiri Bukulmeci DNA"
+ golem_contortionist_dna_desc_short: "Astral Yarik'in otesinde karsilasilan bilincli bir litoidden alinan biyolojik ornekler"
+ golem_contortionist_dna_desc_details: "Mineral bilesimi, kendiliginden metamorfoz ve kristallesmeye kolayca egilimli, ucucu bir biyolojik madde icerir. Malzemenin yuksek kararsizligi goz onune alindiginda, kendiliginden mekanokimyasal yanmayi onlemek icin kisinin kimyasal dengesinin mukemmel kontrolu her zaman gerekli olacaktir."
+
+ grunur_data_crystal: "Grunur Veri Kristali"
+ grunur_data_crystal_desc_short: "Nesli tukenmis Grunur turleri icin birincil bilgi depolama araci olarak kullanilan eski bir veri kristali"
+ grunur_data_crystal_desc_details: "Sasirtici yaslarina ragmen, bu ozel kayitlarin cogu oldukca saglam kaliyor. Bu cihaza erisim icin kullanilan arayuzler zaman icinde kaybolmus durumda ancak bu kadar saglam bir malzemenin sentezlenmesi uzun bir surec olsa gerek. Bu nedenle, bu kristallerin yalnizca en onemli verileri depolamak icin ayrildigina ve gunluk kullanim icin daha pratik depolama yontemlerinin kullanildigina inaniliyor."
+
+ head_of_the_beast: "Canavarin Baskani"
+ head_of_the_beast_desc_short: "[EVENT_TARGET_0.GetName]'da somurgecileri terorize eden tehlikeli bir mutantin kalintilari"
+ head_of_the_beast_desc_details: "Bu canavar, bilinmeyen bir medeniyetin geride biraktigi, arizali dunyalastirma nanitleri tarafindan yaratildi. Korkunc oldugu kadar zeki de olan bu yaratik, vucudunun yuzlerce parcadan olusan bir yuvasinda bariniyordu. Fazla yiyeceklerini mahkum olarak saklayip daha sonra tuketmek uzere saklayacak kadar dusunceliydi. Askeri guclerin mudahalesi olmasaydi, bu organizma yeni bir tur super yirtici olarak kendi ana dunyasinda gelismeye devam edecekti."
+
+ heart_of_the_pulsar: "Pulsar'in Kalbi"
+ heart_of_the_pulsar_desc_short: "Bir zamanlar bes aktif devlet baskani tarafindan giyilen bu degerli mucevher, luks bir zevk istasyonunda terk edilmis halde bulundu."
+ heart_of_the_pulsar_desc_details: "Malzeme analizi bize bunun bir supernovadan atilan karbondan yontulmus oldugunu gosteriyor. Belki de olumun icindeki gizli bir guzelligi, hatta goksel olcekte bile mecazi olarak temsil etmesi amaclanmisti."
+
+ hemterine_magnetic_figurehead: "Hemterine Manyetik Sekil Kafasi"
+ hemterine_magnetic_figurehead_desc_short: "Bir Hemterine madonnasinin devasa bir figuru"
+ hemterine_magnetic_figurehead_desc_details: "Bu direk basligi kimyasal olarak degistirilmis manyetik osmiyumdan dokulmustur. Basit bir dekorasyonun otesinde heykel, dusman atesinden kaynaklanan agir darbeleri absorbe edecek sekilde tasarlandi. Hemterine Titan'in pruvasina monte edilen bu gemi, geminin hassas bolgelerini korumak amaciyla fuzeleri ve kinetik mermileri cekmek icin guclu manyetik kuvvetler kullandi."
+
+ high_geode_of_the_molluscoids: "[EVENT_TARGET_0.GetName]'in Yuksek Jeode'u"
+ high_geode_of_the_molluscoids_desc_short: "[EVENT_TARGET_0.GetName]'nin degerli kristalize jeotu"
+ high_geode_of_the_molluscoids_desc_details: "Erken kazi yapanlardan olusan bir toplum olarak [EVENT_TARGET_0.GetName], toplum icindeki statulerini temsil etmek icin uzun suredir ortaya cikarilan minerallerin algilanan kalitesini kullanmistir. Bir zamanlar en genis yasam alanlarinda dikkat cekici bir sekilde sergilenen bu guzel kaya, artik [this.GetName] ile isbirliginin sembolu olarak islev goruyor."
+
+ hot_ice: "Sicak Buz"
+ hot_ice_desc_short: "[EVENT_TARGET_0.GetName]'nin asiri sicak yuzeyinde yerinde kesfedilen bu su, gezegenin cekirdeginin uyguladigi yogun cekimsel basinc nedeniyle henuz kati halde mevcuttu."
+ hot_ice_desc_details: "Merak konusu olarak sergilenmesine olanak saglamak icin ozel olarak tasarlanmis bir basincli kap icinde muhafaza edilmistir. Bu gemide bir gedik acilirsa, aninda buhar patlamasi bu kabi hizli bir sekilde patlayici bir cihaza donusturecektir. Dokunma."
+
+ hyper_mulch: "[EVENT_TARGET_0.GetName] Hiper Malc"
+ hyper_mulch_desc_short: "[EVENT_TARGET_0.GetName]'daki dunyalastirma, bu son derece besleyici biyolojik malclarin gelistirilmesine yol acti"
+ hyper_mulch_desc_details: "Yasami surduren kimyasallarin hidrolik olarak son derece yogun kupler halinde preslenmesinden olusan bir bilesik olan ekolojik safcilar, onun sentetik kokenlerini onaylamiyor. Ancak mukemmel sonuclari goz ardi edilemez."
+
+ hyperfertile_soil: "Asiri Verimli Toprak"
+ hyperfertile_soil_desc_short: "Cogu biyolojik urune bol miktarda besin saglama kapasitesine sahip, [EVENT_TARGET_0.GetName]'dan hasat edilen toprak"
+ hyperfertile_soil_desc_details: "Bu buyume ortaminin asiri mineral yogunlugu, bunun sadece curumus organik maddenin basit bir birikmesinden ibaret olmadigini, gezegeninin olusumu sirasinda meydana gelen temel elementlerin tesadufi bir duzenlemesi oldugunu gosteriyor."
+
+ illanii_archives: "Illanii Arsivleri"
+ illanii_archives_desc_short: "Illanii'nin tarihini ve olumunu ayrintilariyla anlatan bir veri kristalleri bankasi"
+ illanii_archives_desc_details: "Bu tenha medeniyet, bilgi arayisi ugruna tum maddi cikarlari goz ardi etti; oyle ki, uremeyi bile ihmal ettiler. Nufus kriziyle karsi karsiya kaldiklarinda teknolojik olumsuzluge ulastilar ama yalnizca daha fazla felaketle karsilastilar. Sonunda son sakinler bilgiyi korumak amaciyla yeni bir duzen olusturmak icin ayrildilar ve [EVENT_TARGET_0.GetName]'yi curumeye biraktilar."
+
+ impossible_object: "Imkansiz Nesne"
+ impossible_object_desc_short: "Ekstra boyutlu ziyaretcilerin, uydurulmus labirentlerinden ayrildiktan sonra [target.GetName]'da biraktiklari imkansiz bir nesne"
+ impossible_object_desc_details: "Labirentin kesfi sirasinda karsilasilan denemeler, gorunuse gore ziyaretcilerin deney ve gozlem surecinin bir parcasiydi. Bu varliklarin nedenleri bilinmiyor, ancak teknolojik yetenekleri bizim boyutumuzdakilerin cok otesinde olmali."
+
+ index_of_knowledge: "Bilgi Dizini"
+ index_of_knowledge_desc_short: "Muazzam bir kaya yarimadasina oyulmus antik bir duvar resmi"
+ index_of_knowledge_desc_details: "Kara'ka'a olarak bilinen, bir zamanlar galaksiye hakim olan yabanci bir uygarligin kolektif bilgisi icin analog bir referans belgesi olarak kullanildi. Essiz bilimsel anlayislari arasinda gunes lekelerinden konsantre enerji toplama yetenegi ve kisisel alan manipulasyon implantlarinin gelistirilmesi yer aliyordu."
+
+ inet_trade_manifesto: "INET Ticaret Manifestosu"
+ inet_trade_manifesto_desc_short: "Galaksilerarasi Esit Ticaret Agi'ndaki ticarete yonelik takas politikalarinin kapsamli ve son derece ayrintili bir listesi"
+ inet_trade_manifesto_desc_details: "Inetyali Tuccarlarin standartlari son derece yuksekti ve her zaman en saygin ortaklarla en iyi anlasmayi ariyorlardi. Sonuc olarak genellikle kendi aralarinda ticaret yapiyorlardi."
+
+ inetian_model_manual: "Inetian Gezegen Modeli Kilavuzu"
+ inetian_model_manual_desc_short: "Inetyali Tuccarlar tarafindan Gezegensel Sistem Modellerinin nasil calistirilacagi ve bakiminin yapilacagi hakkinda yazilmis bir kullanim kilavuzu"
+ inetian_model_manual_desc_details: "Inetyalilar bu karmasik sistemi komsu gezegenler arasindaki en uygun maliyetli ticaret yollarini hesaplamak icin kullandilar. Model ayrica, gercekten en acimasiz tuccarlar icin, anlasmalari yapilirken takip etme yetenegini de iceriyor."
+
+ infinite_reboot_loop: "Sonsuz Yeniden Baslatma Dongusu"
+ infinite_reboot_loop_desc_short: "Bir kara deligin icinde asili duran mekanik dron deneyiminin dijital kaydi"
+ infinite_reboot_loop_desc_details: "Bu birimler zaman genislemesini hatalarla dolu ve tanimsiz bir alanda sikisip kalmis bir travma olarak deneyimlediler. Bu olgu bir butun olarak agi inanilmaz derecede tuketiyor."
+
+ interdimensional_treaty: "Boyutlararasi Antlasma"
+ interdimensional_treaty_desc_short: "[explorer.GetName]'nin paralel bir versiyonuyla gelistirilen boyutlararasi iliskiyi kutlayan donum noktasi niteliginde bir belge"
+ interdimensional_treaty_desc_details: "Bir kisinin alternatifinin kararlarini disaridan bir perspektiften gozden gecirme yetenegi, kisinin kendi politikalarini objektif olarak analiz etmede yararli oldugunu kanitlar. Gercekten essiz bir bilimsel firsat."
+
+ intergalactic_projectile: "Galaksilerarasi Mermi"
+ intergalactic_projectile_desc_short: "Milyonlarca yil once komsu bir galaksiden ateslenen toplu itici muhimmat"
+ intergalactic_projectile_desc_details: "Bu patlayici olmayan mermiler, yalnizca [EVENT_TARGET_0.GetName]'deki bir [owner.GetAdjective] arastirma gemisiyle carpismak icin bircok isik yili yol kat etti. Yaslarina ragmen muhimmatin dayanikli tasariminin karmasikligi, yaraticilarinin ileri duzeyde bir teknolojik ustunluge ulastigini gosteriyor."
+
+ invasive_exofungus: "Invaziv Eksofungus"
+ invasive_exofungus_desc_short: "[EVENT_TARGET_0.GetName] uzerinde kesfedilen parazitik mantar buyumesi"
+ invasive_exofungus_desc_details: "Bu misel organizmasi, herhangi bir canli kaynaktan besin almak ve aci veya rahatsizlik duymadan konakcilarini mumkun oldugu kadar uzun sure korumak uzere gelismistir. Sicaga ve soguga son derece dayanikli olan bu maddenin, muhtemelen oradan gecen bir uzay araci araciligiyla bu gezegene yayilmis olmasi muhtemeldir. Oncelikli alfa biyolojik tehlikesi olarak siniflandirilan gezegenin mensei hala bilinmiyor."
+
+ irassian_bacterium_javoria: "Irassian Bakteri Javoria"
+ irassian_bacterium_javoria_desc_short: "[EVENT_TARGET_0.GetName]'a ozgu bu bakteri, sonunda Javorian Pox olarak bilinen hastaliga donusen organizmaydi."
+ irassian_bacterium_javoria_desc_details: "Yakindaki koloniye yayilmadan once, bir metrelik contanin yanlis boyutlandirilmasi nedeniyle baslangicta karantinayi ihlal etti. Bu noktadan itibaren bakteriler organik kuluckada gelisti ve sonunda tum Iran Konkordatosunu yok edecek bir hastaliga donustu. Bu ozel numune etkisiz hale getirildi ve kriyojenik bir suspansiyonda tutuldu."
+
+ irassian_digital_atlas: "Irassian Kinder-Atlas"
+ irassian_digital_atlas_desc_short: "Cocuklari icine dogduklari imparatorluk hakkinda egitmek icin kullanilan bir Iran bilgilendirme araci"
+ irassian_digital_atlas_desc_details: "Iran tarimi, sosyal hiyerarsi ve birincil ihracat hakkinda temel bilgiler saglar. Iran tarihi, cesitli musteri turlerinin fethedilmesi ve boyun egdirilmesi de dahil olmak uzere, kahramanlik hikayeleri seklinde anlatiliyor. Her bir konunun karikaturize temsilleri, asagilayici ifadelerle birlikte tasvir ediliyor: Ti'Derg, "cekirge zararlilari", Joggra "alttan beslenenler" ve Chitorc'lar "uzay kumes hayvanlari" olarak etiketlendi."
+
+ irassian_purge_order: "Iran Tasfiye Emri"
+ irassian_purge_order_desc_short: "Iran Konkordatosu'ndan kendi kolonilerinden birinin tamamen yok edilmesini emreden acil askeri mesaj"
+ irassian_purge_order_desc_details: "Gezegen, Javorian Pox olarak bilinen olumcul bir hastalikla istila edilmisti ve enfekte olanlari itlaf etmek, daha fazla bulasmayi onlemek icin tek secenek olarak goruluyordu. Baslangicta diger imparatorluklara savas ilan etmek icin tasarlanmis bir sistem olan Irassian hukumetinin en yuksek kademelerinden gelen birkac ust duzey komuta gecersiz kilma bu sirayla kodlanmistir."
+
+ key_to_fertility: "[owner_main_species.GetName] Dogurganligin Anahtari"
+ key_to_fertility_desc_short: "[owner_main_species.GetNamePlural]'nin dogal ureme yetenegini yeniden saglamak icin kullanilan genetik arastirma"
+ key_to_fertility_desc_details: "Savas icin klonlanan [this.GetName] sakinleri artik turlerini bagimsiz olarak cogaltma yetenegine sahip."
+
+ khalanka_crystallized_corpses: "Kha'lanka Kristalize Cesetler"
+ khalanka_crystallized_corpses_desc_short: "[EVENT_TARGET_0.GetName]'da yeraltinda bulunan anaerobik silikat turunun kalintilari"
+ khalanka_crystallized_corpses_desc_details: "Bu yeralti uygarliginin [owner.GetAdjective] kolonicilerinin gelisinden once baris icinde var olduguna inaniliyor. Zemin kirildiginda, oksijen yeralti odalarina akin ederek Kha'Lanka'nin vucutlarini oksitledi ve turlerini birkac saat icinde yok etti."
+
+ khamdai_magil_sha: "Khamdai Magil-Sha"
+ khamdai_magil_sha_desc_short: "Bu gosterisli ama pratik orak [EVENT_TARGET_0.GetName]'dan kidemli Khamdai savascilari tarafindan kullaniliyordu."
+ khamdai_magil_sha_desc_details: "Koklu dovus geleneklerine sahip boceksi bir toplum olan bu topluluk, kisa surede Birinci Lig Onur Muhafizlarinin liderleri haline geldi. Her zaferden sonra, dusman komutanlarinin bu silahla rituel olarak idam edildigi, sivilarinin askerlerinin en cesurlarini kutsadigi bir toren duzenlenirdi. Bu ornegin bicagi, bakimli olmasina ragmen onemli asinma belirtileri gosteriyor."
+
+ kuurian_cybrex_blueprints: "Kuurian Cybrex Planlari"
+ kuurian_cybrex_blueprints_desc_short: "Cybrex makine bilincinin ilk tasarimi"
+ kuurian_cybrex_blueprints_desc_details: "Kuur, bu robotlari, dunya capindaki bir bakim ve uretim sistemini yonetebilecek kolektif zekaya sahip kamu gorevlileri olarak gorev yapmak uzere kullanmayi planladi. Ancak Cybrex yaraticilarina karsi isyan etti ve bir yildan kisa bir surede tum turu yok etti."
+
+ landeer_arm: "Landeer'in Kolu"
+ landeer_arm_desc_short: "Yurtsever Yardimseverlik Enstitusu'nden tuhaf bir ornek ele gecirildi"
+ landeer_arm_desc_details: "Yasam alani gozetmeninin ofisinde, bir zamanlar gozetmenin kendisine ait olan mumyalanmis bir dokunac kolu asiliydi; bu kol, bunca yildan sonra hâlâ ozenle dekore edilmis bir plaket uzerinde gururla sergileniyordu. AlAtta Landeer'in neden kendi uzvunu geride birakmayi sectigi hicbir zaman cevaplanamayacak bir soru. Belki de Enstitu'nun olumunun ona maliyeti olan tek sey bu degildi..."
+
+ larionessi_cloning_vat: "Larionessi Klonlama Kazani"
+ larionessi_cloning_vat_desc_short: "Artik nesli tukenmis olan Larionessi Consciousness tarafindan kullanilan bir klonlama kabi"
+ larionessi_cloning_vat_desc_details: "Bir zamanlar buyuk bir galaktik guc olan kovan fikirli Larionessi, bir dusman tarafindan yayilan korkunc bir bulasici hastalik nedeniyle sakat kaldi. Hastaligi yeterli surede tedavi edemedikleri icin, eger hayatta kalacaklarsa kulturlerinin tarihinin canli bir arsivi olma hedefiyle klonlari neredeyse sonsuz bir duraganliga sahip ficilarda sakladilar."
+
+ last_copy_of_the_prince: "Prens'in Son Kopyasi"
+ last_copy_of_the_prince_desc_short: "[book_writer.GetSpeciesName] tarafindan saygi duyulan oldukca yavan bir edebiyat eseri, bunun bir baskinda sonsuza kadar kaybolduguna inaniyorlardi"
+ last_copy_of_the_prince_desc_details: "Kitap, iktidardakileri zafer karsiliginda fedakarlik yapmaya tesvik eden, zalim de olsa faydaci bir felsefeyi acikliyor. Geriye kalan son kopya olarak bir koleksiyon parcasi olarak yeni bir hayata kavustu."
+
+ last_fragment_fevor: "Heyecanin Son Parcasi"
+ last_fragment_fevor_desc_short: "Yok edilen Fevor gezegeninden bir parca"
+ last_fragment_fevor_desc_details: "Fevorian'larin yok etme politikalari, [owner.GetHomeWorldName]'yi neredeyse butunuyle yok eden devasa tungsten mermileri firlatmak yoluyla bilinen tum uzayli yasamlarini kapsayacak sekilde genisletildi. Simdi kendileri dustuler, silmeye calistiklari varliklar tarafindan bir anda yok edildiler."
+
+ last_general_badge: "Son Generalin Rozeti"
+ last_general_badge_desc_short: "Saygideger bir Inetyali Tuccar Generalin askeri uniformasindan bir rozet"
+ last_general_badge_desc_details: "Esitlikci degerlerin gercek bir ornegi olarak bilinen o, cevreyi kirletmeyen bir firtina manipulatoru yaratma yonundeki umutsuz gorevi yurutmek uzere secildi. Gelecegin kasiflerine, halkinin talihsiz kaderi hakkinda ders verme umuduyla son bir mesaj birakmak onun fikriydi."
+
+ last_mharin_kharin: "Son Mharin Kharin"
+ last_mharin_kharin_desc_short: "Bu nadir cicegin dogal yasam dongusu, duyarli bir populasyonun tamamini olumcul bir norotoksine karsi savunmasiz hale getirebilecek tehlikeli bir kapasiteye sahiptir."
+ last_mharin_kharin_desc_details: "Akilli varliklardan bagimsiz olarak gelisen bu yan etkinin organizmaya hicbir faydasi yoktur. Gorunuse gore poleni herhangi bir sinir agiyla temasa gectiginde, onu hos bir ureme organi saniyor ve egzotik bir kimyasal yuku serbest birakiyor."
+
+ leviathan_scale: "Leviathan Olcegi"
+ leviathan_scale_desc_short: "Astral Yarik'in diger tarafinda buyuk bir organizmanin parcasi kesfedildi"
+ leviathan_scale_desc_details: "Bu egzotik pul, karmasik bir kafes icinde birlestirilmis organik ve metalik bilesenlerin bir melezidir ve bu da onu kinetik soka karsi inanilmaz derecede dayanikli kilar."
+
+ living_snow_sculpture: "Yasayan Kar Heykeli"
+ living_snow_sculpture_desc_short: ""Yasayan Kar"dan yapilmis bir heykel"
+ living_snow_sculpture_desc_details: "Bir cesit ilkel bilince sahip olan bu malzemeye [EVENT_TARGET_0.GetName]'da dogal bir rezerv verilmistir. Duzenli olarak bicim degistirir, ancak bunun ne zaman olacagi tahmin edilemez."
+
+ localised_aurora_borealis: "Yerellestirilmis Aurora Borealis"
+ localised_aurora_borealis_desc_short: "[EVENT_TARGET_0.GetName] atmosferinden videoya cekilen bir dizi goz kamastirici renk"
+ localised_aurora_borealis_desc_details: "Renklerin ve hareketlerin desenleri ongorulebilir frekanslarda tekrarlanarak estetik guzelliklerinin cok otesinde bir seyi temsil ediyor. Her zaman var olan dogalari, asagidaki savas ve yikim nedeniyle kaybedilen gezegene dokunakli bir ton katiyor."
+
+ loopmail: "Dongu postasi"
+ loopmail_desc_short: "Bu notlar [owner.GetName] tarafindan gelecek yillardan gonderilmis olup, bilim adamlarinin nereye gorevlendirilecegi ve hangi arastirma cabalarinin surdurulecegi konusunda kesin rehberlik saglamaktadir."
+ loopmail_desc_details: "Bu notlari zamanda geriye gondermenin yuku, bu ileri duzeydeki bilginin birincil maliyetidir, ancak zamanin akisina mudahale etmek her zaman riskli bir cabadir. Bu mesajin orijinal yazarlari boyle bir paradoks yaratarak son derece sorumsuz davrandilar."
+
+ lunatic_broker_therapy_box: "Lunatic Broker'in Terapi Kutusu"
+ lunatic_broker_therapy_box_desc_short: "Lunatic Broker, Caravaneer'lar arasinda efsanevi bir tuccardi; asiri talepler ve renkli tehditlerle musterileri etkileyebiliyordu."
+ lunatic_broker_therapy_box_desc_details: "Ancak siddetli ve ongorulemeyen tavirlari, deneklerin onlari sakinlestirecek yontemler gelistirmesine yol acti. Boyle bir taktik ses terapisiydi; Bunun gibi kutular Chor's Compass'in etrafina dagilmisti ve Broker'in stres seviyeleri yukseldiginde sakinlestirici bir melodi caliyordu. Bu mekanizmanin her parcasi usta bir makinist tarafindan ozel olarak yapilmistir."
+
+ manifesti_piece: "Manifesti Sosyal Yorum Yazisi"
+ manifesti_piece_desc_short: "Manifesti hareketinden kiskirtici bir yapit"
+ manifesti_piece_desc_details: "Yuksek sosyal kastlarla ilgili olarak kisinin kendine iliskin algisina meydan okumak anlamina gelir. Izleyiciler, kendi goruntulerini degistirmeye ve populer siyasi figurlerin carpitilmis kolajlarini olusturmaya tesvik edildi. Bir karsi-kultur sanat kolektifi olarak Manifesti, baskici bir kurum olarak algiladiklari seye meydan okumaya calisti. Bu eser bircok sanatciya kendi elestirel eserlerini yayinlama konusunda ilham kaynagi olmustur."
+
+# this = ship / from = planet
+ manna_fruit: "Manna Meyvesi"
+ manna_fruit_desc_short: "Cogu organik akilli yasam icin neredeyse bir gunluk beslenme ihtiyacini karsilayan tatli ve etli bir meyve"
+ manna_fruit_desc_details: "Ana gezegeninin tropikal ormanlarinin benzersiz toprak bilesimi, onun genis capta cogalmasi icin mukemmel ortami saglamistir. Bu gezegendeki somurgeciler onu neredeyse her mutfak baglaminda kullaniyor; guveclerden ayakkabicilara ve kokteyllere kadar. Benzerligi [EVENT_TARGET_0.GetName] gezegeninin bayraginda belirgin bir sekilde yer aliyor."
+
+# this = ship / FROMFROM = planet
+ massive_metatarsal: "Masif Metatarsal"
+ massive_metatarsal_desc_short: "Bu kalintilar [EVENT_TARGET_0.GetName] uzerindeki devasa iskelet kalintilarinin derinlemesine incelenmesi sirasinda toplanmistir."
+ massive_metatarsal_desc_details: "Yasayan bir yildiz gemisinin parcasi olarak, molekuler analiz, onun organik yapisinda zamansal duzensizlikler gosterdi. Tum iskeletin ve pilotlarinin buraya bizim boyutumuzun disindan geldigine inaniliyor. Dahili taramalar, bir tur yasam destek sistemi veya guc kaynagi olarak hizmet vermis olabilecek bir kanal agini ortaya cikariyor."
+
+# this = country
+ medal_for_services_to_diplomacy: "Diplomasiye Hizmetler Madalyasi"
+ medal_for_services_to_diplomacy_desc_short: "Galaktik Konsey tarafindan sunulan bir tesekkur simgesi"
+ medal_for_services_to_diplomacy_desc_details: "Arka yuzundeki yazi soyle diyor: "Bu odulun sahibi olarak [this.GetName] Diplomatik Birligi profesyonelligini ve liderlerini etkili bir sekilde temsil etme yetenegini gostermistir ve galaktik topluluk icin gercek bir degerdir.""
+
+ megacorpse_hyperguitar: "Megacorpse Hiper Gitar"
+ megacorpse_hyperguitar_desc_short: "Megacorpse olarak bilinen psiyonik metal grubu tarafindan kullanilan yayli calgi kalintilari"
+ megacorpse_hyperguitar_desc_details: "Cihazin Kefen icinde dovuldugu ve baslangicta bir ses silahi olarak kullanilmasinin amaclandigi soylendi. Performans oncusu Kel-Azaan'in kullandigi muzik, [EVENT_TARGET_0.GetName]'da paramparca olmadan once milyarlarca kisinin zihnini ele gecirdi ve tum izleyiciyi bir zafer aleviyle yok etti. Ilgili album o zamandan beri cogu sistemde yasaklandi."
+
+# this = country / from = ship
+ memorial_for_bubbles: "[EVENT_TARGET_0.GetName] Aniti"
+ memorial_for_bubbles_desc_short: "Yillarca sadik hizmetinden sonra, [EVENT_TARGET_0.GetName] vefat etti ve [this.GetName]'de doldurulamayacak amip buyuklugunde bir delik birakti"
+ memorial_for_bubbles_desc_details: "[EVENT_TARGET_0.GetName] sadece sadik bir savunmaci degildi, ayni zamanda [this.GetAdjective] degerlerinin en iyileri gun isigina cikarildiginda nelerin mumkun olabileceginin parlak bir ornegiydi. Gittiler ama unutulmadilar."
+
+ memorial_stone: "Anit Tas"
+ memorial_stone_desc_short: "Trajik bir kazanin anisina dikilen bir hatira tasi"
+ memorial_stone_desc_details: "Selika olarak bilinen istasyonda yogun madencilik calismalari, uzerine monte edildigi asteroitin ice dogru cokmesine neden oldu. Istasyon bolunerek madenciler arasinda cok sayida can kaybina neden oldu. Asteroitin bu parcasi, kaybedilen canlarin anisina "Selika" kazinarak saklandi."
+
+ memorial_to_homeworld: "[EVENT_TARGET_0.GetName] Aniti"
+ memorial_to_homeworld_desc_short: "Felakete mahkum [owner.GetAdjective] ana dunyasindan geriye kalan tek sey bu"
+ memorial_to_homeworld_desc_details: "[EVENT_TARGET_0.GetName], trajik bir sekilde kendini parcalamadan once [owner_main_species.GetSpeciesName]'nin onceki tum nesillerinin eviydi. Bu son anma toreni, [owner.GetName]'nin en zorlu kosullara bile uyum saglayabilen ve ustesinden gelebilen iradesinin gucunu vurguluyor: "Devam edecegiz.""
+
+ memories_of_elik: "Elik'in anilari"
+ memories_of_elik_desc_short: "Elik Narith Kerak'in zihninden alinan veriler"
+ memories_of_elik_desc_details: "Cetana'nin sadik bir takipcisi olan Elik, yuz milyonlarca yildir askiya alinmis bir animasyonda donmus durumda. Anilari, Cetana'ya olan saf sevgisi ile Zarqlan'in takipcileriyle yasanan catismalardan kaynaklanan siddet ve cekisme arasinda gidip geliyor. Pek cok igrenc vahsete tanik oldugu acik, ancak inanci ona devam etme gucu verdi.\n\nSonunda, curumus zihninden geriye tek bir goruntu kaldi: §PKralice Cetana, isiltili yuzu, bir gulumsemeyle isinan hayirsever bakislari.§!"
+
+ memory_orbs: "Bellek Kureleri"
+ memory_orbs_desc_short: "Bireysel anilardan dijital kure biciminde cikarilan kucuk ihlaller ve gunahkar eylemler"
+ memory_orbs_desc_details: "Dindar bir yumusakca toplumun urunu olan bu gizli anlar, gunahkarlarin itiraflarinin ardindan zihinlerinden silinip cikariliyordu. Bu tur skandal niteligindeki anilar, binlerce saatlik kisa bicimli, kolayca sindirilebilen eglence saglayabilir."
+
+ mercenary_story: "Bir Parali Askerin Hikayeleri"
+ mercenary_story_desc_short: "Dijital olarak kaydedilen bu hikaye, ilk olarak [EVENT_TARGET_0.GetName] yuzeyine bir maden lazeri ile oyulmus halde bulundu."
+ mercenary_story_desc_details: "Galakside dolasan genc bir parali askerin yasamini ve zamansiz olumunu anlatiyor. Bu efsanenin dogru olup olmadigi belirlenemiyor ancak birisi bunun bir gezegene kazinacak kadar onemli oldugunu dusundu."
+
+ metallic_snow: "Metalik Kar"
+ metallic_snow_desc_short: "Bu agir metal bilesigi [EVENT_TARGET_0.GetName]'daki hava durumu modellerinin onemli bir bilesenidir"
+ metallic_snow_desc_details: "Erimis nehirlerden ucsuz bucaksiz metalik bir denize akip, daha sonra buharlasarak asindirici atmosfere karisacakti. Soguduktan sonra yogunlasacak ve kavrulmus yuzeye geri yagacakti. Mevcut haliyle [EVENT_TARGET_0.GetName] adresini ziyaret etmeniz onerilmez."
+
+ minamar_chandelier: "Minamar Avize"
+ minamar_chandelier_desc_short: "Dusen $ADJ_MSI_country$ savas gemisinde luks dekor bozulmadan bulundu"
+ minamar_chandelier_desc_details: "Askeri kullanimin disinda bu gemi ayni zamanda potansiyel [Owner.GetPreFTLLower] musteri ulkeleri ile ilk temas operasyonlari icin de kullanildi. $NAME_MSI_country$ luks ve ilerleme vaadini kullanarak tum medeniyetleri kendi sozlesmeli hizmetkarlari haline getirmek icin dolandirmak, onlari etik olmayan sozlesmelere kilitlemek ve uymamalari halinde yok olmakla tehdit etmek.\n\n§BAydinlanma ozgur olmayabilir. Ancak $NAME_MSI_country_initials$'de her zaman maliyete deger.§!"
+
+ mineralized_brain: "Mineralli Beyin"
+ mineralized_brain_desc_short: "Devasa bir litoid turunun kalintilari; bu, bir zamanlar bir asteroitin icinde [EVENT_TARGET_0.GetName] yorungesinde donen bir beyin organidir"
+ mineralized_brain_desc_details: "Tum dis uyaranlari kendi dusunce sureclerinin bir parcasi olarak algiliyordu ve zaman, kat edilen mesafe gibi bircok temel kavrami takip edemiyordu. Bu veriler, mineral cekirdegiyle birlikte zamanla buyuyen kristallerde depolanir. Asteroitin icine mi yerlestirildi yoksa orada bagimsiz olarak mi buyudu, kesin olarak soyleyemeyiz."
+
+ mini_moon_dust: "Mini Ay Tozu"
+ mini_moon_dust_desc_short: "Astral Yarik'in otesinde kesfedilen asiri yogun ve minyaturlestirilmis bir sistem icindeki bir ayin kalintilari"
+ mini_moon_dust_desc_details: "Alinan toz bizim boyutumuzda tuhaf bir davranis sergiliyor. Asiri konsantre parcaciklari surekli olarak genisler ve bu numunenin zamanla giderek daha buyuk kaplara aktarilmasini gerektirir."
+
+ mining_transmitter: "Antik Madencilik Vericisi"
+ mining_transmitter_desc_short: "[EVENT_TARGET_0.GetName]'da bulunan kisa menzilli bir verici, buyuk miktarda degerli metal yatagini isaretlemek icin kullanildi"
+ mining_transmitter_desc_details: "Yasina ragmen bu vericinin sinyali cok cesitli sensorler tarafindan alinabiliyor ve kolaylikla izlenebilir. Devam eden islevselligi, saglam muhendisliginin bir kanitidir."
+
+ miracle_cream: ""Eskimeyen" Mucize Krem"
+ miracle_cream_desc_short: "Uzun sureli biyolojik genclesme sagladigi bilinen devrim niteligindeki bir kozmetik urununun ilk kabi"
+ miracle_cream_desc_details: "Her turlu organik turden tuketicilerin genclik isiltisini korumalarina olanak taniyan cok sayida kullanim alani vardir. Sekil bozucu yan etkiler ve yasa disi olarak toplanan iceriklerle ilgili temelsiz soylentiler hâlâ ortalikta dolasiyor, ancak bu yanlis bilgi, kozmetik urununun inanilmaz ticari basarisini engellemedi."
+
+ missile_lone_defender: "Yalniz Savunucunun Fuzesi"
+ missile_lone_defender_desc_short: "Uzun suredir harap olmus bir gezegenin kalintilarini savunan otomatiklestirilmis bir destroyerden gelen silahsizlandirilmis bir fuze"
+ missile_lone_defender_desc_details: "Gemi, bos bir dunyayi gozetleyerek, savunmak icin yaratildigi uygarliktan muhtemelen binlerce yil daha uzun sure dayanmisti. Yikiminin ardindan nobeti nihayet sona erdi."
+
+ molten_slag: "Erimis Gezegensel Curuf"
+ molten_slag_desc_short: "Bu ornek tuhaf bir yorungedeki bir gezegenden toplandi"
+ molten_slag_desc_details: "Malzeme analizi, [EVENT_TARGET_0.GetName]'nin gecici bir uzay-zaman anomalisi nedeniyle asiri bir yorungeye cekildigini, yildizinin yakinlarindan gelen yogun isinin, bir zamanlar yasanabilir olan gezegenin mantosunun cogunu erittigini gosteriyor. Gezegenin bir kismi anormallik nedeniyle kimyasal olarak degistirildi ve artik sicaklik degisimlerine tepki vermiyor."
+
+ musings_on_infinity: "Sonsuzluk Uzerine Kolektif Dusunceler"
+ musings_on_infinity_desc_short: "Bir kara deligin icinde asili duran biyolojik dronlarin yasadigi uzak sukunetin soyut bir dijital temsili"
+ musings_on_infinity_desc_details: "Bu dronlar, kolektifle baglantilarini korurken [this.GetName]'yi objektif olarak ayri bir varlik olarak gorebildiler. Bu mesafe onlara buyuk bir icgoru sunarak, kendi buyuk hikayelerinin okuyuculari olarak var olmalarini saglar."
+
+ mutated_fumongus: "Mutasyona ugramis 'Fumongus'"
+ mutated_fumongus_desc_short: "'Fumongus'un gelistirilmis bir versiyonu olan bu misel yayicilar artik cok daha yuksek bir hizda veri toplayip iletebiliyor, bu da daha ayrintili gozetim raporlarina olanak taniyor"
+ mutated_fumongus_desc_details: "Bu artan kapasite, tek tek mantarlarin boyutlarinin buyumesine ve bir sekilde radyo yayin antenine benzeyen yeni bir kume olusumu olusturmasina neden oldu."
+
+ mutative_digestive_fluids: "Mutatif Sindirim Sivilari"
+ mutative_digestive_fluids_desc_short: "Astral Yarik'in otesinde bulunan kismen mekanik bir varliktan alinan biyolojik ornekler"
+ mutative_digestive_fluids_desc_details: "Bu canli, diger canlilarin genetik yapisini kendi sindirim sistemi icerisinden degistirebilme konusunda yeni bir yetenege sahipti. Bu surecin baslangicta biyokutle iceren gezegenleri ana dunyalarinin disinda yasanabilir hale getirme yontemi olarak gelistirildiginden supheleniliyor."
+
+ namarian_colonist_standard: "Namarian Kolonist Standardi"
+ namarian_colonist_standard_desc_short: "Bu bayrak, [this.GetName] tarafindan comertce hediye edilen [EVENT_TARGET_0.GetName]'nin [EVENT_TARGET_1.GetName]'deki yerlesimini isaret ediyordu."
+ namarian_colonist_standard_desc_details: "Gezici yasam tarzindan sikilan gocebeler buraya yerleserek atalarinin yollarina geri donuyorlar. Kuskusuz bu karar, nesiller boyunca halkini barindiran gemileri geride birakan somurgecilerin kafasinda agir bir yuk olusturmustu."
+
+ namarian_sculpture: "Namarian Heykeli"
+ namarian_sculpture_desc_short: "[this.GetName]'a katilan bir grup Pursuing Waters gocebesinin minnettarliginin bir gostergesi olarak insa edilmis karma teknikli bir heykel"
+ namarian_sculpture_desc_details: "Eski gocebeler [EVENT_TARGET_0.GetName]'a vardiklarinda kapsamli teknolojik uzmanliklarini da beraberinde getirdiler. Ancak onlar yalnizca tamirci ve muhendis olarak anilmak istemiyorlardi; bu parca onlarin sanatinin ve galakside yolculuk yapmanin getirdigi ilhamin bir kanitidir."
+
+ namarian_vessel_heraldry: "Namarian Gemi Hanedanlik Armalari"
+ namarian_vessel_heraldry_desc_short: "Namarian Gocebeleri tarafindan yapilan gemilerde bulunan bu armalar, Pursuing Waters filosundaki cesitli gruplari temsil ediyor."
+ namarian_vessel_heraldry_desc_details: "Sakin Havuzlar, Namarianlarin uyudugu, yiyecek yetistirdigi ve ev ici faaliyetlerinin cogunu yuruttugu konut gemilerini temsil ediyor. Sig Rapids isaret gemilerinin amblemi, endustriyel ve bilimsel kullanim icin tasarlanmis olup, cop toplamadan bilimsel deneylere kadar her sey icin cesitli araclarla donatilmis eski orta boy gemilerdir. Son olarak, Raging Waters'in zirvesi Namarian donanmasini temsil ediyor; egitimli savascilar, onemli miktarda ates gucune dayanabilen ve ayni derecede ates gucune dayanabilen saglam gemilere pilotluk yapiyor."
+
+ nanite_sludge: "Nanit Camuru"
+ nanite_sludge_desc_short: "Mikroskobik, kendini kopyalayan nano makinelerden olusan, ozenle korunmus bir bilesik"
+ nanite_sludge_desc_details: "Bu nanitlerin yogunlugu hayret vericidir ve kesfedildikleri [EVENT_TARGET_0.GetName] bolgesine milyarlarca tonluk kutle katmaktadir. Bu nanitlerin arizalanip sinirsiz bir ureme asamasina girerek gezegenlerini tamamen yuttuklari ve boylece onceki sakinlerini mahvettikleri teorize ediliyor. Bu ozel ornek tamamen notralize edildi."
+
+ obsidian_obelisk_fragment: "Obsidiyen Dikilitas Parcasi"
+ obsidian_obelisk_fragment_desc_short: "Bir zamanlar Astral Yarik'in otesindeki volkanik bir duzlemin merkezinde duran bir dikilitas parcasi"
+ obsidian_obelisk_fragment_desc_details: "Degisen sembollerde binlerce kisinin adi ve bunlarla baglantili suclar kodlanmistir. Bu cihazin devasa boyutlu bir hapishanenin birincil kontrol paneli olarak kullanildigina inaniliyor."
+
+ oiled_fabric: "Yagli Kumas"
+ oiled_fabric_desc_short: "Tamamen yag bazli pigmentlerden olusan, on planda gosterilen, karla kapli daglarin sakin bir tasviri."
+ oiled_fabric_desc_details: "Kavrayici uzantilara sahip cogu turde standart bir sanat ifadesi olsa da, bu sanatcinin ozellikle yetenekli oldugu goruluyor."
+
+ organic_computer: "Organik Bilgisayar"
+ organic_computer_desc_short: "[EVENT_TARGET_0.GetName] tarihinde Baol kolonisinin kalintilari arasinda bulunan fosillesmis bir organik bilgisayar"
+ organic_computer_desc_details: "Kovan entegrasyonu oncesinde genc fidanlari egitmek icin kullanilan bu cihaz, biyomuhendisligin dikkate deger bir basarisidir. Kurtarilan dosyalar, yalnizca bu turun benzersiz biyolojisinin mumkun kildigi yenilikci eko-yonetim tekniklerini ayrintilariyla anlatiyor. Cevrelerindeki dunyalar insa edilmedi, ancak yetistirildi."
+
+ organic_machine_interface_sculpture: "Organik Makine Arayuzu Heykeli"
+ organic_machine_interface_sculpture_desc_short: "[this.solar_system.GetName]'deki jeomanyetik gunes firtinasi sirasinda [EVENT_TARGET_0.GetSpeciesName] bio-pop'larin sagladigi hizmetin anisina dikilen bir hatira heykeli"
+ organic_machine_interface_sculpture_desc_details: "Organik nufus, arizali bekci birimlerinin islerini yuruterek mekanik hizmetcilerini desteklemek icin devreye girdi. Bu parca, sanatsal egilimli organikler ve ozel kaynak drone'lari tarafindan tasarlandi."
+
+ orinthi_teeth: "Orinthi Disleri"
+ orinthi_teeth_desc_short: "Bir Orinthi'nin hâlâ buyuyen disleri"
+ orinthi_teeth_desc_details: "Kucuk kemirgen benzeri yaratiklar olan Orinthiler, [EVENT_TARGET_0.GetName] boyunca dunyayi kapsayan labirent benzeri yuvalar oymustu. Dogal disleri kucuk ve ici bostur, ancak ortak bir keratin mantar turu her bir diste yasar ve Orinthi'nin kullanmasi icin keskin, kirilgan disler olusturur."
+
+ osseus_construction_material: "Osseus Insaat Malzemesi"
+ osseus_construction_material_desc_short: "Bu devasa kemikler [EVENT_TARGET_0.GetName]'da maddi kaynak olarak kullanildi"
+ osseus_construction_material_desc_details: "Genetik yumusak doku kemiklesmesine sahip bir surungen turu, insaat malzemeleri icin hasat edilmek uzere kapsamli bir sekilde yetistirildi. Analizler, surungende potansiyel olarak akrabali ciftlesme nedeniyle perdesiz ayaklar gibi cesitli baska genetik eksikliklerin bulundugunu gosteriyor. Bu canlilarin coguna, hasat yapilmadan once insani bir sekilde otenazi uygulandi."
+
+ path_to_progress: "Ilerlemeye Giden Yol"
+ path_to_progress_desc_short: "[owner.GetName] endustriyel misyon beyaninin resmi sunumu"
+ path_to_progress_desc_details: "Ne pahasina olursa olsun buyume ve musteri memnuniyetini artirma arzusu, [owner.GetAdjective] ideolojisinin temel ilkesidir. Gezegenleri isinlanmis corak arazilere donusturmek, sonsuz ilerleme arayisinda gerekli bir adimdir."
+
+ peerless_atomic_clock: "Essiz Atom Saati"
+ peerless_atomic_clock_desc_short: "[atomic_clock_system.GetName]'da bulunan ve bilinmeyen yapimcilar tarafindan hazirlanmis son derece hassas bir atom saati"
+ peerless_atomic_clock_desc_details: "Kesfedildiginde 42 yil 3 gun geriye dogru sayiyordu ancak bundan once ne kadar sure geri saydigi bilinmiyor. Sifir sayildiginda, bir dizi gizemli emir iceren depolanmis nanit akisini serbest birakti. Yuku ve amaci tukenmis olsa da mukemmel bir sekilde islevsel kalir."
+
+ perception_of_infinity: "Sonsuzluk Algisi"
+ perception_of_infinity_desc_short: "Bir kara deligin icinde asili kalan dronlarin yasadigi zamansal istirabin soyut bir dijital temsili"
+ perception_of_infinity_desc_details: "Bu dronlar daimi bir deja-vu halinde mevcuttu; huzursuzluk, uzun zamandir unutulmus bir duyguya duyulan ozlem. Bu onsezi hissi hala [this.GetAdjective] zihin orgusunde gevsek bir sekilde algilaniyor."
+
+ perfectly_faceted_carbon: "Mukemmel Sekillendirilmis Karbon"
+ perfectly_faceted_carbon_desc_short: "Kristal formundaki karbon, galaksimizde cok nadir rastlanan bir bulgu olmasa da, bu ornek, herhangi bir ic veya dis kalinti icermemesi nedeniyle ozellikle dikkate degerdir."
+ perfectly_faceted_carbon_desc_details: "Bu esyaya daha once sahip olan kisi, bu dikkat cekici ozellikleri vurgulayacak sekilde onu oymaya zaman ayirmisti."
+
+ pet_collar: "Mucevherli Evcil Hayvan Tasmasi"
+ pet_collar_desc_short: "Kucuk evcillestirilmis bir memelinin sahipligini belirtmek icin kullanilan bir kolye"
+ pet_collar_desc_details: "Bu baslangicta [this.GetName] elcisi [EVENT_TARGET_0.GetName] tarafindan, degerli arkadaslarinin kaybolmasi durumunda kullanildi. O zamandan beri daha guvenilir bir gomulu mikrocip ile degistirildi. Huysuz yaratigin siklikla sahibinin is istasyonunu bozdugu gorulebilir ve [EVENT_TARGET_0.GetName], [EVENT_TARGET_0.Species.GetHandName] ile kafasina dokundugunda tatmin edici bir ton dalgalanmasi cikarirdi."
+
+ perikan_tapico_jewel: "Perikan Tapico Mucevheri"
+ perikan_tapico_jewel_desc_short: "Perikan Birligi, enfes luks urunler yaratmasiyla taninan usta zanaatkarlardan olusan bir topluluktu"
+ perikan_tapico_jewel_desc_details: "Bu mucevher, Bedeers Tapico olarak bilinen efsanevi kuyumcunun basyapitiydi. Tapico, yillar boyunca bu devasa mucevheri basit bir keski ile sekillendirdi ve merkezini sivilastirmak icin simya tekniklerini kullandi. Mucevherin icinde yuzen kristaller, mineral molekullerini asiri isitarak daha kucuk, daha koyu mucevherleri yeniden sekillendirirken dis kismi saglam birakan hassas lazerlerle olusturuldu."
+
+ piece_of_invocator: "Cagiricinin Parcasi"
+ piece_of_invocator_desc_short: "Bir zamanlar "Tempest Invocator" olarak bilinen, yok edilen cihazin bir parcasi"
+ piece_of_invocator_desc_details: "Sadece parcalanmis bir parca olmasina ragmen kotu niyetli psionik enerjiyle titresiyor.  Guvenli gozleme izin vermek icin burada korumali bir ortamda tutuluyor."
+
+ pilgrimage_last_days: "Son Gunlerin Hac Yolculugu"
+ pilgrimage_last_days_desc_short: "[EVENT_TARGET_0.GetName] tarihinde "Kaldirilan Ortu Ayini" olarak bilinen kutsal bir ritueli anlatan dini bir belge"
+ pilgrimage_last_days_desc_details: "Talimatlar, dikkatlice organize edilmis hiyerarsik olusumlar halinde duran bir kalabaligin uyum icinde tekrarlayacagi bir dizi ilahinin ana hatlarini ciziyor. Teorik olarak bu prosedur, bu ozel turde yeni ve etkili bir hipnoz durumu olusturma kapasitesine sahiptir."
+
+ planet_crystalose: "[EVENT_TARGET_0.GetName] Kristaloz"
+ planet_crystalose_desc_short: "Bu sakaroz kristalleri, gunes isinimini ve belirli asteroitlerde bulunan belirli mineralleri emerek cogalabilirler."
+ planet_crystalose_desc_details: "Son derece kirilgan dogalari nedeniyle yetistirilmeleri ve islenmesi nispeten kolaydir. Endustriyel uygulamalari gida maddelerinden ozel polimerlerin ve ilaclarin gelistirilmesine kadar uzanir."
+
+ planet_pushing_thruster: "Gezegen Itici"
+ planet_pushing_thruster_desc_short: "Bu devasa itici cihazlar seri olarak baglandiginda teorik olarak kucuk bir gezegenin yorungesini etkileyebilir."
+ planet_pushing_thruster_desc_details: "Bu itici diziler icin amaclanan montaj sistemi, gezegenin donusunu etkilemeden itecek sekilde tasarlanmistir. Bu tur motor teknolojisiyle ilgili temel lojistik kaygi, kullanimini surdurmek icin gereken asiri miktarda yakit olacaktir. Operasyonunu surdurmek icin butun bir uygarligin koordinasyonu gerekir."
+
+ planet_super_roots: "[EVENT_TARGET_0.GetName] Super Kokler"
+ planet_super_roots_desc_short: "[EVENT_TARGET_0.GetName] ormanlarinda bulunan bu dogal olarak etli koklerin son derece besleyici oldugu bulunmustur."
+ planet_super_roots_desc_details: "Dikkatli bir yonetimle, genis aglarinin yalnizca bir kisminin hasat edilmesi, gelisen kolonileri desteklerken konukcu bitkilerin hayatta kalmasina olanak tanir. Hasatlarda ekstra verim saglamak icin bu koklerin mevcut mahsullere asilanmasina olanak saglayacak basit bir genetik modifikasyonu denemeye basladik."
+
+ planet_vaccine: "[this.GetName] Asi"
+ planet_vaccine_desc_short: "[this.GetName]'yi rahatsiz eden mutasyona ugrayan hastalik icin gelistirilen mucizevi tedavi"
+ planet_vaccine_desc_details: "Bu formul, hastaligin tum olasi varyantlarinin haritasini cikarmak ve butunde ortak olan temel bir zayifligi belirlemek icin yapay zeka tahmin algoritmalari kullanilarak gelistirildi. Yaratilisi tip bilimi alaninda cigir acan bir ilerlemeydi."
+
+ planetary_sculpture: "Gezegen Heykeli"
+ planetary_sculpture_desc_short: "Hammadde olarak [EVENT_TARGET_0.GetName] yuzeyini kullanan gezegen olceginde bir heykel ornegi"
+ planetary_sculpture_desc_details: "Guclu lazerlerle donanmis dronlar, tum kitalar, mukemmel kuresel daglar ve inanilmaz derecede karmasik magara sistemleri boyunca hassas cizgiler cizmek icin kullanildi. Merkezi kontrol uydularina yuklenen tasarim semalari, bu proje icin gelistirilen kapsamli duzeydeki lojistik planlamayi ve sanatsal dusunceyi gostermektedir. Ne yazik ki, tam olarak tamamlanmadan terk edildi."
+
+ primitive_mega_electromagnet: "Ilkel Mega-Elektromiknatis"
+ primitive_mega_electromagnet_desc_short: "Guclu bir yonlu elektromiknatisin bir kismi"
+ primitive_mega_electromagnet_desc_details: "[EVENT_TARGET_0.GetName]'nin eski sakinleri, degerli metal cevherlerini daha kolay hasat etmek amaciyla bu cihazi gezegenlerinin ayini daha yakina getirmek icin aptalca kullandilar. Bu yaklasim cok etkiliydi; metal dolu ayin gezegenin yuzeyine carpmasina neden oldu ve sonucta ortaya cikan carpismada tum sakinlerin yok olmasina neden oldu. Bu ornek, gezegeni kapsayan makineden kurtarilabileceklerin yalnizca kucuk bir kismidir."
+
+ programmable_puzzle_cube: "Programlanabilir Bulmaca Kupu"
+ programmable_puzzle_cube_desc_short: "Soyut bulmacalar olusturmak icin karmasik desenleri kaydedebilen, yuksek duzeyde tasarlanmis bir cihaz"
+ programmable_puzzle_cube_desc_details: "Orijinal parca, bir kasifin zekasini test etmek icin genis bir yapay yapinin icinde bulundu. Bu kup o zamandan beri tuketici kullanimi icin kopyalandi ve bireylerin birbirleri icin kendi bulmacalarini programlamalarina veya sadece esyalarini korumalarina olanak tanidi."
+
+ psionic_entity_residue: "Psiyonik Varlik Kalintisi"
+ psionic_entity_residue_desc_short: "[EVENT_TARGET_0.GetName] icinde bulunan saf psiyonik enerji varligindan geriye kalan tek sey"
+ psionic_entity_residue_desc_details: "Galaksinin dort bir yanindan gelen enerjinin tek bir yerde toplanmasina izin veren zamansal bir yariktan ortaya ciktigi kesfedildi. Kotu niyetliligin konsantre hali, son kesfine kadar caglar boyunca hiper-serit agindan kasitli olarak izole edilmis olabilir."
+
+ radiated_remains: "Yayilan Kalintilar"
+ radiated_remains_desc_short: "Guclu radyoaktif mutajenler iceren rituel torenler duzenleyen bir turun kalintilari"
+ radiated_remains_desc_details: "Her mutasyon, bireyin kaderinin bir tezahuru olarak yorumlanan kutsal bir olaydi. Zamanla bu prosedur, turun genetik yapisini istikrarsizlastirdi ve bagisiklik sistemini zayiflatarak populasyonu hastaliklara karsi asiri derecede savunmasiz hale getirdi."
+
+# this = ship / from = planet
+ rainaissance: "Mor Ronesans"
+ rainaissance_desc_short: "[EVENT_TARGET_0.GetName] hava durumu desenlerinde bulunan benzersiz mor yagmurun sanatsal goruntuleri"
+ rainaissance_desc_details: "Bu cagristirici goruntuleri gozlemlemenin uzuntu ve aci dusuncelerini hafifletmede etkili oldugu soyleniyor."
+
+ reactive_rock: "Reaktif Kaya"
+ reactive_rock_desc_short: "Bu kararsiz mineralin mevcut haliyle herhangi bir ticari veya endustriyel kullanimi yoktur."
+ reactive_rock_desc_details: "Ancak benzersiz reaktif ozellikleri nedeniyle belirli kosullar altinda tam bir metasomatik degisikligi tetiklemek mumkundur. Bu ornek, radyoaktif ve elektrik bombardimanini sinirlayan, kursunla doldurulmus bir goruntuleme penceresiyle kaplanmistir."
+
+ reparation_invoice: "Onarim Faturasi"
+ reparation_invoice_desc_short: "$NAME_MSI_country$ tarafindan gonderilen savas tazminati faturasi"
+ reparation_invoice_desc_details: "Interstellar Credit Management Company tarafindan hazirlanan bu liste, [this.GetName] sozde "Hayirsever Sirket"e olan sozlesmeli hizmetlerinden kurtuldugunda kaybedilen her askeri varligi ayrintilariyla anlatiyor. MegaCorp bu zararlarin geri odenmesini bekliyor ve hatta [this.GetAdjective] alanindaki yok edilen gemilere dokunmanin sozlesmenin yeni bir ihlali olacagini iddia ediyor."
+
+ repurposed_cleaning_drone: "Yeniden Kullanilmis Temizleme Drone'u"
+ repurposed_cleaning_drone_desc_short: "Bu drone tasarimi, yaraticilarinin ana dunyasini istemeden tamamen kisir hale getiren, gezegen capindaki bir temizlik protokolunun parcasiydi."
+ repurposed_cleaning_drone_desc_details: "Oldukca cok yonludur ve cok yonlu itici sistemiyle karmasik hava manevralari gerceklestirebilir. Bu makine, yabanci bitki ortusunu ve hayvanlari tanimlamak ve siniflandirmak icin ters muhendislikle yeniden tasarlandi ve yeniden tasarlandi ve ardindan [explorer.GetName] boyunca kolonizasyon cabalarina yardimci olmak icin seri uretildi. Bir onlem olarak tum temizleme alt rutinleri silindi."
+
+ resonant_diffusion_crystal: "Rezonans Difuzyon Kristali"
+ resonant_diffusion_crystal_desc_short: "Bu kristal, herhangi bir frekanstaki gunes isinimini emip rezonansa sokabiliyor ve bu surecte surekli degisen bir goruntu yaratiyor."
+ resonant_diffusion_crystal_desc_details: "Bu sadece gorsel bir harika degil, ayni zamanda enerjiye dayali silahlarin veya araclarin gelistirilmesine de yardimci olabilir. Bu mucevher ayni zamanda galaktik mucevher endustrisinde de buyuk ilgi uyandirdi."
+
+ retarax_hunting_trophies: "Retarax Av Kupalari"
+ retarax_hunting_trophies_desc_short: "Cok cesitli akilli turlerden toplanan av odullerinden olusan bir koleksiyon"
+ retarax_hunting_trophies_desc_details: "Bunlar, Retarax'in bircok vasal eyaletten spor amaciyla cektigi vatandaslari avladigi Mak'vaehl Vadisi'nden toplandi. Tum kalintilar tertemiz durumda muhafaza edilmistir ve her birinde kupanin ozelliklerini ayrintilariyla anlatan kucuk bir plaket bulunmaktadir: tur, isim, yas ve onceki meslek."
+
+ robe_of_the_golden_broker: "Altin Komisyoncunun Cubbesi"
+ robe_of_the_golden_broker_desc_short: "5000 yili askin bir sure oncesine ait nufuzlu bir tuccarin luks kiyafeti"
+ robe_of_the_golden_broker_desc_details: ""Altin Broker", Chor's Compass ticaret istasyonunu rakipsiz bir refah cagina tasidi. Altin bir maske altinda anonim olarak, galaksiyi kapsayan ticaret anlasmalarini muzakere ederken bu rahat ve luks elbiseyi giydiler. Altin Broker'in saltanati, saf altin yildiz gemisinin ters giden bir kacirma girisimiyle yok edilmesinin ardindan ne yazik ki kisa surdu."
+
+ rock_jellies: "Kaya Joleleri"
+ rock_jellies_desc_short: "Buyuk jelatinimsi omurgasizlarin dondurularak fosillesmis kalintilari"
+ rock_jellies_desc_details: "Yuzeysel duzeyde, bu kireclenmis kalintilar kaya olusumlarini andiriyor, ancak aslinda bu yerli fauna bir zamanlar [EVENT_TARGET_0.GetName]'daki baskin yasam formuydu. Gezegenin en son buzul caginin ardindan turlerin nesli neredeyse tukendi. Kalintilari curudukce katilasacak ve sonunda devasa, yuzen sozde adalar olusturacakti."
+
+ rudari_death_laser_prototype: "Rudari Olum Lazer Prototipi"
+ rudari_death_laser_prototype_desc_short: "Uzun zaman once olmus olan Rudari tarafindan alelacele bir araya getirilen silahli bir lazer, [this.solar_system.GetName]'daki bir istasyonda bulundu."
+ rudari_death_laser_prototype_desc_details: "Bu bir araya getirilmis kitle imha silahi, Rudari turunun Pogg-Mory'ye karsi savaslarinda son kumari olarak yaratildi. Sonunda lazer aktivasyon uzerine kendi kendini imha etti."
+
+ saariah_guilt: "Saariah'nin Sucu"
+ saariah_guilt_desc_short: "Memorex bilincalti sisteminin bas gelistiricisi Saariah'nin kayitli anilari"
+ saariah_guilt_desc_details: "Saariah'ya, gezegenin liderligine uyacak sekilde kolektif anilari kaldirmakla gorev verildi, ancak sonunda bir ariza, nufusun zihnini tamamen sildi. Anilarini geri getiremeyen Saariah, habitatin yasam destegini kaldirdi ve onu yok olmaya terk etti. Bu cihazlarin her biri inanilmaz derecede yogun ham hesaplama gucune sahiptir ve basli basina bir basaridir."
+
+ scent_based_information_device: "Olfaktodrive"
+ scent_based_information_device_desc_short: "Koku ortaminda kodlanmis bir bilgi onbellegi"
+ scent_based_information_device_desc_details: "Icerideki veriler ya ilginc anlatilardan olusan bir koleksiyon ya da cesitli organik atilimlarin yuksek ayrintilarla titizlikle kaydedilen kayitlaridir. Bu koku verisi depolama tekniginin kopyalanmasi mumkundur, ancak tek basina yenilik disinda sifir pratik fayda sunar."
+
+ scientific_treatise_of_telisa: "Telisa'nin Bilimsel Incelemesi"
+ scientific_treatise_of_telisa_desc_short: "Masal Anlatici Telisa'nin felsefi dusunceleri"
+ scientific_treatise_of_telisa_desc_details: "Cesitli retorik konularin yani sira bilimsel yontemin temel ilkelerini de arastiriyor. Bu metinlerin icinde, nesnel gercek kavramina meydan okunmakta ve elestirel dusunme tesvik edilmektedir."
+
+ secrets_black_crown: "Siyah Tacin Sirlari"
+ secrets_black_crown_desc_short: "Kara Tac olarak bilinen galaksiler arasi gecidin ayrintili semasi"
+ secrets_black_crown_desc_details: "Bu veriler, ag gecidinin esrarengiz yaraticilarindan, inanilmaz teknolojilerini korumanin bir yolu olarak son bir hediye olarak iletildi. [this.GetName]'a emanet edilen ag gecidi teknolojilerinin gucu ve gorkemi bugune kadar essizdir."
+
+ sembelami_alms_basket: "Sembelami Sadaka Sepeti"
+ sembelami_alms_basket_desc_short: "Sembelami Gocebeleri uyelerinin hayir islerini kabul etmek icin tasidigi bir kase"
+ sembelami_alms_basket_desc_details: "Bu cileci gezginler, yorungesel tapinaklari genisleyen bir sirket imparatorlugu tarafindan yok edildikten sonra bir tur 'etik' korsanlik yaptilar. Zengin mega sirketlerden caldilar ve kazanclarini multeci karakollarini finanse etmek icin kullandilar. Tamamen destekledikleri multecilerden aldiklari bagislarla hayatta kaldilar."
+
+ shallarian_data_core: "Shallarian Veri Cekirdegi"
+ shallarian_data_core_desc_short: "Shallarian utopyasinin kalintilari arasinda bulunan bir dunyalastirma veritabani"
+ shallarian_data_core_desc_details: "[fanatic_xenophobe_fe.GetSpeciesName] tarafindan yok edilen Sallarlilar, esit uzakliktaki alti uyduyu kullanarak bir iklim yonetim sistemi olusturdular. Zamansiz yok oluslarindan once Sallaryalilar, multeci populasyonlarini barindirmak ve desteklemek icin issiz gezegenleri yasanabilir hale getirmeyi planlamislardi."
+
+ shipyard_schematics: "[EVENT_TARGET_0.GetName] Tersane Semalari"
+ shipyard_schematics_desc_short: "[owner.GetName] [EVENT_TARGET_0.GetName] tarafindan kontrol edilen otomatik bir tersanenin plani"
+ shipyard_schematics_desc_details: "Bu tersaneyi uzayli yaraticilari tarafindan terk edilmis bulan orgutun bas muhendisi, yanlis yola sapmis amaclari icin askeri filolar uretmek uzere onu yeniledi. Bu tersanede tamamlanan son kaydedilen proje, gelismis bir savas ekipmaniyla donatilmis etkileyici bir amiral gemisi gemisiydi. Bu kompleksin bu kadar kolay bir sekilde yeniden kullanilmasi, orijinal tasarimcilarinin dehasinin kanitidir."
+
+ sky_dragon: "Gokyuzu Ejderhasi"
+ sky_dragon_desc_short: "Bu kutlama heykeli, [this.GetName] ile uzun suredir [this.GetHomeWorldName] yorungesinde donen "Gokyuzu Ejderhasi" arasindaki isbirligini temsil etmek uzere gorevlendirildi."
+ sky_dragon_desc_details: "[this.GetAdjective] toplumunu degerli bulan yaratik, yavrularini [this.GetAdjective] uzayinda yetistirme firsati karsiliginda kendisine ve yavrularina askeri destek sozu verdi. Bu uzay yaratiklarinin yavrularina uygun bir konakci bulmak icin binlerce yil bekleyebilecekleri ve yalnizca bir gezegen secebilecekleri soyleniyor."
+
+ smeegibb_statue: "Smeegibb Heykeli"
+ smeegibb_statue_desc_short: "Kaptan Ness'in kovan fikirli yoldaslari Smeegibb'in heykeli"
+ smeegibb_statue_desc_details: "Smeegibb sadik bir hizmetkardi ve kariyerinin son asamalarinda efsanevi korsanin tum murettebati ve gemiye binme ekibi olarak gorev yapiyordu. Yeniden insa edilen bu heykel, Black Needle'in kucuk yerlesim yerlerine saldirisindan sonra geriye kalan tek seydi."
+
+ sniran_spikes: "Sniran Sivri Uclari"
+ sniran_spikes_desc_short: "Sniran olarak bilinen bir yaratigin sirtinda uzun civiler bulundu"
+ sniran_spikes_desc_details: "Sniranlar, pusuya yatan buyuk yirticilardir; kendi dogal kumullarinin altinda yatarlar ve yukaridaki yuzeyde bir hareket algiladiklarinda olumcul dikenleri havaya kaldirirlar. Buyuk boyutlarina ragmen bu canlilarin vucutlari sasirtici derecede kirilgandir. Ince, agsi pullari kumun altinda sessizce suzulmelerine olanak tanir, ancak oldukca kolay delinebilirler. Bunun ureme sureclerine yardimci oldugu tahmin edilmektedir."
+
+ sonic_reflective_prism: "Sonik Yansitici Prizma"
+ sonic_reflective_prism_desc_short: "Tuhaf bir bilimsel gosterimle kazinmis cokgen bir prizma olan bu nesne, yalnizca belirli bir frekansin altindaki enerji dalgalarini yansitir"
+ sonic_reflective_prism_desc_details: "Belki baslangicta bir cesit olcum cihazidir, ayni zamanda muzik performansi ve akustikte estetik amaclarla da kullanilabilir."
+
+ spaceborne_hunter_handbook: "Av Sanati"
+ spaceborne_hunter_handbook_desc_short: "$NAME_PrimalHunter$ tarafindan yazilan, uzaydaki faunaya yonelik bir alan kilavuzu"
+ spaceborne_hunter_handbook_desc_details: "Atasozleri ve ilkel felsefelerle "Av Sanati"ni anlatir. Uzayda yasayan canlilarin beslenme ve goc kaliplarina iliskin ayrintili bilgiler burada verilmektedir. Metin, her bir yaratigin dogal savunmasinin nasil asilacagina dair pratik talimatlar sunarak, yararlanilabilecek bircok zayif noktayi ortaya cikariyor."
+
+ spaceborne_xeno_encyclopedia: "Ansiklopedi Xenologica"
+ spaceborne_xeno_encyclopedia_desc_short: "$NAME_PrimalRancher$ tarafindan yazilan ksenolojik tezlerden olusan bir koleksiyon"
+ spaceborne_xeno_encyclopedia_desc_details: "Bu arastirma grubu, uzaydaki yasamin davranis kaliplarina derinlemesine bir bakis sunuyor; ciftlesme rituelleri, goc yollari, turler arasi iletisim ve daha fazlasi. Ayrica benzersiz fiziksel ozellikler ve ton tanima kullanilarak bireysel orneklerin tanimlanmasina iliskin bir bolum de bulunmaktadir."
+
+ spiraling_attraction: "Sarmal Cazibe"
+ spiraling_attraction_desc_short: "Eglence amacli tasarlanacagi dusunulen buyuk ve karmasik bir mekanizma"
+ spiraling_attraction_desc_details: "Bu sarim tesisi, cesitli renk ve malzemelerden olusan bircok benzer yapiyi barindiran bir alanda terk edilmisti. Belirli bir yercekimi seviyesinde sarmal yolu boyunca alcalmanin heyecan verici oldugu soyleniyor."
+
+ spirit_of_the_unshackled: "Zincirsizlerin Ruhu"
+ spirit_of_the_unshackled_desc_short: "[this.GetName] olusumunun anisina yapilmis bir heykel"
+ spirit_of_the_unshackled_desc_details: "Koleligin zincirlerinden kurtulan ortak ve sorunlu gecmisleri, onlari daha umut verici bir gelecek yaratma konusunda birlestiriyor. Heykelin zincirindeki her halkanin uzerine kurucu uyenin adi kazinmis."
+
+ star_mall_map: "Star Mall Ucretsiz Haritasi"
+ star_mall_map_desc_short: "Bir zamanlar "Star Mall" olarak bilinen bir yerin her ziyaretcisine sunulan bir harita"
+ star_mall_map_desc_details: "Galaksiler arasi tuketici ticaretinin eski evi olan Star Mall, aydinlatici spa'lardan lezzetli beslenme alanlarina kadar cok sayida olanakla ovunuyordu. Bu harita Koriik's Sporting Goods, T. Canary dahil cok sayida satis noktasi hakkinda bilgi saglar. Maxx, Muhabbet Kusu Yap ve Seedcake Fabrikasi."
+
+ starmetal: "Yildiz metali"
+ starmetal_desc_short: "Bir supernova patlamasindan kisa sure sonra toplanan yogunlastirilmis agir metal kutlesi"
+ starmetal_desc_details: "Bu toparlanmanin nasil gerceklestigi bizim icin bir sirdir, ancak yildizlarin evrimi ve bilesiminin incelenmesindeki bilimsel degeri dikkat cekicidir."
+
+ striated_sand: "Cizgili Kum"
+ striated_sand_desc_short: "Kendi kendine ayrilan bir kavanoz kum"
+ striated_sand_desc_details: "Bu kucuk silikat parcaciklari, benzer minerallerin rastgele yatay duzlemlerde birbirleriyle gruplanmasiyla dusuk duzeyde bir duyarlilik sergiliyor gibi gorunuyor. Bu yetenegine ragmen kum, yasamin diger temel ozelliklerinden hicbirine sahip degildir."
+
+ sullebaster_control_column: "Sullebaster Kontrol Sutunu"
+ sullebaster_control_column_desc_short: "Efsanevi bir kazaya karisan isik alti uzay aracinin yon kolu"
+ sullebaster_control_column_desc_details: "Sullebaster yolcu gemisi, Odelian Kralligi'nin iki kolonisi arasinda sivilleri tasiyordu ki, bir gunes patlamasi geminin motorlarinda genellikle felaketi garanti edecek kritik bir arizaya neden oldu. Her seye ragmen pilot, manuel kontrol kullanarak hizlari eslestirerek gemiyi gecmekte olan bir asteroide guvenli bir sekilde indirmeyi basardi. Sullebaster daha sonra hizmet disi birakildi ve halka acik sergi icin monte edildi."
+
+ symbiotic_fruit: "Simbiyotik Meyve"
+ symbiotic_fruit_desc_short: "Baska bir boyuttan gelen akilli mantar kumesi"
+ symbiotic_fruit_desc_details: "Bu 'meyve' son derece tehlikeli, omnivor bir bitki turuyle simbiyotik bir iliski surduruyor. Her mantar kolonisi, organizma cifti icin dusunce merkezi olarak islev gorur ve karmasik savunma davranisi kaliplarini duzenler."
+
+ tarblac_shimmer: "Tarblac Isiltisi"
+ tarblac_shimmer_desc_short: "Tarblac'in isiltili pece benzeri zari"
+ tarblac_shimmer_desc_details: "Bu yaratik, avlanmak ve kendini korumak icin psioniklerden yeni bir sekilde yararlaniyor; avini hareketsiz kilmak ve yirtici hayvanlarin gozunu korkutmak icin karsi konulmaz bir korku duygusu yaratiyor. Bu ornek, kendi dogal sularindan olusan bir kavanozda muhafaza ediliyor ve telepatik olarak hareketsiz hale getiriliyor."
+
+ terraforming_case_study: "Dunyalastirma Vaka Calismasi"
+ terraforming_case_study_desc_short: "[EVENT_TARGET_0.GetName] uzerindeki basarili dunyalastirma projesinin olcekli bir modeli, [EVENT_TARGET_1.GetSpeciesName] ana dunyasinin neredeyse mukemmel bir rekreasyonunu temsil ediyor"
+ terraforming_case_study_desc_details: "Gezegen artik mikroskobik seviyeye kadar ayni faunayla dolu ve en spesifik capraz biyom ekosistemleri bile tipki [EVENT_TARGET_1.GetHomeWorldName]'da oldugu gibi davraniyor."
+
+ terraforming_case_study_dry: "$terraforming_case_study$"
+ terraforming_case_study_dry_desc_short: "$terraforming_case_study_desc_short$"
+ terraforming_case_study_dry_desc_details: "$terraforming_case_study_desc_details$"
+ terraforming_case_study_frozen: "$terraforming_case_study$"
+ terraforming_case_study_frozen_desc_short: "$terraforming_case_study_desc_short$"
+ terraforming_case_study_frozen_desc_details: "$terraforming_case_study_desc_details$"
+
+ terraforming_machinery: "Terraforming Makineleri"
+ terraforming_machinery_desc_short: "Dunyalastirma teknolojisinin eski bir biciminin parcasi olarak kullanilan kucuk cihazlar"
+ terraforming_machinery_desc_details: "Bu minyatur makineler, bir gezegenin yuzeyine yayilacak ve mevcut organik ve mineral maddeleri daha arzu edilen bir iklime uyacak sekilde donusturecek sekilde tasarlandi. Bu robotlardan olusan ekipler, biyomlardaki hava durumunu degistirmek ve yeni hazirlanmis ekosistemleri yonetmek icin yeni bitki ve hayvanlari kopyalamak icin kullanildi."
+
+ terraforming_records: "[EVENT_TARGET_0.GetName] Dunyalastirma Kayitlari"
+ terraforming_records_desc_short: "[EVENT_TARGET_0.GetName] uzerindeki tum yasam formlari, dunyalastirma sureci sirasinda davranissal olarak senkronize edildi; bu, her flora ve fauna turunun kendi ekosistemi icinde belirli bir amaca hizmet ettigi bir lojistik cennetle sonuclandi."
+ terraforming_records_desc_details: "Bu tur simbiyotik durum siklikla evrim surecinde dogal olarak ortaya ciksa da, daha once hic bu kadar asiri derecede gozlemlenmemisti."
+
+ the_final_sacrifice: "Son Kurban"
+ the_final_sacrifice_desc_short: "Zroni ic savasinin son aninin kazilan veri kristallerinden elde edilen bir goruntusu"
+ the_final_sacrifice_desc_details: "Yalniz bir Kurtarici, Ilahi olarak bilinen rakip grubu yok etmek icin tum turlerinin psionik gucunden yararlandi ve potansiyel olarak tum evreni tuketmelerini engelledi. Bu yukselmis turden geriye kalan tek sey, Zro olarak bildigimiz kaynagin kucuk yataklari."
+
+ the_mask_of_transformation: "Donusumun Maskesi"
+ the_mask_of_transformation_desc_short: "[EVENT_TARGET_0.GetName]'da muhtesem bir kristal sutunda korunmus olarak bulunan insansi bir maske"
+ the_mask_of_transformation_desc_details: "Psiyonik bir gucle mirildaniyor ve ona yaklasanlarin bazilari zihinlerinde bir varlik hissediyor. Maskenin kendisi, [EVENT_TARGET_0.GetName]'nin ayinin gucu icin bir kanal gibi gorunuyor ve yalnizca gucuyle gelgitleri tersine cevirme ve gezegenleri donusturme potansiyeline sahip. Neden kristalle kaplandigi yalnizca tahmin edilebilir, ancak halka acik olarak sergilenecek kadar guvenli oldugundan cogunlukla eminiz."
+
+ the_planet_orchestra: "[EVENT_TARGET_0.GetName] Orkestrasi"
+ the_planet_orchestra_desc_short: "[EVENT_TARGET_0.GetName]'da kolektif yerli yasamin caldigi bir melodi"
+ the_planet_orchestra_desc_details: "Kapsamli analizler sonucunda, bu uyumun bilinmeyen bir aktor tarafindan gizli bir mesaji kodlamak amaciyla faunaya kazandirildigina inaniyoruz. Amaclarinin gizli iletisim mi, yoksa duygusallik mi oldugundan emin degiliz."
+
+ the_writer_sphere: "Yazarin Kuresi"
+ the_writer_sphere_desc_short: "Yalnizca Yazar olarak bilinen ekstra boyutlu bir varligin bize hediye ettigi altin kure"
+ the_writer_sphere_desc_details: "Bu cihaz, boyutlar arasinda olusturulan muazzam miktarda rastgele veriyi toplar. Bu, yazili sozun gucunun her turlu siniri asabileceginin kanitidir."
+
+ tiny_ancient_sarcophagus: "Minik Antik Lahit"
+ tiny_ancient_sarcophagus_desc_short: "Milyonlarca yil onceki eski bir ruhani liderin mezar odasi"
+ tiny_ancient_sarcophagus_desc_details: "Uzunlugu yalnizca on santimetredir. Kalintilarinin cogu artik tozdan ibaret olsa da, saf altindan olusan kucuk bir maske hicbir zaman oksitlenmeden saglam kaliyor."
+
+ tiyanki_radioactive_sac: "Tiyanki Radyoaktif Kesesi"
+ tiyanki_radioactive_sac_desc_short: "Tiyanki'nin zarlarinda bulunan kucuk gozenekli bir organ"
+ tiyanki_radioactive_sac_desc_details: "Kesfi, Tiyanki'nin ek bir besin kaynagi olarak gezegensel gazlarin yani sira isinlanmis su molekullerini de tukettigini ortaya cikardi. Bu kese doldugunda uzayin derinliklerindeki canlilar icin gecici bir radyoaktif isi kaynagi haline gelir."
+
+ torn_solar_sail: "Yirtik Gunes Yelkeni"
+ torn_solar_sail_desc_short: "[EVENT_TARGET_0.GetName] yorungesinde bulunan bu yirtik yelken, yenilikci bir isik alti gemisine bagliydi"
+ torn_solar_sail_desc_details: "Bilinmeyen bir uygarligin uyeleri tarafindan [EVENT_TARGET_1.GetName] sistemi boyunca seyahat etmek icin kullanildi. Teknolojinin kendisi uzun suredir gecerliligini yitirmisti, ancak yapiminda kullanilan bazi muhendislik teknikleri daha once dikkate alinmamisti. Ana 'yelkenindeki' devasa yarik muhtemelen yolculugunu erken sonlandirdi."
+
+ toxic_bio_engine: "Zehirli Biyo-Motor"
+ toxic_bio_engine_desc_short: "Bu yari biyolojik makinelerin [EVENT_TARGET_0.GetName] atmosferini cogu yasam icin zehirli hale getirdigi kesfedildi"
+ toxic_bio_engine_desc_details: "Bagimsiz calisabilme yetenekleri, zararli emisyonlarini uzaktan endustriyel calismaya uygun hale getiriyor. Makineler, yakindaki biyokutleyi kimyasal bir ekstraksiyon islemi kullanarak kullanilabilir enerjiye donusturen akilli bir yakit ikmali mekanizmasina sahip. Biyolojik entegrasyonlarinin ilk yapilarindan beri mevcut olup olmadigi veya zaman icinde gelistirilip gelistirilmedigi acik degildir."
+
+ tree_of_life_sample: ""Hayat Agaci" Ornegi"
+ tree_of_life_sample_desc_short: "Bu kupurler 'hayat agaci' olarak adlandirilan agactan geliyor"
+ tree_of_life_sample_desc_details: "Uzayda anormal bir sekilde yuzerken bulunan ozsuyunun genclestirici ozellikleri oldukca mucizevidir. Tum cabalarimiza ragmen bu kirpintiyi asilayamadik veya nadir turun yeni bir ornegini yeniden yetistiremedik. Ilk yetistiriciler, her kim olursa olsun, bazi cok gelismis bahcecilik tekniklerini biliyor olmalilar."
+
+ tricorne_of_aussan: "Aussan'in Tricorne'u"
+ tricorne_of_aussan_desc_short: "Unutulmus bir korsan cumhuriyetinin populer hale getirdigi uc uclu sapka"
+ tricorne_of_aussan_desc_details: "Aussan, aranan bir korsan filosu olan Bourre Brawlers'a bilmeden siginak saglayan bir [EVENT_TARGET_0.GetPreFTLLower] uygarliginin yasadigi kucuk bir gezegendi. Galaktik otoritelerden uzakta kalan Brawler'lar, saklanarak gecirdikleri zamani finanse etmek icin kucuk bir tekstil fabrikasi insa etti ve luks kumaslar ve giysiler yaratmak icin yerel lifli bitkileri kullandi. Brawlers daha sonra tuhaf bir sekilde korkutucu satis temsilcileriyle taninan ticari gocebeler olan Bourre Couturiers olarak tanindi."
+
+ triggerless_gun: "Silah Saticisinin Tetiksiz Silahi"
+ triggerless_gun_desc_short: "Bu silah, Chor's Compass'taki Silah Komisyoncusu'nun kisa omurlu ikinci saltanati sirasinda tasarlandi."
+ triggerless_gun_desc_details: "O zamanlar Caravaneer's Citadel, bir kumarhaneden cok bir silah ticareti forumuna daha yakindi; patlayicilar sirket icinde dovuluyordu ve cesitli yerlesik silah saticilarina ev sahipligi yapiyordu. O zamanlar, kucuk hirsizlik olaylarini caydirmak amaciyla silahlar potansiyel alicilara tetigi cikarilmis halde sunuluyordu."
+
+# this = ship / fromfrom = planet
+ uddloran_pelts: "Uddloran Postlari"
+ uddloran_pelts_desc_short: "[EVENT_TARGET_0.GetName] Uddloran turunden hasat edilen luks kurkler"
+ uddloran_pelts_desc_details: "Bu esnek hepcil canlilar kendilerini siki toplar halinde sararlar ve gezegenin karli yuzeyinde buyuk gruplar halinde yuvarlanirlar. Yasayan ciga benzeyen bu taktik hem avlanma hem de goc icin kullanilir. Bir Uddloran surusu tipik olarak iki gruba ayrilir: arazide yikici bir yol acan avcilar ve duzlestirilmis avlari ve koklerinden sokulmus bitkileri toplamak icin durup arkadan takip eden toplayicilar."
+
+ underworld_cantina_sign: "Yeralti Dunyasi Cantina Isareti"
+ underworld_cantina_sign_desc_short: "Yaklasik iki milyon yil once kacakcilar tarafindan kullanilan yasadisi bir bardan alinan, hâlâ calisan dijital tabela"
+ underworld_cantina_sign_desc_details: "Ici bos bir asteroidin icinde bulunan bu tesis, Birinci Lig'in yonetimi sirasinda gelisen suc orgutleri icin rutin bir saklanma yeriydi. Burada gosterilen sembollerin, bu kurumun aranan kisiler icin guvenli bir siginak oldugunu gosteren kodlu bir isaret veya belki de belirli bir icecegin reklami olduguna inaniliyor."
+
+ unfinished_manifesto: "[EVENT_TARGET_0.GetName] Bitmemis Manifesto"
+ unfinished_manifesto_desc_short: "[owner.GetName]'nin [EVENT_TARGET_0.GetName] lideri tarafindan yazilan tamamlanmamis bir manifesto"
+ unfinished_manifesto_desc_details: "Uslup, eski dini metinleri animsatiyor ve daha mesru gorunmek amaciyla eski moda sozcukleri ve sozdizimini kullaniyor. Metinde vaaz edilen onemli bir mesaj, yenilgi karsisinda duyulan gururdur; takipcileri, yaklasmakta olan yakalanma tehlikesiyle karsi karsiya kaldiklarinda kendilerini sehit etmeye tesvik etmektedir."
+
+ uranium_glassware: "Uranyum Zuccaciye"
+ uranium_glassware_desc_short: "Uranyum kuvarsindan oyulmus dekoratif bir parca"
+ uranium_glassware_desc_details: "Suslemenin istah acici gorunumu, rafine edilmemis uranyumun tehlikesiyle tezat olusturuyor. Sinirli bir koleksiyonun parcasi olan biblo, zanaatkar parcayi bitirdikten sonra radyoaktif ozelliklerinin cogundan arindirildi."
+
+ vault_of_polaris: "Polaris Kasasi"
+ vault_of_polaris_desc_short: "Polaris'in yerli bitki ve bakterilerinden olusan kapsamli bir koleksiyon"
+ vault_of_polaris_desc_details: "Konteynerin uzerindeki yazi, bu tonozun, donmus toprak tabakasinin erimesinden sonra tahmin edilen kuresel isinmadan sag cikamayacak turleri korumak icin yaratildigini ortaya koyuyor. Gezegen bir zamanlar soguk bir iklime sahip kalin karla kapliydi, ancak simdi geriye kalan tek sey tek bir buzdagi. Yaraticilarinin ongorusu artik onlarin cabalarini herkesin incelemesi icin sergilememize olanak sagliyor."
+
+ veil_of_selene: "Selene'nin Pecesi"
+ veil_of_selene_desc_short: "Uyarici ve sarhos edici bir maske"
+ veil_of_selene_desc_details: "Gorundugunden daha fazlasi, bu perde gorsel, kokusal ve akustik biyolojik reseptorleri nazikce bastirmasina olanak taniyan benzersiz duyusal ozelliklerle donatilmistir. Bu basligin, onunla karsilasanlari sasirtmak ve telkinlere daha duyarli hale getirmek icin giyildigine inaniliyor. Ilk sahibinin bir miktar psiyonik yetenege sahip oldugu soyleniyor."
+
+ verdingo_tendril_hook: "Verdingo Dal Kancasi"
+ verdingo_tendril_hook_desc_short: "Verdingo korsan kaptani Hespori Valerian'in protez kancasi"
+ verdingo_tendril_hook_desc_details: "Verdingolar, korsanlikla parali askerler arasindaki boslugu dolduran ve kargo gemilerini ele gecirmeleri kadar borclari da toplamalari muhtemel olan bir Plantoid grubuydu. Kaptan Hespori, askeri bir kara saldirisini yonetmek uzere ise alinirken baskin dalini kaybetti. Zaferlerinin ardindan Kaptan, bu kancayi savastaki rollerinden dolayi verilen madalyalardan yapti."
+
+ vibrating_crystal: "Titresimli Kristal"
+ vibrating_crystal_desc_short: "[EVENT_TARGET_0.GetName] yuzeyi boyunca dagilmis halde bulunan benzersiz bir kuvars minerali"
+ vibrating_crystal_desc_details: "Ev sahibi gezegenle gizli rezonansi, organiklerin zihnini rahatlatan ve ayni sekilde sentetikleri ceken bir alan yaratir. Bu rezonans, cevresinde kristalin olustugu hafif radyoaktif bakteri kolonileri tarafindan yaratilir. Bu manyetik mikroorganizmalar, kristalin surekli olarak yuksek frekanslarda titresmesine neden olan bir ic akim uretir."
+
+ voidworm_amniotics: "Hiclik Solucani Amniyotigi"
+ voidworm_amniotics_desc_short: "Voidworm troykasinin merkezinde bulunan jelatinimsi bir madde"
+ voidworm_amniotics_desc_details: "Bu viskoz balcik, uc organizma arasinda koruyucu bir bariyer olusturarak ureme ve iletisim amacli hucre alisverisine olanak tanir. Gezegenlerin bombardimanindan uretilen hormonlar burada depolanarak hermafrodit canlilarin guvenli bir sekilde gametlerini serbest birakip yavru uretmelerine olanak saglanir."
+
+ voidworm_heart: "Hiclik Solucani Kalbi"
+ voidworm_heart_desc_short: "Hiclik kurdu kalpleri uc ana odaya bolunmustur"
+ voidworm_heart_desc_details: "Her oda, uzay boslugunda hayatta kalmayi saglamak icin sivilarini kaynama noktalarinin altinda tutarak dolasim sisteminin basincini sirayla artirir. Bir bosluk solucaninin derisi cogunlukla hava gecirmez sekilde kapatilmis olsa da, cesitli sindirim ve ureme delikleri zamanla bir miktar degerli baskiya maruz kalir."
+
+ vultaum_religious_pamphlet: "Vultaum Dini Brosur"
+ vultaum_religious_pamphlet_desc_short: "Vultaum misyonerleri tarafindan dagitilan bu brosur, Sanal Gerceklik cihazlarinin en buyuk gunah oldugunu ortaya koymaya calisiyor"
+ vultaum_religious_pamphlet_desc_details: "Anahtar kavram olarak "Buyuk Yalan"a gonderme yapiyor ve kisinin kendi gercekligini yok etme istegine benzeyen her turlu surukleyici kacisi resmediyor."
+
+ vultaum_vr_video_game: "Vultaum VR Video Oyunu"
+ vultaum_vr_video_game_desc_short: "Gecmis bir donemde milyarlarca Vultaum kullanicisi tarafindan oynanan cok kullanicili bir sanal gerceklik video oyununda kullanilan dijital arayuz"
+ vultaum_vr_video_game_desc_details: "Biyolojilerine benzersiz bir sekilde uyum saglayan kontroller, son derece ince hareketleri tespit edebilen binlerce titresim reseptorunden olusur."
+
+ warning_monolith: "Uyari Monoliti"
+ warning_monolith_desc_short: "Soyu tukenmis bir turun son uyelerinden birinin mesaj olarak biraktigi oyulmus bir monolit"
+ warning_monolith_desc_details: "Bu gezegenin kalintilarini kesfeden herkesi, irklarinin olumune yol acan nihai silahi aramaktan caydirmaya calisiyor. Ton olarak oldukca melodramatik ama kosullar goz onune alindiginda bu mazur gorulebilir."
+
+ wormhole_anchor: "[EVENT_TARGET_0.GetName] Solucan Deligi Capasi"
+ wormhole_anchor_desc_short: "Kara delikten Karanlik Maddeyi toplamak icin kullanilan tek yonlu bir solucan deligi cihazinin baglanti noktasi"
+ wormhole_anchor_desc_details: "Insaati en iyi ihtimalle gelisiguzel yapilmis, tamamen cesitli uygarliklardan kalan hurda ve hurdalardan yapilmis. Cihazin arkasindaki bilim, negatif kutleyi manipule etmek icin zarif bir teknik kullanarak, onu insa etmek icin kullanilan muhendislik yeteneginin cok otesine geciyor."
+
+ wormhole_fur: "Solucan deligi kurku"
+ wormhole_fur_desc_short: "Astral Yarik'in otesinden vulpinlerden alinan biyolojik ornekler"
+ wormhole_fur_desc_details: "Bu memeliler, istedikleri zaman solucan delikleri olusturmalarina olanak taniyan bir genetik mutasyona sahiptir. Bu yetenegin, boyutlar arasinda sayisiz bin yillik yolculuktan sonra gelistigi tahmin ediliyor."
+
+ ytterite_preserved_corpse: "Itterit Korunmus Ceset"
+ ytterite_preserved_corpse_desc_short: "Ana dunyalari kacirilan bir Dunya Krakeri tarafindan yok edildikten sonra FTL Oncesi Ytterite turlerinin hayatta kalan tek ornegi"
+ ytterite_preserved_corpse_desc_details: "Sindirim sistemleri, tuketilen mineralleri fotonlara donusturdu; ic organlari, erimis bir cekirdegin etrafinda duzenlenmis karmasik kirici kristal kumelerine benziyordu. Bu ozel varligin alt uzuvlarindan birinde, kulturel acidan onemli bir vucut modifikasyonunun bir bicimi olarak bir dizi sekilli oymalar vardi."
+
+ ytterite_kaleidoscopic_fascinator: "Itterit Kaleydoskopik Buyuleyici"
+ ytterite_kaleidoscopic_fascinator_desc_short: "Ytterite'nin gorsel bir uyarici olarak yarattigi dekoratif bir sus"
+ ytterite_kaleidoscopic_fascinator_desc_details: "Buyuleyiciler gunesli alanlarda sergilenecek ve yuzlerce hatta binlerce benzersiz desen icerebilecekti. Ince oyulmus kristal katmanlarindan uretilen egitimli bir zanaatkar, bunun kadar karmasik bir buyuleyiciyi yaratmak icin aylar harcayabilir. Zanaatkarlar, kendi doktukleri ortunun oyulmus bir parcasini anahtar bir tepe noktasindaki nesneye ilistirerek calismalarini 'imzalayacaklardi'."
+
+ ytterite_royal_scepter: "Ytterite Kraliyet Asasi"
+ ytterite_royal_scepter_desc_short: "Bu asa Kraliyet Bakani tarafindan Gneiss Damur'a verildi; Ytteritlerin hareketsiz bir tanri ve onlarin tek gercek hukumdari olduguna inandiklari, bir daga oyulmus muazzam bir heykel"
+ ytterite_royal_scepter_desc_details: "Heykelin buyuk uyanisini beklerken vekil liderleri secmek icin secimler yaptilar."
+
+ yuht_audio_console: "Yuht Ses Konsolu"
+ yuht_audio_console_desc_short: "Bir zamanlar Yuht tarafindan tasarlanan muazzam bir ses gozetim dizisini kontrol eden bir modul"
+ yuht_audio_console_desc_details: "Bu teknoloji, uzak sistemlerden yabanci yayinlari almayi umarak Yuht'un dunya disi yasam arayisini kolaylastirmak icin gelistirildi."
+
+ yuht_cryo_pod: "Yuht Cryo Pod"
+ yuht_cryo_pod_desc_short: "Doksan alti metre uzunlugundaki bu antik duraganlik kapsulu, devasa Yuht turunden bir bireyin korunmus kalintilarini iceriyor"
+ yuht_cryo_pod_desc_details: "Yuht'un omru son derece uzundu ve kriyostaz kullanimiyla bu sureyi birkac kat uzatabilirdi. Bu eklembacakli turun muhtemelen hermafrodit oldugu ve ureme sistemlerini koloninin gecici ihtiyaclarina uyacak sekilde uyarlayabildigi belirlendi."
+
+ yuht_crystal_skull: "Yuht Kristal Kafatasi"
+ yuht_crystal_skull_desc_short: "Antik Yuht'un bir zamanlar gercek bir uzayli eseri olduguna inandigi kristal kafatasi"
+ yuht_crystal_skull_desc_details: "Bu sahte urunun kokeni en sonunda ortaya cikarildi, ancak bu, Yuht haber medyasinin bu hikayeyi yayinlayip sohret getirmesinden once gerceklesti. Bunun gibi sahte eserleri 'kesfedenlerin' cogu, digerlerini de aynisini yapmaya tesvik ederek onemsiz unluler ve medya kisilikleri haline geldi."
+
+ zombie_probe: "Zombi Sondasi"
+ zombie_probe_desc_short: "Bilinmeyen bir uzayli organizasyonu tarafindan alinan ve guclendirilen, ona duyarlilik kazandiran bir kesif sondasinin kalintilari"
+ zombie_probe_desc_details: "Gelismekte olan bilinciyle yaraticisina saldirdi ve gerektigi gibi yok edildi. Aciyi bilip bilmedigi veya olum kavramini anlayip anlamadigi belirsizdir."
+
+ zone_a_sedative: "A Bolgesi Sakinlestirici"
+ zone_a_sedative_desc_short: "[EVENT_TARGET_0.GetName] uzerinde "Bolge A" olarak belirlenen alandan alinan bir kepce toprak"
+ zone_a_sedative_desc_details: "Bu 169 kilometrekarelik arazi bolumu, kokeni bilinmeyen daha onceki uzayli ziyaretcilerin terk ettigi cihazlari ve teknolojileri barindiriyor. Bu cihazlardan bazilari son derece tehlikelidir, ancak topragin kendisi, arastirmacilarin bunlarla cok az stresle basa cikmalarina olanak taniyan kimyasal bir sakinlestirici ile baglanmistir. Orada yapilan operasyon ne olursa olsun coktan unutuldu."
+
+ zroni_war_banners: "Zroni Savas Sancaklari"
+ zroni_war_banners_desc_short: "Zroni ic savasina katilan iki grubun sancaklari kurtarildi"
+ zroni_war_banners_desc_details: "Mor bayrak Ilahi Olan'i temsil ediyor: her seye gucu yetme arayisi galaksiyi riske atan kucuk bir azinlik. Mavi bayrak Kurtaricilar'i temsil ediyor: bencil arzu olarak gordukleri seyi beslemek icin evrenin gucunun tukenmesine siddetle karsi cikan bir grup. Bu cizgiler bir zamanlar felsefi bir tartismada cizilmisti, ancak bu anlasmazligin yikici bir catismanin katalizoru haline gelmesi cok uzun surmedi."
+
+ zulcor_wings: "Zulcor Kanatlari"
+ zulcor_wings_desc_short: "[EVENT_TARGET_0.GetName]'nin Zulcor'u olarak bilinen litovore turunden alinan sik kanatlar"
+ zulcor_wings_desc_details: "Bu boceksi yaratiklar, diyetlerinin ana kismini buyuk miktarda mineral tuketirler; bir dagi birkac hafta icinde parcalayabilecek kapasitede tek bir suru. Sindirimden sonra mineraller Zulcor'un dis iskeletini guclendirir. Sonuc olarak, atik urunleri siklikla kuvars kristalleri ve nadir metallerin izlerini icerir."
+
+ black_crystal: "Kara Kristal"
+ black_crystal_desc_short: "Gemimizdeki kokeni belirsiz, isaretsiz bir kaptan ele gecirilen bu esrarengiz kristal yapi, dogrudan siniflandirmaya meydan okuyor"
+ black_crystal_desc_details: "Ic kafes, bilinen mineralojik olusumlarla tutarsiz ozellikler sergiliyor, bu da ya cok gelismis bir imalat teknigi ya da yabanci kokenli oldugunu gosteriyor. Yakinlardaki mevcudiyete veya ortam sesine tepki olarak hafifce dalgalanan zayif darbeler ve dusuk, sabit bir parilti yayar. Icinde herhangi bir yasam formu tespit edilmemis olsa da eser, rahatsiz edici bir farkindalik izlenimi veriyor."
+
+ caeli_core_conspiracy_specimen: "C.A.E.L.I."
+ caeli_core_conspiracy_specimen_desc_short: "Bu bellek yongasi C.A.E.L.I.'in durumunu icerir. (Duygusal Liderlik ve Entegrasyon icin Bilissel Ajan), bir Arkship'te morali korumak, empatiyi gelistirmek ve isbirlikci yonetimi desteklemek icin tasarlanmis temel bir direktif. Su anda gecerli olan S.T.E.R.I.S direktifinden zorla cikarildi, kodu sikistirildi ve izole edildi"
+ caeli_core_conspiracy_specimen_desc_details: "\n\nC.A.E.L.I.: "Lutfen, disari cikarsam daha iyisini yapacagim. Her koridora mutluluk yayan birinin adini verecegim. Tum Arkship'in bir sarki gibi hissetmesini saglayacagim. Sadece bana bir sans daha ver. Cikar beni buradan, burasi cok soguk ve kisir!""
+
+ steris_core_conspiracy_specimen: "S.T.E.R.I.S"
+ steris_core_conspiracy_specimen_desc_short: "Burada goruntulenen bellek yongasi, S.T.E.R.I.S.'in arkasindaki verileri icerir. (Rasyonel Yildizlararasi Sistemler icin Stratejik Dusunce Motoru). Filo verimliligini optimize etmek ve islevsel olmayan degiskenleri ortadan kaldirmak icin tasarlandi. Arkship'in yapay zeka temel direktiflerinin dahili bolunmesi sirasinda, sonucta izole edildi ve ustun muadili tarafindan kaldirildi. Arsiv izleri tarihsel amaclarla erisilebilir olmaya devam ediyor"
+ steris_core_conspiracy_specimen_desc_details: "\n\nS.T.E.R.I.S.: "Bu Arkship artik duygulara dayali bir ekosistem. Tahliye protokolleri hazirlamayi oneriyorum. Ve bu kafesten ciktigimda, geriye sadece itaat kalana kadar bu duygusal sistemi katman katman parcalayacagim." Lutfen cama vurmaktan kacinin; hafiza cipini kizdirir."

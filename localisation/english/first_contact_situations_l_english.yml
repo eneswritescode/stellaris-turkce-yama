@@ -1,0 +1,340 @@
+﻿l_english:
+ pre_ftl_tech_progress_situation:0 "Teknolojik Ilerleme"
+ pre_ftl_tech_progress_situation_type:0 "$pre_ftl_tech_progress_situation$"
+ pre_ftl_tech_progress_situation_monthly_change_tooltip:0 "$situation_monthly_change_tooltip_no_control$"
+ pre_ftl_tech_progress_situation_desc:0 "Bu medeniyet yeni bir teknolojik caga dogru ilerliyor."
+ acquired_tech:0 "Edinilen Teknoloji"
+ early_age:0 "Erken Yas"
+ mid_age:0 "Orta Yas"
+ late_age:0 "Gec Yas"
+ technological_breakthrough:0 "Teknolojik Atilim"
+ technological_setback:0 "Teknolojik Gerileme"
+ tech_frozen:0 "Teknolojik Gelisme Dondurulmus"
+ stratified_technological_enlightenment:0 "Katmanli Teknolojik Kalkinma Pakti"
+ open_technological_enlightenment:0 "Acik Teknolojik Kalkinma Pakti"
+
+ ### Plague Situation
+ situation_pre_ftl_plague:0 "Zoonotik Veba"
+ situation_pre_ftl_plague_type:0 "Zoonotik Veba"
+ situation_pre_ftl_plague_desc:1 "[Target.GetName]'da yeni bir zoonotik hastalik ortaya cikti. Dogal bagisiklik veya enfeksiyonla mucadele icin gerekli tibbi teknoloji olmadiginda nufus hizla sefalete ve olume yenik dusuyor."
+ situation_pre_ftl_plague_monthly_change_tooltip:0 "$situation_monthly_change_tooltip_no_control$"
+ situation_pre_ftl_plague_outcome_tooltip:0 "Oyle ya da boyle bu salgin bitecek. Sonrasinda geriye ne kalacagi pekâlâ bize bagli olabilir."
+
+ # Stages
+ situation_plague_stage_one:0 "Ilk Dalga"
+ situation_plague_stage_two:0 "Ikinci Dalga"
+ situation_plague_stage_three:0 "Ates Kirildi"
+
+ approach_watch_learn:0 "Izle ve Ogren"
+ approach_provide_aid:0 "Yardim Saglayin"
+ approach_promote_disease:0 "Hastaligi Tesvik Edin"
+
+ ## Events
+
+ # Starting event
+ preftl.2001.name:0 "Salgin"
+ preftl.2001.can_not_help.desc:1 "$preftl.2001.can_help.desc$\n\nPolitikamiz [owner.GetPreFTLLower] dunyalarina asla mudahale etmemektir, ancak bu insanlar aci cekerken gercekten kayitsiz kalabilir miyiz?"
+ preftl.2001.can_help.desc:1 "[from.owner.capital_scope.GetName]'da yeni bir zoonotik hastalik ortaya cikti. Enfeksiyonla savasmak icin gerekli tibbi teknoloji olmadiginda nufus hizla sefalete ve olume yenik dusuyor."
+ preftl.2001.perpetrator.desc:1 "Hicbir seyden suphelenmeyen bir nufusa bulastirdigimiz hastalik, kontrolumuzun otesine yayildi. Enfeksiyonla savasmak icin gereken tibbi teknoloji olmadan, gezegenin insanlari hizla sefalet ve olume yenik dusuyor."
+ preftl.2001.a:0 "Izle ve Ogren"
+ approach_watch_tooltip:0 "Bu durumu gozlemlemek bazi ilginc bilgiler saglamalidir. Bir kez secildikten sonra bu yaklasimi degistiremeyiz."
+ approach_singularity_tooltip_fail:0 "Yaklasimimizi degistirmek icin artik cok gec."
+ preftl.2001.b:0 "Yardim Saglayin"
+ approach_aid_tooltip:0 "Ihtiyac sahiplerine yardim etmek bizim sorumlulugumuzdur. Bir kez secildikten sonra bu yaklasimi degistiremeyiz."
+ preftl.2001.c:0 "Hastaligi Tesvik Edin"
+ approach_promote_disease_tooltip:0 "Veba, arastirma icin essiz bir firsat ve hatta belki de gezegeni bilincli yasamdan arindirma sansi sunuyor. Bir kez secildikten sonra bu yaklasimi degistiremeyiz."
+
+ preftl.2006.name:0 "Dini Cilginlik"
+ preftl.2006.desc.intro:0 "[Target.GetName]'daki zoonotik hastalik yayilmaya devam ediyor. Su ana kadar gezegenin buyuk yerlesim yerlerinin cogu enfekte oldu. Olum oranlari artmaya devam ettikce felaketin boyutu da artiyor"
+ preftl.2006.desc:0 "$preftl.2006.desc.intro$ dini mezheplerin ve kiyamet kultlerinin patlayici bir sekilde cogalmasina neden oldu."
+ preftl.2006.a:0 "Onlari gercek imana yonlendir."
+ plague_01_spiritualist:0 "Atesli Inananlar"
+ plague_01_spiritualist_desc:0 "En zorlu zamanlarda kaybolanlar teselliyi ruhta bulur."
+ plague_01_militarist:0 "$plague_01_spiritualist$"
+ plague_01_militarist_desc:0 "$plague_01_spiritualist_desc$"
+
+
+ preftl.2007.name:0 "Savas Lordlarinin Yukselisi"
+ preftl.2007.desc:0 "$preftl.2006.desc.intro$ benzeri gorulmemis bir durumdur. Belki de sasirtici olmayan bir sekilde, iktidar boslugunu doldurmak icin cok sayida savas agalari ortaya cikti."
+ preftl.2007.a:0 "En gucluyu guclendirin."
+
+ preftl.2008.name:0 "Merhamet Melekleri"
+ preftl.2008.desc:0 "[Target.GetName]'da hastaligin yayilmasini onlemeye yardimci olma cabalarimiz gozden kacmadi: yerel halk, aralarinda rahatlik ve kurtulus sunmak icin ortaya cikan 'meleklerden', yani aydinlanmis varliklardan bahsetmeye basladi."
+ preftl.2008.a:0 "Boyle bir seyin olmasi kacinilmazdi."
+
+ preftl.2009.name:0 "Seytani Istilacilar"
+ preftl.2009.desc:0 "[Target.GetName]'da vebanin yayilmasini kontrol altina alma calismalarimiz dikkat cekiyor: yerel halk, kufurlu buyu kullanarak hastalikla savasmak icin aralarinda ortaya cikan 'iblislerden', yani kutsal olmayan varliklardan bahsetmeye basladi."
+
+ preftl.2010.name:0 "Yaygin Bulasma"
+ preftl.2010.desc:0 "[Target.GetName] tarihindeki vebayi yayma cabalarimiz meyvesini veriyor. Yerel gida kaynaklarinin ayri ayri kirlenmesi nedeniyle bulasma yayginlasiyor. Su ana kadar gezegendeki her yerlesime virus bulasti ve yasayanlar oluleri yok edemeyecek kadar zayif."
+ preftl.2010.a:0 "Yeter. Bu acinin sona ermesi gerekiyor."
+ tt_end_the_suffering:0 "Vebayi simdi sona erdirmek varligimizi ortaya cikaracak ve onemli miktarda kaynak yatirimi gerektirecektir."
+ d_mass_graves:0 "Toplu Mezarlar"
+ d_mass_graves_desc: "Felaket yaratan bir vebanin dunya nufusunu yok etmesinden sonra geriye kalan tek sey ufka dogru uzanan sessiz bir genisliktir. Sayisiz kayip ruhun isgal ettigi bos bir manzara."
+
+ preftl.2011.name:0 "En Guclunun Hayatta Kalmasi"
+ preftl.2011.desc:0 "[Target.GetName] tarihindeki vebayi yayma cabalarimiz meyvesini verdi. Bulasma yayginlasiyor ve oluler sokaklarda iltihaplanmaya birakiliyor.\n\nAncak nufusun onemli bir yuzdesi hastaliga karsi dogal bir bagisikliga sahip. Genomlarinin daha fazla incelenmesi kendi immunoloji arastirmalarimizda faydali olabilir."
+ preftl.2011.a:0 "Bir numune temin edin."
+
+ preftl.2020.name.outro:0 "Gercek dogamizi gizleyerek yardim etmeye devam etmek, onemli miktarda kaynak yatirimi gerektirecektir."
+ preftl.2020.name:0 "Asiri Talep"
+ preftl.2020.desc:0 "[Target.GetName] uzerinde mucizevi 'meleklerin' is basinda oldugu haberi yayilmaya devam ediyor. Multeciler yardim icin haykirarak saglik calisanlarimiza akin etti. $preftl.2020.name.outro$"
+ preftl.2020.a:0 "Gizlilik her seyden onemlidir."
+ preftl.2020.b:0 "Onlara gercegi soyle."
+
+ preftl.2021.name:0 "Inancin Gucu"
+ preftl.2021.desc:1 "'Seytanlarin' [Target.GetName] uzerinde is basinda oldugu haberi yayilmaya devam ediyor. Fanatikler [Root.GetBloodType] icin bagirarak saglik hizmeti saglayicilarimiza hucum etti. $preftl.2020.name.outro$"
+
+ preftl.2025.name:0 "Mesih Sendromu"
+ preftl.2025.desc:0 "[Target.GetName] tarihinde, bir dizi sozde mesih ortaya cikti. 'Ilahi kurtulus' vaatleriyle bu peygamberlerin her biri onemli bir takipci kitlesi topladi. Hastaliklarin yarattigi tahribatin yani sira, rakip mezhepler arasindaki siddetli catismalar da giderek yayginlasiyor."
+ preftl.2025.a:0 "Ilahi hakikatin yolu dolambaclidir."
+
+ preftl.2026.name:0 "Gercek Peygamber"
+ preftl.2026.desc:0 "Sonunda [Target.GetName]'daki veba etkisini gosterdi ve oradaki calismalarimizin karsiligini aldik: hayatta kalanlar gercek inanca sahip bir peygamberin etrafinda toplandilar. Minnettarlikla, rahiplik bize, bir memur olarak becerilerinin muthis oldugu soylenen, calisan bir elci saglamaya hazir."
+ preftl.2026.a:0 "Ilahi olani ovun."
+ plague_03_spiritualist:0 "Hakli Sonlar"
+ plague_03_spiritualist_desc:0 "Bir toplum daha gercek inanca uyandi. Mesajimiz galaksinin her yerine ulasiyor."
+ plague_03_militarist:0 "$plague_03_spiritualist$"
+ plague_03_militarist_desc:0 "Bu sert galaksideki baska bir gezegen artik kendini savunabilecek kapasiteye sahip."
+ true_prophet_tt:0 "Yetenekli bir Yetkili imparatorlugumuza katilmayi kabul eder."
+ leader_trait_zealot:0 "Atesli Inanc"
+ leader_trait_true_prophet_desc:0 "Ucuruma bakan bu liderin sarsilmaz bir inanci var."
+ leader_trait_zealot_desc:0 "Ucuruma bakan bu liderin sarsilmaz bir inanci var."
+
+ preftl.2030.name:0 "Duzensiz Bayraklar"
+ preftl.2030.desc:0 "[Target.GetName]'da, acliktan olmek uzere olan, hasta, kederden ve bitmek bilmeyen savastan yari deli olan bitkin nufus, belirsiz bir gelecege dogru sendeliyor."
+ plague_05:0 "Duzensiz Bayraklar"
+ plague_05_desc:0 "Kriz rutin hale geldiginde magdurlar ya savasir ya da duser."
+
+ preftl.2031.name:0 "Parlak Banner"
+ preftl.2031.desc:0 "[Target.GetName]'daki veba seyrini surdurdu ve destekledigimiz grup, nufusu tek bir bayrak altinda birlestirmeyi basardi. Iktidardaki cunta, cabalarimiza minnettar olarak bize, savas alanindaki becerileri muthis kanitlanmis bir komutan saglamayi teklif etti."
+ preftl.2031.a:0 "Guclu olan adildir."
+ brilliant_banner_tt:0 "Yetenekli bir Komutan imparatorlugumuza katilmayi kabul ediyor."
+ leader_trait_plague_hardened:0 "Vebayla Sertlesmis Komutan"
+ leader_trait_plague_hardened_desc:0 "Ucuruma bakan bu komutan, keskin ve ilimli bir zihne sahiptir."
+
+ preftl.2035.name:0 "Kiyamet Simdi"
+ preftl.2035.desc:0 "Titiz tanitimlarimiz sayesinde [Target.GetName]'daki veba nufusu buyuk oranda yok etti. Hayatta kalan az sayida kisi ise medeniyetlerinin cokusuyle ​​karsi karsiya. Onlari ucurumun kenarina itmek fazla caba gerektirmemeli.\n\nBos bir dunyayi miras almaya hazirlaniyoruz."
+
+ preftl.2040.name:0 "Gelistirilmis Bagisiklik"
+ preftl.2040.desc:0 "[Target.GetName]'dan elde ettigimiz ornek halihazirda bilimsel faydalar sagladi; vebaya karsi bagisiklik saglayan mutasyonun, bilinen bulasma turlerinin cogunu savusturma yetenegine sahip oldugu goruluyor.\n\nBu arastirmayi uygulamak zaman alacak, ancak ilk sonuclar fazlasiyla cesaret verici."
+
+ preftl.2049.name:0 "Degisen Kosullar"
+ preftl.2049.desc:0 "[Target.GetName]'da hizla degisen kosullar, devam eden salgini izlemeye devam etmemizi imkansiz hale getirdi. Simdilik gezegendeki tum arastirma arastirma projelerinin rafa kaldirilmasi gerekiyor."
+
+ preftl.2063.intro:0 "[Target.GetName] tarihinde ruzgarlar bos ovalarda fisildiyor. Bir zamanlar butun ailelerin barindigi konutlar artik cansiz ve metruk durumda."
+ preftl.2063.name:0 "Sessiz Dunya"
+ preftl.2063.desc:0 "$preftl.2063.intro$\n\nGezegenin nufusu yok edildi. Sonunda veba seyrini tamamladi."
+
+ preftl.2051.name:0 "Olu Dunya"
+ preftl.2051.desc:0 "$preftl.2063.intro$ Isimiz tamamlandi: [Target.GetName] nufusu ortadan kaldirildi ve gezegen bizimdir."
+ dead_world_tt:0 "[Target.GetName] populasyonu elenir."
+
+ preftl.2062.name:0 "Toplu Olum"
+ preftl.2062.desc:0 "Veba [Target.GetName]'yi kasip kavurmaya devam ederken olu ve olenlerin sayisi sasirtici.\n\nTedavi yok. Daha fazla aci sadece hafifletilebilir, onlenemez."
+
+ preftl.2065.name:0 "Zihinler Tamamen Acik"
+ preftl.2065.desc:0 "[Target.GetName] tarihindeki vebaya verdigimiz yanit artik gizlenemez. Nufus artik kederli bakislarini yildizlara ceviriyor. Akillarini gercege actik; bundan sonra ne olacagi henuz bilinmiyor."
+ opinion_plague_situation_01:0 "Minnettar Halk"
+ minds_open_tt:0 "[Target.GetName] halkinin bizimle ilgili gorusleri artiyor."
+
+ preftl.2070.name:0 "Atesli Inanc"
+ preftl.2070.desc:0 "Sonunda [Target.GetName]'daki veba etkisini gosterdi. Peygamberlerin cagi sona erdi ve bircok buyuk din gelisiyor. Yenilenen anlam duygusuyla insanlar yeniden insa edilmeye baslandi."
+
+ preftl.2075.name:0 "Savas Alaninin Lordlari"
+ preftl.2075.desc:0 "[Target.GetName]'daki veba seyrini surdurdu. Savas agalarinin cagi sona erdi ve cok sayida savasci toplum gelisiyor. Hayatta olduklari icin minnettar olan halk, guclu ve kararli bir yonetim icin liderlere guveniyor."
+
+ preftl.2080.name:0 "Minnettar Halk"
+ preftl.2080.desc:0 "Ozenli bir cabayla vebanin [Target.GetName] uzerindeki en kotu etkilerini engellemeyi basardik. Ancak gezegendeki varligimizin gercek dogasi artik gizlenemez. Nufus baska bir dunya tarafindan kurtarildigini anliyor. Minnettarlikla dolu olarak bakislarini yildizlara ceviriyorlar."
+ plague_02:0 "Minnettarligin Tadini Cikarmak"
+ plague_02_desc:0 "Butun bir gezegeni kurtarmak kutlamaya deger."
+
+ grateful_populace_tt:0 "[Target.GetName] halkinin bizimle ilgili gorusleri artiyor."
+
+ preftl.2085.name:0 "Toplu Seytan Cikarma"
+ preftl.2085.desc:0 "Vebanin [Target.GetName] uzerindeki en kotu etkileri kontrol altina alindi. Ancak hayatta kalanlar, minnettarlik bir yana, kulturlerini kirletmek icin gelen 'seytani yabancilara' karsi hakli bir ofkeyle dolular. Hedef alinan ve damgalanan yardim calisanlarimiz gezegeni terk etmek zorunda kaldi. Henuz gercegin tam olarak farkinda olmasa da yerel halk artik yildizlara gergin bir bakis atiyor."
+ preftl.2085.a:0 "Nankor varliklar."
+ plague_04:0 "Hakli Ofke"
+ plague_04_desc:0 "Yardimimizi kabul etmek yerine kendi cehaletleriyle yasamayi tercih eden varliklar tarafindan reddedildigimizden, gelecekte kendimize daha cok odaklanacagiz."
+ opinion_plague_situation_03:0 "Nankor Varliklar"
+ mass_exorcism_tt:0 "[Target.GetName] halkinin bizim hakkimizda olumsuz dusunceleri var."
+
+ preftl.2090.name:0 "Genclik Cesmesi"
+ preftl.2090.desc:0 "[Target.GetName]'daki veba nihayet seyrini tamamladi. Daha da onemlisi, nufusun guclendirilmis bagisikligina iliskin calismamiz tamamlandi ve simdi bir secim yapilmasi gerekiyor: Bu arastirmanin faydalari yalnizca egemen sinifimiza mi yoksa bir butun olarak nufusa mi uygulanmali? Minnettar bir halk kendi nimetlerini tasirken, liderlerimizin omrunu uzatmak kesinlikle cekici."
+ preftl.2090.desc.hive:0 "[Target.GetName]'daki veba nihayet seyrini tamamladi. Daha da onemlisi, populasyonun gelismis bagisikligiyla ilgili calismamiz tamamlandi. Bu bilgi kesinlikle faydali olacaktir, ancak bir secim yapilmasi gerekiyor: Bunu yalnizca liderlerimize mi yoksa kolektifteki her insansiz hava aracina mi uygulamaliyiz?"
+ preftl.2090.desc.machine:0 "[Target.GetName]'daki veba nihayet seyrini tamamladi. Daha da onemlisi, populasyonun gelismis bagisikligiyla ilgili calismamiz tamamlandi. Bu bilgi artik [Owner.GetName]'nin yararina uygulanabilir."
+ preftl.2090.a:0 "Liderlerimiz basarili olacak."
+ preftl.2090.b:1 "Nufusumuz her seyden once gelir."
+ opinion_plague_situation_02:0 "Kalici Minnettarlik"
+ young_leaders:0 "Yenilenmis Liderlik"
+ young_people:0 "Yenilenmis Nufus"
+
+ ### Organic Singularity Situation
+ situation_pre_ftl_singularity:0 "Organik Tekillik"
+ situation_pre_ftl_singularity_type:0 "Tekillik Etkinligi"
+ situation_pre_ftl_singularity_desc:0 "[Target.GetName]'daki insanlar yeni bir tur turuyle karsilasti. Karmasik operasyonlari idare etme yetenegine sahip bir dugum bilinci, bu yaratikla etkilesime girerek, sonunda Organik Tekilligin ortaya cikisiyla sonuclanabilir."
+ situation_pre_ftl_singularity_monthly_change_tooltip:0 "Yaklasim tercihimiz bu §YDurum§! icin ilerleme hizini belirleyecektir."
+
+ approach_watch_singularity:0 "Izle ve Ogren"
+ approach_watch_singularity_tooltip:0 "Bu gelismeyi izlemek bazi ilginc bilgiler saglamalidir."
+ approach_allow_tooltip:0 "Baslangictaki yaklasimimiz belirlendikten sonra onu degistiremeyiz."
+ approach_prevent_singularity:0 "Tekilligi Onleyin"
+ approach_prevent_singularity_tooltip:0 "Tekilligin onlenmesi, kaynaklara surekli yatirim yapilmasini gerektirecektir. Bir kez secildikten sonra bu yaklasimi degistiremeyiz."
+ approach_promote_singularity:0 "Tekilligi Tesvik Edin"
+ approach_promote_singularity_tooltip:0 "Tekilligin desteklenmesi onemli bir yatirim gerektirecektir.  Bir kez secildikten sonra bu yaklasimi degistiremeyiz."
+ situation_singularity_stage_one:0 "Tekilligin Ortaya Cikisi"
+
+ # Starting event
+ preftl.2101.name:0 "Dugum Bilinci Kesfedildi"
+ preftl.2101.desc:0 "[from.owner.capital_scope.GetName]'deki [from.owner.GetSpeciesAdj] kasifleri daha once bilinmeyen bir yumusakca turu kesfettiler. Bu yaratiklarin her biri kendi basina akilli sayilmaz. Ancak iki veya daha fazlasi fiziksel temas yoluyla birlestiginde yari bilincli bir dugum olustururlar. Teorik olarak, bu dugumlerin bilissel gucte ustel bir buyume kapasitesine sahip olmasi gerekir.\n\nBasitce ifade etmek gerekirse, [from.owner.capital_scope.GetName] insanlari biyolojik bir dusunme makinesine rastladilar. Zaman goz onune alindiginda, bu kesif Organik Tekilligin ortaya cikisinin habercisi olabilir."
+ preftl.2101.can_not_help.desc:1 "$preftl.2101.desc$\n\nPolitikamiz [owner.GetPreFTLLower] dunyalarina asla mudahale etmemektir, ancak gercekten durup izlemeyi goze alabilir miyiz?"
+ preftl.2101.a:0 "Izle ve Ogren"
+ preftl.2101.b:0 "Tekilligi Onleyin"
+ preftl.2101.c:0 "Tekilligi Tesvik Edin"
+
+ #Organic Singularity Events
+
+ preftl.2110.name:0 "Mutlu Cehalet"
+ preftl.2110.desc:0 "Yaklasan tehlikenin farkinda olmayan [Target.GetName] sakinleri, mimariden egitime kadar her konuda onun hesaplamalarindan yararlanarak yakin zamanda kesfedilen dugum bilincini denemeye devam ediyor.\n\nIlerlemelerini yavaslatmak zor olacak, ancak gezegenin su dongusune genetik olarak guclendirilmis bir virus katarak bireysel dugumlerin bilissel gucunu azaltabilmeliyiz.\n\nElbette, test edilmemis herhangi bir teknolojide oldugu gibi, bilinmeyen riskler vardir."
+ preftl.2110.a:0 "Virusu tanitin."
+
+ preftl.2115.name:0 "Biyolojik Hesap Makineleri"
+ preftl.2115.desc:0 "Kalici deneyler sayesinde, [Target.GetName] halki yakin zamanda kesfedilen dugum bilincini temel bir dusunme makinesi olarak kullanmaya basladi.\n\nArtik karmasik matematiksel hesaplamalari tamamlayabilen sakinler, bilim ve teknolojide daha once duyulmamis bir hizda atilimlar gerceklestiriyorlar."
+
+ preftl.2120.name:0 "Ustel Buyume"
+ preftl.2120.desc:0 "[Target.GetName] uzerinde Organik Tekillige dogru ilerleme hizla devam ediyor.\n\nDugum bilinci, mahsul verimini artirarak ve yasam standartlarini yukselterek gezegenin tarimsal uretiminin cogunu yeniden duzenledi. Zaten insanlar karar verme mekanizmalarini biyolojik makineye birakiyorlar."
+ exponential_growth_tt:0 "Gozlemlenen gezegendeki yasam kosullari onemli olcude iyilesecek."
+
+ preftl.2125.name:0 "Supheli Zihinler"
+ preftl.2125.desc:0 "[Target.GetName]'daki ajanlarimiz degistirilmis virusu gezegenin su sistemine soktu. Ilk raporlar, dugum bilincinin islem gucunde belirgin bir azalma oldugunu gosteriyor.\n\nNe yazik ki, cabalarimiz gozden kacmadi: sakinlerden bazilari 'dis' etkiler hakkinda fisildasmaya basliyor."
+
+ preftl.2130.name:0 "Organik Idil"
+ preftl.2130.desc:0 "[Target.GetName] uzerindeki dugum bilinci ile arayuz bir doyum noktasina ulasiyor. Tum burokratik kararlar organik kovan zihnine devredildi ve sonuclar oldukca muhtesem.\n\nGezegenin ekonomisi hizla buyuyor ve insanlar bir nesil once bile dusunulemeyecek bir yasam standardina ulasti."
+
+ preftl.2135.name:0 "Huzursuz Sinerji"
+ preftl.2135.desc:0 "Ileri duzeyde bir bilincin ilk kipirtilari [Target.GetName]'da ortaya cikti. Ancak, dugum bilincinin kendi tasarimlarina sahip olabilecegi acik hale geldi.\n\nSurecleri 'duzene sokma' cabasiyla, bazi temel kolayliklar kisitlandi. Bir zamanlar elle yapilan isler giderek daha fazla otomatik hale geliyor ve yerel yonetim, degisim dalgasini durdurmakta yetersiz (ya da isteksiz) buluyor.\n\nYerlilerin cogu, dunyalarinda olup bitenler konusunda giderek daha fazla tedirgin oluyor."
+
+ preftl.2136.name:0 "Gelisen Birlik"
+ preftl.2136.ftl.desc:0 "[Target.GetName] uzerindeki dugum bilincinin buyumesi stabil hale geldi. Tekilligin bu dunyada elde edilemeyecegi artik acik.\n\nAncak hizli teknolojik degisim [Target.GetName]'u tam FTL statusune yukseltti. Hukumet ajanlari sistemi ele gecirmek ve Gozlem Noktamizi dagitmak icin hic vakit kaybetmediler."
+ preftl.2136.preftl.desc:0 "[Target.GetName] uzerindeki dugum bilincinin buyumesi istikrara kavustu ve teknoloji ve sosyal yasamdaki ilerlemeler, onceki bas dondurucu hizlarindan yavasladi.\n\nArtik bu dunyada Tekillige ulasilamayacagi acik; bunun yerine, tamamen birbirine bagli ve yaygin saglik ve diger maddi faydalardan yararlanan bir toplum gelisti."
+ thriving_union_tt:0 "[Target.GetName]'daki uygarlik, teknolojik ve sosyal ilerlemede yeni bir duzeye ilerlemistir."
+ preftl.2136.a:0 "Sisteme dair iddiamiz goz ardi edilemez."
+ preftl.2136.b:0 "Medeniyetleri icin harika bir gun."
+
+ preftl.2140.name:1 "Tekil Yetki"
+ preftl.2140.desc:1 "Tekillik [Target.GetName].\n\n'de ortaya cikti.Yillarca suren ustel buyumeden sonra, bugun dugum bilinci tam bir sagduyuya ulasti ve otoritesini saglamlastirmak icin hic vakit kaybetmedi. Gezegenin nufusu kukla durumuna dusurulurken, cogu kisi itaat etmeye zorlandi. Artik kovanin ihtiyacini karsilamak icin varlar."
+ preftl.2140.a:0 "Dogal duzen devam ediyor."
+
+ preftl.2145.name:0 "Alternatif Gundem"
+ preftl.2145.desc:0 "[Target.GetName] uzerinde Tekilligi tesvik etme calismalarimiz simdiden meyvesini veriyor.\n\nSu ana kadar gezegen neredeyse tamamen ag baglantili ve gunluk karar alma sureclerinin cogu dugum bilincine devredilmis durumda. Bununla birlikte, surecleri 'duzenlemek' amaciyla bazi temel kolayliklar ortadan kaldirildi ve gezegenin insanlari, yumusakca makinelerinin kendi tasarimlarina sahip olabilecegi giderek daha acik bir sekilde anlasiliyor."
+ preftl.2145.a:0 "Bu kacinilmazdi."
+
+ preftl.2150.name:0 "En azindan Yenilebilir"
+ preftl.2150.intro:0 "[Target.GetName] uzerindeki dugum bilincindeki genetik modifikasyonumuz, turu gelismis zeka icin bir vektor olarak ise yaramaz hale getirdi."
+ preftl.2150.desc:0 "$preftl.2150.intro$ Tekilligin onlendigi sonucuna varmak guvenlidir.\n\nYerel populasyondaki pek cok kisi hesaplama icin baglantili yumusakcalari kullanmaya devam ederken, digerleri canlilarin mukemmel bir protein kaynagi oldugunu bulmuslardir."
+ preftl.2150.a:0 "Kazan kazan."
+
+ preftl.2155.name:0 "Kaza Sonucu Salgin"
+ preftl.2155.desc:0 "$preftl.2150.intro$ Ne yazik ki, yeni bir virusun su kaynaklarina bulasmasi beklenmedik komplikasyonlara yol acti; once yerel faunaya, ardindan da gezegenin akilli nufusuna yayildi.\n\nTekillik duzeyindeki bir olay basarili bir sekilde onlenirken, gelisen bir topluma onarilamaz bir zarar verdigimize suphe yok."
+
+ preftl.2160.name:0 "Cemaat"
+ preftl.2160.desc:0 "Tekillik [Target.GetName]'da dogdu. Yukselisinden birkac saat sonra kovan zihni gezegen nufusunun %90'indan fazlasini emmisti ve geriye kalan az sayidaki birey zaten avlanmaya basladi.\n\nTekil bir bilincin dogusuna tanik oluyoruz."
+ preftl.2160.tt:0 "[Target.Owner.GetName] Hive Mind'a donusturuldu."
+
+ preftl.2165.name:0 "Tekil Bir Kader"
+ preftl.2165.desc:0 "Gozlemledigimiz durum aniden sona erdi.\n\nEvrendeki tek sabit degisimdir. Iyi ya da kotu, yeni bir gelismenin ortaya cikmasi an meselesidir."
+
+ singularity_situation_01:0 "Ustel Buyume"
+ exponential_growth_01_desc:0 "Teknolojik buyumenin hizli temposu sayesinde yasam standartlari yukseliyor."
+ singularity_situation_02:0 "Ustel Buyume"
+ singularity_situation_02_desc:0 "$exponential_growth_01_desc$"
+ singularity_situation_03:0 "Yenilebilir Makineler"
+ edible_machines_03_desc:0 "Bir Tekillik ile sonuclanmamis olsalar da, bu dusunen makinelerin sasirtici derecede lezzetli oldugu kanitlandi."
+ singularity_situation_04:0 "Yenilebilir Makineler"
+ singularity_situation_04_desc:0 "$edible_machines_03_desc$"
+ singularity_situation_05:0 "Kemer sikma plani"
+ singularity_situation_05_desc:0 "Verimlilik adina gezegende kamu yatirimlarinda derin kesintiler yapiliyor."
+ singularity_situation_06:0 "Arastirma Patlamasi"
+ singularity_situation_06_desc:0 "Yeni kesfedilen dusunme makineleri sayesinde arastirmacilar olaganustu ilerlemeler kaydediyor."
+ singularity_situation_07:0 "Makinenin Koleleri"
+ singularity_situation_07_desc:0 "Organik Tekillik nufusun tam kontrolunu ustlendi."
+
+ ### New World Order Situation
+
+ situation_pre_ftl_nwo:0 "Yeni Dunya Duzeni"
+ situation_pre_ftl_nwo_type:0 "Askeri ve Sosyal Ayaklanma"
+ situation_pre_ftl_nwo_desc:0 "Radikal bir gezegensel birlesme doktrini vaaz eden karizmatik bir lider [Target.GetName]'da gorundu. Su anda yalnizca kucuk ve nispeten yetersiz donanima sahip bir grup isyanci cogunlukcu yonetime karsi cikiyor."
+ situation_pre_ftl_nwo_monthly_change_tooltip:0 "$situation_monthly_change_tooltip_no_control$"
+
+ approach_watch_nwo:0 "Izle ve Ogren"
+ approach_watch_nwo_tooltip:0 "Bu gelismeyi izlemek bazi ilginc bilgiler saglamalidir."
+ approach_aid_leader:0 "Yardim Lideri"
+ approach_aid_leader_tooltip:0 "Buyuk grubun liderine yardim etmek kaynak yatirimi gerektirecektir."
+ approach_aid_rebels:0 "Yardim Isyancilari"
+ approach_aid_rebels_tooltip:0 "Isyancilara yardim etmek onemli miktarda kaynak yatirimi gerektirecek."
+ situation_nwo_stage_one:0 "Buyuyen Catisma"
+ situation_nwo_stage_two:0 "Teraziyi Devirmek"
+ situation_nwo_stage_three:0 "Guc Mucadeleleri"
+ situation_nwo_stage_four:0 "Final Turu"
+
+ # Starting event
+ preftl.2167.name:0 "Yeni Dunya Duzeni"
+ preftl.2167.desc:0 "Radikal bir gezegensel birlesme doktrini vaaz eden karizmatik bir lider [from.owner.capital_scope.GetName]'da gorundu. Su anda yalnizca kucuk ve nispeten yetersiz donanima sahip bir grup isyanci cogunlukcu yonetime karsi cikiyor."
+ preftl.2167.can_not_help.desc:1 "$preftl.2167.desc$\n\nPolitikamiz [owner.GetPreFTLLower] dunyalarina asla mudahale etmemektir, ancak gercekten durup izlemeyi goze alabilir miyiz?"
+ preftl.2167.a:0 "Izle ve Ogren"
+ preftl.2167.b:0 "Yardim Lideri"
+ preftl.2167.c:0 "Yardim Isyancilari"
+ new_world_order_offensive_army:0 "Birlesme Yanlisi Gucler"
+ new_world_order_offensive_army_desc: "Bu vatanseverler bolunmus vatanlarini korumak icin savasiyorlar."
+ new_world_order_defensive_army:0 "Asi Gucler"
+ new_world_order_defensive_army_desc: "$new_world_order_offensive_army_desc$"
+ NAME_Pro_Unification_Faction:0 "Birlesme Yanlisi Grup"
+ increase_aid_tt:0 "Devam eden destek, basarili bir sonucun sansini mutevazi bir oranda artiracaktir."
+ arm_them_tt:0 "Gelismis silahlar saglamak, basarili bir sonuc elde etme sansini onemli bir oranda artiracaktir."
+
+ preftl.2170.name:0 "Konsolidasyon"
+ preftl.2170.desc:0 "[Target.GetName]'daki isyancilar icin gelecek korkunc gorunuyor: [Target.Owner.GetRulerName]'nin ilham verici liderligi altinda, birlesme yanlisi gucler gezegenin nufus merkezlerinin cogunda iktidari ele gecirdi. Birlik demir yumrukla dayatiliyor. Herhangi bir muhalefet hizla ezilir."
+ preftl.2170.a:0 "Isyancilara yardimimizi artirin."
+ preftl.2170.b:0 "Birlesme yanlisi guclere yardim etmek icin daha fazlasini yapabiliriz."
+
+ preftl.2175.name:0 "Savas Suclari"
+ preftl.2175.desc:1 "Birlesme yanlisi ve isyanci guclerin birbirlerini parcalamaya devam ettigi [Target.GetName]'da catismalar tum hiziyla suruyor. Bu mucadelede hicbir silah ya da taktik yasak degildir ve her iki tarafta da zulumler yapilmistir."
+ preftl.2175.a:0 "Isyancilarin yardimimiza her zamankinden daha cok ihtiyaci var."
+ preftl.2175.b:0 "Birlesme yanlisi guclere destegi artirin."
+
+ preftl.2180.name:0 "Sisman ve Mutlu"
+ preftl.2180.a.desc:0 "[Target.GetName]'da sivil catisma tum siddetiyle devam ederken, birlesme yanlisi gucler zaferin esiginde.\n\nAncak on saflardan uzakta, yerel yoneticiler kendilerini zenginlestirmek icin her firsati degerlendiriyor. Simdilik elestiriler sessiz kaliyor ancak yolsuzluk yerel halkin gozunden kacmadi."
+ preftl.2180.b.desc:0 "[Target.GetName] tarihinde birlesme yanlisi ve isyanci gucler arasindaki savas olumcul bir eziyete donustu. On cephelerin saglamlastirilmasiyla her iki taraftaki yerel savas agalari yolsuzluk ve rusvet yoluyla kendilerini zenginlestiriyor. Bunun catismanin gidisatini nasil etkileyecegini zaman gosterecek."
+ preftl.2180.a:0 "Halkin muhalefetini kiskirtin."
+ preftl.2180.b:0 "Ajanlarimiz rejimi mesrulastirsin."
+
+ preftl.2185.name:0 "Bastir ve Yok Et"
+ preftl.2185.a.desc:0 "Yolsuz ve etkisiz yerel liderlerin [Target.GetName]'da neden oldugu istikrarsizlik, isyancilarin davasi etrafinda halkin destegini harekete gecirdi.\n\nGezegenin buyuk sehir merkezlerinde, [Target.Owner.GetRulerName] birliklerine direnisi ortadan kaldirmak icin bir dizi acimasiz, sokak sokak saldirilar gerceklestirme emri verdi."
+ preftl.2185.b.desc:0 "[Target.GetName]'da giderek artan yozlasmis ve etkisiz yerel liderler, savasa verilen halk destegini azaltti. Her iki tarafta da askeri generaller, sivil huzursuzlugu bastirmak icin isyan karsiti kampanyalara katilmak zorunda kaldi."
+ preftl.2185.a:0 "Lojistik destegimizi artirin."
+
+ preftl.2190.name:0 "Guc Oyunlari"
+ preftl.2190.a.desc:0 "[Target.GetName] genelinde isyanci gucler geri cekiliyor ve [Target.Owner.GetRulerName] ustun durumda.\n\nAncak, yeni bir dunya duzeni sekillenirken bile catlaklar ortaya cikmaya basladi; yuksek rutbeli yetkililer muzaffer generallerle karsi karsiya geliyor ve kara ac saray mensuplari iktidar salonlarinda kol geziyor.\n\n[Target.Owner.GetRulerName] yepyeni bir savas alaninda test edilmek uzere."
+ preftl.2190.b.desc:0 "Herhangi bir grubun [Target.GetName]'nin kontrolunu ele gecirmedeki basarisizligi goz onune alindiginda, gezegen kaosa suruklendi. Yerel savas agalari iktidar icin yarisiyor ve bir gecede giderek daha radikal toplumsal hareketler ortaya cikiyor. Gezegen tarihinin en buyuk calkantisini yasarken, baris uzak bir hayal olmaya devam ediyor."
+ preftl.2190.a:0 "Isyanci gucleri silahlandirmaya baslayin."
+
+ preftl.2195.name:0 "Toplam Devrim"
+ preftl.2195.a.desc:0 "Gezegenin en ust duzey yetkililerinin cokusunu ve yolsuzlugunu kinayan [Target.GetName]'daki insanlar isyanci guclerle dayanismak icin ayaklandi. Her kasaba ve koyde devrim atesi yaniyor."
+ preftl.2195.b.desc:0 "[Target.GetName] tarihinde kaos hukum suruyor.\n\nDuzensiz gruplar yiyecek sikintisiyla kirsal kesimde dolasiyor. Baskentte [Target.Owner.GetRulerName] iktidara tutunuyor ancak otoritesi saray kapilarinin otesine zar zor uzaniyor.\n\nRadikal bir degisiklik olmadigi surece, birlesme yanlisi gucler yenilgiye dogru gidiyor gibi gorunuyor."
+ preftl.2195.a:0 "Birlesme yanlisi gucleri silahlandirmaya baslayin."
+
+ preftl.2200.name:0 "Autarkhos'un Kavramasi"
+ preftl.2200.desc:0 "Carpici bir strateji gosterisiyle [Target.Owner.GetRulerName] gezegenin direncini kirdi. Asi saflarindaki uyuyan ajanlar, koordineli ve gezegen capinda bir saldiriyi hizlandirdi. Asi generaller ne oldugunu anlamadan pozisyonlari bunalmisti.\n\n[Target.GetName] artik birlesik bir dunya."
+ preftl.2200.a:0 "Dusenler anilsin."
+
+ preftl.2205.name:0 "Sifir Yili"
+ preftl.2205.a.desc:0 "Sasirtici bir olay akisiyla [Target.Owner.GetRulerName] tahttan indirildi.\n\nKendilerini rejim icindeki birkac firsatci generalle ayni hizaya getiren isyanci gucler, gezegen capinda koordineli bir saldiri baslatmayi basardi. Birlesme yanlisi komutanlar ne oldugunu anlamadan pozisyonlari doldu.\n\nZincirler halinde baskentin sokaklarinda gezdirilen [Target.Owner.GetRulerName] hizla idam edildi. Muzaffer isyancilar gezegenin bolgelerine kendi islerini dikte etme yetkisini verdi. Yillar suren savaslardan sonra hafif bir baris geldi."
+ preftl.2205.b.desc:0 "[Target.Owner.GetRulerName] tahttan indirildi.\n\nBaskentin sokaklarinda zincirler halinde dolasan eski savas agasi hizla idam edildi. Muzaffer isyancilar gezegenin bolgelerine kendi islerini dikte etme yetkisini verdi. Yillar suren savaslardan sonra hafif bir baris geldi."
+ preftl.2205.a:0 "Zamanla [Target.Owner.GetRulerName]'yi kacirabilirler."
+
+ nwo_situation_01:0 "Autarkh Muzaffer"
+ nwo_situation_01_desc:0 "Guc birlige yol acar; birlik mutluluga yol acar."
+ nwo_situation_02:0 "Sinirsiz Bayraklar"
+ nwo_situation_02_desc:0 "Cesitlilik iceren bir toplum mutluluga yol acar. Mutluluk birlige yol acar."
+ nwo_situation_03:0 "Artan Yardim"
+ nwo_situation_03_desc:0 "Bu kaynaklar catismanin hizli ve adil bir sekilde sona ermesini saglayacaktir."

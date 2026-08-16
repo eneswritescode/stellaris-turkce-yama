@@ -1,0 +1,1225 @@
+﻿l_english:
+
+ ASTRAL_PLANES_TITLE: "Astral Planlar" # Do not translate
+ DLC_ASTRAL_PLANES_RECOMMENDATION_DESC: "§S$ASTRAL_PLANES_TITLE$§!, alternatif boyutlari kesfetmenize ve gercekligi isteginize gore carpitmaniza olanak taniyan zengin bir anlati genisletmesidir."
+ DLC_ASTRAL_PLANES_RECOMMENDATION_REC_1: "§SAstral Planes§! urununu, §SOverlord§! DLC'nizle iyi bir sekilde esleserek Hyper Relay'ler ve Quantum Catapult'larla daha fazla esneklik saglamasi nedeniyle oneriyoruz."
+ DLC_ASTRAL_PLANES_RECOMMENDATION_REC_2: "§SAstral Duzlemler§!'i oneriyoruz cunku §SAntik Kalintilar§!'de bulunan onculleri kesfetmek icin yeni bir firsat sagliyor."
+
+ ##################
+ # Astral Actions #
+ ##################
+
+ ASTRAL_ACTIONS: "Astral Eylemler"
+ ASTRAL_ACTIONS_TAB_DISABLED: "£physics£ §Y$tech_astral_harvesting$§! teknolojisiyle mevcuttur."
+ ASTRAL_ACTION_REMAINING_USAGES: ""
+ ASTRAL_ACTION_REMAINING_USAGES_DESC: "Kalan Kullanimlar: §Y$LEFT|0$/$TOTAL|0$§!"
+ ASTRAL_ACTION_UNIQUE_USAGE_DESC: "Bu eylem yalnizca bir kez kullanilabilir."
+ ASTRAL_ACTION_UNIQUE_USAGE_DESC_FLEET_ABILITY: "Bu eylem yalnizca bir kez kullanilabilir ve ardindan filolariniza yeni islevler ekler."
+ ASTRAL_ACTION_RIFT_REQUIREMENT_DESC: "Bu eylemin kilidini acabilmek icin §Y1§! Astral Rift'i tamamlamalisiniz."
+ ASTRAL_ACTION_RIFT_REQUIREMENT_DESC_PLURAL: "Bu eylemin kilidini acabilmek icin $NUM_RIFTS|Y$ Astral Rift'i tamamlamaniz gerekir."
+ ASTRAL_ACTION_COOLDOWN_VALUE: "£time£ $VALUE|0$"
+ ASTRAL_ACTION_COOLDOWN_TOOLTIP: "Astral Eylem Bekleme Suresi: £time£ §Y$VALUE|0$§!"
+ ASTRAL_ACTION_COOLDOWN_ACTIVE: "$TRIGGER_FAIL$ §RBu eylem $VALUE|Y$ gun boyunca beklemede.§!"
+
+ MESSAGE_ASTRAL_ACTION_UNLOCKED_TITLE: "Yeni bir Astral Eylem mevcut."
+ alert_astral_action_available_title: "$ASTRAL_ACTIONS$"
+ alert_astral_action_available_instant: "En az bir Astral Eylem mevcuttur."
+ alert_astral_action_available_instruction: "§GAstral Eylem Gorunumunu acmak icin tiklayin§!"
+ ALERT_ASTRAL_ACTION_AVAILABLE_DETAIL: "$ACTION_NAME$ kullanima hazir."
+
+ action_astral_boost: "Astral Guclendirme"
+ action_astral_boost_desc: "Gemilerimizin motorlarini $ASTRAL_THREADS_ICON$ ile guclendirerek manevra kabiliyetlerini artirin."
+
+ action_hyper_relay_insight: "Hyper Relay Icgorusu Kazanin"
+ action_hyper_relay_insight_desc: "$ASTRAL_THREADS_ICON$'nin benzersiz ozellikleri, uzayi kendi uzerine nasil katlayacagimizi daha iyi anlamamiza yardimci olmalidir."
+
+ action_quantum_catapult_insight: "Kuantum Mancinik Icgorusu Kazanin"
+ action_quantum_catapult_insight_desc: "$ASTRAL_THREADS_ICON$'nin benzersiz ozellikleri, FTL yolculugunun sinirlarini daha da asmamiza olanak saglamalidir."
+ action_quantum_catapult_insight_2: "Astral Kalibrasyon"
+ action_quantum_catapult_insight_2_desc: "$ASTRAL_THREADS_ICON$'nin yeteneklerinden daha da fazla yararlanarak Kuantum Mancinigimizin hassasiyetini arttirabilmeliyiz."
+ action_quantum_catapult_insight_2_requirement_tooltip: "$TRIGGER_FAIL$§RBir §YKuantum Mancinik'a sahiptir§!.§!"
+ action_exodus_jump_insight: "Exodus Jump Analizi Kazanin"
+ action_exodus_jump_insight_desc: "$action_quantum_catapult_insight_desc$"
+ action_exodus_jump_insight_2: "$action_quantum_catapult_insight_2$"
+ action_exodus_jump_insight_2_desc: "$ASTRAL_THREADS_ICON$'nin yeteneklerinden daha da fazla yararlanarak $sm_arkship_exodus_jump$'nin hassasiyetini arttirabilmeliyiz."
+ action_exodus_jump_insight_2_requirement_tooltip: "$TRIGGER_FAIL$§R§Y$sm_arkship_exodus_jump$§!.§! ile bir Arkship gerektirir"
+
+ action_summon_dimensional_fleet: "Boyutsal Filo Cagir"
+ action_summon_dimensional_fleet_desc: "Astral planlara uyumlanmamiz derinlesti. Artik davamizda bizi desteklemeleri icin boyut disi savascilari cagirabiliyoruz. Nereden geldiklerini veya neden geldiklerini bilemeyiz."
+ action_summon_dimensional_fleet_tooltip: "Bilinmeyen bir yerden ve zamandan guclu bir filo cagirin. 10 yila kadar bizim boyutumuzda kalabilirler."
+ NAME_Astral_Avatar: "Astral Avatar"
+ NAME_Astral_Avatar_Small: "Kucuk $NAME_Astral_Avatar$"
+ NAME_Dimensional_Fleet: "Boyutsal Filo"
+ MESSAGE_DIMENSIONAL_FLEET_DESTROYED_TITLE: "Boyutsal Filo Geri Dondu"
+ MESSAGE_DIMENSIONAL_FLEET_DESTROYED_DESC: "Cagirdigimiz Boyut Filosu orijinal varolus duzlemine geri dondu. Ondan hicbir iz kalmiyor."
+
+ action_astral_splitting: "Astral Bolunme"
+ action_astral_splitting_desc: "Uzayin narin dokusuna fazladan $ASTRAL_THREADS_ICON$ dokuyarak gercekte yapay bir yirtik yaratabilmeliyiz. Bunu cok sik yapmak galaksiyi tamamen cozulme tehlikesiyle karsi karsiya birakacaktir."
+ action_astral_splitting_no_rift_spawning_location: "$TRIGGER_FAIL$§RYeni bir Yarigi bolerek acabilecegimiz gecerli bir sistem yok.§!"
+ action_astral_splitting_tooltip: "Kontrol ettiginiz rastgele bir sistemde bir $ASTRAL_RIFT$ olusturur.\nBitisik $ASTRAL_RIFTS$ olmayan bir sistemi kontrol etmelidir."
+ action_astral_splitting_nomad_tooltip: "Sahip olunan bir $waystation$.\n ile rastgele bir sistemde bir $ASTRAL_RIFT$ olusturur. Bitisik $ASTRAL_RIFTS$ olmayan bir sistemde bir $waystation$ olmalidir."
+ action_astral_splitting_too_many_rifts: "$TRIGGER_FAIL$§RUzayda ve zamanda yeni yariklar acma kapasitemizi zorla sonuna kadar zorladik.§!"
+ action_astral_splitting_no_rift_spawning_location_tt: "§RYeni bir Yarigi bolerek acabilecegimiz gecerli bir sistem yok.§!"
+
+ action_gain_physics_insight: "Fizik Icgorusu Kazanin"
+ action_gain_physics_insight_desc: "Bilim adamlarimizin fizik anlayisimizi ilerletmek icin $ASTRAL_THREADS_ICON$ talebinde bulunmalarina izin verin."
+
+ action_lateral_artifacting: "Yan Artifacting"
+ action_lateral_artifacting_desc: "Iki guclu eseri ayni anda kullanmak icin zamanin akisini yonlendirebiliriz."
+ action_lateral_artifacting_tooltip: "Mevcut Zafer doneminin bitmesini beklemeden ikinci bir kalintiyi etkinlestirmenizi saglar."
+ action_lateral_artifacting_not_same_relic: "$TRIGGER_FAIL$§RBu kalinti zaten etkin.§!"
+
+ astral_jump: "Astral Atlama"
+
+ gain_physics_insight_modifier: "$action_gain_physics_insight$"
+ astral_boost_modifier: "$action_astral_boost$"
+ quantum_catapult_insight_2_modifier: "$action_quantum_catapult_insight_2$"
+ quantum_catapult_insight_2_modifier_tt: "$quantic_ambush$ $MOD_SHIP_FIRE_RATE_MULT$: §G+[GetQuantumCatapulInsight2QuanticAmbush]%§!\n$quantic_ambush$ degistirici suresi: §G+%100§!"
+ fold_hyperspace_modifier: "$artifact_fold_hyperspace$"
+
+ action_remaining_astral_actions_locked: "$artifact_action_locked$"
+ action_remaining_astral_actions_locked_desc: "Bilim adamlarimiz, yeni teknolojilerin kesfi yoluyla ek $ASTRAL_THREADS_ICON$ eylemlerinin kilidinin acilabilecegine inaniyor."
+ action_astral_action_locked_failtext: "Yeni bir astral eylemin kilidini acar."
+
+ action_flash_forge_hyper_relay: "Flash Forge Hiper Aktarici"
+ action_flash_forge_hyper_relay_desc: "Hyperlanes zaten ilginc kuantum ozelliklerine sahiptir, ancak belirli miktarda astral ipligin ic ice gecmesiyle harika sonuclar elde ettik. Diger boyutlara gecerek, halihazirda var olan (veya gelecekte var olacak) Hyper Relay'lere artik erisebiliriz. Onlari bu sekilde 'odunc alan' tek kisinin biz oldugumuzdan neredeyse eminiz."
+ action_flash_forge_hyper_relay_tooltip: "Insaat gemilerimizin hicbir ucret odemeden bir sistemde aninda bir Hyper Relay olusturmasina izin verin."
+ action_flash_forge_hyper_relay_available_tooltip: "$TRIGGER_FAIL$§RInsaat gemimizin bunu yapmasi icin sahayi zaten hazirladik.§!"
+ action_flash_forge_hyper_relay_executing_tooltip: "$TRIGGER_FAIL$§RInsaat gemilerimizden biri bunu yapmak icin yola cikti§!"
+ FLASH_FORGE_MEGASTRUCTURE: "Flash Forge $MEGASTRUCTURE|H$"
+
+ action_dimensional_shifting: "Boyut Kaymasi"
+ action_dimensional_shifting_desc: "Kumasi bu boyut ile digeri arasinda akillica hareket ettirerek etkileyici sonuclar elde etmek icin kumasi kendi boyunca katlayabiliriz."
+ action_dimensional_shifting_tooltip: "Filolarinizin §Y180§! gun boyunca farkli bir boyutta guvenli bir sekilde varligini sona erdirmesine olanak taniyan §YFaz Filo§! filo eyleminin kilidini acar.\n\nFilolar tamamen onarilmis olarak geri doner."
+
+ action_folding_hyperspace: "Katlanir Hiperuzay"
+ action_folding_hyperspace_desc: "Boyutlar arasindaki duzlemin akillica kullanilmasiyla, etkileyici sonuclar elde etmek icin uzayi kendi uzerine katlayabiliriz."
+ action_folding_hyperspace_tooltip: "Gemilerinizin sinirlariniz icindeki bir sisteme aninda atlamasini saglayan §YAstral Jump§! filo eyleminin kilidini acar."
+ action_folding_hyperspace_tooltip_nomad: "Gemilerinizin, icinde Waystation bulunan bir sisteme aninda atlamasini saglayan §YAstral Jump§! filo eyleminin kilidini acar."
+
+ action_astral_siphon: "Astral Sifon"
+ action_astral_siphon_desc: "Uzay ve zaman arasindaki dokuyu cozmenin bir yolu var. Dikkatlice kalibre edilmis ekstraksiyon cihazlari olusturarak sabit miktarda $astral_threads$ uretebiliriz."
+ action_astral_siphon_unlock_tooltip_common: "$ASTRAL_THREADS_ICON$ depolama kapasitesini artirir ve §Y[GetAstralResearcherJobWithIcon]§! Isler.\n[GetAstralResearcherEffect] saglar"
+ action_astral_siphon_unlock_tooltip_lvl1: "£building£ ['building:building_astral_siphon_1'].\n§Y$building_astral_siphon_1$§! $action_astral_siphon_unlock_tooltip_common$ kilidini acar"
+ action_astral_siphon_unlock_tooltip_lvl2: "§Y$building_astral_siphon_1$§! ogesinin §Y$building_astral_siphon_2$§!.\n§Y$building_astral_siphon_2$§! $action_astral_siphon_unlock_tooltip_common$ ogesine yukseltilmesine izin verir"
+ action_astral_siphon_unlock_tooltip_lvl3: "§Y$building_astral_siphon_2$§! ogesinin §Y$building_astral_siphon_3$§!.\n§Y$building_astral_siphon_3$§! $action_astral_siphon_unlock_tooltip_common$ ogesine yukseltilmesine izin verir"
+ building_astral_siphon_1: "Astral Sifon"
+ building_astral_siphon_1_desc: "Astral Ipligi gerceklik dokusundan soymak hassas bir surectir. Bu yapilar gerceklikler arasindaki sinirin parcalanmasini onler."
+ building_astral_siphon_2: "Astral Huni"
+ building_astral_siphon_2_desc: "$building_astral_siphon_1_desc$"
+ building_astral_siphon_3: "Astral Baglanti Noktasi"
+ building_astral_siphon_3_desc: "$building_astral_siphon_1_desc$"
+
+ astral_siphon_modifier_1: "$action_astral_siphon$"
+ astral_siphon_modifier_2: "$action_astral_siphon$"
+ astral_siphon_modifier_3: "$action_astral_siphon$"
+
+ action_planar_mastery: "Duzlemsel Ustalik"
+ action_planar_mastery_desc: "Astral Planlara yaptigimiz yolculuklar, evrenleri birbirine baglayan dokuyu daha iyi anlamamiza yardimci oldu. Bu iplikleri cok az kisinin anlayabilecegi sekillerde orebiliriz."
+ edict_astral_binding: "Astral Baglanma"
+ edict_astral_binding_desc: "Astral Ipligi evrendeki diger materyallere nasil orecegimizi ogrendik. Bu, boyutun dokusudur."
+ edict_astral_binding_effects: "Diger tum maddi kaynak kazanimlarini §Y10%§! kadar artirin."
+ edict_astral_shielding: "Astral Koruma"
+ edict_astral_shielding_desc: "Astral Ipliklerden olusan siki bir orguden daha guclu bir bariyer yoktur."
+ edict_dimensional_artificing: "Boyutsal Yapaylastirma"
+ edict_dimensional_artificing_desc: "Kulturel oneme sahip nesnelerin diger boyutlardan ortaya cikarilmasi dogru kosullar altinda yapilabilir. Yaptigimiz hareketlerin diger duzlemlerde fark edilip edilmeyecegini bilmiyoruz."
+ edict_dimensional_artificing_tooltip: "§G+5§! £minor_artifacts£ $MINOR_ARTIFACTS$ aylik"
+ action_planar_mastery_tooltip: "Yeni $EDICTS$'nin kilidini acar: §Y$edict_astral_binding$§!, §Y$edict_astral_shielding$§! ve §Y$edict_dimensional_artificing$§!."
+
+ ASTRAL_RIFTS_COMPLETED: "Tamamlanan Astral Yariklar: $VAL|0$"
+ ASTRAL_ACTIONS_RIFTS_COMPLETED_TT: "Tamamlanan her §YAstral Rift§! icin:\n$t$Ek §YAstral Eylemlerin kilidini acin§!.\n$t$§Y$ASTRAL_THREADS_ICON$§! depolama kapasitesi: §G+$@astral_threads_capacity_from_each_explored_rift|*0$§!."
+ ASTRAL_ACTIONS_RIFTS_COMPLETED_TT_DESC: "Astral Planlara daha derin bir uyumlanma daha fazla olasiligin kilidini acar."
+
+ #################
+ # Astral Thread #
+ #################
+
+ astral_threads: "Astral Konular"
+ astral_threads_custom_tooltip: "$ASTRAL_ACTIONS_RIFTS_COMPLETED_TT$"
+ astral_threads_desc: "£astral_threads£ $astral_threads$ yogunlastirilmis uzay-zamanin filamentleridir: boyutsal duzlemlerin birbiriyle carpismasinin sonucudur. Imparatorluk capinda cesitli etkileri harekete gecirmek icin harcanabilirler."
+
+ ASTRAL_THREADS: "$astral_threads$"
+ ASTRAL_THREADS_ICON: "£astral_threads£$astral_threads$"
+ ASTRAL_THREADS_VALUE: "£astral_threads£$VAL|0$"
+ ASTRAL_THREADS_FULL: "$ASTRAL_THREADS$: $VAL|Y0$"
+ ASTRAL_THREADS_DESC: "$astral_threads_desc$"
+
+ action.92.astral_threads: "§Y[From.GetStarName]§! arastirmasi sirasinda [Root.GetName], §H$astral_threads$§! olarak adlandirilan daha once bilinmeyen bir stratejik kaynak kesfetti. Zamani ve mekani carpitma konusundaki benzersiz ozellikleri, bircok ilginc yolla kullanilabilir."
+ action.92.astral_threads.tooltip: "£astral_threads£§Y$astral_threads$§!\n§E$astral_threads_desc$§!"
+ distar.305.astral_threads: "[Root.GetName], [FromFrom.GetName] uzerinde §H$astral_threads$§! olarak adlandirilan daha once bilinmeyen bir stratejik kaynak kesfetti. Zamani ve mekani carpitma konusundaki benzersiz ozellikleri, bircok ilginc yolla kullanilabilir."
+
+ astral_threads_found: "$astral_threads$ Bulunan:"
+
+ feature_unlock_astral_rift_exploration: "Astral Yarik Kesfi"
+ feature_unlock_astral_rift_exploration_desc: "Bilim gemilerimizin Astral Yariklari kesfetmesine olanak tanir."
+
+ feature_unlock_astral_threads_actions: "Astral Eylemler"
+ feature_unlock_astral_threads_actions_desc: "$ASTRAL_THREADS_ICON$'yi cesitli sekillerde yararimiza kullanin."
+
+ ###############################
+ # Astral Rift Discovery Steps #
+ ###############################
+
+ astral_planes.100.name: "$situation_a_rift_in_space$"
+ astral_planes.100.desc.split: "[From.solar_system.GetName] sistemindeki boyutsal yara izi istikrarsizlasti, baska bir yer ve zamana dogru bir yarik acti.\n\nDikkatli yaklasmaliyiz."
+ astral_planes.100.desc.default: "[from.solar_system.GetName] sisteminde uzay ve zamanda olaganustu bir yarik kesfettik. Belki de ozelliklerini incelemeye zaman ayirirsak, daha fazlasini kesfetmenin bir yolunu bulabiliriz."
+ astral_planes.100.a: "Inanilmaz."
+ astral_planes.101.name: "Yariga Ulasmak"
+ astral_planes.101.desc: "Halkimiz nihayet gokyuzumuzdeki yara izine dokunacak kadar uzaga ulasti.\n\nBelki de onun ozelliklerini incelemeye zaman ayirirsak, daha fazlasini kesfetmenin bir yolunu bulabiliriz. Diger tarafta ne olabilecegini bilmemize imkan yok."
+ astral_planes.101.a: "Atalarimizin yapamadigini biz yaptik."
+ astral_planes.110.name: "Astral Eylemler"
+ astral_planes.110.desc: "Bu evrenin sinirini olusturan astral malzemenin ucucu ipliklerini toplamanin ve saklamanin ardindaki sirlari aciga cikardik.\n\nBu degerli ve nadir kaynak, bize buyuk fayda saglayacak cesitli sekillerde uygulanabilir."
+ astral_planes.120.name: "$situation_a_rift_in_space$"
+ astral_planes.120.desc: "[FromFrom.GetName] sisteminin ve icindeki uzay ve zaman yariginin kontrolunu kaybettik.\n\nOtesine ulasma cabalarimiz simdilik terk edildi."
+
+ approach_situation_speed_tooltip: "\nBu Yaklasim arastirmamizi buyuk olcude hizlandiracaktir."
+
+ situation_a_rift_in_space: "Uzayda Bir Yarik"
+ situation_a_rift_in_space_riftworld: "Rift'e ulasmak"
+ situation_a_rift_in_space_type: "$situation_a_rift_in_space$"
+ situation_a_rift_in_space_riftworld_type: "$situation_a_rift_in_space_riftworld$"
+ situation_a_rift_in_space_monthly_change_tooltip: "$situation_monthly_change_tooltip_approaches_dependent$"
+ situation_a_rift_in_space_desc: "Uzay ve zamanda olaganustu bir yarik kesfettik. Belki de ozelliklerini incelemeye zaman ayirirsak, daha fazlasini kesfetmenin bir yolunu bulabiliriz. Diger tarafta ne olabilecegini bilmemize imkan yok."
+ situation_a_rift_in_space_desc_riftworld_origin: "Halkimiz nihayet gokyuzumuzdeki yara izine dokunacak kadar uzaga ulasti.\n\nBelki de onun ozelliklerini incelemeye zaman ayirirsak, daha fazlasini kesfetmenin bir yolunu bulabiliriz. Diger tarafta ne olabilecegini bilmemize imkan yok."
+ situation_a_rift_in_space_standard: "Pasif Olarak Calisin"
+ approach_situation_a_rift_in_space_standard_tt: "Bu kadar degerli kaynaklari harcayacak durumda degiliz. Bu olayi uzaktan gozlemleyelim."
+ situation_a_rift_in_space_devote_research: "Arastirmaya Adanmislik"
+ approach_situation_a_rift_in_space_devote_research_tt: "Uzay ve zamandaki bu catlagin sirlarini aciga cikarmak icin bilim adamlarimizin onemli miktarda arastirmasini ayirabiliriz."
+ situation_a_rift_in_space_send_probes: "Problari Gonder"
+ approach_situation_a_rift_in_space_send_probes_tt: "Yariga gonderdigimiz her sonda, sinirlarina nasil girecegimize dair anlayisimizi gelistiriyor. Toplam Alasim uretimimizin belli bir kismini bu amaca ayirabiliyoruz."
+ situation_a_rift_in_space_finisher_effect: "§Y$tech_rift_sphere$§! teknolojisinin kilidini acar."
+ NAME_Astral_Entity: "Astral Varlik"
+ NAME_Planet_Rift_In_Space: "Astral Gezegen"
+
+ astral_rift_discovery_event_title: "Kararsiz Uzay Zamani"
+ astral_rift_discovery_event_text: "§Y[target.solar_system.GetName]§!'deki Astral Yarik'i incelerken, yanlislikla boyutsal anomalinin istikrarini bozduk. Bu, uzay ve zamanda siddetli carpikliklara neden oluyor ve yakindaki gercekligi ongorulemeyen bir sekilde bukuyor."
+ astral_situation.55.name: "$astral_rift_discovery_event_title$"
+ astral_situation.55.desc: "$astral_rift_discovery_event_text$\n\nDaha once hicbir seyin olmadigi yerde §Y[planet_rift_in_space.GetName]§! adini verdigimiz gizemli bir gezegen ortaya cikti. Yildiz haritalarimizin hicbirinde onun daha onceki varligina dair hicbir kayit yok.\n\nBurada bir [GetPreFTLLower] uygarligi yasiyor.\n\nEn iyi tahminimiz onun bir sekilde evrenimizin disindan gelmis oldugu."
+ astral_situation.60.name: "$astral_rift_discovery_event_title$"
+ astral_situation.60.desc: "$astral_rift_discovery_event_text$\n\n§Y[rift_temporary_species_planet.GetName]§! uzerinde mevcut populasyonumuza esit bir sekilde dagilmis, duyarli yeni bir tur ortaya cikti.\n\n[rift_temporary_species.GetName]'nin nereden geldiklerine dair hicbir hafizasi yok ve dusmanca gorunmuyorlar.\n\nNereden gelmis olurlarsa olsunlar, geri donmelerine yardimci olmamiz pek mumkun degil."
+ astral_situation.65.name: "$astral_rift_discovery_event_title$"
+ astral_situation.65.desc: "$astral_rift_discovery_event_text$\n\n§Y[rift_temporary_planet.GetName]§! uzerindeki onemli zamansal bozulmalar zamanin iki kat daha hizli gecmesine neden oluyor. Durumu yakindan izlemeli ve malzemelerini ikiye katladigimizdan emin olmaliyiz."
+
+ rift_in_space_time_acceleration_modifier: "Zamansal Bozulmalar"
+ rift_in_space_time_acceleration_modifier_desc: "Bu dunyada zaman iki kat daha hizli geciyor."
+
+ astral_situation.20.name: "Sorun Surtunme mi?"
+ astral_situation.20.desc: "Uzay ve zamandaki kivrimlardan kaymanin tamamen puruzsuz bir kap gerektirdigini kesfettik.\n\nYeterince arastirma ve zaman ayirirsak, gecici olarak "§Y$tech_rift_sphere$§!" adini verdigimiz boyle bir cihazi gelistirebilecegimizden eminiz. O zaman nihayet bu uzaysal anomalinin otesinde ne oldugunu kesfedebiliriz."
+
+ astral_planes.2005.name: "$tech_rift_sphere$ Gelistirilen Teknoloji"
+ astral_planes.2005.desc: "Astral Yarik'in kivrimlari arasinda kaymamiza izin verecek bir teknoloji gelistirdik: §Y$tech_rift_sphere_plural$§!.\n\nSon derece gelismis, mukemmel derecede puruzsuz bir nano malzemeden yapilmis olan Kure, uzay ve zamanin calkantili alanlarinda surtunmesiz bir sekilde suzulebilmektedir.\n\nNereye varacagimizdan emin olmadigimiz icin, her §Y$tech_rift_sphere$§! bir capa kablosu. Acil durumlarda bizi geri cekmek icin kablo evrenimizdeki bir Bilim Gemisine bagli."
+ astral_planes.2005.a: "Bakalim neler bulabilecegiz..."
+
+ ASTRAL_RIFT_IN_SYSTEM: "Bu sistem en az bir Astral Rift iceriyor"
+ CRYSTAL_RIFT_IN_SYSTEM: "Bu sistem benzersiz ve anormal bir §YKristal Yarik§! iceriyor."
+
+ tech_rift_sphere: "Yarik Kuresi"
+ tech_rift_sphere_plural: "Rift Kureleri"
+ tech_rift_sphere_desc: "Gorunuse gore uzay ve zaman, hepsi birbirinin uzerine yerlestirilmis katmanlar halinde bir araya gelme egiliminde. Isin puf noktasi kivrimlar arasinda nasil kayilacagidir."
+
+ tech_astral_harvesting: "Astral Hasat"
+ tech_astral_harvesting_desc: "Uzay ve zamandaki yariklarin izleri boyunca yirtilmis astral kumasin toplanmasi, arastirma istasyonlarimizdaki hassas degisikliklerle mumkun olmaktadir."
+
+ ASTRAL_RIFT_NOT_EXPLORABLE_EXPLANATION: "Bu anomaliyi arastirmak icin gerekli\nteknolojiye sahip degiliz."
+ ASTRAL_RIFT_NOT_EXPLORABLE_STAGE_SUBTITLE: "Bu anomaliyi arastirmak icin gerekli teknolojiye sahip degiliz."
+
+ MESSAGE_ASTRAL_RIFT_FINISHED_TITLE: "Astral Yarik Kesfedildi"
+ MESSAGE_ASTRAL_RIFT_FINISHED_DESC: "Astral Yarik tamamen kesfedildi"
+
+ ASTRAL_RIFT_IS_EXPLORED: "Henuz $RIFT|Y$ Rift'i arastirdi"
+ ASTRAL_RIFT_IS_NOT_EXPLORED: "$RIFT|Y$ Rift'i KESFETMEDI"
+
+ ################
+ # Astral Scars #
+ ################
+
+ NAME_Astral_Scar: "$pc_astral_scar$"
+ pc_astral_scar: "Astral Yara"
+ pc_astral_scar_desc: "Bu uzay ve zamanda anormal bir kivrimdir. Kenarlarindan tuhaf bir malzeme siziyor ama daha fazla nufuz edemiyoruz."
+ MESSAGE_ASTRAL_SCAR_DISCOVERED_TITLE: "Astral Yara kesfedildi"
+ MESSAGE_ASTRAL_SCAR_DISCOVERED_DESC: "Astral Yarayi kesfettik."
+
+ ################
+ # Astral Rifts #
+ ################
+
+ ASTRAL_RIFT: "Astral Yarik"
+ ASTRAL_RIFTS: "Astral Yariklar"
+ CRYSTAL_RIFT: "Kristal Yarigi"
+ astral_rift: "$ASTRAL_RIFT$"
+ MESSAGE_ASTRAL_RIFT_DISCOVERED_TITLE: "Astral Yarik kesfedildi"
+ MESSAGE_ASTRAL_RIFT_DISCOVERED_DESC: "Yeni bir Astral Yarik kesfedilmeye hazir."
+ MESSAGE_ASTRAL_RIFT_STARTED_TITLE: "Astral Rift'i Kesfetmek"
+ MESSAGE_ASTRAL_RIFT_STARTED_DESC: "Bilim gemimiz Astral Rift'e bagli. Kesif tamamlanana kadar gemi ve murettebat kullanilamayacak."
+ ASTRAL_RIFT_REWARDS: "Oduller:"
+
+ alert_mia_phase_out_fleet_title: "Asamali Filo"
+ alert_mia_phase_out_fleet_instant: "Filonuz bu varolus duzleminden Asamali olarak ayrildi. Eger (ve ne zaman) geri donerse, buyuk olasilikla bunu onceki konumunda yapacaktir."
+
+ alert_astral_rift_event_title: "Astral Rift Etkinligi Beklemede"
+ alert_astral_rift_event_instant: "Su anda arastirdigimiz Astral Yariklardan birinde bir seyler oldu."
+ ALERT_ASTRAL_RIFT_EVENT_DETAIL: "$SYSTEM_NAME|Y$ biriminde $FLEET_NAME|Y$."
+
+ RIFT_DIFFICULTY_TYPE: "Zorluk"
+ RIFT_DIFFICULTY_TYPE_DESC: "Astral Rift'teki her bolumun farkli bir zorluk degeri olabilir.\n$RIFT_DIFFICULTY_EASY$ bolumleri 0-2, $RIFT_DIFFICULTY_NORMAL$ 3-5 ve $RIFT_DIFFICULTY_HARD$ 6+'dir. Daha yuksek zorluk, kesif asamasinin sonunda basarili bir sonuc elde etme olasiligini azaltabilir."
+ RIFT_DIFFICULTY_TYPE_TT: "§H$RIFT_DIFFICULTY_TYPE$§!\n$VALUE$\n\n$RIFT_DIFFICULTY_TYPE_DESC$"
+ RIFT_DIFFICULTY_EASY: "§GKolay§!"
+ RIFT_DIFFICULTY_NORMAL: "§YOrta§!"
+ RIFT_DIFFICULTY_HARD: "§RSert§!"
+ RIFT_LEADER_BONUS: "Beceri Bonusu"
+ RIFT_LEADER_BONUS_DESC: "Beceri bonusu, bir kesif asamasinin sonunda basarili sonuclar alma olasiligini artiracaktir.\n\nBu bonus, §YAtilim Sansini§! artirir."
+ RIFT_LEADER_BONUS_TT: "§H$RIFT_LEADER_BONUS$§!\n$RIFT_LEADER_BONUS_DESC$"
+ EXPLORATION_PROGRESS_TOOLTIP: "§HKesif Asamasi§!\nAstral Riftler asamalar halinde arastirilir, her asamanin sonunda bir ilerleme listesi yapilir.\n\nSonraki asama £time£ $DAYS|Y$'da sona eriyor"
+ RIFT_GO_TO: "§HGit§!\n§GKamerayi bu catlagin bulundugu yere hizli bir sekilde yonlendirmek icin tiklayin§!"
+ RIFT_CLUES: "Ipuclari"
+ RIFT_CLUES_DESC: "Ipuclari, Astral Rift kesfinin her asamasinda ortaya cikarilan bilgileri temsil eder.\n\nIpuclari artar §YAtilim Sansi§!."
+ RIFT_CLUES_TT: "§H$RIFT_CLUES$§!\n$RIFT_CLUES_DESC$"
+ ASTRAL_RIFT_EXPLORATION_LOG: "Kesif Gunlugu"
+ ASTRAL_RIFT_EXPLORATION_LOG_TT: "§H$ASTRAL_RIFT_EXPLORATION_LOG$§!\n$ASTRAL_RIFT_EXPLORATION_LOG$ size son kesif asamasinin sonuclarini gosterir."
+ EXPLORATION_LOG_ROLL_TOOLTIP: "§HAsama Sonuclari§!\nKazanilan Ipuclari: $GAINED|Y$\n\nSonuc: $RESULT|Y$\n Yuvarlanma: $ROLL|Y$\n Ipuclari: $CLUES|Y$\n Beceri Bonusu: $BONUS|Y$\n Zorluk: $DIFFICULTY|R$\n\n§ERoll Sonuclari:§!\n§RFailure§!: Sonuclar §Y4§! veya daha az §Y0§! ipuclari ekler.\n§YProgress§!: Aradaki sonuclar §Y5-9§! §Y1§! ipuclarini ekleyin.\n§GIlerleme§!: §Y10-13§! arasindaki sonuclar §Y2§! ipuclarini ekleyin."
+ ASTRAL_RIFT_BREAKTHROUGH: "Atilim Sansi"
+ astral_rift_roll_header: "§H$ASTRAL_RIFT_BREAKTHROUGH$§!\nBu, Bilim Adaminizin mevcut catlagin kesfi sirasinda bir atilim yapma sansini yansitir.\n\nHer asama sona erdiginde, bir zar (§Y1§! ila §Y10§! arasi) atilir. Atmanin sonucu §YBeceri Bonusu§! ve §YClues§!'ye eklenir, ardindan §YDifficulty§!.\n\nZar atilmadan onceki mevcut puan su sekilde cikarilir: $SCORE|0Y$.\n\n§ERoll Sonuclari:§!"
+
+ FLEETORDER_EXPLORE_RIFT: "§Y$ASTRAL_RIFT_NAME$§!'yi §Y$SYSTEM_NAME$§!'de kesfetme"
+ FLEETORDER_EXPLORE_RIFT_BUTTON: "$ASTRAL_RIFT_NAME$'i kesfedin"
+
+ ASTRAL_RIFT_DESCRIPTION: "Zaman ve mekanda bir yirtik. Diger tarafta ne oldugunu henuz bilmiyoruz."
+ CRYSTAL_RIFT_DESCRIPTION: "Zaman ve mekanda anormal bir yirtik. Yarik icinde yuzen tuhaf kristaller gorulebiliyor."
+ ASTRAL_RIFT_FINISHED: "Rift tamamen kesfedildi"
+ ASTRAL_RIFT_EXPLORED_BY_OTHER: "Bu Yarik baska bir imparatorluk tarafindan arastiriliyor.\nIceriye girmeye cesaret etmemiz cok dengesiz."
+ ASTRAL_RIFT_LOCKED: "Yarik Arastirmalari Devam Ediyor"
+ ASTRAL_RIFT_POOL_IS_EMPTY: "Bu Astral Yarik hicbir yere varacak gibi gorunmuyor."
+
+ CANNOT_EXPLORE_OUTSIDE_EMPIRE_BORDERS: "$TRIGGER_FAIL$§RImparatorlugunuzun disindaki Astral Yariklari kesfedemezsiniz§!"
+ CANNOT_EXPLORE_OUTSIDE_EMPIRE_BORDERS_CLOAKED: "$TRIGGER_FAIL$§RBu sistem uzerindeki etkimiz bu seferin guvenligini saglayacak kadar yeterli degil.§!"
+ CANNOT_EXPLORE_ALREADY_BEING_EXPLORED: "$TRIGGER_FAIL$§RBu Astral Yarik zaten arastiriliyor§!"
+ CANNOT_EXPLORE_ALREADY_BEING_EXPLORED_BY_OTHER: "$TRIGGER_FAIL$§RBu Yarik baska bir imparatorluk tarafindan arastiriliyor.\nIceriye giremeyecegimiz kadar dengesiz.§!"
+ CANNOT_EXPLORE_WITHOUT_VALID_LEADER: "$TRIGGER_FAIL$§RGecerli bir lider olmadan Astral Riftler kesfedilemez§!"
+ CANNOT_EXPLORE_WITHOUT_SCIENCE_SHIP: "$TRIGGER_FAIL$§RAstral Rifts'i yalnizca bir bilim gemisiyle kesfedebilirsiniz§!"
+ CANNOT_EXPLORE_WITH_COUNCIL_LEADER: "$TRIGGER_FAIL$§R$scientist_plural_with_icon$ Konsey Pozisyonuna sahipken Astral Yariklari kesfedemez§!"
+ CANNOT_EXPLORE_WITH_HEIR_LEADER: "$TRIGGER_FAIL$§RYarik kesfi mirascimiz icin cok tehlikeli§!"
+ can_not_dismiss_rift_explorer: "§RSu anda Astral Rift'i arastiran bir lider gorevden alinamaz§!"
+
+ ASTRAL_RIFT_PRE_EXPLORATION: "On Kesif"
+ ASTRAL_RIFT_ASSIGN_SCIENTIST: "§HKesfe baslamasi icin bir bilim insanini gorevlendirin§!"
+ SHOW_ASTRAL_RIFT: "£astral_rift£ Astral Rift'i Goruntule"
+
+ rift_samples_biology_modifier: "Rift Sivisi Ornekleri"
+
+ warpling_army: "carpikliklar"
+ seq_warpling_army: "$ORD$ $warpling_army$"
+ warpling_army_desc: "Savas icin tasarlanmis uhrevi yaratiklar olan bu zirhli yavrular, kisa mesafeleri aninda katederek etkileyici kanat ve pusu manevralarinin gerceklestirilmesine olanak tanir."
+
+ flamestorm_troopers_army: "Alev Firtinasi Askerleri"
+ flamestorm_troopers_army_desc: "Yangin cikarici savasa yonelik olan bu ekipler, onemli miktarda ikincil hasar verme egilimindedir."
+
+ astral_planes.210.name: "Bilim Adami Geri Donuyor"
+ astral_planes.210.desc: "[fromfrom.leader.GetName], Son'a kadar kaybolan bir galaksiyi bulmak icin $ASTRAL_RIFT$ arastirmasindan dondu. Bildikleri yerlerin cogu bu varolustan tamamen yok oldu.\n\nHâlâ dogru boyuta donup donmedikleri konusunda emin degiller ve sonuc olarak bir tur bilissel sok yasiyor gibi gorunuyorlar."
+ astral_planes.210.a: "Tekrar hos geldiniz mi?"
+
+###########
+# Effects #
+###########
+
+ SPAWN_ASTRAL_RIFT_EFFECT: "$SYSTEM$ sisteminde uzay ve zamanda yeni bir yarik acildi!"
+
+ ASTRAL_RIFT_FINISH: "Astral Rift kesfini sonlandirir."
+ ASTRAL_RIFT_FINISH_NOT: "Astral Rift kesfini sonlandirmaz."
+
+ SET_NEXT_ASTRAL_RIFT_EVENT: "Sonraki olayi $EVENT_ID|Y$ kimligine ayarlar."
+ SET_NEXT_ASTRAL_RIFT_EVENT_FAIL: "§RAsama basarisiz olursa $EVENT_ID|Y$'ye geri doner.\nHer atista basarisiz olma olasiligi: $FAIL_PROBABILITY$.§!"
+
+############
+# Triggers #
+############
+
+ TRIGGER_HAS_ASTRAL_RIFT: "Astral Yarik Icerir"
+ TRIGGER_HAS_ASTRAL_RIFT_NOT: "Astral Rift icermez."
+ TRIGGER_IS_ASTRAL_RIFT_POOL_EMPTY: "Astral Rift Havuzunun bos olup olmadigini kontrol eder."
+ TRIGGER_IS_ASTRAL_RIFT_POOL_EMPTY_NOT: "Astral Rift Havuzunun bos olup olmadigini kontrol eder."
+ TRIGGER_BYPASS_HAS_LOCK: "Baypasin boyutsal bir kilitle kilitlenip kilitlenmedigini kontrol eder."
+ TRIGGER_BYPASS_HAS_LOCK_NOT: "Baypasin boyutsal bir kilitle kilitlenip kilitlenmedigini kontrol eder."
+ TRIGGER_ASTRAL_RIFTS_COMPLETED: "Tamamlanan Astral Yariklar: $COMPARATOR$ $NUM|Y$"
+ TRIGGER_ASTRAL_RIFTS_COMPLETED_NOT: "Tamamlanan Astral Yariklar $COMPARATOR$ $NUM|Y$ DEGILDIR"
+
+ IS_ASTRAL_RIFT_BEING_EXPLORED_TRIGGER: "Astral Rift arastiriliyor"
+
+######################################
+# Astral Thread Action - Astral Jump #
+######################################
+
+ FLEETORDER_ASTRAL_JUMP: "$SYSTEM|Y$'a Astral Atlama gerceklestirin"
+ FLEETORDER_ASTRAL_JUMP_HEADER: "Astral Atlama"
+ FLEETORDER_ASTRAL_JUMP_DESC: "Hyperspace'i katlayarak, Jump Drive donanimli filolar, belirlenen sinirlar dahilinde herhangi bir yere aninda Jump yapabilir. Her katlama orneginin $COOLDOWN|Y$ gunluk bekleme suresi vardir ve $COST|Y$ gerektirir."
+ CANNOT_ASTRAL_JUMP_COOLDOWN: "§RAstral Jump $DAYS|Y$ gun icinde mumkun olacak.§!"
+ CANNOT_PAY_ASTRAL_JUMP: "§RBu eylemi gerceklestirecek kaynaklarimiz yok.§!"
+
+ FLEETORDER_PHASE_FLEET: "Asamali Olarak Kaldirildi ($DATE|Y$ degerini dondurur)"
+ FLEETORDER_PHASE_FLEET_HEADER: "Faz Filosu"
+ FLEETORDER_PHASE_FLEET_DESC: "Askeri filolar gerceklik duzlemimizin disina cikabilir. Asamali filolar $DURATION|Y$ gun icinde tamamen onarilmis olarak geri donecek. Her filo yalnizca $COOLDOWN|Y$ gunde bir Asamali Olarak Kaldirilabilir ve $COST|Y$ gerektirir."
+ CANNOT_PHASE_FLEET_COOLDOWN: "§RBu filo $DAYS|Y$ gun icinde Asamalandirilabilir.§!"
+ CANNOT_PAY_PHASE_FLEET: "§RBu eylemi gerceklestirecek kaynaklarimiz yok.§!"
+ CANNOT_PHASE_NON_MILITARY_FLEET: "§RYalnizca askeri filolar Asamali hale getirilebilir.§!"
+
+###########################################
+# Astral Thread Action - Dimensional Lock #
+###########################################
+
+ DIMENSIONAL_LOCK: "Boyutsal Kilit"
+ DIMENSIONAL_LOCKS: "Boyutsal Kilitler"
+ action_dimensional_lock: "$DIMENSIONAL_LOCK$"
+ action_dimensional_lock_tooltip: "Bilim Gemilerinizin bir Solucan Deligi, L Kapisi veya Ortu Tuneli'ne bir $DIMENSIONAL_LOCK$ yerlestirmesine izin verin. Kilitlendikten sonra yalnizca izniniz olan filolar girebilir. $DIMENSIONAL_LOCKS$ §Y10§! yil surer."
+ action_dimensional_lock_desc: "Gemilerimizi uzaydaki bir kivrimin benzersiz kuantum imzalarina ayarlayarak, onun frekanslarini kendi frekanslarimizla ayni hizaya getirebiliriz. Ancak boyle bir uyum kalici degildir. Sonunda, gedik dogal egimine geri donecektir."
+ action_dimensional_lock_cooldown_tooltip: "\n$DIMENSIONAL_LOCK$ beklemede"
+ FLEETORDER_LOCK_BYPASS: "$DIMENSIONAL_LOCK$ ogesini $SYSTEM|Y$ icindeki $BYPASS|H$ uzerine yerlestirin"
+ FLEETORDER_LOCK_BYPASS_ACTIVITY: "$DIMENSIONAL_LOCK$ $BYPASS|H$'a yerlestiriliyor: $PROGRESS|Y%0$"
+ FLEETORDER_LOCK_BYPASS_DESC: "Kilitlendikten sonra yalnizca izniniz olan kisiler girebilir. $DIMENSIONAL_LOCKS$ $DURATION_YEARS|Y$ boyunca surer."
+ FLEETORDER_LOCK_BYPASS_CANNOT_LOCK_NEXUS: "Bu bypass'i kilitleyemeyiz. Cok fazla baglantisi var."
+ FLEETORDER_LOCK_BYPASS_ORDER_LABEL: "$BYPASS|Y$'i kilitle"
+ FLEETORDER_EXTEND_LOCK_BYPASS_ORDER_LABEL: "$BYPASS|Y$ uzerindeki kilidi uzat"
+ FLEETORDER_LOCK_BYPASS_NOT_OWNER: "$BYPASS|Y$ $PLAYER$ tarafindan kilitlendi"
+ FLEETORDER_LOCK_BYPASS_ALREADY_LOCKED: "$BYPASS|Y$ zaten kilitli"
+ FLEETORDER_LOCK_BYPASS_ALREADY_LOCKED_BY: "$BYPASS|Y$ zaten $PLAYER$ tarafindan kilitlendi"
+ FLEETORDER_LOCK_BYPASS_NOT_SYSTEM_OWNER: "$DIMENSIONAL_LOCKS$ yalnizca sizin kontrol ettiginiz sistemlere yerlestirilebilir"
+ FLEETORDER_LOCK_BYPASS_NOT_SYSTEM_OWNER_NOMAD: "$DIMENSIONAL_LOCKS$ yalnizca $waystation$'ye sahip oldugunuz sistemlere yerlestirilebilir"
+ DIMENSIONAL_LOCK_TOOLTIP: "§H$DIMENSIONAL_LOCK$§!\n$PLAYER|Y0$\nKalan Sure: $REMAINING_DAYS|Y0$\n---\nA $DIMENSIONAL_LOCK$ buraya yerlestirildi. Yalnizca $PLAYER|Y0$ iznine sahip olanlar girebilir."
+ MESSAGE_BYPASS_LOCK_EXPIRED_TITLE: "$DIMENSIONAL_LOCK$ Istikrari Bozuyor"
+ MESSAGE_BYPASS_LOCK_EXPIRED_DESC: "Bu $DIMENSIONAL_LOCK$ istikrari bozuyor. Tamamen cozulmesini onlemek icin hizli calismamiz gerekecek."
+ MESSAGE_DAEDALUS_SEAL_EXPIRED_DESC: "Daedalus Muhru $DIMENSIONAL_LOCKS$ istikrari bozuyor ve yakinda sona erecek."
+ RENEW_BYPASS_LOCK_DESC: "$DIMENSIONAL_LOCK$'yi $DURATION_YEARS|Y$ sureyle yenileyin."
+ TRIGGER_CAN_BYPASS_LOCK_BE_RENEWED: "$DIMENSIONAL_LOCK$ yenilenebilir."
+ TRIGGER_CAN_BYPASS_LOCK_BE_RENEWED_NOT: "$DIMENSIONAL_LOCK$ yenilenemez."
+ astral_planes.1030.name: "$MESSAGE_BYPASS_LOCK_EXPIRED_TITLE$"
+ astral_planes.1030.desc: "$MESSAGE_BYPASS_LOCK_EXPIRED_DESC$"
+ astral_planes.1030.a: "Kilidi yenile."
+ astral_planes.1030.a.tooltip: "$DIMENSIONAL_LOCKS$ aktif iken sadece sizin izniniz olan filolar girebilir.\n\n"
+ astral_planes.1030.b: "Birak gitsin."
+ astral_planes.1030.b.tooltip: "Bu $DIMENSIONAL_LOCK$ suresi dolacak ve bir Bilim Gemisi ile yeniden kurulmasi gerekecek."
+ LOCK_BYPASS_EFFECT_DESC: "Solucan Deligine veya L Kapisina Boyutsal Kilit yerlestirir. Kilitlendikten sonra yalnizca izniniz olan kisiler girebilir."
+ BYPASS_FORBIDDEN_BY_LOCK: "Yalnizca $PLAYER|Y0$ iznine sahip olanlar girebilir."
+
+ #############
+ # Modifiers #
+ #############
+
+ MOD_COUNTRY_ASTRAL_RIFT_SPEED_MULT: "Astral Yarik Kesif Hizi"
+ MOD_COUNTRY_ASTRAL_RIFT_FAIL_MULT: "Astral Yarik Basarisizlik Olasiligi"
+ MOD_SHIP_ASTRAL_RIFT_SPEED_MULT: "Astral Yarik Kesif Hizi"
+ MOD_SHIP_ASTRAL_RIFT_CLUES_ADD: "Astral Yarik Becerisi"
+ MOD_ASTRAL_RIFT_DIFFICULTY_ADD: "Astral Yarik Kesif Zorlugu"
+
+ astral_rift_difficulty_increase_1: "Astral Rift Zorluk Arttirildi"
+ astral_rift_difficulty_increase_2: "$astral_rift_difficulty_increase_1$"
+ astral_rift_difficulty_decrease_1: "Astral Rift Zorluk Azaldi"
+ astral_rift_difficulty_decrease_2: "$astral_rift_difficulty_decrease_1$"
+ astral_rift_difficulty_decrease_3: "$astral_rift_difficulty_decrease_1$"
+
+ ##########
+ # Traits #
+ ##########
+
+ leader_trait_rift_warped: "Yarik Carpik"
+ leader_trait_rift_warped_desc: "Bu lider astral duzlemleri gecmistir; boyle bir yolculugun etkileri hem kalici hem de derindir."
+ leader_trait_partially_digested: "Kismen Sindirilmis"
+ leader_trait_partially_digested_desc: "Bu lider, baska boyuttan gelen dev bir solucanla talihsiz bir karsilasma yasadi. Artik vucudun tamami olmasa da, molekuler Biyoloji konusunda benzersiz bir anlayis kazandilar."
+ leader_trait_planar_theorist: "Duzlemsel Teorisyen"
+ leader_trait_planar_theorist_desc: "Bu lider, Astral Riftler ve bizim disimizdaki boyutlarin davranislari uzerine yapilan arastirmalarda uzmanlasmistir."
+
+ leader_trait_spacebender: "Uzay Bukucu"
+ leader_trait_spacebender_desc: "Uzay arasindaki bosluklara derinlemesine uyum saglayan bu lider, galaksiler arasinda kolayca kayma yetenegine sahiptir."
+ leader_trait_spacebender_effect: "$THIS_LEADER_TXT$:\n$t$Bakim yok"
+ leader_trait_energy_weapon_specialist: "Enerji Silahi Uzmani"
+ leader_trait_energy_weapon_specialist_desc: "Enerji silahlarini uygun sekilde kalibre etmek icin gereken hesaplamalar ve hassas odaklanma inanilmaz derecede zaman alici olabilir, ancak bu tur beceriler bu komutana dogal olarak gelir."
+
+ trait_plasmic: "Plazmik"
+ trait_plasmic_desc: "Bu turun dis zari ve amorf govdesi, her ortama uyum saglamasina olanak tanir ve onlari cok cesitli hastaliklara karsi bagisiklik kazanir."
+
+ trait_exd: "Ekstra boyutlu"
+ trait_exd_desc: "Bu tur baska bir boyuttan geliyor ve evrenimizde hayatta kalabilmek icin buyuk miktarda enerjiye ihtiyac duyuyor."
+ TRAIT_EXD_EFFECT: "- $energy_with_icon$ $pop_group_unit$ £pop£ Pops basina bakim: §R+$@living_standard_energy_normal|*0$§!\n$t$- Kole veya daha iyisi olarak calisan her $pop_group_unit$ £pop£ §HPops§! ayda 0,5 £physics_research£ §YFizik Arastirmasi§! uretir"
+
+ ######################
+ # Origin - Riftworld #
+ ######################
+
+ origin_riftworld: "Yarik dunyasi"
+ origin_riftworld_desc: "Bu uygarligin ana dunyasinin yakininda uzay ve zamanda devasa bir yarik beliriyor. Bu fenomeni binlerce yil boyunca inceledikten sonra, yildiz gemisi teknolojisindeki son gelismeler, sonunda onlara ulasip bu geminin hangi sirlari icerebilecegini kesfetmelerine olanak taniyacak."
+ origin_tooltip_riftworld_effects: "- $HOMEWORLD$ ['concept_riftworld_digsite'] ['concept_archaeology_site']$NEW_LINE$- [ 'concept_astral_rift',$ASTRAL_RIFTS$] olan sistemlerdeki Kolonilestirilmis Gezegenler: ['modifier:riftworld_affinity']$NEW_LINE$- §Y$ASTRAL_RIFTS$§!'nin kontrol ettiginiz sistemlerde gorunme sansi: §G+100%§!\n- $science_plural$, §Ysahip olunmayan Sistemler§!'de §Y$ASTRAL_RIFTS$§!'yi kesfedebilir."
+ START_SCREEN_RIFTWORLD: "Hatirlayabildigimiz kadariyla, Buyuk Yarik [GetHomeWorldName] uzerindeki goklerde belirmisti. Efsaneler, gecmisimizin bu gizemli goksel yarayla ve baskentimizin yakinindaki antik bir carpma alaniyla yakindan baglantili oldugunu one suruyor.\n\nNesiller boyunca bu alana saygi duyuldu, ancak cok az anlasildi. Ancak son sismik aktivite kraterdeki yeralti anormalliklerini ortaya cikardi. Cekirdegini delmek icin hazirliklar zaten devam ediyor. Orada neleri ortaya cikarabilecegimize dair gorusler hâlâ bolunmus durumda.$START_SCREEN_RIFTWORLD_END$"
+ START_SCREEN_RIFTWORLD_MACHINE: "Veri bankalarimiz geriye ulastigi surece, Buyuk Yarik [GetHomeWorldName] uzerindeki goklerde belirmeye devam edecek. Ic saatlerimiz gokteki yara izinin sikligiyla senkronizedir ve en eski kayitlarimiz baskentimizin yakinindaki eski bir carpisma bolgesini tanimlamaktadir.\n\nBircok yinelemede bu bolge yalniz birakildi, ancak cok az anlasildi. Ancak son sismik aktivite kraterdeki yeralti anormalliklerini ortaya cikardi. Cekirdegini delmek icin hazirliklar zaten devam ediyor.$START_SCREEN_RIFTWORLD_END$"
+ START_SCREEN_RIFTWORLD_END: "\n\nBunun Hyperdrive teknolojisinin ortaya cikisi sirasinda meydana gelmesi basit bir tesaduf mu? Tam goge uzandigimizda dikkatimiz tekrar yere cekilir. Belki de bu dunyanin yuzeyinin altinda yatan sey, yildizlara olan yolculugumuzda bize yardimci olmak icindir. Belki bizi Vadi'nin otesinde ne varsa ona hazirlayabilir."
+ START_SCREEN_RIFTWORLD_NOMADS: "Hatirlayabildigimiz kadariyla, Buyuk Yarik onumuzde boslukta asili duruyor; aciklanamadigi kadar tanidik da olsa yolculugumuzun ufkunda surekli bir varlik. Efsaneler, gecmisimizin bu gizemli goksel yarayla ve gemimizin govdesinin derinliklerine gomulu kadim bir darbeyle yakindan baglantili oldugunu one suruyor.\n\nNesiller boyunca bu alan saygiyla karsilandi ancak cok az anlasildi. Ancak geminin cekirdek sistemlerindeki son zamanlardaki dalgalanmalar, dikkatleri carpma noktasi yakinindaki uzun sure muhurlu odalara cekti. Bunlari ihlal etmek icin hazirliklar zaten yapiliyor. Orada neleri ortaya cikarabilecegimize dair gorusler hâlâ bolunmus durumda.\n\nBunun Hyperdrive teknolojisinin ortaya cikisi sirasinda meydana gelmesi basit bir tesaduf mu? Tam yildizlara uzandigimizda dikkatimiz tekrar kendi gemimize cekilir. Belki de gemimizde muhurlu olan sey, yolculugumuzda bize yardimci olmak icindir. Belki bizi Vadi'nin otesinde ne varsa ona hazirlayabilir."
+
+ riftworld_affinity: "Rift Yakinligi"
+ riftworld_affinity_desc: "Boyutlararasi guclerin etkisi altindaki toplumsal gelisimimiz, daha fazla arastirma yapma istegini artiriyor."
+
+ astral_planes.2105.name: "Garip Iletim"
+ astral_planes.2105.desc: "§H[From.solar_system.GetName]§!'de Astral Yarik'in kesfedilmesinin ardindan gizemli bir ileti alindi.\n\nBizim [GetScientistPlural]'imiz bunun kokeninin yarigin otesinden oldugunu belirledi ve yalnizca birkac kelimeyi tercume edebildi."
+
+ astral_planes.2110.name: "$astral_planes.2105.name$"
+ astral_planes.2110.desc: "...ucaklara uyum saglayin... sizi bulacagiz..."
+
+ astral_planes.2120.name: "Sismik Anomali Tespit Edildi"
+ astral_planes.2120.desc: "Son sismik aktivite, baskentimizin yakinindaki antik carpma bolgesinin beklenmedik ozelliklerini ortaya cikardi.\n\nBu spesifik krater, [Owner.GetSpeciesNamePlural] olarak kokenimizle iliskilendirilmistir."
+
+ riftworld_digsite: "Antik Krater"
+ riftworld_digsite_desc: "[Planet.GetName] yuzeyindeki eski bir kraterin derinliklerinde anormal sismik aktivite tespit ettik. Yeralti sonari daha once bilinmeyen bir boslugu ortaya cikardi."
+ astral_planes.2125.name: "Yuksek Hizli Etki"
+ astral_planes.2125.desc: "Kraterin tabaninda yapilan ilk kazilar, yerin derinliklerine saplanmis, tamamen olusmus bir carpisma silindiri ortaya cikardi.\n\nBu damar, son derece yuksek hizdaki meteor carpmasindan kaynaklanmis olmali. Ilk hesaplamalar, nesnenin isik hizinin olculebilir bir kismina ulasmis olmasi gerektigini gosteriyor. Yuzeye cikmasi sasirtici."
+ astral_planes.2125.a: "Kazilara devam edin."
+ astral_planes.2130.name: "Yeralti Magaralari"
+ astral_planes.2130.desc: "Carpma damarinin son noktasinda genis bir magara sistemi kesfettik.\n\nYeralti suyu havuzlari, magara duvarlari boyunca ince soluk bitki ortusu cizgilerini destekler. Bu havuzlardan birinin dibinde anormal kuresel bir nesnenin kalintilari yatiyor. Dogal bir olusum degil ve bu etki alaninin kaynagi gibi gorunuyor."
+ astral_planes.2130.a: "Nesneyi kurtarin."
+ astral_planes.2135.name: "Antik Kure"
+ astral_planes.2135.desc: "Kureyi yer alti golunden kurtardik.\n\nBitkisel bitkilerle kapli olmasina ragmen buyuk bir kismi tamamen saglam durumda. Yapisi son derece sofistike tasarim ve kaba montajin garip bir karisimidir. Mukemmel puruzsuz metalik plakalar, atmosfere giriste surtunmeyi onemli olcude azaltmis olmali, geminin on kismini kapliyor.\n\nDinlenme alaninin yorungesi, carpma tasi damari ile ayni hizada, bu kurenin bizi buraya getiren metamorfik kayanin kaynagi oldugunu dogruluyor. Daha da inanilmaz olani, bu gemide yolcu olduguna dair isaretler var."
+ astral_planes.2140.name: "Atalar"
+ astral_planes.2140.desc.common: "Antik kurenin icinden, her biri kendi dilimizin arkaik bir versiyonuyla yazilmis bir belge onbellegi bulduk. Bunlardan bircogu, en kutsal efsanelerimizle iliskilendirilen isimlerden bahsediyor.\n\nKarmasik bir merdiven agi, carpisma yerinden devasa bir tunel sistemine dogru kivrilarak yukari dogru uzaniyor. Halat liflerinin degisen yaslarina bakilirsa, kazadan sag kurtulanlar yuzeye dogru ilerlerken bu magaralar birkac nesil boyunca kullanilmis olmali.\n\nAncak su ana kadar kesfettigimiz hicbir sey bizi son aciklamaya hazirlayamadi: Ust odalardan birinde bir mezar alani vardi. Icerideki kalintilar uzerinde yapilan DNA analizi sok edici bir gercegi ortaya cikardi: Bu insanlar bizim atalarimiz.\n\nTam olarak nereden geldikleri veya buranin neden unutuldugu henuz bilinmiyor. Kurtarilan belgeler kotu korunmus durumda, ancak kureden bir veri gunlugu bulduk. Bu, geminin yildiz sistemimize [from.planet.GetName] yakinindaki Astral Yarik araciligiyla geldigini acikca gosteriyor."
+ astral_planes.2140.desc.has_rift_sphere: "$astral_planes.2140.desc.common$\n\nBizim teknolojimizden acikca daha az gelismis olsa da, bu kure onu insa edenlerin caresizliginin ve yaraticiliginin bir kanitidir. Bu, yarigin uzak tarafinda yasanacak korkunc kaderden kacmak icin son bir cabaydi."
+ astral_planes.2140.desc.default: "$astral_planes.2140.desc.common$\n\nBazi calismalarla, bu boyut genisletme yeteneklerine sahip bir gemi insa etmek icin gereken teknolojiyi kopyalayabilmeli ve hatta gelistirebilmeliyiz."
+ astral_planes.2140.desc.machine.common: "Antik kurenin icinden bir veri onbellegi, dosya sistemimizin arkaik bir versiyonunda kodlanmis bir onbellek kurtardik.\n\nKarmasik bir merdiven agi, carpisma bolgesinden devasa bir tunel sistemine dogru kivrilarak yukari dogru uzaniyor. Halat liflerinin degisen yaslarina bakilirsa, kazadan sag kurtulanlar yuzeye dogru ilerlerken bu oyuklarin birkac kez isgal edilmis olmasi gerekir.\n\nUst bolgelerden biri, ilk modellerimizde kullanilanlari animsatan parcalar iceriyordu. Hayatta kalanlar bizim atalarimizdi.\n\nTam olarak nereden geldikleri veya bu yerin neden kayboldugu henuz bilinmiyor. Kureden uzun suredir elde ettigimiz veriler, geminin yildiz sistemimize [from.planet.GetName] yakinindaki Astral Yarik araciligiyla geldigini acikca gosteriyor."
+ astral_planes.2140.desc.machine.has_rift_sphere: "$astral_planes.2140.desc.machine.common$\n\nBizim teknolojimizden acikca daha az gelismis olsa da, bu kure onu insa edenlerin caresizliginin ve yaraticiliginin bir kanitidir. Bu, yarigin uzak tarafinda yasanacak korkunc kaderden kacmak icin son bir cabaydi."
+ astral_planes.2140.desc.machine: "$astral_planes.2140.desc.machine.common$\n\nBazi calismalarla, bu boyut genisletme yeteneklerine sahip bir gemi insa etmek icin gereken teknolojiyi kopyalayabilmeli ve hatta gelistirebilmeliyiz."
+ astral_planes.2140.a: "Dogdugumuz yeri bulduk."
+ astral_planes.2140.a.synthetic: "Potamizi bulduk."
+
+ #############################
+ # Government & Empire Names #
+ #############################
+
+ gov_defensive_union: "Savunma Birligi"
+ gov_defensive_union_desc: "Bu hukumet, halkini dis tehditlere karsi koruma ortak amaci etrafinda birlestiriyor."
+ RT_DEFENSIVE_UNION: "Yuksek Kalkan"
+ HT_DEFENSIVE_UNION: "Gardiyan"
+
+ Guardianship: "vesayet"
+ Protectorate: "Koruyuculuk"
+ Stalwart_Legion: "Yigit Lejyon"
+
+ gov_dimensional_covenant: "Boyutsal Sozlesme"
+ gov_dimensional_covenant_desc: "Bu toplum derin bir ruhsal bilincle desteklenmektedir. Halkinin en yuksek yuzdesinin obur dunyayi guvenle bekleyebilmesini saglamak icin kati ahlaki kurallar yururluktedir."
+ RT_DIMENSIONAL_COVENANT: "Ilk Yukselen"
+ HT_DIMENSIONAL_COVENANT: "Ikinci Yukselen"
+
+ Church_of_Otherworlds: "Diger Dunyalar Kilisesi"
+ Astral_Fellowship: "Astral Kardeslik"
+ Dimensional_Commune: "Boyutlu Komun"
+
+ ##########
+ # Civics #
+ ##########
+
+ sm_dimensional_shrine: "Boyutsal Tapinak"
+ sm_dimensional_shrine_desc: "Bilinen evrenin disinda baska dunyalara giden yollar ve bu baglantilarin ustaca kuruldugu yerler vardir. Burasi tapinaklarimizin en kutsalini insa ettigimiz yer.\n"
+ sm_reloading_bay: "Yeniden Yukleme Alani"
+ sm_reloading_bay_desc: "Silah bilesenlerimizi yeniden yuklemek icin Yildiz Ussu'nun onemli bir bolumunu ayirir ve ekstra savunma platformlari saglar.\n"
+ requires_dimensional_space_object: "§RBir §Y$WORMHOLE$§!, bir §Y$pc_rift_star$§!, bir §Y$ASTRAL_RIFT$§!, bir §Y$LGATE_GALACTIC$§! veya bir §Y$SHROUD_TUNNEL_GALACTIC$§!§! gerektirir"
+
+ civic_hyperspace_specialty: "Hiperuzay Uzmanligi"
+ civic_hyperspace_specialty_desc: "Bu toplum her zaman hizi benimsemistir. Hiperuzay manipulasyonu sadece baska bir yoldur ve bu alanda yetenekli olanlar en yuksek sinifa yukselmislerdir."
+ civic_hyperspace_specialty_effects: "£physics£ §Y$tech_hyper_drive_2$§! Garantili Arastirma Secenegidir.\nBaslangic sisteminizin 3 Hyperlane icindeki tum sistemlerde Dusuk Intel'e sahiptir."
+ civic_hive_hyperspace_specialty: "Hiperuzay Eszamanliligi"
+ civic_hive_hyperspace_specialty_desc: "Bu kolektif hiz ariyor. Hiperuzay manipulasyonunun metodolojileri kolektifin derinliklerine yerlestirilmistir ve zaman icinde mesafenin temel ilkelerinin ilerici bir sekilde anlasilmasini saglar."
+ civic_hive_hyperspace_specialty_effects: "$civic_hyperspace_specialty_effects$"
+ civic_machine_hyperspace_specialty: "Hiperuzay Hesaplamalari"
+ civic_machine_hyperspace_specialty_desc: "Bu kolektif hiz ariyor. Hiperuzay manipulasyonu teorileri, her dronun islem unitesine entegre edilmistir ve kolektife, zaman icindeki mesafenin temel ilkelerine iliskin ilerici bir anlayis kazandirir."
+ civic_machine_hyperspace_specialty_effects: "$civic_hyperspace_specialty_effects$"
+ civic_corporate_hyperspace_specialty: "Hiperuzay Ticareti"
+ civic_corporate_hyperspace_specialty_desc: "Vakit nakittir ve bu Megacorporation hiza deger verir. Ar-Ge'ye yapilan yogun yatirim, Sirket'e son teknoloji hiperuzay manipulasyon tekniklerine ozel erisim saglayarak comert bir sekilde meyvesini verdi."
+ civic_corporate_hyperspace_specialty_effects: "$civic_hyperspace_specialty_effects$\nThe £building£ §Y$building_amusement_megaplex$§! $megacorp_civic_branch_office_building_effect$"
+
+ civic_tooltip_not_hyperspace_specialty: "['concept_hyperspace_specialty_civics'] Civic'e sahip DEGILDIR"
+ concept_hyperspace_specialty_civics: "Hiperuzay Uzmanligi"
+ concept_hyperspace_specialty_civics_desc: "$concept_hyperspace_specialty_civics$ Yurttaslik bilgisi sunlardan olusur: \n- ['civic:civic_hyperspace_specialty']$NEW_LINE$- ['civic:civic_corporate_hyperspace_specialty']$NEW_LINE$- ['civic:civic_hive_hyperspace_specialty']$NEW_LINE$- ['civic:civic_machine_hyperspace_specialty']"
+
+ civic_dimensional_worship: "Boyutsal Ibadet"
+ civic_dimensional_worship_desc: "Bu toplum, zaman ve mekanin kivrimlarinin otesinde ilahi bir varligin yattigina inaniyor. Istikrarsizligin en yuksek oldugu sistemler, hem hac hem de arastirma alani olarak onlar icin kutsal bir anlam tasiyor."
+ civic_dimensional_worship_effects: "$t$- $AVAILABLE_STARBASE_BUILDINGS$ ['yildiz ussu binasi:boyutsal_tapinak', $sm_dimensional_shrine$]"
+ civic_dimensional_worship_effects_additional: "- Kontrollu Sistemlerde ['concept_astral_rift', $ASTRAL_RIFTS$] sansi: §G+%100§!"
+ civic_corporate_dimensional_worship: "Boyutlu Kurumsal"
+ civic_corporate_dimensional_worship_desc: "$civic_dimensional_worship_desc$"
+ civic_corporate_dimensional_worship_effects: "$civic_dimensional_worship_effects$ $TABBED_NEW_LINE$- £building£ §Y$building_xeno_tourism_agency$§! $megacorp_civic_branch_office_building_effect$"
+
+ civic_tooltip_not_dimensional_worship: "['concept_ Dimension_worship_civics'] Civic'e sahip DEGILDIR"
+ concept_dimensional_worship_civics: "Boyutsal Ibadet"
+ concept_dimensional_worship_civics_desc: "$concept_dimensional_worship_civics$ Yurttaslik bilgisi sunlardan olusur: \n- ['civic:civic_ Dimensional_worship']$NEW_LINE$- ['civic:civic_corporate_ Dimension_worship']"
+
+ civic_dark_consortium: "Karanlik Konsorsiyum"
+ civic_dark_consortium_desc: "Evrenin mimarisinin derinlemesine anlasilmasi, bu toplumun, hipersurucunun kesfinden cok once karanlik maddenin gizemli ozelliklerinden yararlanmasina olanak tanidi."
+ civic_dark_consortium_effects: "$t$- $ADDITIONAL_TECHNOLOGIES_STRING$$TABBED_NEW_LINE$$t$- ['teknoloji:tech_mine_dark_matter', £physics£$tech_mine_dark_matter$] $TABBED_NEW_LINE$- ['concept_dark_matter_edicts']'e erisim $TABBED_NEW_LINE$- §Y$council_agenda_agenda_dark_matter_breakthrough_name$§! Konsey Gundemine erisimi var."
+
+ concept_dark_matter_edicts: "Karanlik Madde Fermanlari"
+ concept_dark_matter_edicts_desc: "- ['edict:baryonic_insight', $edict_baryonic_insight$]\n- ['edict:dark_matter_forging', $edict_dark_matter_forging$]\n- ['edict:dark_matter_unravelling', $edict_dark_matter_unravelling$]\n- ['edict:shadow_matrix', $edict_shadow_matrix$]"
+ civic_corporate_dark_consortium: "Golge Sirketi"
+ civic_corporate_dark_consortium_desc: "$civic_dark_consortium_desc$"
+ civic_corporate_dark_consortium_effects: "$civic_dark_consortium_effects$ $TABBED_NEW_LINE$- £building£ §Y$building_private_research_initiative$§! $megacorp_civic_branch_office_building_effect$"
+
+ civic_tooltip_not_dark_consortium: "['concept_dark_consortium_civics'] Civic'e sahip DEGILDIR"
+ concept_dark_consortium_civics: "Karanlik Konsorsiyum"
+ concept_dark_consortium_civics_desc: "$concept_dark_consortium_civics$ Vatandaslik bilgileri sunlardan olusur: \n- ['civic:civic_dark_consortium']$NEW_LINE$- ['civic:civic_corporate_dark_consortium']"
+
+ civic_sovereign_guardianship: "Egemen Velayet"
+ civic_sovereign_guardianship_desc: "Savasan kabilelerden olusan bu koleksiyon, siperli bolgeler ve savunma durusu icin tarihsel bir tercih gelistirmistir. Artik birlesmis olarak, sinirlarini saglam ve gerilimleri dusuk tutmayi hedefleyerek bu felsefeyi yildizlara tasimaya hazirlaniyorlar."
+ civic_sovereign_guardianship_effects: "Savunma ordulari olarak §Y$fanatic_guardian_plural$§! kilidini acar.\n$civic_sovereign_guardianship_effects_common$"
+ civic_hive_sovereign_guardianship: "Muhafiz Kumesi"
+ civic_hive_sovereign_guardianship_desc: "Bu kolektif, koklu bolgeler ve savunma durusu icin tarihsel bir tercih gelistirmistir. Sinirlarini saglam ve gerilimleri dusuk tutmayi hedefleyerek bu felsefeyi yildizlara tasimaya hazirlaniyorlar."
+ civic_hive_sovereign_guardianship_effects: "Savunma ordulari olarak §Y$machine_fanatic_guardian_plural$§! kilidini acar.\n$civic_sovereign_guardianship_effects_common$"
+ civic_machine_sovereign_guardianship: "Koruyucu Matris"
+ civic_machine_sovereign_guardianship_desc: "Bu mekanik kolektif, saglam bolgeler ve savunma durusu icin prosedurel bir tercih gelistirdi. Sinirlarini saglam ve gerilimleri dusuk tutmayi hedefleyerek bu etkili stratejiyi yildizlara da tasimaya hazirlaniyorlar."
+ civic_machine_sovereign_guardianship_effects: "Savunma ordulari olarak §Y$machine_fanatic_guardian_plural$§! kilidini acar.\n$civic_sovereign_guardianship_effects_common$"
+ civic_corporate_sovereign_guardianship: "Kurumsal Koruma"
+ civic_corporate_sovereign_guardianship_desc: "Rekabet halindeki endustrilerden olusan bu toplum, yatirimlari icin en iyi korumanin guclu bir savunma durusu oldugunu ogrendi. Artik birlesmis olarak, sinirlarini saglam ve gerilimleri dusuk tutmayi hedefleyerek bu felsefeyi yildizlara tasimaya hazirlaniyorlar."
+ civic_corporate_sovereign_guardianship_effects: "$civic_sovereign_guardianship_effects$"
+ civic_sovereign_guardianship_effects_common: "Yildiztabanlarinda §Y$sm_reloading_bay$§! olusturulmasina izin verir.\n§Y$edict_inner_focus$§! §HEdict§! etkinlestirilir, £influence£ §YInfluence§! £unity£ §YUnity§! bicimine donusturulur."
+
+ civic_tooltip_not_guardian: "['concept_guardian_civics'] Civic'e sahip DEGILDIR"
+ concept_guardian_civics: "Egemen Velayet"
+ concept_guardian_civics_desc: "$concept_guardian_civics$ Vatandaslik bilgileri sunlardan olusur: \n- ['civic:civic_sovereign_guardianship']$NEW_LINE$- ['civic:civic_corporate_sovereign_guardianship']$NEW_LINE$- ['civic:civic_hive_sovereign_guardianship']$NEW_LINE$- ['civic:civic_machine_sovereign_guardianship']"
+
+ fanatic_guardian: "Fanatik Muhafiz"
+ fanatic_guardian_plural: "Fanatik Muhafizlar"
+ fanatic_guardian_desc: "Anavatanimizin metanetli savunuculari olan bu sarsilmaz askerler, yakin iliski icinde olduklari kisileri korurken cok etkili olurlar."
+
+ machine_fanatic_guardian: "Matris Birimi"
+ machine_fanatic_guardian_plural: "Matris Birimleri"
+ machine_fanatic_guardian_desc: "Bu son derece olumcul koruyucu dronlar, diger tum stratejik noktalara yakin tutuldugunda en etkili olanidir."
+
+ ##########
+ # Edicts #
+ ##########
+
+ edict_shadow_matrix: "Golge Matrisi"
+ edict_shadow_matrix_desc: "Karanlik madde isleme unitelerinin sagladigi elektronik belirsizlik, en iyi kod kiricilarin bile ugrasmasi gereken yazilimlar uretiyor."
+
+ edict_obsidian_veil: "Obsidyen Pece"
+ edict_obsidian_veil_desc: "Bir ormanda saklanmak icin toprak giymek gerekir. Uzayda saklanmak icin boslugu giymek gerekir."
+
+ edict_dark_matter_forging: "Karanlik Madde Dovmesi"
+ edict_dark_matter_forging_desc: "Dokumhanelerimizde bir akis olarak karanlik maddenin benzersiz baglanma ozellikleri, verimi kayda deger miktarlarda artirir."
+
+ edict_dark_matter_unravelling: "Karanlik Madde Cozuluyor"
+ edict_dark_matter_unravelling_desc: "Karanlik maddenin olusturdugu baglarin icerdigi enerji, degerli bir ciktiya donusturulebilir."
+
+ edict_inner_focus: "Ic Odak"
+ edict_inner_focus_desc: "Kisinin sinirlarinin asiri genisletilmesi cesitli riskleri beraberinde getirir. Kendini anlamak daha guvenilir ve verimli bir cabadir."
+
+ edict_baryonic_insight: "Baryonik Icgoru"
+ edict_baryonic_insight_desc: "Evrenin dokusunu daha derinlemesine anlamak icin atom kavraminin otesine bakmaliyiz."
+
+#######################
+# Councilor Positions #
+#######################
+
+ councilor_hyperspace_specialty: "Hyperlane Sorumlusu"
+ councilor_hyperspace_specialty_female: "$councilor_hyperspace_specialty$"
+ councilor_hyperspace_specialty_desc: "$TITLE$ yildizlararasi lojistik agimizin guvenligini ve emniyetini saglamaya yardimci olur."
+ councilor_hyperspace_specialty_custom_modifier_desc: "Her §Y$sm_warp_fluctuator$§! yildiz ussu binasi ayni zamanda §G+$@councilor_hyperspace_specialty_warp_fluctuator_stability$§! £stability£ Istikrar saglar"
+ councilor_hyperspace_specialty_corporate: "$councilor_hyperspace_specialty$"
+ councilor_hyperspace_specialty_corporate_female: "$councilor_hyperspace_specialty_corporate$"
+ councilor_hyperspace_specialty_corporate_desc: "$councilor_hyperspace_specialty_desc$"
+ councilor_dimensional_worship: "Astral Bakan"
+ councilor_dimensional_worship_female: "$councilor_dimensional_worship$"
+ councilor_dimensional_worship_desc: "$TITLE$, halkimiza daha iyi hizmet verebilmek icin rahipligimizi tek bir yol gosterici vizyon altinda birlestirir."
+ councilor_dimensional_worship_corporate: "$councilor_dimensional_worship$"
+ councilor_dimensional_worship_corporate_female: "$councilor_dimensional_worship_corporate$"
+ councilor_dimensional_worship_corporate_desc: "$councilor_dimensional_worship_desc$"
+
+ councilor_dark_consortium: "Golge Dokumaci"
+ councilor_dark_consortium_female: "$councilor_dark_consortium$"
+ councilor_dark_consortium_desc: "$TITLE$'nin gorevleri, karanlik maddenin her bir birimini hesaba katarak tek bir parcacigin bile israf edilmemesini saglamaktir."
+ councilor_dark_consortium_corporate: "Golge Komisyoncusu"
+ councilor_dark_consortium_corporate_female: "$councilor_dark_consortium_corporate$"
+ councilor_dark_consortium_corporate_desc: "$councilor_dark_consortium_desc$"
+
+ councilor_sovereign_guardianship: "Ilk Kale"
+ councilor_sovereign_guardianship_female: "$councilor_sovereign_guardianship$"
+ councilor_sovereign_guardianship_desc: "Vatanimizi koruma konusunda saygin bir uzman olan $TITLE$, tum tahkimatlarimizin guvenliginden ve bakimindan sorumludur."
+ councilor_sovereign_guardianship_corporate: "Savunma Bakani"
+ councilor_sovereign_guardianship_corporate_female: "$councilor_sovereign_guardianship_corporate$"
+ councilor_sovereign_guardianship_corporate_desc: "Vatanimizi koruma konusunda son derece saygi duyulan bir uzman olan $TITLE$, tum tahkimatlarimizin muhasebe ve lojistik islerinden sorumludur."
+
+##########
+# Relics #
+##########
+
+ r_infinity_root: "Sonsuzluk Koku"
+ r_infinity_root_desc: "Bulundugu her yere agresif bir sekilde yayilan bir organik madde kumesi."
+ infinity_root_active_effect_tt: "Yeni bir lider yetistirin. Bakimlari olmayacak ve lider toplamina dahil edilmeyecekler."
+
+ r_time_crystal: "Zaman Kristali"
+ r_time_crystal_desc: "Yalitilmis bir zamansal dongu iceren kapali bir kristal oda."
+
+ r_daedalus_seal: "Daedalus Muhru"
+ r_daedalus_seal_desc: "Bu gelismis cihaz, uzay ve zamanda yakindaki kivrimlarla rezonansa giren bir frekansta titreserek onlari gecici olarak kapatabiliyor."
+ daedalus_seal_active_effect_tt: "Sinirlariniz icindeki tum Solucan deliklerine ve L kapilarina §Y5§! yil boyunca Kilit yerlestirin."
+ daedalus_seal_active_effect_nomads_tt: "ArkGemilerimizle ayni sistem icindeki tum Solucan deliklerine ve L kapilarina §Y5§! yil boyunca Kilit yerlestirin."
+ daedalus_seal_acquisition_tt: "Boyut Kilitleri suresi: §G+25%§!"
+ daedalus_seal_no_bypasses_fail: "$TRIGGER_FAIL$Sinirlariniz icinde hicbir solucan deligi veya L kapisi yok."
+ MOD_DIMENSIONAL_LOCK_DURATION_MULT: "Boyutsal Kilit suresi"
+
+ r_ever_spinning_top: "Hic Donen Top"
+ r_ever_spinning_top_desc: "Ekstra boyutlu bir topac. Akisi kesintisiz ve hipnotiktir; surekli mukemmel hareket."
+ ever_spinning_top_modifier: "Surekli Hareket"
+
+ r_celestial_tear: "Goksel Gozyasi"
+ r_celestial_tear_desc: "Yas tutan bir gok cisminden astral gozyasi damlasi ornegi. Aktif bir gunese ne kadar yakin yerlestirilirse o kadar parlak parlar."
+ celestial_tear_modifier: "$r_celestial_tear$"
+ celestial_tear_acquisition_tt: "Sinirlariniz icinde §YA§!, §YB§!, §YF§! ve §YG§! sinifi yildizlarin etrafinda donen gezegenlerin yasanabilirligi: §G+%5§!"
+ celestial_tear_acquisition_nomads_tt: "§YA§!, §YB§!, §YF§! ve §YG§! sinifi yildizlara sahip sistemlerde Arkships'in yasanabilirligi: §G+%5§!"
+
+ r_plasmic_core: "Plazmik Cekirdek"
+ r_plasmic_core_desc: "Uzayli boyutundan dev bir hucrenin cekirdegi. Organik yasamin sonsuz cesitliliginin bir hatirlaticisi."
+ machine_plasmic_core_effect: "Rastgele bir lidere 3 rastgele pozitif ozellik verir."
+ plasmic_core_effect: "Rastgele bir kolonideki her pop, §Y$trait_plasmic$§! ozelligini kazanir."
+ plasmic_core_no_suitable_planet: "$TRIGGER_FAIL$§R§Y$trait_plasmic$§! sakinleri olmayan mevcut koloni yok.§!"
+ plasmic_core_effect_evopred: "§G50%§! ilerlemesini §Y$evolutionary_predators_situation$§! durumuna verir. Ek olarak §Y$trait_plasmic$§! ozelligi tamamlandiginda eklenebilir."
+
+ effect_random_bypass: "Rastgele Baypas"
+ effect_every_bypass: "Her Baypas"
+ any_bypass_trigger: "Herhangi Bir Baypas"
+ count_bypass_trigger: "Baypas Sayisi$CONDITIONS$ $IS_NOT$ $COMPARATOR$ $NUM|Y$"
+ count_bypass_all_trigger: "$IS_ALL_NOT$ Baypaslar asagidaki kosullari karsilar"
+
+ effect_random_astral_rift: "Rastgele Astral Yarik"
+ effect_every_astral_rift: "Her Astral Yarik"
+ any_astral_rift_trigger: "Herhangi bir Astral Yarik"
+ count_astral_rift_trigger: "Astral Yarik Sayisi$CONDITIONS$ $IS_NOT$ $COMPARATOR$ $NUM|Y$"
+ count_astral_rift_all_trigger: "$IS_ALL_NOT$ Astral Rift asagidaki kosullari karsiliyor"
+
+ r_continuum: "Sureklilik"
+ r_continuum_desc: "Boyut disi bir zamanlama mekanizmasinin altin cekirdegi olan bu olaganustu cihaz, zamani sanki baska bir disliymis gibi manipule etme yetenegine sahiptir."
+
+ r_eternal_throne: "Ebedi Taht"
+ r_eternal_throne_desc: "Sonsuz yasami bagislayabilecek boyut disi bir liman. Onun etkisinden etkilenenler korkudan, meraktan ve sonuctan arinmis bir gerceklikte yasarlar."
+ eternal_throne_active_effect_tt: "Butun liderler olumsuzdur."
+ eternal_throne_modifier: "Astral Uyumlama"
+
+##############
+# Situations #
+##############
+
+ situation_crystal_sphere_desc: "Gizemli bir nesne ortaya cikti. Uzay ve zaman arasindaki yariklara dair arastirmamizin birinin ya da bir seyin dikkatini cektigine inaniyoruz."
+ rift_sphere_missing: "Arastirmamizi dogru bir sekilde surdurmek icin gerekli §Y$tech_rift_sphere$§! teknolojisine sahip degiliz."
+ formless_seal_defeat_all_fleets: "Formsuzlarin [Root.Target.GetName] sistemini duzgun bir sekilde muhurlemesi icin son istilacilari ortadan kaldirmaliyiz."
+ galactic_object: "Sistem"
+
+ situation_destroy_crystal_sphere: "Kristal Kureyi Yok Et"
+ situation_destroy_crystal_sphere_type: "$situation_destroy_crystal_sphere$"
+ situation_destroy_crystal_sphere_desc: "$situation_crystal_sphere_desc$"
+ situation_destroy_crystal_sphere_monthly_change_tooltip: "$situation_monthly_change_tooltip_approaches_dependent$"
+ situation_destroy_crystal_sphere_mechanical: "Mekanik Yaklasim"
+ approach_situation_destroy_crystal_sphere_mechanical_tt: "Muhendislerimiz, kontrollu bir dizi patlayiciyi patlatirsak, kristal kureyi tamamen parcalayacak bir rezonans frekansina ulasacagimiza inaniyor."
+ situation_destroy_crystal_sphere_astral: "Astral Yaklasim"
+ approach_situation_destroy_crystal_sphere_astral_tt: "Astral iplik, bu cihazin kristal yapisi icinde kayarak onu iceriden zayiflatabilir."
+ destroy_mechanical_agitation: "Mekanik Yaklasim"
+ destroy_astral_method: "Astral Yaklasim"
+
+ finisher_effects_destroy: "Bu cihazi yok etmeyi basarirsak, onu olusturan malzemelerden yararlanirken ayni zamanda imparatorlugumuzun daha fazla tehlikeye girmesini onleyebilecegiz."
+
+ situation_study_crystal_sphere: "Kristal Kureyi Inceleyin"
+ situation_study_crystal_sphere_type: "Kristal Kureyi Incele"
+ situation_study_crystal_sphere_desc: "$situation_crystal_sphere_desc$"
+ situation_study_crystal_sphere_monthly_change_tooltip: "$situation_monthly_change_tooltip_approaches_dependent$"
+ situation_study_crystal_sphere_observe: "Gozlemleyin ve Raporlayin"
+ approach_situation_study_crystal_sphere_observe_tt: "Cihaz yavas yavas kendini hizaliyor gibi gorunuyor. Zamanla amacina ulasacagina inaniyoruz."
+ situation_study_crystal_sphere_mundane: "Siradan Yontem"
+ approach_situation_study_crystal_sphere_mundane_tt: "Bu cihazin potansiyelini aciga cikarmak icin yeterince bilimsel arastirma yaparsak, aktivasyonunu hizlandirabilecegimize inaniyoruz."
+ situation_study_crystal_sphere_astral: "Astral Yontem"
+ approach_situation_study_crystal_sphere_astral_tt: "Astral iplik cihazi uyariyor gibi gorunuyor. Ne kadar cok maruz birakirsak, aktivasyonu o kadar hizli olur."
+ study_observe_method: "Cihaz kasitli bir sekilde yavas yavas kendini hizaliyor gibi gorunuyor. Zamanla amacina ulasacagina inaniyoruz."
+ study_mundane_method: "Bu cihazin potansiyelini aciga cikarmak icin yeterince bilimsel arastirma yaparsak, aktivasyonunu hizlandirabilecegimize inaniyoruz."
+ study_astral_method: "Astral iplik cihazi uyariyor gibi gorunuyor. Ne kadar cok maruz birakirsak, aktivasyonu o kadar hizli olur."
+ finisher_effects_study: "Bu cihazin hangi sirlari icerebileceginden emin degiliz.\n\nYapisini inceledikten sonra toplumumuzu daha da ileriye goturebilecegimiz konusunda temkinli bir iyimserlik icindeyiz."
+
+ situation_the_seal: "Muhur"
+ situation_the_seal_type: "Muhur"
+ situation_the_seal_desc: "Bilinmeyen bir gucun saldirisi altinda, su anda galaksinin merkezinde yasayan varliklar yardimimizi talep ediyor. Duserlerse akibetimizi bilmiyoruz."
+ situation_the_seal_monthly_change_tooltip: "$situation_monthly_change_tooltip_approaches_dependent$"
+ situation_the_seal_do_nothing: "Hicbir sey yapma"
+ approach_situation_the_seal_do_nothing_tt: "Burada ozel bir islem yapmayacagiz."
+ situation_the_seal_weave_astral_fabric: "Astral Kumas Dokuma"
+ approach_situation_the_seal_weave_astral_fabric_tt: "§G+%50§! §H$NAME_Formless_System$§! sistemindeki tum dost gemilerdeki Kalkan Isabet Puani."
+ situation_the_seal_pump_exotic_gases: "Egzotik Gazlari Pompalayin"
+ approach_situation_the_seal_pump_exotic_gases_tt: "§G+10%§! §H$NAME_Formless_System$§! sistemindeki tum dost gemiler icin Enerji Silahi Hasari."
+ finisher_effects_the_seal: "Bu varliklari kurtarmayi secersek neyle sonuclanacagindan emin degiliz."
+ the_seal_do_nothing_method: "Bu catismanin mudahale edilmeden devam etmesine izin verecegiz."
+ the_seal_weave_method: "Eger kurtarilan astral ipligimizi bu varliklara teslim edersek, bunu kalkanlarini guclendirmek icin kullanabilirler."
+ the_seal_pump_method: "Egzotik gazlar, bu tuhaf varolus balonunda etkileri artiriyor. Silahlarimizi gelistirmek icin kullanabiliriz."
+ the_seal_weave_astral_fabric_modifiers: "Eger kurtarilan astral ipligimizi bu varliklara teslim edersek, onlar da kendi korumalarini guclendirmek icin onun ozelliklerine iliskin derin bilgilerini kullanabilirler."
+ the_seal_pump_exotic_gases_modifier: "Egzotik gazlar, bu tuhaf varolus balonunda etkileri artiriyor. Silahlarimizi gelistirmek icin kullanabiliriz."
+ destroy_sphere_modifier: "Bu Boyutta Baris"
+ aberrant_fleet_spawn_countdown: "Bir sonraki Aberrant Filosu [this.days_before_spawn] tarihinde ortaya cikacak."
+
+ astral_situation.1.name: "Kristal Kure Yok Edildi"
+ astral_situation.1.desc: "Oldu.\n\nKristal Kure sayisiz isiltili taneciklere bolundu.\n\nHemen degerli malzeme lutfunu topladik. Temel unsurlari daha once karsilastigimiz hicbir seye benzemiyor.\n\nHalkimiz evimizin emniyetini ve guvenligini korumaya yonelik cesur karari kutluyor. Boyle bir cihazin sinirlarimiz icerisinde kalmasina izin vermek sorumsuzluk olurdu."
+
+ astral_situation.5.name: "Calisma Bitti"
+ astral_situation.5.desc: "Bu bir mesaj.\n\nImkansiz bir kristal agi icinde kodlanmis, bir dizi talimat vardi.\n\nMektubu takip ederek, kristal kurenin etrafina yazilan kosullari yeniden yaratmayi basardik. Gazlarin ve astral ipligin hassas bir sekilde duzenlenmesi kureyi 'harekete gecirmek' icin calisti.\n\nKisa bir sure sonra ortadan kayboldu. Onun yerine, daha once gordugumuz hicbir seye benzemeyen bir Astral Yarik ortaya cikti.\n\nVarligi, arastirmaya davet ediyor."
+
+ astral_planes.15.name: "Kristal Kure"
+ astral_planes.15.desc.default: "Garip bir nesne [Root.Capital.GetName].\n\nBizim §Y$tech_rift_sphere$§! teknolojimizi animsatan kristal bir kurenin yorungesine ulasti, bilinen hicbir yorungede hicbir uyari olmadan ortaya cikti.\n\n[Root.Capital.GetName]'e bu kadar yakin olan kure, insanlarimiz icin onemli bir tehlike olusturabilir.\n\nOte yandan, dogaya dair degerli bilgiler icermesi de oldukca muhtemeldir. boyutsal yolculuk."
+ astral_planes.15.desc.win: "[crystal_sphere_system.GetName].\n\nyorungesindeki garip bir nesnenin kontrolunu ele gecirdik. Bu, gelistirdigimiz ve diger boyutlari kesfetmemize olanak taniyan §Y$tech_rift_sphere$§! teknolojisine en cok benzeyen kristal kuresel bir nesnedir.\n\nImparatorlugumuz icin bilinmeyen onemli bir tehlike olusturabilir.\n\nDiger yandan, boyut yolculuguna iliskin bazi degerli bilgiler icerebilecegine inaniyoruz."
+ astral_planes.15.desc.win_delayed: "Astral Riftler uzerine yaptigimiz son arastirmalarin isiginda, [crystal_sphere_system.GetName]'deki kristalin kuresel nesnenin gelistirdigimiz §Y$tech_rift_sphere$§! teknolojisiyle pek cok benzerlik tasidigini kesfettik.\n\nImparatorlugumuz icin bilinmeyen onemli bir tehlike olusturabilir.\n\nDiger yandan, bunun boyut yolculuguna dair bazi degerli bilgiler icerebilecegine inaniyoruz."
+ astral_planes.15.a: "Calisin."
+ astral_planes.15.b: "Onu yok et."
+
+ astral_planes.30.name: "Garip Bir Kure"
+ astral_planes.30.desc: "[crystal_sphere_system.GetName].\n\nyorungesindeki garip bir nesnenin kontrolunu ele gecirdik. Amacindan veya kokeninden emin degiliz. Belki gelecekteki bazi arastirmalarla buna nasil yaklasacagimiz konusunda fikir sahibi olabiliriz."
+ astral_planes.30.a: "Biz buna dikkat edecegiz."
+
+###########
+# Systems #
+###########
+
+ pc_rift_star: "Astral Yara"
+ pc_rift_star_desc: "Bu sistemdeki gok cisimleri bir yildizin yerine eski bir Astral Yarik'in yorungesinde donuyor."
+ sc_rift_star: "$pc_rift_star$"
+ sc_rift_star_desc: "$sc_rift_star$"
+
+ formless_system_initializer_NAME: "azilash Sistemi"
+ formless_system_initializer_DESC: "Bicimsizlerin anavatani, buraya bilinmeyen yollarla demir atmis durumda."
+ NAME_Formless_System_Rift: "Antik Yarik"
+ NAME_Formless_System: "azilas"
+ NAME_FORMLESS_SYSTEM_GAS_GIANT: "evet"
+ NAME_FORMLESS_SYSTEM_GAIA: "zeya"
+ NAME_Formless_System_Strange_Wormhole: "Garip Solucan Deligi"
+
+ MESSAGE_RANDOM_POP_SETTLED_TITLE: "Yeni Bir Baslangic"
+ MESSAGE_RANDOM_POP_SETTLED: "Baska bir boyuttan yeni turler [this.GetName]'a yerlesti."
+
+######################################
+# Formless System Countries & Fleets #
+######################################
+
+ NAME_Extradimensional_Scout: "Ekstra Boyutlu Izci"
+ NAME_Extradimensional_Scouts: "Ekstra Boyutlu Izciler"
+
+ NAME_Formless: "Bicimsiz"
+ NAME_Formless_Anchor: "Ekstra Boyutlu Capa"
+
+ NAME_Formless_Aberrant_Invader_Battleship: "Ekstra Boyutlu Istilaci Savas Gemisi"
+ NAME_Formless_Aberrant_Invader_Cruiser: "Ekstra Boyutlu Istilaci Kruvazoru"
+ NAME_Formless_Aberrant_Invaders: "Ekstra Boyutlu Istilacilar"
+ NAME_Formless_Cruiser: "Ekstra Boyutlu Kruvazor"
+ NAME_Formless_Defense: "Bicimsiz Savunma Filosu"
+
+ NAME_Extradimensional_Defenders: "Ekstra Boyutlu Savunuculari"
+ NAME_Extradimensional_Defender: "Ekstra Boyutlu Savunmaci"
+
+############
+# Deposits #
+############
+
+ d_astral_threads_deposit_1: "£astral_threads£ §Y+1§!"
+ d_astral_threads_deposit_2: "£astral_threads£ §Y+2§!"
+ d_astral_threads_deposit_3: "£astral_threads£ §Y+3§!"
+ d_crystal_rift: "£unity£ §Y+10§! ve £physics£ §Y+10§!"
+ d_physics_25: "£physics£ +25"
+ d_engineering_25: "£engineering£ +25"
+ d_society_25: "£society£ +25"
+
+ d_hab_astral_threads_1: "Astral Konu Depozitosu"
+ d_hab_astral_threads_1_desc: "Bu $habitat_complex$, somurulebilir bir Astral Threads yataginin yakininda insa edilmistir."
+ d_hab_astral_threads_2: "$d_hab_astral_threads_1$"
+ d_hab_astral_threads_2_desc: "$d_hab_astral_threads_1_desc$"
+ d_hab_astral_threads_3: "$d_hab_astral_threads_1$"
+ d_hab_astral_threads_3_desc: "$d_hab_astral_threads_1_desc$"
+
+###############################
+# Formless System Event Chain #
+###############################
+
+ formless_country_modifier: "$NAME_Formless$"
+
+ STRANGE_WORMHOLE: "Garip Solucan Deligi"
+ STRANGE_WORMHOLE_DESC: "Bu sistem $DEST|Y$'ye bagli bir §Y$STRANGE_WORMHOLE$§! iceriyor"
+ STRANGE_WORMHOLE_DESC_UNEXPLORED: "Bu sistem bir §Rkesfedilmemis§! §Y$STRANGE_WORMHOLE$§! iceriyor"
+ STRANGE_WORMHOLE_ACCESS_DENIED: "$TRIGGER_FAIL$§RDisaridan bir guc girisimizi engelliyor.§!"
+ BYPASS_STRANGE_WORMHOLE: "$STRANGE_WORMHOLE$"
+ BYPASS_NAME_STRANGE_WORMHOLE: "$SYSTEM$ $STRANGE_WORMHOLE$"
+ BYPASS_DESC_STRANGE_WORMHOLE: "Daha once hic bu tur bir solucan deligi gormemistik."
+ BYPASS_DESC_UNKNOWN_STRANGE_WORMHOLE: "$BYPASS_DESC_STRANGE_WORMHOLE$"
+ ENTRY_BYPASS_STARLIT_STRANGE_WORMHOLE: "$BYPASS_TYPE$"
+ EXIT_BYPASS_STARLIT_STRANGE_WORMHOLE: "$BYPASS_TYPE$"
+ ENTRY_BYPASS_STRANGE_WORMHOLE: "$BYPASS_TYPE$"
+ EXIT_BYPASS_STRANGE_WORMHOLE: "$BYPASS_TYPE$"
+
+ astral_planes.45.name: "$STRANGE_WORMHOLE$"
+ astral_planes.45.desc.event_chain_owner: "§HKristal Yarik§! yakininda, §H[From.GetName]§!.\n\n'de anormal bir solucan deligi ortaya cikti. Bunun yalnizca Formsuzlar tarafindan onlara yardim getirmek icin acilan bir kapi oldugunu varsayabiliriz. Karsi taraftaki sistemin baska bir yerden bizim boyutumuza cekildigini tespit ediyoruz.\n\nBuraya girmeyi secersek en guclu filolarimizi hazirlamaliyiz."
+ astral_planes.45.desc.locked: "Anormal bir solucan deligi kesfettik. Gemilerimiz ne kadar yaklasmaya calisirsa calissin bilinmeyen bir guc tarafindan geri puskurtuluyoruz. §H[From.GetName]§! sisteminde cok tuhaf seyler oluyor."
+ astral_planes.45.desc.unlocked: "§H[From.GetName]§!'de anormal bir solucan deligi kesfettik. Sensorler bunun galaksinin merkezine giden dogrudan bir yol oldugunu tespit etti. Bu nasil mumkun olabilir?"
+
+ astral_planes.50.name: "$STRANGE_WORMHOLE$"
+ astral_planes.50.desc: "§H[crystal_sphere_system.GetName]§! sisteminde kesfettigimiz anormal solucan deligi cilginca dalgalaniyor. Sensorler bunun galaksinin merkezine giden dogrudan bir yol oldugunu tespit ediyor.\n\nBu nasil mumkun olabilir?"
+
+ astral_planes.3000: "Neredeyiz?"
+ astral_planes.3000.desc: "Bu solucan deliginin diger tarafi bizi... galaksinin merkezine goturmus gibi gorunuyor?\n\nBirakin butun bir sistemi, burada var olmamiz bile mumkun olmamali. Belki de boyutsal bir manipulasyon soz konusudur?\n\nBilinmeyen bir varliktan iletimler aldigimiz icin arastirmak icin cok az zamanimiz var."
+
+ astral_planes.3005.desc: "bu nedir... sana yardim etmeleri icin hangi aptallari getirdin, shadagon? ya da belki... bize yemek teklif ettin..."
+ astral_planes.3005.a: "Buraya av olarak mi getirildik?"
+
+ astral_planes.3015: "Haberciler"
+ astral_planes.3015.desc: "Filolarimiz bu yarigi koruyan garip gemileri yendi ama gorunen o ki yalniz degiller.\n\nBu sistemdeki yalniz gezegenin yakinindaki bir yapida yasayan varliklardan bir ileti aldik."
+
+ astral_planes.3020.desc: "daha fazlasi geliyor... bu yarigi kapatmaliyiz... geriye kalan tek sey biziz..."
+ astral_planes.3020.a: "Daha fazlasi mi geliyor?"
+
+ astral_planes.3050.desc: "geriye kalan tek sey biziz... yeniden insa etmeliyiz... zamana ihtiyacimiz var..."
+ astral_planes.3050.a: "§Ythis'i kullanabilir misiniz?§!"
+ astral_planes.3050.a.tt: "Eger buyuk miktarda astral iplik dagitsaydik, bu varliklar kesinlikle savunmalarini guclendirebilirlerdi."
+ number_formless_fleet_max_reached: "Bicimsizlerin filosu kalmadi."
+ astral_planes.3050.b: "Bosver."
+
+ astral_planes.3070.desc: "sonunda... tahttan cekilme... zincirlerimiz kirildi... yukselisimize bakin... onlarin gizlediklerini bulacagiz..."
+ astral_planes.3070.a: "Gitmeliyiz."
+ astral_planes.3070.a.tt: "Bicimsiz olarak bilinen varliklar, baska boyuttan gelen saldirganlar tarafindan yok edildi. $NAME_Formless_System$ sistemine giden portal muhurlendi."
+
+ astral_planes.3100.desc: "§HSurekli bir akis halinde, bu varligin gorunur formu bu gerceklik ile digeri arasinda gecis yapar. Sesleri, ayni anda birden fazla varlik adina konusuyormuscasina, uyumlu bir kalabalik gibi cinliyor.§!\n\n... oldu... muhur vuruldu... cocuklarimiz burayi bir daha asla bulamayacaklar..."
+ astral_planes.3100.a: "Sen nesin?"
+ astral_planes.3100.a.desc: "bizi tanirsin... yariklarin otesindeyiz... ve yariklarin... gordugun..."
+ astral_planes.3100.b: "Neden buradasin?"
+ astral_planes.3100.b.desc: "cocuklarimiz... kirik cocuklar... bizi avliyorlar... tahti ariyorlar... biz onu sakliyoruz..."
+ astral_planes.3100.c: "Bu "Taht" nedir?"
+ astral_planes.3100.c.desc: "sonsuzlugumuz... anilarimiz... kansak... kalptir... artik guvende... tesekkur ederiz..."
+ astral_planes.3100.d: "§YBizim emrimizde hizmet ederseniz hâlâ yasayabilirsiniz.§!"
+ formless_subjugation_path_success_tt: "§Y$NAME_Formless$§!, §Y[This.GetName]§! altinda §Y$preset_luminarium$§! olarak konu haline gelir."
+ astral_planes.3100.e: "§RBahsettiginiz bu "Taht"i bize verin.§!"
+ astral_planes.3100.f: "Birlikte calisalim."
+ astral_planes.3101.desc: "bu ongorulmustu... size hizmet edecegiz... bu bizim kaderimiz..."
+ astral_planes.3102.desc.fail: "seni yanlis degerlendirdik... buyuk uzuntu... bitsin..."
+ astral_planes.3102.desc: "sonsuz tahti... almak senin degil...\n$astral_planes.3102.desc.fail$"
+ astral_planes.3102.a: "Oyle olsun."
+
+ astral_planes.3110.desc: "minnettarlik... guvenlik... odul..."
+ astral_planes.3110.a: "§Ypower§!'e ihtiyacimiz var."
+ astral_planes.3110.a.tt: "Kontrolunuz altinda Formsuz bir filo saglar."
+ astral_planes.3110.b: "§Ybilginize§! ihtiyacimiz var."
+ astral_planes.3110.b.tt: "Rastgele bir fizik teknolojisi verir."
+ astral_planes.3110.c: "§Yfabric§!'e ihtiyacimiz var."
+ astral_planes.3110.d: "Bize kimi gonderdin?"
+ astral_planes.3110.d.desc: "§Y$NAME_Formless_leader$§!... ebedi tahtin mimari...\n\nbinlerce yil boyunca yapimina harcanan odur...\n\nbizi tek vucut olarak baglayacak bir alet... narin ve sonsuza kadar...\n\nsize hizmet etmek icin en uygun olan...\n\ndaha akillisi kalmadi..."
+ astral_planes.3110.e: ""Davetsiz" kimlerdir?"
+ astral_planes.3110.f: ""Anormal"ler kimlerdir?"
+ astral_planes.3110.g: ""Siddetliler" kimlerdir?"
+ astral_planes.3110.h: "§Y$NAME_Formless_leader$§! dustu."
+ astral_planes.3110.h.desc: "pismanlik...\n\nhenuz ongorulmus...\n\nkader...\n\nyas tutma..."
+
+ astral_planes.3114.desc.unbidden: "Sabanas... parcalanmis akraba... her zaman ac...\n\nacgozlulugumuz... cogaldi...\n\ngunahlar gun isigina cikti...\n\nbuyuk bir utanc..."
+ astral_planes.3114.desc.aberrant: "dagaal... umursamaz... ofkeyle dolu...\n\ngazabimiz... acikca...\n\nonlarin catismalari asla bitmeyecek..."
+ astral_planes.3114.desc.vehement: "onzai... tahti arayanlar...\n\nbuyuk kiskanclik...\n\nunutulmus konseptimiz..."
+ astral_planes.3114.a: "Bir zayifliklari var mi?"
+ astral_planes.3114.b: "Baska bir sey sormak istiyoruz."
+
+ astral_planes.3115.desc.common: "yollari biliyoruz... bu bir... frekans meselesi...?\n\ndilinizde kelime yok...\n\nbizim... astral malzemeye ihtiyacimiz var..."
+ astral_planes.3115.desc.unbidden: "onlarin acgozlulugu mahvoldu...\n\n$astral_planes.3115.desc.common$"
+ astral_planes.3115.desc.aberrant: "onlarin gazabi odaklanmamistir...\n\n$astral_planes.3115.desc.common$"
+ astral_planes.3115.desc.vehement: "arzulari aptalca...\n\n$astral_planes.3115.desc.common$"
+ astral_planes.3115.a: "Biz saglayabiliriz."
+
+ astral_planes.3116.desc: "tamamdir... uyumlamaniz tamamlandi..."
+
+ secret_of_the_unbidden_modifier: "Davetsiz Olanin Sirlari"
+ pacification_of_the_aberrant_modifier: "Aberrant'in pasiflestirilmesi"
+ folly_of_the_vehement_modifier: "Siddetin Cilginligi"
+
+ astral_planes.3121.desc: "§Y$NAME_Formless_leader$§! shadagon... nasilsin buradasin...\n\nharika bir ziyafet olacaksin...\n\ngel ve bize karsi kir..."
+ astral_planes.3122.desc: "isimiz bitmedi... §Y$NAME_Formless_leader$§! shadagon...\n\nakrabanizi kurtardiniz... ama aptalca takip ediyorsunuz... kibir...\n\nhiddete tanik olun... sonra unutulus..."
+ astral_planes.3123.desc: "mimar... §Y$NAME_Formless_leader$§! shadagon'un...\n\nbiz sizi tuketecegiz... zihninizi birlestirecegiz...\n\ntahtin sirlarini... sundugunuz harika bir hediye...\n\nsimdi bize katilin... sizi onurlandiracagiz..."
+
+ alert_formless_reward_available_title: "Bicimsiz Hediye"
+ alert_formless_reward_available_instant: "Bicimsizler bize bir odul teklif etti."
+ ALERT_FORMLESS_REWARD_AVAILABLE_DETAIL: "Galaksimizin merkezindeki varliklar yardimlarimiz icin minnettarlar ve zaman zaman bize hediyeler gonderme sozu verdiler."
+
+ NAME_Formless_leader: "zadigal"
+ formless_leader_desc: "Formsuzlar'in son liderlerinden biri olan bu ekstra boyutlu varlik, cogu turun omrunden daha uzun sure filolara komuta etti."
+ formless_leader_catch_phrase: "sukran... kabul..."
+
+ astral_planes.3155.name: "Bicimsizlere Karsi Savas"
+ astral_planes.3155.desc: "Bicimsizlere karsi saldirgan kampanyamiz [this.GetName]'nin kendilerine tahsis edilen filolari terk etmesine ve saflarina yeniden katilmasina neden oldu."
+ astral_planes.3155.a: "Cok iyi."
+
+ astral_planes.3165.name: "Bicimsiz Yok Edilmis"
+ astral_planes.3165.desc: "[event_target:formless_system.GetName]'de kalan son Formsuz'u basariyla yok ettik.\n\nGeriye kalan tek sey gizemli bir cihaz. Mucizevi yenileyici ozelliklerini aktive etmek icin kisinin [this.species.GetHandNamePlural]'yi onun uzerine yerlestirmesi yeterlidir. Cihaz, astral planlara giden bir tur kanal gorevi goruyor ve inanilmaz miktarda ekstra boyutlu malzeme, icinden serbestce akiyor."
+
+ astral_planes.3170.desc: "seni taniyor olsak da...\nbizim tanisma zamanimiz degil..."
+
+ pm_formless_haven: "Bicimsiz Cennet"
+ pm_formless_haven_desc: "Bicimsiz olarak bilinen varliklarin son kalesi. Diger boyutlu turler zaman zaman onlarin korumasi altinda buraya yerlesecek."
+ pm_formless_haven_tt: "Bu gezegendeki baska bir turden §Y500§! £pop£ §HPops§! dogar"
+
+ preset_luminarium: "Aydinlatma"
+ preset_luminarium_desc: "Luminarium, Ebedi Taht'in sahibi tarafindan olusturulan bir konu turudur. Bu koltuga sahip cikanlar, boyutlara yayilan imparatorlugu o zamandan beri harabeye donen Formsuzlar uzerinde nufuz sahibidir."
+ preset_luminarium_flavor_desc: "$preset_luminarium_desc$"
+ modifiers_eternal_throne: "$preset_luminarium$"
+ eternal_throne_conditions: "$MODIFIER$"
+ not_allowed_for_luminarium: "$TRIGGER_FAIL$§Y$preset_luminarium$§! on ayarina izin verilmez."
+
+##############
+# Skin Types #
+##############
+
+ SKIN_DEF: "cilt"
+ SKIN_FUR: "kurk"
+ SKIN_SPINES: "dikenler"
+ SKIN_SCALES: "terazi"
+ SKIN_FEATHERS: "tuyler"
+ SKIN_EXOSKELETON: "dis iskelet"
+ SKIN_MANTLE: "manto"
+ SKIN_SHELL: "kabuk"
+ SKIN_MEMBRANE: "membran"
+ SKIN_EPIDERMIS: "epidermis"
+ SKIN_FRONDS: "yapraklar"
+ SKIN_VINES: "sarmasiklar"
+ SKIN_ROOTS: "kokler"
+ SKIN_FLESH: "et"
+ SKIN_LIFE_SUPPORT: "yasam destek sistemi"
+ SKIN_BONES: "kemikler"
+ SKIN_BLUBBER: "aglayan"
+ SKIN_GANGRENE: "kangren"
+ SKIN_GEODES: "jeotlar"
+ SKIN_EXTERIOR: "dis"
+ SKIN_ABSTRACT: "yuzey"
+
+ ###########
+ # Agendas #
+ ###########
+
+ council_agenda_agenda_dark_matter_breakthrough_name: "Karanlik Madde Atilimi"
+ council_agenda_agenda_dark_matter_breakthrough_desc: "Karanlik Maddenin manipulasyonunda henuz tam olarak kesfetmedigimiz guclu uygulamalar var."
+ council_agenda_agenda_dark_matter_breakthrough_init_effect_desc: "§RKilitler §Y$civic_dark_consortium$§! civic'in yeniden duzenlenmesini engeller.§!"
+ council_agenda_agenda_dark_matter_breakthrough_effect_desc: "Rastgele bir £sr_dark_matter£ Karanlik Madde Teknolojisi icin bir arastirma seceneginin kilidini acar."
+ agenda_dark_matter_breakthrough_techs_obsolete: "$TRIGGER_FAIL$ Karanlik Madde zaten tum sirlarini aciga cikardi."
+ civic_dark_consortium_locked: "$council_agenda_agenda_dark_matter_breakthrough_name$ basladi"
+
+########################
+# Anomalies & Projects #
+########################
+
+ ASTRAL_SCAR_CAT: "$pc_astral_scar$"
+ anomaly_astral_scar_desc: "Uzay ve zamanda anormal bir yarik kesfettik. Yaklastikca, bilinen fiziksel gorelilik yasalarinin etkisi o kadar azaliyor.\n\nBu olguyu incelemek, evrenin mekanigine iliskin bilimsel anlayisimizi pekâlâ daha yuksek bir duzeye tasiyabilir."
+ astral_planes.6000.name: "$pc_astral_scar$"
+ astral_planes.6000.desc: "§Y$pc_astral_scar$§! ile ilgili analizimizi §Y[FromFrom.System.GetName]§!.\n\n'de tamamladik. Baska bir yerden evrenimize malzeme sizdiriyor. Yarik cevresinde madde korunmuyor; en azindan olcebildigimiz hicbir sekilde. Nispeten kucuk bir olcekte olsa da, yarik bir sekilde evrenimizin genel kutlesini artiriyor.\n\nBu fenomeni arastirmak, aciklanmayan bu enerji kaynaginin daha iyi anlasilmasini saglamalidir."
+ ASTRAL_SCAR_PROJECT: "$pc_astral_scar$"
+ ASTRAL_SCAR_PROJECT_DESC: "Uzay ve zamanda anormal bir yarik kesfettik. Essiz ozelliklerini arastirmak degerli bilimsel bilgiler saglamalidir."
+ astral_planes.6001.name: "$pc_astral_scar$"
+ astral_planes.6001.desc: "§Y[FromFromFrom.System.GetName]§! sisteminde bizimkinin otesinde baska bir evrenin varligini dogruladik.\n\nYariklik sayesinde, onun fiziksel boyutlari kendi evrenimiz uzerinde muazzam bir baski olusturuyor ve bunun sonucunda kucuk ama istikrarli bir malzeme akisi olusuyor. Uzun vadeli etkileri henuz anlasilamadi ancak bu arada kozmik akintiyi analiz etmeye devam etmeliyiz."
+ astral_planes.6001.a: "Arkasinda hangi harikalar yatabilir?"
+
+ ASTRAL_SCAR_INSTABILITY: "$pc_astral_scar$ Kararsizlik"
+ ASTRAL_SCAR_INSTABILITY_DESC: "Kararsiz kutlecekimsel anormallikler [From.System.GetName]'deki §Y$pc_astral_scar$§!'den disari siziyor ve siddetli bir sekilde patlamadan once yakindaki uzayda seyahat eden yavas hareket eden tekillikler olarak kendini gosteriyor. Bu sistemden gecen gemiler bunlardan kacinabilir ancak bunu yapmak icin daha dikkatli seyahat etmeleri gerekir.\n\nBu durumu daha fazla arastirmak, boyutsal acikligi yeniden stabilize etmenin bir yolunu ortaya cikarabilir."
+ instable_astral_scar_modifier: "$ASTRAL_SCAR_INSTABILITY$"
+ astral_planes.6006.name: "Zamanda (ve Uzayda) Bir Dikis"
+ astral_planes.6006.desc: "Dikkatli bir analizden sonra, [From.System.GetName]'deki §Y$pc_astral_scar$§!'nin tehlikeli derecede dengesiz oldugunu ve bu sistemde daha fazla yercekimsel tekilliklerin olusmasini onlemek icin acil mudahale gerektirdigini dogruladik.\n\n§Y$astral_threads$§!'nin guclu firlatilmasi, yara izini 'dikmek' icin yeniden yonlendirilebilir ve yeniden kullanilabilir. Bu, uzay-zamandaki yirtigi onaracak ve muhtemelen geride onemli miktarda astral madde birakacaktir.\n\nAlternatif olarak, yara izini genisletmek amaciyla agir miktarda yonetmelik gonderebiliriz. Bunun ayni zamanda diger tarafta ne olabilecegine dair daha fazla arastirmaya olanak saglayacagini dusunuyoruz."
+ astral_planes.6006.a: "Kapat onu."
+ astral_planes.6006.b: "Ufleyerek ac."
+ astral_planes.6007.name: "Kozmik Yara"
+ astral_planes.6007.desc: "Yirtik dokusunun dikkatli bir sekilde islenmesinden sonra, §Y$pc_astral_scar$§!'yi [From.System.GetName]'ye tamamen kapatmayi basardik. O zamandan bu yana yercekimsel anormallikler durdu ve bu surecte onemli miktarda §Y$astral_threads$§! elde ettik.\n\nDiger tarafta ne varsa artik bizim icin tehlike olusturmayacak."
+ astral_planes.6008.name: "$astral_planes.6007.name$"
+ astral_planes.6008.desc: "§Y$pc_astral_scar$§!'nin [From.System.GetName]'deki cekirdegine gonderdigimiz yonetmelik, uzay ve zamandaki kivrimlari genisletti. Bir zamanlar kozmik dokuda kucuk bir yirtigin oldugu yerde, simdi kesfedebilecegimiz daha buyuk bir yarik var.\n\nOrtaya cikan stabilite, kutlecekimsel anormalliklerin azalmasina neden oldu ve biz bunun otesinde ne oldugunu kesfetmeye haziriz."
+ astral_planes.6009.name: "Astral Cokus"
+ astral_planes.6009.desc: "[FromFromFromFrom.System.GetName]'deki §Y$pc_astral_scar$§! iceriye dogru cokerek yakindaki sisteme onemli miktarda $astral_threads$ firlatti. Bir zamanlar kozmik dokuda kucuk bir yirtigin oldugu yerde artik bosluk var.\n\nDiger taraftaki gerceklik ne olursa olsun artik bizim icin tehlike olusturmayacak."
+
+ GREATEST_SHOW_CAT: "Parlak Nesne Algilandi"
+ anomaly_greatest_show_desc: "§Y[from.System.GetName]§!.\n\n'deki bir asteroit uzerinde parlak bir sekilde aydinlatilmis bir nesne tespit edildi. Son derece gelismis malzemelerden yapilmis olan bu nesne, tum frekanslarda sabit bir radyo dalgasi akisi yayinliyor. Tarayicilarimiz, icinde herhangi bir patlayici veya ucucu bilesik bulunmadigini gosteriyor. Yaklasmak ve daha fazla calismak guvenli gorunuyor."
+ astral_planes.6010.name: "Coklu Evrendeki En Buyuk Gosteri"
+ astral_planes.6010.desc: "Bu asteroit uzerinde kesfettigimiz parlak isikli nesne bir reklamdir.\n\nBu devasa goruntu, uzerine monte edildigi asteroitin ic kismini kaplayan mekanik bir altyapi tarafindan desteklenmektedir. Asteroitin kendisi anormal bir sekilde uzayda bir noktada asili duruyor ve yakindaki herhangi bir nesnenin yercekimsel cekiminden etkilenmiyor.\n\nReklamin kendisi "Coklu Evrendeki En Buyuk Gosteri" olarak adlandirdigi seye gonderme yapiyor. Cazibe noktasina dogrudan ulasim icin enerji kredilerini kabul eden bir terminal var."
+ astral_planes.6010.a: "Ucreti ode."
+ astral_planes.6010.b: "Isareti kendi kullanimimiz icin yeniden kullanin."
+ astral_planes.6010.c: "Hurda malzeme icin yapisini bozun."
+ astral_planes.6011.name: "Bir Yarik Ortaya Cikiyor"
+ astral_planes.6011.desc: "Odememizi isleme aldiktan sonra asteroitin icindeki makineler canlanmaya basladi. Delici bir mavi isik akisi, uzay ve zamanin dokusunu titizlikle ayirarak disari dogru firladi. Calismasi bittiginde asteroit ortadan kayboldu ve onun yerine Astral Rift kaldi."
+ astral_planes.6011.a: "Etkileyici."
+ astral_planes.6012.name: "Etkili Reklamcilik"
+ astral_planes.6012.desc: "Anormal reklami, [fromfrom.GetName] adresindeki kendi yerel isletmelerimize yonelik bir onayla degistirdik. Odeme terminali dikkatlice sokuldu ve icindeki kucuk bir enerji kredisi onbellegi ortaya cikti."
+ astral_planes.6012.a: "Ne kadar girisimci."
+ astral_planes.6013.name: "Karmasik Tabela"
+ astral_planes.6013.desc: "Asteroitin ic mekanizmalarindaki teknoloji, baslangicta suphelenilenden daha gelismisti. Bu nedenle, kurtarilmasi bizi onemli bir degerle odullendirdi. Anormal miktarda §Y$astral_threads$§! dahil olmak uzere cesitli nadir malzemeler ortaya cikardik. Ici bos asteroit, uzayi ve zamani bir sekilde manipule etmek icin tasarlanmis olmali."
+ astral_planes.6013.a: "Bunlari iyi degerlendirecegiz."
+
+ BLACK_HOLE_INSTABLE_CAT: "$sc_black_hole$ Kararsizlik"
+ anomaly_black_hole_instable_desc: "Tarayicilarimiz, [from.System.GetName] sistemindeki kara deligin beklenen fiziksel ozelliklerinden onemli sapmalar tespit etti. Yercekimi kuvvetleri tahmin edilemez, bu da uzayda bir noktadan digerine gozle gorulur zamansal tutarsizliklara neden olur."
+ astral_planes.6020.name: "Kara Delik Kararsizligi"
+ astral_planes.6020.desc: "[from.System.GetName]'daki kara delik tarafindan salinan parcaciklarin bazilari aslinda §Y$astral_threads$§!'dir. Bu, zamanin bir noktasinda Astral Yara izinin kendi tekilligine cekildigi ve simdi yavas yavas disari atildigi anlamina gelir. Boyle bir olayin daha once imkansiz oldugu dusunuluyordu.\n\nYara izini cikarmanin ve yuksek konsantrasyonlu bir §Y$astral_threads$§! akisini tekillige yonlendirerek bu sistemin alanini yeniden stabilize etmenin bir yolu olabilir.\n\nAncak, baska bir eylemde bulunmamak, kozmik dokuyu guvenli bir mesafeden toplamaya devam etmemize izin vermez."
+ astral_planes.6020.a: "Astral materyali tekillige enjekte edin."
+ astral_planes.6020.b: "Ipligi guvenli bir mesafeden toplayin."
+ astral_planes.6021.name: "Bir Yarik Ortaya Cikiyor"
+ astral_planes.6021.desc: "§Y$astral_threads$§!'nin tekillige enjeksiyonu, kara deligin cekim kuvvetinden ekstra boyutlu parcaciklarin akmasi nedeniyle ani ve siddetli bir reaksiyona neden oldu. Bu parcaciklar artik kendi yercekimi kuyusu icinde asili duran bir $astral_rift$ seklinde birlesti.\n\nBu goksel anomalinin ilk etapta tekillik tarafindan nasil emildigi bilinmiyor, ancak artik en azindan diger tarafta ne oldugunu arastirabiliriz."
+ astral_planes.6022.name: "Bir Yara Doguyor"
+ astral_planes.6022.desc: "[from.System.GetName]'daki kara delik, gecici olarak kendi tekilligi tarafindan emilen $pc_astral_scar$'yi onemli miktarda hapsolmus astral malzemeyle birlikte disari atti.\n\nKara deligin cekim kuvvetleri o zamandan beri normallesti."
+
+ astral_planes.6030.name: "Astralnomik Marvel"
+ astralnomical_interest_modifier: "Astralnomik Ilgi"
+ astralnomical_interest_tt: "Her Kole Olmayan £pop£ §HOrganik Pop§! ayda 1 £physics_research£ §YFizik Arastirmasi§! uretir."
+ astral_planes.6030.desc.common_1: "[this.GetName]'daki koloniciler,"
+ astral_planes.6030.desc.common_2: "gezegenin guney yarimkuresinden gokyuzunde gorulebilir. Kokenlerinin yani sira ne gibi tehlikeler ve firsatlar sunabilecegi konusunda yaygin spekulasyonlar mevcut.\n\n[owner.GetName]'nin dort bir yanindan amator gokbilimciler onu kendi gozleriyle gormek icin gezegene akin etti."
+ astral_planes.6030.desc.rift: "$astral_planes.6030.desc.common_1$ $astral_rift$ $astral_planes.6030.desc.common_2$"
+ astral_planes.6030.desc.scar: "$astral_planes.6030.desc.common_1$ $pc_astral_scar$ $astral_planes.6030.desc.common_2$"
+
+ astral_planes.6035.name: "Catisan Vizyonlar"
+ astral_planes.6035.tt: "Koloni 5 $r_stability$ kaybeder"
+ conflicting_visions: "$astral_planes.6035.name$"
+ astral_planes.6035.desc.common_1: "Yerele duyulan hayranlik"
+ astral_planes.6035.desc.common_2: "[this.GetName]'da fanatik oldu. Bircogu bizim dunyamizin otesinde bir dunyanin hayallerini deneyimlediklerini bildiriyor.\n\nBir grup sunu iddia ediyor:"
+ astral_planes.6035.desc.common_3: "mekanik bir tanrinin sonsuz dunyalar arasinda dengeyi korumak icin bir saati kurdugu, saat mekanizmali bir galaksinin merkezine goturur.\n\nTersine, digerleri vizyonlarinin aydinlanmanin anahtarini tutan siyah bir yildizi ortaya cikardigini soyluyor."
+ astral_planes.6035.desc.rift: "$astral_planes.6035.desc.common_1$ $astral_rift$ $astral_planes.6035.desc.common_2$ Yarik $astral_planes.6035.desc.common_3$"
+ astral_planes.6035.desc.scar: "$astral_planes.6035.desc.common_1$ $pc_astral_scar$ $astral_planes.6035.desc.common_2$ Yara izi $astral_planes.6035.desc.common_3$"
+
+ astral_planes.6040.name: "Bolmeyi Genisletme"
+ astral_planes.6040.tt: "Koloni 5 ila 10 arasinda kaybeder $r_stability$"
+ widening_divide_1: "$astral_planes.6040.name$"
+ widening_divide_2: "$widening_divide_1$"
+ widening_divide_3: "$widening_divide_1$"
+ widening_divide_4: "$widening_divide_1$"
+ widening_divide_5: "$widening_divide_1$"
+ widening_divide_6: "$widening_divide_1$"
+ astral_planes.6040.desc.common: "[this.GetName]'daki nufus arasindaki bolunme kotulesiyor. Somurgecilerin bildirdigi tuhaf goruntuler, sonunda siddet olaylarina yol acan siddetli tartismalari tetikledi. Yerel liderler resmi bir aciklama yapilmasi cagrisinda bulunuyor.\n\nNe kadar tuhaf gorunse de, bizden ya mekanik bir tanrinin ya da onlarin otesinde siyah bir yildizin varligina inanilirlik vermemiz isteniyor."
+ astral_planes.6040.desc.rift: "$astral_planes.6040.desc.common$ $astral_rift$."
+ astral_planes.6040.desc.scar: "$astral_planes.6040.desc.common$ $pc_astral_scar$."
+ astral_planes.6040.a: "Yasasin mekanik tanri."
+ astral_planes.6040.b: "Siyah yildiza baksinlar."
+ astral_planes.6040.c: "Hicbir vizyonun hicbir degeri yoktur."
+
+ astral_planes.6045.name: "Teorik Sonrasi Catisma"
+ astral_planes.6045.desc: "[this.GetName]!\n\n'deki felaket Nufusun yasadigi zit vizyonlar buyuk olcekli huzursuzluklarla sonuclandi. Rakip gruplar silaha sarildi ve yerel catismalar tum gezegende siddetli catismalara yol acti.\n\nBunun devam etmesine izin verilemez."
+ astral_planes.6045.a: "Cilginligi durdurun."
+
+ astral_planes.6050.name: "Astral Cosku"
+ astral_zeal_modifier: "Astral Cosku"
+ astral_zeal_modifier_tt: "§Y$astral_rift$§! tamamladiginizda az miktarda $r_unity$ kazanin."
+ astral_planes.6050.desc.common_1: "Bir vizyonla"
+ astral_planes.6050.desc.common_2: "inandirici hale getirildi, bu konuda tartisma"
+ astral_planes.6050.desc.common_3: "onemli olcude azaldi. Ayni zamanda halkin bu calismaya olan coskusu da hic bu kadar yuksek olmamisti."
+ astral_planes.6050.desc.mechgod: "saat isleyen tanri"
+ astral_planes.6050.desc.blackstar: "zihin genisleten siyah yildiz"
+ astral_planes.6050.desc.rift_mechgod: "$astral_planes.6050.desc.common_1$ $astral_planes.6050.desc.mechgod$ $astral_planes.6050.desc.common_2$ $astral_rift$ $astral_planes.6050.desc.common_3$"
+ astral_planes.6050.desc.rift_blackstar: "$astral_planes.6050.desc.common_1$ $astral_planes.6050.desc.blackstar$ $astral_planes.6050.desc.common_2$ $astral_rift$ $astral_planes.6050.desc.common_3$"
+ astral_planes.6050.desc.scar_mechgod: "$astral_planes.6050.desc.common_1$ $astral_planes.6050.desc.mechgod$ $astral_planes.6050.desc.common_2$ $pc_astral_scar$ $astral_planes.6050.desc.common_3$"
+ astral_planes.6050.desc.scar_blackstar: "$astral_planes.6050.desc.common_1$ $astral_planes.6050.desc.blackstar$ $astral_planes.6050.desc.common_2$ $pc_astral_scar$ $astral_planes.6050.desc.common_3$"
+
+ astral_planes.6055.name: "Tartisma Kisitlandi"
+ astral_aficionados_modifier: "Astral Meraklilari"
+ astral_planes.6055.desc.common: "[this.GetName] ile ilgili tuhaf vizyonlarin kamuya acik olarak tartisilmasi yasaklandi. Yasak konuyu acarken yakalanan herkese verilen agir cezalar, acik catismanin cesaretini kirdi.\n\nBircok somurgeci yeni arayislara yoneldi, ancak amator gokbilimcilerden olusan cekirdek bir grup, bu olayin katiksiz manzarasinin tadini cikarmaya devam ediyor."
+ astral_planes.6055.desc.rift: "$astral_planes.6055.desc.common$ $astral_rift$."
+ astral_planes.6055.desc.scar: "$astral_planes.6055.desc.common$ $pc_astral_scar$."
+ astral_planes.6055.a: "Makul bir onlem."
+
+ SPONTANEOUS_EXPLOSIONS_CAT: "Kendiliginden Patlamalar"
+ COLONIZATION_IMPOSSIBLE_UNDER_INVESTIGATION: "$TRIGGER_FAIL$§RGezegen arastiriliyor.§!"
+ anomaly_spontaneous_explosions_desc: "§Y[this.GetName]§! yuzeyinde kendiliginden patlamalar tespit ettik. Yorungede donen bir savas gemisi veya yuzeyde tespit edilebilir bir yasam olmadigindan, bu devasa patlamalarin nedeni bilinmiyor."
+ astral_planes.6060.name: "Ucucu Muhimmat"
+ astral_planes.6060.desc: "§Y[from.GetName]§!'nin yuzeyi kusurlu muhimmatlarla dolu, her biri patlarken gezegenden parcalar cikariyor.\n\nSilahlarin kendisi tanidik degil ve son derece degisken. Dahasi, patlayici desarjlarinin sekli, gezegen boyunca gomulu firlatma sahalari agini gosteriyor."
+ astral_planes.6060.a: "Daha fazla arastirin."
+
+ SPONTANEOUS_EXPLOSIONS: "$astral_planes.6060.name$"
+ SPONTANEOUS_EXPLOSIONS_DESC: "$astral_planes.6060.desc$"
+ astral_planes.6065.name: "$SPONTANEOUS_EXPLOSIONS$"
+ astral_planes.6065.desc: "Daha ileri analizler, bu gezegenin bir zamanlar muazzam bir silah deposu olarak kullanildigini gosteriyor. Binlerce yildir hareketsiz duran bireysel silahlar artik arizalanmaya basliyor ve tum gezegeni istikrarsiz bir savas alanina ceviriyor.\n\nGeri kalan tum muhimmatlari kontrollu bir sekilde tetikleme kapasitesine sahibiz. Alternatif olarak, bazi silahlari cikarip patlamadan once etkisiz hale getirmeye calisabiliriz."
+ astral_planes.6065.a: "Sisir sunu."
+ astral_planes.6065.b: "Antik patlayicilari kurtarmaya calisin."
+ astral_planes.6065.c: "Durumun kendi kendine cozulmesine izin verin."
+
+ astral_planes.6070.name: "Bir Yarik Ortaya Cikiyor"
+ astral_planes.6070.desc.common_1: "[from.GetName] cevresine dikkatlice tasarlanmis bir dizi patlayiciyi konuslandirdiktan sonra, gezegeni tamamen yok eden bir zincirleme reaksiyonu tetikledik."
+ astral_planes.6070.desc.common_2: "Bu yarigin acilmasinin, bircok silah deposundan birinde depolanan, benzersiz derecede guclu, tekillik ureten bir patlayicinin neden oldugunu varsayiyoruz."
+ astral_planes.6070.desc.no_rift: "$astral_planes.6070.desc.common_1$\n\nSonucta ortaya cikan patlama o kadar gucluydu ki sadece gezegeni yok etmekle kalmadi, ayni zamanda uzay-zaman dokusunda bir delik acarak §Y$astral_rift$§!.\n\n$astral_planes.6070.desc.common_2$ dedigimiz seyin olusmasina neden oldu."
+ astral_planes.6070.desc.rift: "$astral_planes.6070.desc.common_1$\n\nOrtaya cikan patlama o kadar gucluydu ki sadece gezegeni yok etmekle kalmadi, ayni zamanda yeni bir §Y$astral_rift$§!.\n\n$astral_planes.6070.desc.common_2$ olusumuna da yol acti."
+
+ astral_planes.6075.name: "Basarili Silah Cikarma"
+ astral_planes.6075.desc: "Aktif muhimmatlari toplama ve analize hazirlamadan once etkisiz hale getirerek, gezegenin yuzeyinde depolanan silahlar icin bir cikarma hatti olusturmayi basardik.\n\nBu gezegende kalici bir koloni kurmak, kalan depodan daha verimli bir sekilde yararlanmamiza olanak taniyacak."
+
+ astral_planes.6076.name: "Tekillik Muhimmati Kesfedildi"
+ astral_planes.6076.desc: "[from.GetName] uzerinde calisan arastirmacilar, gezegenin terk edilmis silah depolarinda hasar gormus tekillik ureten bir fuze kesfettiler. Gorunuse gore bu silah, uzay-zamanin kendisinde bir delik acma potansiyeline sahip, siddetli bir yercekimsel patlama yaratmak uzere tasarlanmisti.\n\nMaalesef bu silah, tamir edilemeyecek ve kopyalama yetenegimizin otesinde hasar gordu. Ancak benzer patlayici silahlara yonelik arastirmamizin bir parcasi olarak onu yeniden kullanabiliriz."
+ astral_planes.6076.a: "Cok iyi."
+
+ astral_planes.6080.name: "Tekleme"
+ astral_planes.6080.desc.common_1: "[from.GetName] uzerinde terk edilmis silahlar icin bir cikarma boru hatti olusturmaya calisirken, [this.GetName] arizali bir patlayici tarafindan yok edildi. [leader.GetName].\n\n dahil olmak uzere gemideki herkes kayboldu. Geminin patlamasi, silah depolari aginda degisken bir zincirleme reaksiyonu daha da tetikledi."
+ astral_planes.6080.desc.common_2: "$astral_planes.6070.desc.common_2$"
+ astral_planes.6080.desc.no_rift: "$astral_planes.6070.desc.common_1$\n\nSonucta ortaya cikan caglayan o kadar siddetliydi ki sadece gezegeni yok etmekle kalmadi, ayni zamanda uzay-zaman dokusundaki bir butunu parcalayarak §Y$astral_rift$§!.\n\n$astral_planes.6070.desc.common_2$ dedigimiz seyin olusmasina neden oldu."
+ astral_planes.6080.desc.rift: "$astral_planes.6070.desc.common_1$\n\nSonucta ortaya cikan caglayan o kadar siddetliydi ki yalnizca dunyayi yok etmekle kalmadi, ayni zamanda yeni bir §Y$astral_rift$§!.\n\n$astral_planes.6070.desc.common_2$ olusumuyla sonuclandi."
+
+ astral_planes.6085.name: "Zincirleme Reaksiyon"
+ astral_planes.6085.desc: "[from.GetName] uzerindeki dengesiz silahlarin kendiliginden patlamalari, gezegenin tamamen parcalanmasina neden olan zincirleme bir reaksiyonla sonuclandi.\n\nEnkaz arasinda, onemli bir §Y$volatile_motes$§! konsantrasyonu tespit ettik. Bu kaynak, yuzeyin altinda depolanan silahlarin onemli bir bilesenini olusturmus olmali."
+
+ d_weapon_extraction_facility: "Silah Cikarma Tesisi"
+ d_weapon_extraction_facility_desc: "Bu tesis, kayip bir medeniyetin biraktigi onbelleklerdeki eski silahlari isliyor."
+
+ munitions_decommissioner: "$job_munitions_decommissioner$"
+ job_munitions_decommissioner: "Muhimmat Hizmetten Cikarici"
+ job_munitions_decommissioner_plural: "Muhimmat Hizmetten Cikaranlar"
+ job_munitions_decommissioner_desc: "Bu pratik arastirmacilar, eski silahlari modern spesifikasyonlarimiza uyacak sekilde inceliyor ve tersine muhendislik yapiyor."
+ mod_job_munitions_decommissioner_add: "$job_munitions_decommissioner$ Isler"
+ job_munitions_decommissioning_unit: "Muhimmat Sokme Birimi"
+ job_munitions_decommissioning_unit_plural: "Muhimmat Sokme Birimleri"
+ job_munitions_decommissioning_unit_desc: "Antik silahlarin sokulmesi ve analizi icin ozel birimler."
+ mod_job_munitions_decommissioning_unit_add: "$job_munitions_decommissioning_unit$ Isler"
+ job_munitions_decommissioning_drone: "Muhimmat Sokme Drone'u"
+ job_munitions_decommissioning_drone_plural: "Muhimmat Sokme Drone'lari"
+ job_munitions_decommissioning_drone_desc: "Bu dronlar, eski silahlari modern spesifikasyonlarimiza uyacak sekilde verimli bir sekilde parcalara ayiriyor."
+ mod_job_munitions_decommissioning_drone_add: "$job_munitions_decommissioning_drone$ Isler"
+
+ astral_researcher: "$job_astral_researcher$"
+ job_astral_researcher: "Astral Arastirmaci"
+ job_astral_researcher_plural: "Astral Arastirmacilar"
+ job_astral_researcher_icon: "£job_astral_researcher£"
+ job_astral_researcher_with_icon: "$job_astral_researcher_icon$ $job_astral_researcher$"
+ job_astral_researcher_plural_with_icon: "$job_astral_researcher_icon$ $job_astral_researcher_plural$"
+ job_astral_researcher_desc: "Uzay-zamanin seritleri, bizimki dahil her boyutun sirlarini icerir. Bu arastirmacilar paradokslari en aza indirirken bunlarin onemini cozmek icin yorulmadan calisiyorlar."
+ job_astral_researcher_effect_desc: "£job_astral_researcher£ $job_astral_researcher_plural$, $r_consumer_goods$'yi $r_physics$ ve $r_astral_threads$'e donusturur"
+ mod_job_astral_researcher_add: "$job_astral_researcher$ Isler"
+ mod_job_astral_researcher_per_pop: "§G+1§! $job_astral_researcher$ $VALUE$ Pop'lara gore is"
+ mod_job_astral_researcher_per_pop_short: "\n§G+1§! £mod_job_astral_researcher_add£ $VALUE$ £pop£ basina"
+ physicist_is_astral_researcher_tt: "£job_physicist£ $job_physicist_plural$, $job_astral_researcher_plural_with_icon$'ye donusturulur"
+
+ job_astral_drone: "Astral Drone"
+ job_astral_drone_plural: "Astral Dronlar"
+ job_astral_drone_icon: "£job_astral_drone£"
+ job_astral_drone_with_icon: "$job_astral_drone_icon$ $job_astral_drone$"
+ job_astral_drone_desc: "Uzay-zamanin seritleri, bizimki dahil her boyutun sirlarini icerir. Bu dronlar, paradokslari en aza indirirken bunlarin onemini desifre etmekle gorevlendirildi."
+ job_astral_drone_effect_desc: "£job_astral_drone£ $job_astral_drone_plural$, $r_minerals$'yi $r_research$ ve $r_astral_threads$'e donusturur"
+ mod_job_astral_drone_add: "$job_astral_drone$ Isler"
+ mod_job_astral_drone_per_pop: "§G+1§! $job_astral_drone$ $VALUE$ Pop'lara gore is"
+ mod_job_astral_drone_per_pop_short: "\n§G+1§! £mod_job_brain_Drone_add£ $VALUE$ £pop£ basina"
+
+ job_astral_unit: "Astral Birim"
+ job_astral_unit_plural: "Astral Birimler"
+ job_astral_unit_icon: "£job_astral_unit£"
+ job_astral_unit_with_icon: "$job_astral_unit_icon$ $job_astral_unit$"
+ job_astral_unit_desc: "Uzay-zamanin seritleri, bizimki dahil her boyutun sirlarini icerir. Bu birimler ne pahasina olursa olsun paradokslardan kacinarak bunlarin onemini cozmeye calisirlar."
+ job_astral_unit_effect_desc: "£job_astral_unit£ $job_astral_unit_plural$, $r_energy$'yi $r_research$ ve $r_astral_threads$'e donusturur"
+ mod_job_astral_unit_add: "$job_astral_unit$ Isler"
+ mod_job_astral_unit_per_pop: "§G+1§! $job_astral_unit$ $VALUE$ Pop'lara gore is"
+ mod_job_astral_unit_per_pop_short: "\n§G+1§! £mod_job_astral_unit_add£ $VALUE$ £pop£ basina"
+
+
+#############
+# Tutorials #
+#############
+
+ TUTORIAL_ASTRAL_ACTIONS_VIEW_TITLE: "Ogretici: Astral Eylemler"
+ TUTORIAL_ASTRAL_ACTIONS_VIEW_DESC: "Astral Eylemler ekrani $ASTRAL_THREADS_ICON$'mizi imparatorluk capindaki cesitli etkiler icin harcamamiza olanak tanir. Ne kadar cok §SAstral Rift§! kesfedersek, o kadar cok eylemin kilidini acacagiz. Bazi eylemler zaman icinde tekrarlanabilirken bazilari yeni yeteneklerin veya teknolojilerin kilidini acmak icin yalnizca bir kez kullanilabilir."
+
+ TUTORIAL_ASTRAL_RIFT_VIEW_TITLE: "Astral Yarik Gorunumu"
+ TUTORIAL_ASTRAL_RIFT_VIEW_DESC: "Astral Rift penceresi, halihazirda secili olan §SAstral Rift§!'in ayrintilarini gosterir. Ilerlemenin her asamasinda, Bilim Adamlarimiza degisen, bazen beklenmedik sonuclara yol acacak emirler vermeniz istenebilir. Astral Rift'lerin otesindeki cogu kesif gezisinin izlenecek birden fazla yolu vardir.\n\nBir Vadi'nin sirlarini cozmek icin, bir Bilim Adaminin Vadi'nin her asamasinda ilerlemek icin bir §SAtilim§! yapmasi gerekir. Ilgili §SOzelliklere ve daha yuksek Beceri§!'ye sahip bilim insanlari bir sonraki asamaya ilerleme surecini hizlandirirken, bir yol seciminin Zorluk derecesinin daha yuksek olmasi onu yavaslatacaktir. Bir Yarigi yeterince uzun sure arastiran herhangi bir Bilim Adami, §SIpuclari§! toplayacak ve bu da bir Atilim olasiligini artiracaktir.\n\nBir §SAstral Yarigi§! kesfederken, Bilim adamlari baska bir boyuta baglanir ve kesif tamamlanana kadar oradan ayrilamazlar. Bu sekilde zaman ve mekan arasinda sikisip kalmalari sonucunda yasliliktan olemezler."
+
+#Mercedes Romero Lives!
+
+astral_planes.6100.name: "Son Kacak"
+astral_planes.6100.desc: "[FromFromFrom.GetName]'nin Rift Kuresi'nin yaninda Astral Rift'ten cikan beklenmedik bir manzara dikkatimizi cekiyor: Sphere'in ardindan hareketsiz bir kacis kapsulu geliyor. Kisa sure sonra, canli bir video akisinin eslik ettigi basit bir tehlike sinyali aliyoruz."
+astral_planes.6100.b: "Bu bizi ilgilendirmiyor."
+astral_planes.6100.c: "Hedef alistirmasi olarak kullanin."
+
+NAME_Mercedes: "mercedes romero"
+Mercedes_DESC: "Uzayli kulturlere, ozellikle de insanlara tutku duyan asirlik bir kisi olan bu neseli Borg, buraya gelebilmek icin Astral Yarik'i gogusledi. Gorevleri: Arkadas edinmek."
+mercedes_catch_phrase: "Arkadas Olabilir miyiz?"
+astral_planes.6105.desc.reg: "§HIgrenc uzayli sersemlemis bir sessizlik icinde onumuzde duruyor, tek hareketi dalga benzeri bir ritimle dalgalanan yigininin hareketi. Aniden kendini toparlayan yaratik, dokunaclarini sallayarak kendini tanitiyor: §!\n\nNe- Nerede- Neredeyim? Uzgunum. Benim adim Mercedes Romero, Blorg Toplulugu'nun kasifi ve diplomati. Insanlari biliyor musun?"
+astral_planes.6105.desc.human: "§HIgrenc uzayli sersemlemis bir sessizlik icinde onumuzde duruyor, tek hareketi dalga benzeri bir ritimle dalgalanan yigininin hareketi. Bizi kayit ettikten sonra kendini dizginlemeden once hamle hareketi yapiyor.§!\n\nY- Siz- Siz Insan misiniz!? §H*Squeee*§! I- Ozur dilerim, spor yapmaya basladigimdan beri kulturunuze hayran kaldim!\n\n§HUzayli tuhaf bir el sikisma taklidi yapmak icin dokunacini uzatiyor.§!\n\nBenim adim Mercedes Romero ve sizinle tanismak benim icin bir zevk."
+astral_planes.6105.a: "Ne hatirliyorsun?"
+astral_planes.6105.a.response: "Son anim Antares Sistemiyle ilgili. Parlak bir isik gordugumde bir grup arkadasimla filo harekati yapiyordum. Bundan sonra hicbir sey yok. Buraya kacis kapsulumle geldim. Yalniz ve Arkadassiz."
+astral_planes.6105.b: "Neden Insanlardan bu kadar etkileniyorsunuz?"
+astral_planes.6105.b.response: "Ah Insanlar yaratiklarin en harikasidir. Biz Bblog onlari yuzyillardir gozlemliyoruz. Aslinda kulturumuzun buyuk bir kismi Insan yasamina iliskin gozlemlediklerimize dayanmaktadir. Renk! Dram! Dostluk! Bize hayatin basit hayatta kalmaktan daha fazlasi oldugunu ogrettiler. Ayrica Arkadas Edinebilirsiniz! Ne harika bir konsept. Ne harika!"
+astral_planes.6105.c: "Bizim icin ne yapabilirsiniz?"
+astral_planes.6105.c.response: "Pek Dostca bir soru degil ama eger servis gerekiyorsa, o zaman hazirim! Elbette arastirma gemilerine kaptanlik etme konusunda yuzyillarca deneyimim var ama asil tutkum galaksiler arasi iliskiler. Arkadasiniz olarak bu surecte baska Arkadaslar edinmenize yardimci olabilirim. Lutfen, eger bana izin verirseniz, diplomatik cikarlarinizi temsil etmeme izin verin!"
+astral_planes.6105.hire_custom_tooltip:0 "§Y$NAME_Mercedes$§! imparatorlugumuza §HLider§! olarak katiliyor."
+leader_trait_blorg_insight: "Blog Analizi"
+leader_trait_blorg_insight_desc: "Yuzyillar boyunca belirli bir durust memeli turunun yayinlarini ve kulturunu incelemek, bu bireyin yuzsuzce memnun etme istegini arttirdi. Bazilari bunu can sikici bir sekilde soyleyebilir."
+blorg_insight_effect: "$t$§R-25§! §YHuman§! imparatorluklariyla ilgili gorus."
+triggered_opinion_blorg_insight: "Blog Analizi"

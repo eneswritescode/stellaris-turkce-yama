@@ -1,0 +1,13 @@
+=====================================================
+STELLARIS TURKCE YAMA (ASCII / FONT UYUMLU)
+=====================================================
+
+KURULUM TALIMATLARI:
+1. Bu zip icindeki 'localisation' klasorunu Stellaris oyununun kurulu oldugu ana dizine kopyalayin.
+2. 'Hedefteki dosyalari degistir' uyarisi cikarsa onaylayin.
+3. Oyunu baslatin. Dil olarak varsayilan 'English' seciliyken oyun 100% Turkce olacaktir.
+
+NOT:
+Font uyumsuzluklarini ve bozuk karakter ('?' veya kare kutu) sorununu onlemek icin
+tum Turkce karakterler uyumlu Latin karakterleriyle (c, g, i, I, o, s, u) donusturulmustur.
+Herhangi bir sorun yaşandığında dosyalarınızı kaybetmemek için kurulumdan önce orijinal dosyaları yedeklemeniz önerilir.

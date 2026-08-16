@@ -1,0 +1,9 @@
+﻿l_english:
+ ENTERING_GAME_LOBBY:0 "Oyun Kurulumuna Girme"
+ SERVER_LAUNCHING_MP:0 "Cok Oyunculu Baslatma"
+ SERVER_NAME:0 "Sunucu Adi: $NAME$"
+ SERVER_PASSWORD:0 "Sunucu Sifresi: $PASSWORD$"
+ LAUNCHING_GAME:0 "Oyun Baslatiliyor"
+ STANDALONE_WAITING_FOR_PLAYERS:0 "$NUM$ Oyunculari Bekleniyor"
+ RECEIVED_GAMESERVER_ID:0 "Alinan Sunucu Kimligi: $SERVERID$"
+ RECEIVED_LOBBY_SERVER:0 "Alinan Lobi Sunucusu"

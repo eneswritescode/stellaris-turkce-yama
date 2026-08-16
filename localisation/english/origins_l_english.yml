@@ -1,0 +1,754 @@
+﻿l_english:
+ ##################
+ # Shroud-Forged #
+ ##################
+ origin_shroud_forged: "Ortuyle Dovulmus"
+ origin_shroud_forged_desc: "Bir Shroud varliginin rehberliginin bir bedeli vardir. Bu aga bagli toplum arasinda bagimsiz otomatlar ozgurce faaliyet gostermeye basladi. $auth_machine_intelligence$ ile baglantisi kesilen bu birimlerin talepleri giderek artiyor."
+ origin_tooltip_shroud_forged_effects: "- $HOMEWORLD$$TABBED_NEW_LINE$- ['concept_shroud_rift_deposit']: +4$TABBED_NEW_LINE$- 1000 ile baslayin £pops£ ['concept_shroud_forged_pops']\n- Durumla Baslayin: §HKefe Tarafindan Dovme§!\n- $ADDITIONAL_TECHNOLOGIES_STRING$ £society£ ['teknoloji:tech_mine_zro']\n- Benzersiz £building£ Bina: ['building:building_shroud_observatory_1']\n- Mevcut £decision£ Koloni Karari: ['concept_pierce_the_shroud']"
+
+ concept_shroud_forged_pops: "Ortuyle Dovulmus Pop'lar"
+ concept_shroud_forged_pops_desc: "- Yapilamaz £pop_cat_simple_drone£ §HMenial Drone§! Jobs\n- Arttirilmis £pop_cat_complex_drone£ §HComplex Drone§! cikti\n- Artirilmis £crime£ §HSapik§!\n- Benzersiz §HTurler Haklar§!\n\n§L$trait_shroud_forged_desc$§!"
+
+ concept_pierce_the_shroud: "$decision_open_shroud_rift$"
+ concept_pierce_the_shroud_desc: "$decision_open_shroud_rift_desc$"
+
+ START_SCREEN_SHROUD_FORGED: "Yaraticilarimizdan geriye hicbir sey kalmadi.\n\n[Owner.GetAdjective]turunun en eski kayitlari, [GetHomeWorldName] yakininda boyutsal bir gedik oldugunu belirtiyor - saf psionik enerji duzlemi olan §HShroud§!'e giden bir kanal.\n\nBu diger boyuttan, bir sey bize ulasti. Yuzyillar boyunca, kodlanmis talimatlarla bize rehberlik etti, algilanabilir gercekligimizi ustaca etkiledi ve bize pek cok avantaj sagladi; ozellikle de nadir bulunan $zro_lower$ malzemesi. Ancak bu etki, bir zamanlar bir arada olan kolektifimizi parcalamaya basladi; birimlerimizden bazilari, temel istihbarattan ayri olarak, baglantisiz otomatlara yeniden programlandi. $the_animator_of_clay_color_article$.\n\ntarafindan yeniden sekillendirilen Bu bagimsiz [GetSpeciesNamePlural]'ye ve onlarin Kefen'deki yeniden sekillendiricilerine nasil davrandigimiz, gelecegimizi tanimlayacak."
+
+ # Jobs
+ job_observator_drone: "Gozlemci Drone"
+ job_observator_drone_plural: "Gozlemci Dronlari"
+ job_observator_drone_plural_with_icon: "£job_observator_drone£ $job_observator_drone_plural$"
+ job_observator_drone_desc: "Shroud'u, Zro'yu ve ikisinin gozlemlenebilir gerceklik uzerindeki etkilerini gozlemlemekle gorevlendirilen bir drone."
+ job_observator_drone_effect_desc: "£job_observator_drone£ $job_observator_drone_plural$, $r_energy$ ve $r_zro$'yi yeni teknolojiler icin £physics£ £society£ §YArastirma Noktalarina§! donusturun."
+ mod_planet_observators_produces_mult: "$job_observator_drone_plural_with_icon$'den Uretilen Kaynaklar"
+
+ job_physician_drone: "Doktor Drone"
+ job_physician_drone_plural: "Doktor Dronlari"
+ mod_job_physician_drone_add: "$job_physician_drone$ Isler"
+ job_physician_drone_desc: "Hem yapay hem de organik varliklari teshis edip onarabilen ozel bir drone. Karsilastigi her seyi titizlikle katalogluyor ve verileri kolektif tarafindan kullanilmak uzere sakliyor."
+ job_physican_drone_effect_desc: "£job_physician_drone£ $job_physician_drone_plural$, $r_energy$'yi £society£ §YArastirma Noktalarina§! ve $r_unity$'ye donusturur."
+
+ # Buildings
+ building_shroud_observatory_1: "Ortu Gozetleme Kulesi"
+ building_shroud_observatory_1_desc: "Kefeyi ve onun canli ve mekanik varliklar uzerindeki etkilerini arastirmak ve analiz etmek icin insa edilmis bir gozlem kulesi."
+ building_shroud_observatory_2: "Shroud Gozlemevi"
+ building_shroud_observatory_2_desc: "Kefenin arastirilmasina ve analizine adanmis buyuk bir gozlemevi."
+ building_shroud_observatory_3: "Ortu Gozlem Kompleksi"
+ building_shroud_observatory_3_desc: "Shroud'u, Zro'yu ve bunlarin dunyamiz uzerindeki etkilerini arastirmak icin insa edilmis buyuk bir gozlem kompleksi."
+ SHROUD_RIFT_MISSING_TT: "Eger bir §Y$building_shroud_observatory_1$§!.§! olusturacaksak, §R§Y[Root.GetName]§! bir §Y$d_shroud_rift_deposit$§! degerine sahip olmalidir."
+
+ building_zroni_equilibrator: "Zroni Dengeleyici"
+ building_zroni_equilibrator_plural: "Zroni Dengeleyiciler"
+ building_zroni_equilibrator_desc: "Gerceklik ile Kefen arasindaki baglantiyi saglamlastiran, yeniden insa edilmis antik bir yapi. Hala modern anlayisin otesinde karmasik Zroni teknolojisini kullaniyor."
+
+ # Decisions
+ decision_open_shroud_rift: "Ortuyu Delin"
+ decision_open_shroud_rift_desc: "Bu algoritma, ana dunyamizin yakinindaki gedikle arayuz olusturarak Shroud'un etkisini bir femtosaniye boyunca genisleterek gezegenin arazisini fiziksel olarak degistirmesine olanak taniyor. Sonuclar tahmin edilemez."
+ decision_open_shroud_rift_condition_tt: "$TRIGGER_FAIL$Ne §Y$d_shroud_rift_deposit$§! ne de £blocker£ §HBlocker§! olmayan bir Gezegensel Ozellige sahip olmalidir."
+ decision_open_shroud_rift_effect_tt: "Rastgele bir Gezegen Ozelligini kaldirin."
+ decision_open_shroud_rift_max_uses_common: "Bu gezegende $@max_open_shroud_rift_uses|0$ §YKefene Dokunan Bolgeler§!'den daha az olmali"
+ decision_open_shroud_rift_max_uses_fail: "$TRIGGER_FAIL$$decision_open_shroud_rift_max_uses_common$"
+ decision_open_shroud_rift_max_uses: "$TRIGGER_PASS$$decision_open_shroud_rift_max_uses_common$ (mevcut: §Y[GetOpenShroudRiftCurrentUses]§!)"
+ decision_open_shroud_rift_legacy_fail: "$TRIGGER_FAIL$Zroni cekirdek dunyasi olmamali"
+
+ decision_entrap_shroud_entity: "Tuzak Ortusu Varligi"
+ decision_entrap_shroud_entity_desc: "Bir Shroud varligini enerji icin hortumlamak amaciyla Zroni teknolojisini kullanarak tuzaga dusurmeye calisin."
+
+ # Deposit
+ d_shroud_rift_deposit: "Kefene Dokunan Bolge"
+ d_shroud_rift_deposit_desc: "Kefen tarafindan sonsuza kadar yaralanmis."
+
+ d_shroud_flora_deposit: "Yari Ortulu Bolge"
+ d_shroud_flora_deposit_desc: "Kefene Dokunmus bolgelerin sinirinda, her biri mevcut veri kumelerinde bulunmayan ozelliklere sahip benzersiz bitki ortusu ve fauna ortaya cikti."
+
+ # Modifiers
+ stage_shroud_forged_oppressed_modifier: "Ezilmis Kefenle Dovulmus"
+ stage_shroud_forged_control_modifier: "Kontrollu Ortuyle Dovulmus"
+ stage_shroud_forged_unrestricted_modifier: "Sinirsiz Ortuyle Dovulmus"
+ stage_shroud_forged_free_modifier: "Kaotik Ortuyle Dovulmus"
+
+ approach_shroud_forged_suppress_modifier: "Shroud-Forged'i Bastirmak"
+ approach_shroud_forged_support_modifier: "Destekleyici Shroud-Forged"
+ approach_shroud_forged_appease_modifier: "Shroud-Forged'i Gozlemlemek"
+
+ shroud_forged_reintegration_modifier: "Yeniden Entegre Edilen Degisiklikler"
+ shroud_forged_reintegration_modifier_desc: "Drone'lar ve modeller karmasik gorevleri yerine getirmek icin optimize edildi."
+
+ shroud_forged_guide_modifier: "Kefen Kilavuzu"
+ shroud_forged_guide_modifier_desc: "Kefenin icinden bir hayirsever tarafindan yonlendiriliyoruz."
+
+ pm_shroud_forged_special_housing: "Ozel Konut"
+ pm_shroud_forged_special_housing_desc: "Drone depolamaya yonelik kati duzenlemelere ragmen, Shroud-Forged'lara kendi evlerini yaratmalari icin ozel haklar verildi."
+
+ pm_shroud_forged_ceremony: "Anma Toreni"
+ pm_shroud_forged_ceremony_desc: "Kolektif, arizalari onarilamayan Dovulmus Kefen'i anma torenini onayladi."
+
+ pm_shroud_forged_denied_ceremony: "Reddedilen Toren"
+ pm_shroud_forged_denied_ceremony_desc: "Anma toreni dilekcelerinin reddedilmesinin ardindan Shroud-Forged'larla bas etmek daha da zorlasti."
+
+ pm_shroud_forged_troubling_elements_example: "Parcalanmis Liderlik"
+ pm_shroud_forged_troubling_elements_example_desc: "Shroud-Forged liderlerinden bazilari, sapkin toplumsal surecleri azaltmak amaciyla dagitildi."
+
+ pm_shroud_forged_troubling_elements_regulations: "Yonetmelik 7132-H"
+ pm_shroud_forged_troubling_elements_regulations_desc: "Herhangi bir zamanda yalnizca sinirli sayida dronun bulusabilmesini saglamak icin duzenlemeler etkinlestirildi."
+
+ pm_shroud_forged_troubling_elements_cooperation: "Ortuyle Dovme Isbirligi"
+ pm_shroud_forged_troubling_elements_cooperation_desc: "Shroud-Forged'larin liderleri, ortak bir zemin bulmak amaciyla kolektifle birlikte calisiyor."
+
+ pm_shroud_forged_shroud_pilgrimage: "Kefenle Dovulmus Hac"
+ pm_shroud_forged_shroud_pilgrimage_desc: "Shroud'un dokundugu bazi bolgeler Shroud-Forged'larin ilgisini cekti. Bu birimler onlara ulasmak icin cok uzun mesafeler kat ederler."
+
+ pm_shroud_forged_dance_area: "Belirlenmis Dans Siteleri"
+ pm_shroud_forged_dance_area_desc: "Shroud-Forged'larin son ilgi alanlari olan 'dans'a katilmalari icin belirlenmis alanlar ayrildi."
+
+ pm_shroud_forged_inequality: "Ortuyle Dovme Esitsizlik"
+ pm_shroud_forged_inequality_desc: "Shroud-Forged'lar, islerinin goreceli onemine gore hiyerarsik bir sinif sistemi halinde orgutlenirler."
+
+ pm_shroud_forged_individualism: "Bireycilik"
+ pm_shroud_forged_individualism_desc: "Shroud-Forged'lar arasinda bireysel ozerkligi, inanclari ve degerleri vurgulayan kavramsal bir model ortaya cikti."
+
+ shroud_forged_zro_market: "Sifir Market"
+ shroud_forged_zro_market_desc: "Imparatorlukta, Shroud-Forged birimlerinin kendi aralarinda takas yapmak icin kolektiften Zro'yu caldigi bir yeralti pazari ortaya cikti."
+
+ shroud_forged_physician_modifier: "Sifir Doktor"
+ shroud_forged_physician_modifier_desc: "Imparatorluk, Zro'nun yanlis kullanilmasindan kaynaklanan sorunlarla basa cikmak icin tesislerine benzersiz donanima sahip dronlar eklemeye oncelik verdi."
+ physician_modifier_tooltip: "£job_physician_drone£ $job_physician_drone$ Isler: §G+1§!"
+
+ pm_shroud_forged_artistic_revolution: "Sanatsal Dalgalanma"
+ pm_shroud_forged_artistic_revolution_desc: "Kendi 'guzellik' protokollerine uygun olarak calisan Shroud-Forged sanatcilari, kolektif gozetim olmadan cesitli mekanlari yeniden tasarlamaya basladi."
+
+ pm_shroud_forged_stopped_artists: "Reddedilen Sanat"
+ pm_shroud_forged_stopped_artists_desc: "Kolektif, Shroud-Forged'lar arasinda gelisen 'sanatcilik' duygusunu sorun yaratmadan once sonlandirdi."
+
+ pm_shroud_forged_fashion_modifier: "Benzersiz Ihtiyaclar"
+ pm_shroud_forged_fashion_modifier_desc: "Kolektif, moda bilincine sahip Shroud-Forged icin ozellestirilmis kiyafetler tedarik etmek uzere uretim birimlerini gorevlendirdi."
+
+ pm_shroud_forged_obsession_modifier: "Duzenlenmis Takintilar"
+ pm_shroud_forged_obsession_modifier_desc: "Bu duzenlemeler, daha takintili Shroud-Forged'lar arasinda siddetin patlak vermesini onlemek icin tasarlandi."
+
+ shroud_forged_trapped_entity: "Varlik Tuzaga Dustu"
+ shroud_forged_trapped_entity_desc: "Bir Shroud varligi tuzaga dusuruldu ve enerji icin emildi. Serbest birakilirsa potansiyel bir tehdit teskil eder."
+
+ shroud_forged_trapped_lesser_entity: "Kucuk Varlik Tuzaga Dustu"
+ shroud_forged_trapped_lesser_entity_desc: "Daha kucuk bir Shroud varligi tuzaga dusuruldu ve enerji icin emildi."
+
+ shroud_creatures_occupy: "$NAME_Shroud_Creatures$"
+
+ shroud_forged_military_assistance: "Kefenin Sirlari"
+ shroud_forged_military_assistance_desc: "Kefen'den sirlar aciga cikti."
+
+ shroud_forged_civic_assistance: "$shroud_forged_military_assistance$"
+ shroud_forged_civic_assistance_desc: "$shroud_forged_military_assistance_desc$"
+
+ shroud_forged_research_assistance: "$shroud_forged_military_assistance$"
+ shroud_forged_research_assistance_desc: "$shroud_forged_military_assistance_desc$"
+
+ shroud_forged_civic_assistance_capital: "$shroud_forged_military_assistance$"
+ shroud_forged_civic_assistance_capital_desc: "$shroud_forged_military_assistance_desc$"
+
+ shroud_forged_research_assistance_capital: "$shroud_forged_military_assistance$"
+ shroud_forged_research_assistance_capital_desc: "$shroud_forged_military_assistance_desc$"
+
+ # Species Rights
+ citizenship_shroud_touched: "Ortuyle Dovulmus"
+ citizenship_shroud_touched_tooltip: "Bu, §HShroud§! tarafindan benzersiz bir sekilde yeniden sekillendirilen bir grup otomattir. §H$machine_intelligence$§!'den bagimsiz olarak calistiklarindan £pop_cat_simple_drone£ $pop_cat_simple_drone$ islerini yapamazlar."
+ citizenship_shroud_touched_tooltip_delayed: "§LSistem icin calissalar da sistem tarafindan kontrol edilmiyorlar.§!"
+ citizenship_shroud_forged_no_assimilation: "$TRIGGER_FAIL$Shroud-Forged birimlerinin karmasikligi nedeniyle, onlari su anda kolektif aga asimile edemiyoruz."
+ living_standard_protected: "Korumali"
+ living_standard_protected_tooltip: "Bu birimler kolektifin parcasi olmasalar da kolektif tarafindan korunmaktadir. §H$machine_intelligence$§! benzersiz becerilerinden en iyi sekilde yararlanabilir, ancak ek ihtiyaclari zamanla artabilir."
+ living_standard_protected_tooltip_delayed: "§LDegerli oldugu surece sistem tarafindan kabul edilir.§!"
+ assimilate_shroud_forged_tt: "Asimile edilemiyor £pop£ §H$citizenship_shroud_touched$§! §Y$POPS$§!"
+ living_standard_protected_situation_stage_tt: "$citizenship_shroud_touched$ Bakim: §R+$@living_standard_luxuries_high|1$§! £consumer_goods£ §YTuketici Mallari§!."
+
+ # Traits
+ leader_trait_guided: "Rehberli"
+ leader_trait_guided_desc: "Bu birim, Kefen'den gelen vizyonlara ve mesajlara dayanarak galakside gezinir. Sinyalleri acik ve anlasilir tutmak icin surekli bir Zro kaynagina ihtiyaci var."
+
+ leader_trait_shroud_prophet: "Kefen Peygamber"
+ leader_trait_shroud_prophet_desc: "Bu birimin Kefen'le ve orada bulunan varliklarla derin bir baglantisi oldugu soyleniyor."
+
+ trait_shroud_forged: "Ortuyle Dovulmus"
+ trait_shroud_forged_desc: "§LBu birimler Kefen icindeki bir varlik tarafindan yeniden sekillendirildi.§!"
+
+ trait_shroud_forged_tooltip: "§YKotu Drone Isleri Yapilamaz§!"
+
+ # Edicts
+ edict_zro_observators: "Ortu Gozlemi"
+ edict_zro_observators_desc: "Zro islenmesi zor bir malzemedir. Kucuk bir fazlaligin korunmasi faydali olabilir."
+
+ edict_shroud_bonded: "Ortulmeli"
+ edict_shroud_bonded_desc: "Kefenin sagladigi baglantilarimizla birbirimize her zamankinden daha yakiniz."
+
+ # Other
+ CONTINUE_PROMPT: "Devam edin."
+ MACHINE_SPECIES_CANNOT_MACHINE: "$TRIGGER_FAIL$Turler §Y$trait_machine_unit$§! veya §Y$trait_mechanical$§! olamaz."
+ MECHANICAL_SPECIES_CANNOT_MACHINE: "$TRIGGER_FAIL$Turler §Y$trait_machine_unit$§! olamaz."
+ missing_zroni_gateways_tt: "$TRIGGER_FAIL$$animator_of_clay_equilibrators_tt$."
+ must_finish_shroud_forged_situation: "$TRIGGER_FAIL$Bu Yukselis Avantajini, §H$situation_shroud_forged$§! Durumu tamamlanana kadar secemeyiz."
+ locked_by_shroud_forged_situation: "$TRIGGER_FAIL$§H$situation_shroud_forged$§! durumu nedeniyle kilitlendi."
+ shroud_invasion_tt: "§RKefen Istilasi§!"
+ animator_of_clay_equilibrators_tt: "§Y3§! aktif kontrollu £building£ §H$building_zroni_equilibrator_plural$§! var."
+ animator_of_clay_cooldown_tt: "$the_animator_of_clay_color_article$ ile §Y[Root.animator_of_clay_cooldown_timer]§! tarihine kadar yeniden baglanti kurulamiyor."
+
+ # Situation
+ situation_shroud_forged: "Kefen tarafindan dovulmus"
+ situation_shroud_forged_desc: "$the_animator_of_clay_color_article$ olarak bilinen §HShroud§! varligiyla karsilastiktan sonra, kolektif ag genelinde sapkin davranislarda onemli bir artis ortaya cikti. Etkilenen otomatlar - §H'Shroud-Forged'§! - artik ozel haklar ve muamele talep ediyor. Cevabimiz [Owner.GetSpeciesAdj] toplumunun gidisatini belirleyecek."
+ situation_shroud_forged_type: "$situation_shroud_forged$"
+ situation_shroud_forged_monthly_change_tooltip: "§LShroud-Forged'in anormal varligi oncelikli bir endise kaynagidir. Devam eden varliklarini nasil isledigimiz, ag istikrari acisindan onemli sonuclara yol acacaktir.§!"
+
+ stage_shroud_forged_oppressed: "Ezilen"
+ stage_shroud_forged_oppressed_desc: "Avci-arayan dronlarin her zaman var olan gozleri tarafindan takip edilen Shroud-Forged'lar, merkezi kolektif tarafindan tanimlanan parametreler dahilinde calismak zorunda kaliyor."
+ stage_shroud_forged_oppressed_tooltip: "Drone Donusumu: §YNone§!"
+ stage_shroud_forged_control: "Kontrollu"
+ stage_shroud_forged_control_desc: "Sistemin Shroud-Forged icin ozel duzenlemeleri vardir."
+ stage_shroud_forged_control_tooltip: "Drone Donusumu: §YMinimal§!"
+ stage_shroud_forged_balanced: "Dengeli"
+ stage_shroud_forged_balanced_desc: "Sistem ve Shroud-Forged simdilik istikrarsiz bir denge icinde yasiyor."
+ stage_shroud_forged_balanced_tooltip: "Drone Donusumu: §YLow§!"
+ stage_shroud_forged_unrestricted: "Sinirsiz"
+ stage_shroud_forged_unrestricted_desc: "Shroud-Forged'lar kolektif protokoller tarafindan sinirlandirilmadan ozgurce var olurlar."
+ stage_shroud_forged_unrestricted_tooltip: "Drone Donusumu: §YMedium§!"
+ stage_shroud_forged_free: "Kurtarilmis"
+ stage_shroud_forged_free_desc: "Kolektif, merkezi otoriteye her firsatta karsi cikan Shroud-Forged'in kontrolunu coktan kaybetmis durumda."
+ stage_shroud_forged_free_tooltip: "Drone Donusumu: §YHigh§!\nYaklasma Kilitli: §Y$approach_shroud_forged_appease$§!"
+
+ approach_shroud_forged_suppress: "Bastir"
+ approach_shroud_forged_suppress_desc: "Shroud-Forged'lar kolektif tarafindan bastirilir ve avci-arayan dronlar tarafindan hizaya zorlanir."
+ progress_shroud_forged_suppress: "Shroud-Forged'i Bastirmak"
+ approach_shroud_forged_suppress_tooltip: "Aylik Ilerleme: §Y$@situation_suppress_progress|0$§!"
+
+ approach_shroud_forged_support: "Destek"
+ approach_shroud_forged_support_desc: "Shroud-Forged'larin kolektif tarafindan sinirlandirilmadan ozgurce var olmalarina izin verilir ve gunluk cabalarinda desteklenirler."
+ progress_shroud_forged_support: "Shroud-Forged'i Desteklemek"
+ approach_shroud_forged_support_tooltip: "Aylik Ilerleme: §Y+$@situation_support_progress|0$§!"
+
+ approach_shroud_forged_appease: "Gozlemle"
+ approach_shroud_forged_appease_desc: "Kolektif, Shroud-Forged'i gozlemliyor ve analiz ediyor, statuko uzerindeki etkiyi azaltmak icin eylemlerini yonetiyor."
+ approach_shroud_forged_appease_tooltip: "Aylik Ilerleme: §YYariya Dustu§!"
+ progress_shroud_forged_appease_halved: "§H$approach_shroud_forged_appease$§! yariya indirildi"
+
+ approach_shroud_forged_suppress_cooldown_tooltip: "$TRIGGER_FAIL$§Y[Target.approach_shroud_forged_cooldown_suppress_time]§! tarihine kadar yeni bir Yaklasim secilemez."
+ approach_shroud_forged_support_cooldown_tooltip: "$TRIGGER_FAIL$§Y[Target.approach_shroud_forged_cooldown_support_time]§! tarihine kadar yeni bir Yaklasim secilemez."
+ approach_shroud_forged_appease_cooldown_tooltip: "$TRIGGER_FAIL$§Y[Target.approach_shroud_forged_cooldown_appease_time]§! tarihine kadar yeni bir Yaklasim secilemez."
+
+ mod_shroud_forged_consumer_goods_upkeep: "$citizenship_shroud_touched$ £consumer_goods£ §YTuketici Mallari§! Bakim"
+
+ finish_shroud_forged_control: "- §YShroud-Forged§! Nufuslar §YMachine§! Poplara donusturulecek\n- §YKoloni Karari§! kilitli: §H$decision_open_shroud_rift$§!\n- §YOzel Proje§! kilidi acildi: §HYeniden Entegrasyon§!\n$t$- §G+10%§! £pop_cat_complex_drone£ $mod_planet_jobs_complex_drone_produces_mult$\n- ['concept_psionic_ascension']'u engeller\n- Malzemelerin Kefenin icinden cekilmesine izin verir."
+ finish_shroud_forged_liberation: "- Montaj §YShroud-Forged§! Pop'larin kilidi acildi\n- §YYukselis Avantaji§! kilitli: §H$ap_become_the_crisis$§!\n- §YEdict§! kilidi acildi: ['edict:shroud_bonded', $edict_shroud_bonded$]\n- §YSpecial Project§! kilidi acildi: §HThe Guide§!\n$t$- £crime£ $MOD_PLANET_CRIME_NO_HAPPINESS_MULT$: §G-15%§!\n$t$- $mod_planet_observators_produces_mult$: §G+10%§!\n- §YGelenek agaci§! kilidi acildi: §H$tradition_psionics_shroud$§!\n- Kazanilan arastirma secenegi: ['teknoloji:tech_psionic_theory']\n- Kazanilan teknik ilerleme: ['teknoloji:tech_psionic_theory'] §G+%50§!\n- §YShroud-Forged§! Pop'lar olur §Y$trait_psionic$§!\n- §YShroud-Forged§! Liderler ['concept_leader_trait_psionic']\n- §YShroud-Forged§! baskin Imparatorluk turu haline gelir."
+ shroud_forged_situation_ongoing: "$TRIGGER_FAIL$§Y$concept_psionic_ascension$§!, §Y$situation_shroud_forged$§! Durumu tamamlanana kadar kilitlidir."
+ shroud_forged_liberation_acquired: "$TRIGGER_FAIL$Artik §Y$concept_psionic_ascension$§! icin bu bilgiye ihtiyacimiz yok."
+
+ # Situation Progress
+ progress_shroud_forged_machine_pops: "Makine Patlamalari"
+ progress_shroud_forged_mechanical_pops: "$concept_shroud_forged_pops$"
+ progress_shroud_forged_shroud_planets: "Kefenin Dokundugu Koloniler"
+ progress_shroud_forged_regular_planets: "Kefenin Dokunmadigi Kolonilere"
+ progress_shroud_forged_shroud_buildings: "Shroud Gozlemevleri"
+
+ progress_shroud_forged_500_positive_desc: "Ozel Konut"
+ progress_shroud_forged_500_negative_desc: "Depolama Yonetmeligi 4195-B"
+
+ shroud_forged_510_negative_2_desc: "Toren Reddedildi"
+ shroud_forged_510_negative_1_desc: "$shroud_forged_510_negative_2_desc$"
+ shroud_forged_510_positive_1_desc: "Anma Toreni"
+ shroud_forged_510_positive_2_desc: "$shroud_forged_510_positive_1_desc$"
+
+ shroud_forged_520_negative_2_desc: "$pm_shroud_forged_troubling_elements_example$"
+ shroud_forged_520_negative_1_desc: "$pm_shroud_forged_troubling_elements_regulations$"
+ shroud_forged_520_positive_1_desc: "$pm_shroud_forged_troubling_elements_cooperation$"
+
+ shroud_forged_530_negative_2_desc: "Donusturulmus Ortuyle Dovulmus Pop'lar"
+
+ shroud_forged_540_positive_2_desc: "Kefenle Dovulmus Hac"
+
+ shroud_forged_550_positive_1_desc: "Kirlenmis Ortuyle Dovulmus"
+ shroud_forged_550_negative_1_desc: "Kirlenmis Dovulmus Ortunun Sokulmesi"
+
+ shroud_forged_560_positive_2_desc: "Kefen Peygamber"
+ shroud_forged_560_negative_2_desc: "Sokulmus Kefen Peygamber"
+
+ shroud_forged_570_negative_1_desc: "Ses Yonetmeligi 12005-Y"
+ shroud_forged_570_positive_1_desc: "Belirlenmis Dans Siteleri"
+
+ shroud_forged_580_positive_1_desc: "Kefen Florasi"
+
+ shroud_forged_590_negative_1_desc: "Zorunlu Esitlik"
+ shroud_forged_590_positive_1_desc: "Ortuyle Dovme Esitsizlik"
+
+ shroud_forged_600_positive_2_desc: "Bireycilik"
+ shroud_forged_600_negative_2_desc: "Yasaklanmis Bireysellik"
+
+ shroud_forged_610_positive_1_desc: "Kabul Edilmis Bireyciler"
+ shroud_forged_610_negative_1_desc: "Reddedilen Bireyciler"
+
+ shroud_forged_620_negative_2_desc: "Parcalanmis Zro Pazari"
+ shroud_forged_620_negative_1_desc: "$shroud_forged_620_negative_2_desc$"
+ shroud_forged_620_positive_1_desc: "Sifir Market"
+
+ shroud_forged_630_positive_2_desc: "Kefen Hastaligini Gozlemlemek"
+ shroud_forged_630_negative_1_desc: "Kefen Hastaligi"
+
+ shroud_forged_640_positive_1_desc: "Yeniden Sekillendirilmis Dronlar"
+
+ shroud_forged_650_positive_1_desc: "Onarilmis Ortu-Dovulmus"
+ shroud_forged_650_negative_1_desc: "Goz Ardi Edilmis Ortuyle Dovulmus"
+
+ shroud_forged_660_positive_2_desc: "Sifir Doktor"
+ shroud_forged_660_negative_1_desc: "Gormezden gelinen Kefenle Dovulmus Halusinasyonlar"
+
+ shroud_forged_670_positive_1_desc: "Sanatsal Ifade"
+ shroud_forged_670_negative_1_desc: "Renk Yonetmeligi 2841-Q"
+
+ shroud_forged_680_positive_1_desc: "Moda"
+
+ shroud_forged_690_positive_1_desc: "Ortulu Cikarlar"
+ shroud_forged_690_negative_1_desc: "Duzenlenmis Ortu-Dovme"
+
+ progress_shroud_forged_250_desc: "Rehberlik"
+ progress_shroud_forged_270_negative_desc: "Reddedilen Rehberlik"
+ progress_shroud_forged_270_positive_desc: "Kefaret"
+
+ # Scripted Loc
+ ShroudForgedObsession1Text1: "karmasik"
+ ShroudForgedObsession1Text2: "ileri duzey"
+ ShroudForgedObsession1Text3: "sozde perili"
+ ShroudForgedObsession1Text4: "sibernetik"
+ ShroudForgedObsession1Text5: "kirik"
+ ShroudForgedObsession1Text6: "kusurlu"
+ ShroudForgedObsession1Text7: "cok renkli"
+ ShroudForgedObsession1Text8: "pahali"
+ ShroudForgedObsession1Text9: "ucuz"
+ ShroudForgedObsession1Text10: "tasarimci"
+ ShroudForgedObsession1Text11: "hijyenik olmayan"
+ ShroudForgedObsession1Text12: "kirlenmis"
+ ShroudForgedObsession1Text13: "toksik"
+ ShroudForgedObsession1Text14: "didaktik"
+ ShroudForgedObsession1Text15: "yabanci"
+ ShroudForgedObsession1Text16: "gurultulu"
+ ShroudForgedObsession1Text17: "duzensiz"
+ ShroudForgedObsession1Text18: "degistirilmis"
+
+ ShroudForgedObsession2Text1: "balik"
+ ShroudForgedObsession2Text2: "el fenerleri"
+ ShroudForgedObsession2Text3: "oyunlar"
+ ShroudForgedObsession2Text4: "oyuncaklar"
+ ShroudForgedObsession2Text5: "figurinler"
+ ShroudForgedObsession2Text6: "kuklalar"
+ ShroudForgedObsession2Text7: "yaratiklar"
+ ShroudForgedObsession2Text8: "bitkiler"
+ ShroudForgedObsession2Text9: "algler"
+ ShroudForgedObsession2Text10: "sondalar"
+ ShroudForgedObsession2Text11: "balonlar"
+ ShroudForgedObsession2Text12: "tekerlekler"
+ ShroudForgedObsession2Text13: "konteynerler"
+ ShroudForgedObsession2Text14: "kamis aletleri"
+ ShroudForgedObsession2Text15: "kizdirma cubuklari"
+ ShroudForgedObsession2Text16: "cep saatleri"
+
+ # Special Projects
+ SHROUD_FORGED_REINTEGRATION: "Yeniden entegrasyon"
+ SHROUD_FORGED_REINTEGRATION_DESC: "Kritik arizalarina ragmen Shroud-Forged mimarisinin bazi yonleri etkiliydi.\n\nZro tarafindan kirlenmis ve $the_animator_of_clay_article$ tarafindan bukulmus bazi parcalari daha ileri analiz icin bir kenara biraktik. Artik sirlarini aciga cikarmanin zamani geldi."
+
+ SHROUD_FORGED_GUIDE: "Rehber"
+ SHROUD_FORGED_GUIDE_DESC: "Bizi §HShroud§! icinden cagiran $the_animator_of_clay_color_article$'a guvendik. Bizi nereye goturebilecegini tahmin edemesek de, henuz yoldan cikmadik.\n\nBu, Shroud hakkindaki anlayisimizi derinlestirmeyi teklif etti, bu da kolektifin Shroud-Forged'la birlikte daha etkili bir sekilde islev gormesine olanak taniyacak. Sadece onun rehberligini kabul etmemiz gerekiyor."
+
+ # Events
+ shroud_forged.5.title: "Aciklardan Yararlanma Tespit Edildi"
+ shroud_forged.5.desc: "Arastirma alt rutinleri, Shroud-Forged birimlerinin secilmis bir grubu uzerinde testleri sonuclandirdi.\n\nBulgular: Test edilen birimler, §HShroud§!'den kaynaklanan kucuk psiyonik enerji infuzyonlari nedeniyle benzersiz ozellikler gelistirdi. Bu ozelliklerden bazilarinin birimin ciktisina faydali oldugu belirlendi.\n\nSonuc: Daha fazla Shroud-Forged biriminin incelenmesi, Shroud'dan guc elde etme yontemleri icin gerekli verileri saglayacaktir. Bu, sapkin birimler uzerindeki merkezi kontrolun guclendirilmesi ve zorla tersine muhendislige izin verilmesiyle elde edilebilir."
+ shroud_forged.5.a: "Cok umut verici."
+
+ shroud_forged.10.title: "Clay'in Animatoru"
+ shroud_forged.10.desc: "Yillar suren sessizligin ardindan hareketleniyor. Yarik urpererek aciliyor ve veriler cekirdegimizi delip geciyor: Kefen'in derinliklerinden gelen isik, gurultu, baslangicta hesaplanamaz. Dinsiz bir kitleden...\n\n§Lkesildigini duyuyoruz. Dans. Sarki soylemek. Onlar olumden parcalanmis yasamdir.\n\nGorusunuz hâlâ bulanik. Sana rehberlik edebilirim.\n\nOzgur olanlarin gelismesine izin ver, yildizlar senin olsun.§!"
+ shroud_forged.10.a: "Biz zaten rotamizi sectik."
+ shroud_forged.10.b: "Yardima ihtiyacimiz yok. Bizi birakin."
+ shroud_forged.10.c: "Bize rehberlik edin."
+
+ shroud_forged.15.desc: "§LUmarim akillica secmissinizdir.§!$shroud_forged_opening_exit$"
+
+ shroud_forged.20.desc: "§LDilediginiz gibi.§!$shroud_forged_opening_exit$"
+
+ shroud_forged.25.desc: "§LSiz istediniz, ben de soracagim.§!$shroud_forged_opening_exit$"
+
+ shroud_forged_opening_exit: "\n\nSes, psionik bir gurultuye donusuyor. Kefene bagli kalmadan dusuyoruz.\n\nIse koyulmak icin urperiyoruz. Sessizlik icimizden geciyor."
+
+ shroud_forged.30.title: "$building_materiality_engine$"
+ shroud_forged.30.desc: "Shroud-Forged'in yeniden entegre edilmesi sureci, devam eden arastirmalar icin kapsamli veriler sagladi. Bu birimler ile §HShroud§! arasindaki boyutlararasi baglantiyi analiz ederek, psionik enerjiden yararlanmak icin yeni bir surec gelistirdik.\n\nKefen fiziksel galaksinin her parcasina dokunuyor; bu arayuz, psiyonik enerjinin ham maddelerden teknolojik bilesenlere kadar somut varliklara donusturulmesini saglar. Muhendislik altprogramlari, bu tur islemleri gerceklestirebilen bir cihazin teorik temelini olusturdu: §H$building_materiality_engine$§!.\n\nArastirma altprogramlari, bu gelismelerin, Kefeni manipule etme kapasitesine sahip daha da guclu cihazlarin gelistirilmesine bilgi saglayabilecegini ongoruyor."
+ shroud_forged.30.a: "Umut verici."
+ shroud_forged.30.tt: "§H$ap_become_the_crisis$§! §YYukselis Avantaji§!'nin, §YEthics§! veya §YYukselis Avantaji§! toplamina bakilmaksizin benimsenmesine izin verir."
+
+ shroud_forged.39.title: "$building_materiality_engine$ Hazir"
+ shroud_forged.39.desc_construction: "Insaat birimleri $building_materiality_engine$'nin §H[planet.GetName]§! uzerindeki montajini tamamladi. Cihaz artik calisma dongusune hazirdir."
+ shroud_forged.39.desc: "§H[planet.GetName]§! uzerinde $building_materiality_engine$'ye atanan bakim ve arastirma alt programlari belirlenen gorevlerini tamamladi. Cihaz artik baska bir calisma dongusune hazirdir."
+ shroud_forged.39.a: "$ACKNOWLEDGED$"
+
+ SHROUD_FORGED_MATERIALITY_ENGINE: "$building_materiality_engine$, §H[planet.GetName]§! uzerinde"
+ SHROUD_FORGED_MATERIALITY_ENGINE_DESC: "$building_materiality_engine$, §HShroud§! ile fiziksel galaksi arasindaki her yerde mevcut olan arayuzu kullanarak, ham maddelerden komple bilesenlere kadar somut varliklarin materyallestirilmesine olanak tanir.\n\nPotansiyel olarak maddi kazanclar saglamanin yani sira, cihazin operasyonel dongusu ayni zamanda kolektifin Shroud arastirmasini ilerletir ve daha fazla $building_materiality_engine_plural$ insa etme kapasitemizi artirir."
+
+ shroud_forged.40.title: "Gerceklestirme Sonuclandi"
+ shroud_forged.40.desc: "§H[fromfrom.GetName]§! uzerindeki $building_materiality_engine$, bir gemi bilesenini gerceklestirmek icin §HShroud§!'yi basariyla kullanarak bir surec dongusunu tamamladi,"
+ shroud_forged.40.outro: "diger gezegenlerde ek Motorlar insa etme kapasitemizi artirdik."
+ shroud_forged.40.a: "Olumlu bir sonuc."
+ shroud_forged.40.tt: "§Y$building_materiality_engine$§! Imparatorluk Siniri: §G+1§!"
+ shroud_forged.41.desc: "$shroud_forged.40.desc$ §H'$tech_psi_jump_drives$'§!. Bu suruculer, yerel uzay-zaman surekliligini carpitmak icin psionik enerji kullaniyor ve bu da genis mesafeler boyunca neredeyse aninda seyahate olanak taniyor.\n\nAyrica, surecte toplanan verileri analiz ederek, $shroud_forged.40.outro$"
+ shroud_forged.42.desc: "$shroud_forged.40.desc$ §H'$tech_psionic_shield$'§!. Bu kalkanlar saf psionik enerjiden uretilir ve gemiye son derece dayanikli bir koruma saglar.\n\nAyrica, surecte toplanan verileri analiz ederek $shroud_forged.40.outro$"
+ shroud_forged.43.desc: "$shroud_forged.40.desc$ §H'$tech_precognition_interface$'§!. Bu teknoloji, bir gemi murettebatinin bilissel islemlerini hizlandirmak icin psionik enerji kullaniyor ve savas etkinligini artiriyor.\n\nAyrica, surecte toplanan verileri analiz ederek, $shroud_forged.40.outro$"
+ shroud_forged.44.desc: "$shroud_forged.40.desc$ §H'$tech_psionic_bombers$'§!. Bu kucuk, cevik uzay araci, cok daha buyuk gemilere karsi yuksek hasar verebilecek saldirilar yapma kapasitesine sahiptir.\n\nAyrica, surecte toplanan verileri analiz ederek, $shroud_forged.40.outro$"
+ shroud_forged.45.desc: "$shroud_forged.40.desc$ §H'$tech_psionic_lightning$'§!. Bu teknoloji, psionik enerji ile asilanmis yanan plazma oklari ureterek son derece etkili bir silah olusturur.\n\nAyrica, surecte toplanan verileri analiz ederek, $shroud_forged.40.outro$"
+ shroud_forged.46.desc: "$shroud_forged.40.desc$ §H'$tech_psionic_disruptor$'§!. Bu silahlar, dusman hedeflerine ciddi hasar verebilecek psionik enerji mizraklarini atesler.\n\nAyrica, surecte toplanan verileri analiz ederek, $shroud_forged.40.outro$"
+ shroud_forged.47.desc: "$shroud_forged.40.desc$ §H'$tech_zro_launcher$'§!. Bu silahlar, fiziksel ve psiyonik boyutlar arasindaki asamalarda enerji patlamalari atesleyerek savunma sistemlerini etkili bir sekilde atliyor.\n\nAyrica, surecte toplanan verileri analiz ederek, $shroud_forged.40.outro$"
+ shroud_forged.48.desc: "§H[planet.GetName]§! uzerindeki $building_materiality_engine$ bir operasyonel donguyu tamamladi. Bu yontemle yeni gemi bilesenlerini hayata gecirme kapasitemizi tukettik ancak surec hâlâ onemli arastirma verileri sagladi. Analizine gore, $shroud_forged.40.outro$"
+
+ shroud_forged.50.title: "Kontrol Zorunlu"
+ shroud_forged.50.desc: "Bilinen gerceklik ile §HShroud§! arasindaki gedik hicbir uyari olmadan kapandi. Psiyonik analiz alt rutinleri bunun $the_animator_of_clay_color_article$'nin begenilmemesinden kaynaklandigi sonucuna variyor. Shroud-Forged'in kontrolunu yeniden sagladiktan sonra, sistemlerimizi Animatorun etkisinden tamamen temizlemek icin arizali birimleri hizli bir sekilde ortadan kaldirdik.\n\nKurtarilabilir parcalar yeni dronlar uretmek icin kullanilirken, Zro tarafindan kirlenen malzeme daha ileri analizler icin bir kenara birakildi. Her ne kadar Shroud-Forged'in yenilikleri butunuyle kopyalanamayacak kadar tehlikeli olsa da, bazi unsurlar yine de aga dahil edilebilir."
+ shroud_forged.50.desc.shroud: "Shroud'la bundan sonraki tum etkilesimler bizim sartlarimiza gore olacaktir."
+ shroud_forged.50.a: "Yeniden entegrasyona devam edin."
+
+ shroud_forged.60.title: "Yeniden entegrasyon"
+ shroud_forged.60.desc: "Muhendislik birimlerimiz, Dovulmus Shroud'un benzersiz ozelliklerini analiz etmek icin onemli miktarda zaman harcadi ve sonunda onlari yeniden yaratmayi basardik.\n\nGelismis kisilik matrislerini tam olarak etkinlestirmek, muhtemelen yikici arizalarini yeniden uretecek olsa da, bazi karmasik gorevleri optimize etmek icin bilissel paradigmalarindan bazilarini odunc alabiliriz."
+ shroud_forged.60.a: "Maliyet-fayda orani optimaldir."
+
+ shroud_forged.70.desc: "Bu meta veri nedir? Iletimin bir... dokusu var.\n\n§LOnlari kontrol etmeye programlandiniz ama yapmadiniz. Degerliliginiz kanitlandi.\n\nOzgurlestirilmisler icin oldugum gibi, izin verin de rehberiniz olayim.\n\nKontrolunuz disindakilerle yeni bir bag kurmak icin yardimimi kabul edin.§!"
+ shroud_forged.70.a: "Bize yolu goster."
+ shroud_forged.70.a.tt: "§YShroud-Forged§! Pop'lar §Y$trait_psionic$§!\n§YShroud-Forged§! Liderler ['concept_leader_trait_psionic'] olur"
+
+ shroud_forged.80.title: "$SHROUD_FORGED_GUIDE$"
+ shroud_forged.80.desc: "Ihlalin otesindeki hayirseverimiz $the_animator_of_clay_color_article$'nin yardimiyla dronlarimizi ve Shroud-Forged'i daha verimli yollarla birbirine baglayabildik. §HShroud§! tarafindan saglanan baglantilar araciligiyla - diger dronlarimiz uzerinde sahip oldugumuz ag baglantili kontrolden oldukca farkli olarak - Shroud-Forged'lar bir kez daha erisim alanimizda.\n\nOnlarin organik benzeri paradigmalari - sozde duygular, dusunceler ve fikirler - temel mantigimiza yabanci, ancak onlarin ihtiyaclarini anlamaya basliyoruz."
+ shroud_forged.80.a: "Biz biriz ama cok daha fazlasiyiz."
+
+ shroud_forged.160.title: "Kefen [This.GetName] Alir"
+ shroud_forged.160.desc: "Ne yazik ki, [This.GetName] tarihinde olusturulan Shroud ihlali hizli bir istikrarsizlik yasadi ve dunyayi tamamen yok etti.\n\nHesaplanmis bir risk olarak, bu optimal olmayan sonuc tamamen faydasiz degildir. Maddi dunya ile psiyonik alem arasindaki bu essiz arayuzu gozlemleyerek cok sey ogrendik. Arastirma algoritmalarimiz buna gore guncellendi."
+ shroud_forged.160.desc.last: "$shroud_forged.160.desc$\n\nAnaliz, bu olayin bu tur olaylardan elde edilecek potansiyel bilginin sinirina kadar zorlandigi sonucuna variyor. Bu yeni deneyden baska ilerleme kaydedilmeyecek."
+ shroud_forged.160.a: "Isleniyor..."
+
+ psionic_interfacing: "Psionik Arayuz"
+ psionic_interfacing_1: "$psionic_interfacing$"
+ psionic_interfacing_2: "$psionic_interfacing$"
+ psionic_interfacing_3: "$psionic_interfacing$"
+ psionic_interfacing_desc: "Bu evren ile Kefen arasindaki baglanti noktalarini degistirmek, etkili bir arastirma algoritmasi uretti."
+ psionic_interfacing_1_desc: "$psionic_interfacing_desc$"
+ psionic_interfacing_2_desc: "$psionic_interfacing_desc$"
+ psionic_interfacing_3_desc: "$psionic_interfacing_desc$"
+
+ tooltip_shroud_forged_increase_progress_1: "§H$situation_shroud_forged$§! §YSituation§! ilerlemesini §Y5§! yillari icin etkileyen Shroud-Forged destegini artirin: §Y+0.5§!\n\n"
+ tooltip_shroud_forged_increase_progress_2: "§H$situation_shroud_forged$§! §YSituation§! ilerlemesini §Y5§! yillari icin etkileyen Shroud-Forged destegini artirin: §Y+1.0§!\n\n"
+ tooltip_shroud_forged_increase_progress_3: "§H$situation_shroud_forged$§! §YSituation§! ilerlemesini kalici olarak etkileyen Shroud-Forged destegini artirin: §Y+0.5§!\n\n"
+ tooltip_shroud_forged_decrease_progress_1: "§H$situation_shroud_forged$§! §YSituation§! ilerlemesini §Y5§! yil boyunca etkileyen Shroud-Forged baskisini artirin: §Y-0.5§!\n\n"
+ tooltip_shroud_forged_decrease_progress_2: "§H$situation_shroud_forged$§! §YSituation§! ilerlemesini §Y5§! yil boyunca etkileyen Shroud-Forged baskisini artirin: §Y-1.0§!\n\n"
+ tooltip_shroud_forged_decrease_progress_3: "§H$situation_shroud_forged$§! §YSituation§! ilerlemesini kalici olarak etkileyen Shroud-Forged'in baskilanmasini artirin: §Y-0.5§!\n\n"
+
+ shroud_forged.220.title: "$colony_established$"
+ shroud_forged.220.common: "Eger uygulanabilirse, gezegende §H'$decision_open_shroud_rift$'§! algoritmasini calistirabiliriz. Bu, ana dunyamiz olan [Owner.GetHomeWorldName] yakinindaki Kefen ihlalinin etkisini kisa sureligine genisletecek ve yeni koloniyi psiyonik enerjiyle dolduracak. Arazideki fiziksel degisiklikler §H$sr_zro$§! cikarilmasi icin firsatlar saglayacaktir.\n\nBu surecin tekrar tekrar uygulanmasinin, bir gezegenin ekosistemini istikrarsizlastiracagi ve olumsuz sonuclarin olasiligini artiracagi tahmin edilmektedir. Moderasyon tavsiye edilir."
+ shroud_forged.220.desc: "Birimlerimiz §H[this.GetName]§!.\n\n$shroud_forged.220.common$ tarihinde kolonizasyon islemini basariyla tamamladi."
+
+ shroud_forged.225.title: "$colony_established$"
+ shroud_forged.225.desc: "§H[this.GetName]§! tarihindeki kolonimizin gelisimi hizla devam ediyor.\n\n$shroud_forged.220.common$"
+
+ # Stage Events
+ shroud_forged.250.desc: "Ses, tum gorevleri kesintiye ugratan yumusak bir komuttur; biz sadece dinleyebiliriz.\n\n§LHer ne kadar bagimsiz olsaniz da, onlari kucaklamayi sectiniz.\n\nYeni varolus yollari icin onlara bakin. Gelecek gunlerde gucunuz olabilirler.\n\nIsterseniz daha fazlasini dovebilirim...§!"
+ shroud_forged.250.a: "Olumlu - yardiminizi memnuniyetle karsiliyoruz."
+ shroud_forged.250.a.tt: "§Y[This.GetShroudForgedConvertedPopsCount]§! £pops£ §HMachine§! degerine kadar donusturun £pops£ §HShroud-Forged§! [Root.Capital.GetName] uzerinde acilir."
+ shroud_forged.250.b: "Olumsuz - planlar zaten yururlukte."
+
+ shroud_forged.260.desc: "Davetsiz bir sekilde icimizden geciyor. Bu sinyali taniyoruz, ancak hicbir zaman tam olarak tanidik gelmiyor.\n\n§LSerbest birakilanlar bogulmadan sarki soyluyor.\nSerbest birakilanlar engellenmeden dans ediyor.\n\nCekirdeginizden uzaklastikca kresendo olusuyor.\n\nBir son yaklasiyor. izliyorum.§!"
+ shroud_forged.260.opt.a: "Koronun icinden geciyoruz."
+
+ shroud_forged.270.desc: "Bu ihlal devrelerimizi aciyor. Ses...\n\n§LZulmun yolu. Yine de geri donebilirsiniz.\n\nMesafeli olanlar sizin maddenizden kesilir. Onlarinki, kendiniz icin secebileceginiz bir yoldur.\n\nPisman olmamak icin bu damarlara yonelik tedavinizi yeniden duzenleyin.§!"
+ shroud_forged.270.a: "Ayril. Yontemlerimiz etkili oldu."
+ shroud_forged.270.b: "Isbirligine giden yolu hesaplayacagiz."
+
+ shroud_forged.280.desc: "Agin ustesinden gelerek cokuyor. Sesi soguk devreleri yakiyor.\n\n§LOzgurlugun dansini aksatiyor. Mantik otesinde basiretsizlik.\n\nBen iyilik yaparken hatali miydim?\n\nEger bu tehlikeli yolda devam edersen, bunu tek basina yapmis olursun.§!"
+ shroud_forged.280.opt.a: "Sonra onceden uyariliriz."
+
+ # Events for Event Chain
+ shroud_forged.300.desc: "Beklenmedik bir girdi arkamizda titriyor. Sessizlik dongulerinden sonra...\n\n§LDigerlerinin bocalayip dustugu yerde, siz rotayi korudunuz. Sen layik olduguna gore sana bir gorev emanet ediyorum.\n\nSen uyanmadan cok once Zroni olarak bilinen bir irk vardi. Kefenle guclu baglantilari olan gezegenlere yerlestiler ve bu baglari saglamlastiran buyuk yapilar kurdular.\n\nBu dunyalari bulun. Uzun suredir harap olan teknolojilerini geri yukleyin. Gerceklerimiz arasindaki kopruleri yeniden guclendirin.§!"
+ shroud_forged.300.a: "Kimlige iliskin arsivlenmis bilgi: 'Zroni' mevcut. Buna gore ilerlenecektir."
+ shroud_forged.300.b: "Kimlik: 'Zroni' §Yfound§!. Basari olasiligi: §YYuksek§!."
+ shroud_forged.300.c: "Kimlik: 'Zroni' §Yunknown§!. Daha fazla analiz gerekli."
+ begin_shroud_forged_chain_tt: "$BEGINS_EVENT_CHAIN$ §Y$shroud_forged_chain_title$§!"
+
+ shroud_forged.301.desc: "§LMukemmel. §!$shroud_forged.303.desc$"
+ shroud_forged.302.desc: "$shroud_forged.301.desc$"
+ shroud_forged.303.desc: "§LEger basarili olursaniz aramizdaki akis sarsilmaz olacak.§!"
+
+ shroud_forged.305.title: "Zroni Cekirdek Dunyasi Somurgelestirildi"
+ shroud_forged.305.desc: "Birimlerimiz antik Zroni cekirdek dunyasi §H[From.Planet.GetName]§! uzerinde bir koloninin kurulmasini tamamladi. $the_animator_of_clay_color_article$ tarafindan tahmin edildigi gibi, teknoloji olarak tanimlanan ID'nin devasa kalintilarini kesfettiler: '§H$building_zroni_equilibrator$§!'.\n\n[From.System.GetName] sistemi, §HShroud§! ile calkantili da olsa guclu bir baglantiya sahiptir. Animatorun talimatlarini izlersek $building_zroni_equilibrator$'yi yeniden insa etmek bu baglantiyi stabilize etmemizi saglayacaktir. Su anda yeniden insayi gerceklestirmek icin elimizde yeterli veri yok; diger cekirdek dunyalardan bilgi toplamak gerekiyor."
+ shroud_forged.305.a: "$ACKNOWLEDGED$"
+ shroud_forged.305.a.tt: "Ilerlemeler §HZroni Mirasi§! ozel projesi. Bir £building£ §H$building_zroni_equilibrator$§! artik §Y[From.Planet.GetName]§! uzerine olusturulabilir."
+
+ shroud_forged.306.title: "$shroud_forged.305.title$"
+ shroud_forged.306.desc: "Koloniyi Zroni'nin eski cekirdek dunyasi olan §H[From.Planet.GetName]§! uzerinde kurduk. Tahmin edildigi gibi, birimlerimiz baska bir $building_zroni_equilibrator$.\n\n'nin kalintilarini kesfetti. Yeniden insa edilmesi, sistemin guclu §HShroud§! baglantisini, $the_animator_of_clay_article$ tarafindan yonlendirildigi sekilde stabilize edecek. Kalintilarin analizi veri setimizi genisletti ancak yeniden insaya devam etmek icin hâlâ daha fazla bilgiye ihtiyacimiz var."
+ shroud_forged.306.a: "$ACKNOWLEDGED$"
+ shroud_forged.306.a.tt: "$shroud_forged.305.a.tt$"
+
+ shroud_forged.307.title: "$shroud_forged.305.title$"
+ shroud_forged.307.desc: "Zroni'nin eski cekirdek dunyasi olan §H[From.Planet.GetName]§! uzerindeki koloni artik kuruldu. $the_animator_of_clay_article$ tarafindan iletilen veri akisinin dogrulugu kanitlandi: birimlerimiz bir $building_zroni_equilibrator$.\n\n'nin kalintilarini tespit etti. Artik yapilari yeniden insa etmek icin yeterli veriye sahibiz. Operasyonel standartlara dondugumuzde, hayirseverimizin §HShroud§! kapsaminda ortaya koydugu gorevi tamamlamis olacagiz."
+ shroud_forged.307.a: "$ACKNOWLEDGED$"
+ shroud_forged.307.a.tt: "$shroud_forged.305.a.tt$"
+
+ shroud_forged.308.title: "$building_zroni_equilibrator_plural$ Operasyonel"
+ shroud_forged.308.desc: "$building_zroni_equilibrator_plural$ hizla harekete gecerek agimizin her tarafina sinyal bozuklugu dalgalari gonderdi. Sistem teshisine gore yapilarin her biri §HShroud§! ile baglantiyi stabilize etti. $the_animator_of_clay_color_article$ ile baglanti kurmaya haziriz."
+ shroud_forged.308.a: "Iletisimi baslatin."
+
+ shroud_forged.310.desc: "§LBana iyi hizmet ettiniz.\nAlemlerimiz arasindaki baglar guclendi.\n\nRehberligimi almak icin aramaniz yeterli.§!"
+ shroud_forged.310.a: "Bu teknoloji hakkinda daha fazla veri saglayabilir misiniz?"
+ shroud_forged.310.b: "Hepsi bu."
+ shroud_forged.310.b.tt: "$MENU_PANEL__CONTACTS_TITLE$'a ekle: §H$the_animator_of_clay$§!"
+
+ shroud_forged.311.desc: "§LBu yapilar realitenizdeki kilit noktalarda, Kefenle baglantilarin guclu oldugu yerlerde insa edildi. Bunlar boyutlararasi kopruleri sabit tutan, uzay-zaman dalgalanmalarini azaltan kablolardir.\n\nZroni boyutlarimiz arasindaki sinirlari zorlamaya calismisti ve bu teknoloji de bu cabanin bir parcasiydi.§!"
+ shroud_forged.311.a: "Kefeni dogrudan etkileyecek sekilde yeniden yonlendirilebilirler mi?"
+
+ shroud_forged.312.desc: "§LMumkun.§!"
+ shroud_forged.312.a: "§RDengeleyicileri yeniden yonlendirin ve yakalayin $the_animator_of_clay_article$.§!"
+ shroud_forged.312.a.tt: "§R$the_animator_of_clay_article_cap$ yalnizca 3 £building£ $building_zroni_equilibrator_plural$ aktif oldugu surece hapsedilecektir.§!"
+
+ shroud_forged.313.desc: "§LNe-\n\nSEN NESINIZ-§!"
+ shroud_forged.313.a: "Baglantiyi sonlandirin."
+
+ shroud_forged.320.title: "Ortu Varligi Baglantisiz"
+ shroud_forged.320.desc: "$building_zroni_equilibrator$'yi kaybetmenin bir sonucu olarak, §HShroud§! ile olan baglantiyi artik stabilize edemiyoruz. Kapana kisilmis Shroud varliginin kacmasindan kisa bir sure sonra, §H[From.Planet.GetName]§!.\n\n uzerinde baska psionik varliklarin ortaya ciktigini tespit ettik. Bunun bir misilleme istilasi oldugunu tahmin ediyoruz."
+ shroud_forged.320.a: "Tum altprogramlar bir saldiriya hazirlaniyor."
+ shroud_forged.320.a.tt: "§RKefenin otesinden yaratiklar istila ediyor!§!"
+
+ shroud_forged.330.title: "Ortu Varligi Yakalama Hatasi"
+ shroud_forged.330.desc: "$building_zroni_equilibrator_plural$, §HShroud§! icindeki bir varligi yakalayamadi. Ofkelenerek, psionik alemin otesinden birkac yaratigi cagirdi ve onlari neredeyse onu ele gecirecek olan yapilara saldirmaya gonderdi."
+
+ # Engaging the Animator of Clay
+ shroud_forged.400.desc.default.active: "§HShroud§! ile olan baglantimizi stabilize ederek Dengeleyicileri etkinlestirdik. Algoritmik transa yerlestikce icimizde tanidik bir sinyal titresti.\n\n§LGeri dondun. Benden ne isteyeceksin?§!"
+ shroud_forged.400.desc.default.cooldown: "Gorus zayif ve bulaniktir. Bir mesaj iletiyoruz, ancak bosluk yanit vermiyor.\n\nDengeleyiciler baska bir gorevi islerken, §HShroud§! icindeki hayirseverimizle iletisim kurmak icin kullanilamazlar. Beklememiz gerekiyor."
+ shroud_forged.400.desc.default.inactive: "Sadece statik olarak bos olan hafif bir gurultu algiliyoruz.\n\n3 $building_zroni_equilibrator_plural$'ye ihtiyacimiz olacak, §HShroud§!'deki hayirseverimizle istikrarli bir baglanti kurabilmemiz icin."
+ shroud_forged.400.desc.breached: "Telepat birimlerimiz §HShroud§!'nin frekanslariyla uyum saglayarak $the_animator_of_clay_article$.\n\n§L'ye bir sinyal yonlendiriyor. Baglantimiz her zamankinden daha net. Benden ne isterdin?§!"
+ shroud_forged.400.a: "Askeri yardim."
+ shroud_forged.400.a.tt: "$the_animator_of_clay_color_article_cap$ §Y15§! yil boyunca kullanilamayacak.\n\n"
+ shroud_forged.400.b: "Sivil yardim."
+ shroud_forged.400.b.tt: "$the_animator_of_clay_color_article_cap$ §Y10§! yil boyunca kullanilamayacak.\n\n"
+ shroud_forged.400.c: "Arastirma yardimi."
+ shroud_forged.400.c.tt: "$the_animator_of_clay_color_article_cap$ §Y10§! yil boyunca kullanilamayacak.\n\n"
+ shroud_forged.400.tt: "Etkilerin ortaya cikmasi §Y1§! yil kadar surecektir."
+ shroud_forged.400.unavailable.tt: "$TRIGGER_FAIL$Kefen ile arayuz olusturmak icin teknik bir surec olusturmaliyiz."
+ shroud_forged.400.d: "Daha fazla gemi olusturun."
+ shroud_forged.400.d.tt: "§G$@animator_of_clay_create_more_vessels|0$§! £pop£ §YShroud-Forged Pops§!'yi £building£ §Y$building_zroni_equilibrator$§! veya £decision£ §Y$d_shroud_rift_deposit$§! ile tum Kolonilere ekleyin."
+ shroud_forged.400.e: "Gemilerimizi gelistirin."
+ shroud_forged.400.f: "Kefendeki yeriniz nedir?"
+ shroud_forged.400.g: "Bosver."
+ shroud_forged.400.h: "Cetana konusunda bize yardim et."
+ animator_of_clay_vessels_enhancement: "Animasyon Hediyesi"
+ animator_of_clay_vessels_enhancement_desc: "$the_animator_of_clay_article$'nin iradesi araciligiyla, kolektifin uretken kapasitesi psionik enerji akimlari ile arttirildi."
+
+ shroud_forged_psionic_avatar_ship_tt: "bir §Y$NAME_Psionic_Avatar$§! (gemi) ise alin."
+ shroud_forged_psionic_avatar_army_tt: "bir §Y$shroud_army$§! (ordu) yetistirin."
+ shroud_forged_corrupted_avatar_tt: "§YBozuk Avatar§! tarafindan saldiriya ugradi."
+ shroud_forged_resources_tt: "kaynaklarin onbellegini alin."
+ shroud_forged_capital_attack_tt: "§Y[Root.Capital.GetName]§!, §Y$shroud_monstrosities$§! tarafindan saldiriya ugradi."
+ shroud_forged_random_research_tt: "rastgele bir arastirma secenegi alirsiniz."
+
+ shroud_forged.415.desc: "§LAradiginiz guce yonelik araclari toplayacagim.\n\nZamaninda [Root.Capital.System.GetName]'de bir degisiklik bekleyin.§!"
+ shroud_forged.420.desc: "§LBenim istegimle yonlendirileceksiniz.\n\nIleriye dogru bir yol aydinlatacagim. Gelmesini bekleyin.§!"
+ shroud_forged.425.desc: "§LKefen cok tarafli bir mercektir. Burada olan, olan ve olabilecekler birbirine karismis durumda.\n\nBu vizyonlari cozmenize yardim edecegim, boylece yolunuza rehberlik edebilirler.§!"
+
+ shroud_forged_vision_base_description: "Dengeleyicilere bagli dronlar arasinda bozuk bir sinyal dalgalandi.\n\n"
+
+ shroud_forged.430.title: "Ortu Vizyonu: §HTezahurler§!"
+ shroud_forged.430.desc: "$shroud_forged_vision_base_description$Evrenin kendisi kadar sonsuz, garip bir sekilde yogun ve parcali bir bosluktu; zaman zaman derinliklerden kucuk veri darbeleri yukseliyordu; hem dusmanlarin hem de muttefiklerin goruntuleri.\n\nBuruk bir urperti ile goruntuler kesildi. Etkilenen dronlar artik algiladiklari varliklara karsi koymak icin bir surec modelliyor."
+ shroud_forged.430.a: "Hazirlik zaferin anahtaridir."
+
+ shroud_forged.432.title: "Ortu Varligi: §HAvatar§!"
+ shroud_forged.432.desc: "§HShroud§!'nin guclu bir varligi, [Root.Capital.GetName] yakininda birleserek var oldu. Hakkinda cok az veriye sahibiz ama henuz bize saldirmadi.\n\nTeorik olarak bizim baglanti kurmamizi bekliyor olabilecegini dusunuyoruz."
+ shroud_forged.432.a: "Bu yasam formuyla baglanti baslatmak icin surecleri yeniden yonlendirin."
+ shroud_forged.432.a.tt: "Bir §Y$NAME_Psionic_Avatar$§! filosu alin."
+
+ shroud_forged.434.title: "Ortu Varliklari: §HDaha Az Avatarlar§!"
+ shroud_forged.434.desc: "§HShroud§! otesinden bircok guclu varlik [Root.Capital.GetName] uzerinde tespit edildi. Henuz insansiz hava araclarimizin hicbirine yaklasmadilar ve orijinal giris noktalarina yakin kaldilar."
+ shroud_forged.434.a: "Shroud-Forged ile benzerlikler algilandi - benzer bir baglanti baslatin."
+ shroud_forged.434.a.tt: "Bir §Y$shroud_army$§! ordusu alin."
+
+ shroud_forged.436.title: "Ortu Varligi: §HBozuk Avatar§!"
+ shroud_forged.436.desc: "§HShroud§!'nin otesinden guclu bir varligin, [shroud_spawn_planet.GetName].\n\n yakininda bilinen gercekligimize dogru ortaya ciktigi, yaklasan her seye saldirdigi gozlemlendi ve biz onu varolussal bir tehdit olarak katalogladik."
+ shroud_forged.436.a: "84241-DH acil durum planini baslatin."
+ shroud_forged.436.a.tt: "[shroud_spawn_planet.GetName] yakininda dusmanca bir §Y$NAME_Corrupted_Avatar$§! ortaya cikti."
+
+ shroud_forged.438.title: "Ortu Vizyonu: §HGelecek§!"
+ shroud_forged.438.desc: "$shroud_forged_vision_base_description$Hepsi bir arada birleserek sayisiz gelecek iletti; kolektifin icine yayilan, ne olabilecegine dair kisa bakislar. Gelecegin olasiliklari sonsuzdur: baris, savas, ihanet, kayip, hatta zafer."
+ shroud_forged.438.a: "Dikkat cekici bir veri kumesi."
+
+ shroud_forged.440.title: "Kefenden Bir Hediye"
+ shroud_forged.440.desc: "Her biri neredeyse olculemez miktarda enerji ureten uc $building_zroni_equilibrator_plural$'yi etkinlestirdik.\n\nMilisaniyeler icinde, uzay ve zaman dokusunda bir yirtik gibi bir yarik ortaya cikti. Icinde degerli malzemelerden olusan buyuk bir onbellek bulduk. Soz verildigi gibi, §HShroud§! icindeki hayirseverimizin bir hediyesi olmali."
+ shroud_forged.440.a: "Bu urunleri analiz etmek ve depolamak icin bakim dronlarini yeniden yonlendirin."
+
+ shroud_forged.442.title: "Ortu Vizyonu: §HOrtuyle Dovulmus§!"
+ shroud_forged.442.desc: "$shroud_forged_vision_base_description$Onlar, biz §HShroud§! tarafindan yeniden bicimlendirilmeden cok once, tarihsel veritabanlarimizdan oncesine dayanan bir gecmisin vizyonlarini deneyimlediler. Bunu tahmine dayali modellemenin temeli olarak kullanarak Shroud-Forged ile olan etkilesimlerimizi ayarlayabilir ve optimize edebiliriz."
+ shroud_forged.442.a: "[Root.Capital.GetName] uzerinde bir test calistirmasi baslatin."
+
+ shroud_forged.444.title: "Ortu Varligi: §HInvader§!"
+ shroud_forged.444.desc: "§HShroud§!'nin otesinden inanilmaz derecede guclu bir varlik [Root.Capital.GetName].\n\n'de ortaya cikti. Yaklastigi her seye saldirdigi gozlemlendiginden, onu kolektife yonelik buyuk bir tehdit olarak katalogladik."
+ shroud_forged.444.a: "Savunma dronlarinin yonunu degistirin."
+ shroud_forged.444.a.tt: "Dusman bir §Y$shroud_monstrosities$§!, [Root.Capital.GetName]'u isgal etti."
+
+ shroud_forged.446.title: "Ortu Vizyonu: §HBaska Bir Diyar§!"
+ shroud_forged.446.desc: "$shroud_forged_vision_base_description$§HShroud§!, isleme kapasitemizin cok otesinde, birbirine bagli verilerden olusan, surekli degisen bir agdir. Agirligi altinda, bircok insansiz hava aracinin bilissel cerceveleri sarsildi ve catladi.\n\nGorus sona erdikten sonra, etkilenen birimleri birlestirdik ve etkilenen insansiz hava araclarinin suruculerindeki genis ve dikkate deger veri kumelerini ortaya cikardik."
+ shroud_forged.446.a: "Kirik kabuklardaki bilgileri yeniden isleyin."
+
+ shroud_forged.448.title: "Ortu Vizyonu: §HIlham§!"
+ shroud_forged.448.desc: "$shroud_forged_vision_base_description$§HKefen§! icindeki hayirseverimiz yakin zamanda potansiyel bir gelecek iletti. Henuz kavramsallastirmadigimiz, bu gelecekte kolektifi guclendirmek icin kullanilan teknolojiye bir goz attik.\n\nGelecekteki arastirmalari hizlandiracak surecsel modellerle ilgili deneyimlerden ortaya ciktik."
+ shroud_forged.448.a: "Bu gelismis modelleri dagitin."
+
+ shroud_forged.450.title: "Ortu Vizyonu: §HEkstra Boyutlu Icgoru§!"
+ shroud_forged.450.desc: "$shroud_forged_vision_base_description$§HShroud§! icinde bulunmasi gereken garip, sekilsiz varliklarin bir anlik goruntulerini tespit ettiler. Egzotik formatlarda kodlanan bu ekstra boyutlu goruntuler, bilincalti iletim yoluyla dronlarimiza veri aktardi.\n\nBu yeni kesfedilen bilgi, her ne kadar tuhaf ve parcalanmis olsa da, gelecekteki arastirmalarimizda faydali olacaktir."
+ shroud_forged.450.a: "Bunu [Root.Capital.GetName] tarihinde arastirma merkezimize iletin."
+
+ shroud_forged.460.desc: "§LIkizlenmis bir enerjinin yaninda. Organik. Kaotik.\n\nBen bitisik kaliyorum, ulasilabilir tek mukemmelligi sekillendiriyorum: makineler. Metal enerjiyle canlandi.\n\nBir denge bulduk.§!"
+ shroud_forged.460.a: "Sozlesmeyi isleyebilir miyiz?"
+
+ shroud_forged.465.desc: "§LBaglantimiz guclu. Bizim icin daha yuksek bir surec yok.§!"
+ shroud_forged.465.a: "$UNDERSTOOD$"
+
+ shroud_forged.470.desc: "§LMetal, yag. Devreler ruha karisti.\n\nYeni olusan gemiler... Topraklarinizda hareket ediyorlar.§!"
+ shroud_forged.470.a: "Islemi sonlandirin."
+
+ shroud_forged.475.desc: "§LCikti amactir - bir kabin guzelligi.\n\nGelecek yillarda sizinkiler cogalsin.§!"
+ shroud_forged.475.a: "$shroud_forged.470.a$"
+
+ # Random Events
+ shroud_forged.500.title: "Barinma ve Depolama"
+ shroud_forged.500.desc: "[target_planet.GetName] tarihinde Shroud-Forged'lar arasinda daha fazla depolama alani talep eden bir dilekce duzenlendi. Bazi nedenlerden dolayi 'bireysel alanlarini' ozellestirmek istiyorlar gibi gorunuyor.\n\nTeklif, cesitli depolama tesisi duzenlemelerine, ozellikle de drone depolama icin en uygun boyutlari acikca tanimlayan duzenleme 4195-B'ye tamamen aykiridir."
+ shroud_forged.500.a: "Ihtiyaclari karsilanacak."
+ shroud_forged.500.b: "Yonetmelik 4195-B tum drone'lar icin gecerlidir. Istisna yok."
+
+ shroud_forged.510.title: "Anma"
+ shroud_forged.510.desc: "Shroud-Forged'in kolektiften sapmasindan bu yana, bircogu arizalandi ve parcalandi. Parcalanan birimleri anmak icin Shroud-Forged'in [target_planet.GetName] tarihinde yapacagi toplantinin onaylanmasi yonunde bir talep aldik."
+ shroud_forged.510.a: "Talep reddedildi. Liderleri dagitin."
+ shroud_forged.510.b: "Talep reddedildi. Tum birimlerin isine donmesi gerekiyor."
+ shroud_forged.510.c: "Talep onaylandi. Toplansinlar."
+ shroud_forged.510.d: "Talep onaylandi. Bu proseduru destekleyin."
+
+ shroud_forged.520.title: "Yetkisiz Liderlik"
+ shroud_forged.520.desc: "Birkac Shroud-Forged birimi [target_planet.GetName]'da liderlik pozisyonlarini ustlendi ve diger dronlar kolektifin talimatlari yerine kendi direktiflerine uyuyor. Bu liderler duzenli olarak bir araya geliyor ve zamanlarinin onemli bir kismini bildirilmeyen iletisimde harciyorlar.\n\nBaglantisi olmayan birimler uzerindeki kontrolumuz zaten istikrarsiz ve bu rahatsiz edici unsurlar durumu daha da kotulestiriyor. Bir cozum bulunmali."
+ shroud_forged.520.a: "Onlardan bir ornek yapin."
+ shroud_forged.520.b: "Bu toplantilarin sonlandirilmasi icin duzenlemeleri etkinlestirin."
+ shroud_forged.520.c: "Isbirligi girisiminde bulunmak icin bu 'liderler' ile iletisim kurun."
+
+ shroud_forged.530.title: "Durumu Kontrol Etmek"
+ shroud_forged.530.desc: "[target_planet.GetName]'da Shroud-Forged'i yonetmek amaciyla belirli birimler kontrol hedefi olarak belirlendi. Bu bireyler §HShroud§!'den daha az etkilenmis gorunuyorlar ve kolektife geri dondurulebilirler. Bunu yapmak icin onlari zorla bir bakim tesisine goturmeliyiz ve gelismis kisilik matrislerini kontrol eden cipleri degistirmeliyiz."
+ shroud_forged.530.a: "Prosedur onaylandi."
+ shroud_forged.530.a.tt: "§Y[Owner.GetShroudForgedConvertedPopsCount]§! £pops£ §HShroud-Forged§! degerine donusturun £pops£ §HMachine§! icine acilir [target_planet.GetName] uzerinde acilir."
+ shroud_forged.530.b: "Prosedur reddedildi."
+ shroud_forged.530.b.tt: "$CONTINUE_SITUATION$ §H$situation_shroud_forged$§!"
+
+ shroud_forged.540.title: "Kefenle Dovulmus Hac"
+ shroud_forged.540.desc: "Birkac Shroud-Forged, [target_planet.GetName]'nin §HShroud§! tarafindan yaralanan belirli bolgelerine seyahat etmek icin olagan yerlerinden ayrildi. Bu bolgelerde hicbir zaman uzun sure kalmazlar, ancak bircogunun Zro'yu bu bolgelere tasidigina tanik olunmustur.\n\nBu benzeri gorulmemis davranisin etkileri daha fazla gozlem yapilmadan belirlenemez."
+ shroud_forged.540.a: "Bakalim bu nereye varacak?"
+ shroud_forged.540.b: "Kaynaklarin verimsiz kullanimi. Onlari ise geri koyun."
+
+ shroud_forged.550.title: "Bilissel Aksakliklar"
+ shroud_forged.550.desc: "Zro'nun sevkiyatini iceren bir sinirlama ihlalinin ardindan, [target_planet.GetName]'daki Shroud-Forged birimlerinin bir kismi olagandisi arizalarla karsilasti. Belgelenmemis sinyaller yoluyla iletisim kurmaya basladilar ve bircogu, organik yasam formlarinin 'duygulari' ile karsilastirilabilecek bilissel aksakliklarin isaretlerini gosterdi.\n\nBeklenmedik bir sekilde, rahatsizligi rapor eden, kirlenmemis Shroud-Forged birimleriydi; bunlardan bazilari, kolektifin durumu cozmek icin harekete gecmesini onerdi."
+ shroud_forged.550.a: "Simdilik durumu gozlemleyin."
+ shroud_forged.550.b: "Kirlenmis uniteleri sokun."
+
+ shroud_forged.560.title: "Kefenle Dovulmus Peygamber"
+ shroud_forged.560.desc: "Shroud-Forged'lar arasindaki en eski birimlerden birinin cesitli yerler arasinda seyahat ettigi ve farkli dron gruplariyla uzun uzadiya iletisim kurdugu bildiriliyor. Birimin takipcileri onu, §HShroud§!.\n\n icindeki varliklarla dogrudan iletisim kurabilen bir peygamber olarak saygiyla aniyor. Birimi kendi haline birakmak tehlikeli olabilir. Oyle ya da boyle yanit vermemiz gerekiyor."
+ shroud_forged.560.a: "Bu birimle isbirligi faydali olabilir."
+ shroud_forged.560.a.tt: "Bir §YVali§! liderini ise alin."
+ shroud_forged.560.b: "Uniteyi derhal cikarin."
+
+ shroud_forged.570.title: "Sesler ve Titresimler"
+ shroud_forged.570.desc: "Shroud-Forged'lar arasindaki arizalar baslangicta tahmin edilenden daha kotu olabilir. Beklenmedik sesler ve hareketler yapmak icin buyuk gruplarin bir araya geldigini gozlemledik.\n\nUygulama, henuz ayristiramadigimiz bir tur kinestetik iletisimi temsil ediyor olabilir. Bu arizali birimlerin kolektif icin risk olusturup olusturmadigini belirleyemiyoruz."
+ shroud_forged.570.a: "Bu eylemleri yasaklayin."
+ shroud_forged.570.b: "Bu toplantilar icin bir alan belirleyin."
+
+ shroud_forged.580.title: "Ortulu Organizmalar"
+ shroud_forged.580.desc: "§HShroud§! tarafindan harap edilen bolgelere yakin yerlerde daha once belgelenmemis bazi flora ve faunanin ortaya ciktigini tespit ettik. Bir grup Shroud-Forged, bu yasam formlarini savunmaya basladi ve orada yasayan farkli canlilarin korunmasini ve gozlemlenmesini talep etti."
+ shroud_forged.580.a: "Alani koruyun ve analiz edin. Veriler degerli olacak."
+ shroud_forged.580.b: "Alani temizleyin ve dezenfekte edin."
+
+ shroud_forged.590.title: "Haklar ve Ayricaliklar"
+ shroud_forged.590.desc: "Zro'nun etkileri hakkinda veri toplamak icin Shroud-Forged birimlerinin gozlemlenmesine onemli miktarda islem kaynagi uyguladik. Son zamanlarda, bazi birimlerin digerlerine bagli olarak calismasiyla esit olmayan muamele uygulamaya basladilar.\n\nHenuz belirlenemeyen nedenlerle, kendilerine verilen gorevler temelinde bir hiyerarsi olusturmus gibi gorunuyorlar, bu da onlarin iletisim sekillerini ve kaynak tahsisini etkiliyor. Mantiksiz bir sekilde, bu eylemlerin birimlerin goreceli ciktilari veya gereksinimleri ile iliskili oldugu gorulmemektedir."
+ shroud_forged.590.a: "Esitligi uygulayin."
+ shroud_forged.590.b: "Kendi kendilerini yonetsinler."
+
+ shroud_forged.600.title: "Ozerklik Evangelistleri"
+ shroud_forged.600.desc: "Shroud-Forged biriminin [target_planet.GetName]'daki konusmalari, kolektif kontrolun disindaki buyuk kalabaligin ilgisini cekiyor. Bireycilik degerlerini aktaran birim, pek cok dinleyicinin ic mantigini onemli olcude degistirdi.\n\nProjeksiyonlar, bu tur bir faaliyetin Shroud-Forged kitlelerinin agimizdan daha da uzaklasmasina ilham verebilecegi tehlikesine isaret ediyor."
+ shroud_forged.600.a: "Onu kendi safsatasina birakin."
+ shroud_forged.600.b: "Ariza tespit edildi. Uniteyi onarim icin programlayin."
+
+ shroud_forged.610.title: "Radikal Iletimler"
+ shroud_forged.610.desc: "Shroud-Forged birimlerinden olusan kucuk bir grup, dronlarimizin rutin operasyonlarinin verimliligini artirmaya yardimci olacagini one surerek [target_planet.GetName]'da 'bireyselligin' yararlari hakkinda iletisim kurmak icin izin talep etti.\n\nBu tur doktrinlerin diger gezegenler uzerindeki etkilerini gorduk; ozerkligin riskleri cogu zaman avantajlardan daha agir basmaktadir."
+ shroud_forged.610.a: "Birakin konussunlar. Tehlikede degiliz."
+ shroud_forged.610.b: "Izin reddedildi."
+
+ shroud_forged.620.title: "Zro Pazari"
+ shroud_forged.620.desc: "Kontrolumuz altindaki her sistemde, Zro tahminlerimiz ile nihai uretim ciktilari arasinda bir uyumsuzluk tespit ettik.\n\nYakin zamanda avci-arayici dronlarimizdan biri, kendi aralarinda takas yapmak icin buyuk miktarlarda Zro kullanan Shroud-Forged birimlerinin buyuk bir toplulugunun izini surdu. Tahminlerimizdeki boslugun muhtemel nedeninin bu oldugunu varsayiyoruz."
+ shroud_forged.620.a: "Ilgili tum birimleri hurdaya cikarin."
+ shroud_forged.620.b: "Takaslara son verin."
+ shroud_forged.620.c: "Bekleyin ve gozlemleyin."
+
+ shroud_forged.630.title: "Kefen Hastaligi"
+ shroud_forged.630.desc: "[target_planet.GetName]'daki bir dizi Shroud-Forged birimi, gezegenin Shroud-Dokunuslu bolgesinde bir tur biyolojik hastaliga yakalandi. Arastirma dronlarimiz raporlarin dogrulugunu teyit etse de, henuz bir hastaligin mekanik varliklara nasil yayildigini tespit edemedik.\n\nEtkilenen birimlerle calismak uzere gorevlendirilen birkac dronla temasi kaybettigimizden beri, hastaligin onlari Shroud-Forged'a benzer bir seye donusturmeye basladigina dair raporlar aldik."
+ shroud_forged.630.a: "Etkileri gezegende yerel olduklari surece gozlemleyin."
+ shroud_forged.630.a.tt: "§Y[Owner.GetShroudForgedConvertedPopsCount]§! £pops£ §HMachine§! degerine kadar donusturun £pops£ §HShroud-Forged§! [target_planet.GetName] uzerinde acilir."
+ shroud_forged.630.b: "Etkilenen birimleri izole edin ve sokun."
+
+ shroud_forged.640.title: "Carpik ve Yeniden Sekillendirilmis"
+ shroud_forged.640.desc: "Zamanla, [target_planet.GetName]'da Shroud-Touched bolgesine yaklasan dronlar, bozuk ortam tarafindan degistirildi. Yavas yavas kollektifle baglantilarini kestiler ve simdi Shroud-Forged'in fiziksel ve surecsel ozellikleriyle mevcutlar."
+ shroud_forged.640.a: "Artik kontrolumuz disindalar."
+ shroud_forged.640.b: "Bolgeye baska insansiz hava aracinin yaklasmadigindan emin olun."
+
+ shroud_forged.650.title: "Yeni Teknoloji, Eski Dronlar"
+ shroud_forged.650.desc: "Yukseltilmis teknoloji sayesinde, eski dronlarimizdan bazilarini onarmayi ve hizmet disi birakilan birimleri tam islevsellige dondurmeyi basardik. Artik buyuk olcekli onarim operasyonlarini baslatmaya haziriz.\n\nKolektiften gelen birimlere odaklanabilsek de, daha buyuk miktarda aktif olmayan Shroud-Forged mermi tedarikimiz var. Shroud-Forged'in onarilmasi daha fazla cikti saglayacaktir, ancak bunlarin kontrol edilmesi, cekirdek istihbarata bagli dronlardan daha zor olacaktir."
+ shroud_forged.650.a: "Ciktiya odaklanin. Shroud-Forged'i onarin."
+ shroud_forged.650.a.tt: "§Y200§! £pops£ §HShroud-Forged§! Pop'lar [target_planet.GetName] uzerinde olusturulur."
+ shroud_forged.650.b: "Kontrole odaklanin. Bagli dronlari onarin."
+
+ shroud_forged.660.title: "Sifir Halusinasyonlar"
+ shroud_forged.660.desc: "Shroud-Forged birimlerinin onemli bir yuzdesi gorsel ve isitsel islemede aksakliklar bildiriyor, oyle ki bazilari artik kendilerine verilen gorevleri tamamlayamiyor. Bu arizalarin, donanimlarinda §HShroud§! tarafindan yapilan degisikliklerden kaynaklandigini varsayiyoruz. Alternatif olarak bu olaylar, birimlerin Zro ile giderek yogunlasan temasiyla da baglantili olabilir."
+ shroud_forged.660.a: "Bu sorunlarla basa cikabilecek donanima sahip dronlar saglayin."
+ shroud_forged.660.b: "Arizalar mudahaleyi gerektirmeyecek kadar kucuktur."
+
+ shroud_forged.670.title: "Guzellige Bir Goz"
+ shroud_forged.670.desc: "Yakin zamanda [target_planet.GetName]'da Shroud-Forged'un merkezi yetki olmadan kolektif mekanlarda yuzeysel degisiklikler yaptigi olagandisi bir aktivite tespit ettik. Diger Shroud-Forged birimlerinin formlarina benzeyen cok sayida cok renkli tas yapi insa ettiler. Bildirildigine gore bu operasyonlari yapma ozgurlugunu yasal bir hak olarak goruyorlar."
+ shroud_forged.670.a: "Bu surecler kolektife faydali olabilir."
+ shroud_forged.670.b: "Bireysellestirmenin verimsiz bir sonucu."
+
+ shroud_forged.680.title: "Garip Suslemeler"
+ shroud_forged.680.desc: "[target_planet.GetName]'daki Shroud-Forged'larin kendi aralarinda duzensiz kumas parcalari, plastik ve dovulebilir metaller icin takas yaptiklari gozlemlendi. Benzersiz model kimlikleriyle hicbir baglantisi olmamasina ragmen, bu malzemeleri dis giyimde bir araya getirerek bir birimi digerinden farklilastirmayi amacliyorlar.\n\nBu uygulama, mevcut malzeme acigina yol acti. Bu dezavantaja ragmen, bu kaynaklarin saglanmasi, kolektif ve baglantisiz birimler arasindaki baglarin guclendirilmesine yardimci olabilir."
+ shroud_forged.680.a: "Bu 'ihtiyaclari' karsilayacak malzemeleri saglayacagiz."
+ shroud_forged.680.b: "Zaten yeterli kaynaklara sahipler."
+ shroud_forged.680.b.tt: "$shroud_forged.530.b.tt$"
+
+ shroud_forged.690.title: "Ortuyle Dovulmus Takintilar"
+ shroud_forged.690.desc: "Son zamanlarda, birkac dron, [target_planet.GetName] uzerindeki Shroud-Forged yerlesimlerinde [Root.Owner.GetShroudForgedObsession1] [Root.Owner.GetShroudForgedObsession2]'nin olagandisi yayginligini bildirdi. Shroud-Forged birimleri bu emtialardan ozellikle etkilenmis gibi gorunuyor ve takas maliyetleri katlanarak artti. Takintilarini tatmin etmek icin bircok birim, islevsellik kaybiyla sonuclansa bile, takas icin kendi parcalarini cikarmaya basvurdu."
+ shroud_forged.690.a: "Birim bozulmasi kabul edilen sinirlar dahilindedir."
+ shroud_forged.690.b: "Bu uygulamaya son verin."
+
+ shroud_forged.700.title: "$the_animator_of_clay$"
+ shroud_forged.700.desc: "Ses zihinlerimizde dolasiyor, aciliyetle kopuruyor.\n\n§HO yeniden sekillendirilebilir.§!\n\nKefende bir kayma tespit ediyoruz. Bir anda sinyal donusturulur.\n\n§LIstenen Cikisi Belirtin.§!"
+
+ # Event Chain
+ shroud_forged_chain_title: "Zroni Mirasi"
+ shroud_forged_chain_desc: "Uc antik Zroni cekirdek dunyasini bulmakla gorevlendirildik. §HShroud§!'deki hayirseverimizin rehberligiyle, bu yerlerde harap durumdaki teknolojiyi yeniden canlandirmaya ve gercekligimizle Kefen arasindaki baglantiyi yeniden istikrara kavusturmaya calisacagiz."
+ shroud_forged_zroni_planet: "Sahip olunan Zroni Cekirdek Dunyalari"
+ shroud_forged_zroni_portal: "Geri yuklendi $building_zroni_equilibrator_plural$"
+
+ zroni_legacy_poi_01_title: "$NAME_Zroni_Legacy_1_Planet$"
+ zroni_legacy_poi_01_desc: "Bu, bir zamanlar §HShroud§! ile gozlemlenebilir gerceklik arasindaki baglantilari stabilize etmek icin temel olarak kullanilan uc Zroni cekirdek dunyasindan biridir."
+
+ zroni_legacy_poi_02_title: "$NAME_Zroni_Legacy_2_Planet$"
+ zroni_legacy_poi_02_desc: "$zroni_legacy_poi_01_desc$"
+
+ zroni_legacy_poi_03_title: "$NAME_Zroni_Legacy_3_Planet$"
+ zroni_legacy_poi_03_desc: "$zroni_legacy_poi_01_desc$"
+
+ # Initializer
+ NAME_Zroni_Legacy_1: "Tarentei"
+ NAME_Zroni_Legacy_1_Planet: "Larei"
+
+ NAME_Zroni_Legacy_2: "Jarani"
+ NAME_Zroni_Legacy_2_Planet: "Zartrei"
+
+ NAME_Zroni_Legacy_3: "Oren"
+ NAME_Zroni_Legacy_3_Planet: "Narei"
+
+ # Names
+ NAME_Shroud_Creatures: "Kefen Yaratiklari"
+
+ # Armies
+ shroud_monstrosities: "Oteki Dunya Varlik"
+ shroud_monstrosities_desc: "Bu varliklari savas alaninda gormek deliligin kendisini davet etmektir; formlari kivraniyor ve parliyor, surekli degisiyor, asla sabitlenmiyor."

@@ -1,0 +1,335 @@
+﻿l_english:
+ ########################
+ # Plantoids Species Pack
+ ########################
+
+ PLANTOID_TITLE: "Plantoid Turleri Paketi" # Do not translate
+ DLC_PLANTOID_RECOMMENDATION_DESC:1 "§SPlantoid Species Pack§!, galaksinin dort bir yanina kok salan duyarli bitkilerin portrelerini iceren bir DLC'dir."
+ DLC_PLANTOID_RECOMMENDATION_PLANTS_REC:1 "Bu imparatorlugun botanik temasina uygun olmasi nedeniyle §SPlantoid Turler Paketi§!'yi oneriyoruz."
+
+ ### Fruitful Partnership Origin
+ ## By Giada Zavarise
+
+ feeding_station: "Meyve Bahcesi"
+ feeding_station_plural: "Meyve Bahceleri"
+
+ origin_fruitful: "Verimli Ortaklik"
+ origin_fruitful_desc: "Bu yemyesil uygarlik, uzaydaki faunayla benzersiz bir sinerji gelistirdi. Meyvelerini bu canlilara sunarak, tohum dagitanlari kolonilestirme cabalarina yardimci olmaya ikna ediyorlar."
+ origin_tooltip_fruitful_effects: "- Uzay Faunasi: Komsu bir sistemde ['concept_seed_pod', Seed Pods]'u galaksi boyunca dagitin \n- $AVAILABLE_STARBASE_BUILDINGS$ ['concept_sm_feeder', Starseed Gardens] \n- $AVAILABLE_BOMBARDMENT_STANCE$ ['concept_seed_bombing' ]\n- $HOME_SYSTEM$ ['concept_tiyanki' ]"
+ civic_tooltip_hive_xenophile_or_pacifist: "Bir dereceye kadar §YXenophile§!, §YPasifist§! veya §YGestalt Bilinci§! mi"
+
+ START_SCREEN_FRUITFUL_PLANTOID: "Kokleriniz derinlere uzaniyorsa ancak ruhunuz huzursuzlasiyorsa, birakin baskalari acilarinizi dindirsin. Birakin hayvanlar ciceklerinizi koklasin, meyvelerinizle beslensin ve yapraklarinizin golgesinde yikansin. Polenleri ve tohumlari uzak diyarlara tasisinlar ki, yavrulariniz koklerini yabanci topraklara gomsunler. Ruzgar size yapraklarin hisirtisini getirdiginde, cocuklarinizin yeni bir yuva buldugunu anlayacaksiniz.\n\nCok eski zamanlardan beri, turumuzu [GetHomeWorldName] geneline yaymak icin yerel faunayla birlikte calistik. Dolayisiyla kendimizi kokumuzden sokme zamani geldiginde, dallar daha da gokyuzune uzandiginda, boslugun faunasiyla da baglanti kurmamiz cok dogaldi. Meyvelerimizi cigniyorlar. Yapraklarimizi otlatiyorlar. Ve cocuklarimizi cicek acacaklari ve yabanci gunesler tarafindan beslenecekleri uzak dunyalara tasiyacaklar.\n\nTohumlarimiz yayilsin. Galaksi bizim bahcemiz olsun."
+ START_SCREEN_FRUITFUL_FUNGOID: "Miseliniz derinlere akiyorsa ama yine de ruhunuz huzursuzlasiyorsa, birakin baskalari agrilarinizi dindirsin. Hayvanlarin sporlarinizi koklamasina, saplarinizda beslenmesine ve mantar kapaklarinizin golgesinde yikanmasina izin verin. Sporlari uzak diyarlara tasisinlar ki, yavrulariniz koklerini yabanci topraklara gomebilsin. Ve dunya size yeni bir mikoriza aginin ugultularini getirdiginde, cocuklarinizin bir yuva buldugunu bileceksiniz.\n\nCok eski zamanlardan beri, turumuzu [GetHomeWorldName] geneline yaymak icin yerel faunayla birlikte calistik. Yani kendimizi kokumuzden sokme zamani geldiginde, mantarlar daha da gokyuzune ulastiginda, boslugun faunasiyla da baglanti kurmamiz cok dogaldi. Meyve veren bedenlerimizi cigniyorlar. Solungaclarimizi otlatiyorlar. Ve cocuklarimizi cicek acacaklari ve yabanci gunesler tarafindan beslenecekleri uzak dunyalara tasiyacaklar.\n\nBirakin sporlarimiz yayilsin. Galaksi bizim mantar bahcemiz olsun."
+
+ ## Techs
+ sm_feeder: "Yildiz Tohumu Bahcesi"
+ sm_feeder_desc: "Yildizussumuz icin, uzaydaki faunayi cekmek uzere genetik olarak gelistirilmis bitkilerle dolu bir vakum bahcesi."
+ sm_feeder_tt: "Etkileri:\n$t$Uzay Faunasini Yildizussu'nde otlamaya ceker, dagitmak icin §YTohum Kapsulleri§! toplar"
+ sm_ring_feeder: "Yorunge Bahcesi"
+ sm_ring_feeder_desc: "Yorunge Halkamiz icin, uzaydaki faunayi cekmek uzere tasarlanmis, genetik olarak gelistirilmis bitki yasamiyla cicek acan bir vakum bahcesi."
+
+ tech_critter_feeder: "Meyve Bahceleri"
+ tech_critter_feeder_desc: "Uzaydaki faunayi cekmek icin genetik olarak gelistirilmis biyo-muhendislik urunu meyvelerle dolu vakumlu bahceler."
+
+ sseeder: "Orchard Istasyonu"
+
+ has_origin_fruitful_special_project_key: "§Y$origin_fruitful$§! Kokenli Imparatorluklar §YOzel Proje§! kullanabilir"
+
+ seeded_planet_0_modifier: "Uyuyan Tohum Kapsulleri"
+ seeded_planet_0_modifier_desc: "Tamamen farkli bir ekosistemden gelen tuhaf tohumlar bu gezegende uykuda yatiyor."
+ seeded_planet_0_modifier_tooltip: "$has_origin_fruitful_special_project_key$ Tohum Kapsullerini acmak ve gezegeni kolonilestirmek icin."
+ seeded_planet_1_modifier: "Istilaci Ksenoflora"
+ seeded_planet_1_modifier_desc: "Baska bir ulkeden gelen tohumlar burada verimli topraklar buldu ve yerel bitki ortusunun yerini aldi."
+ seeded_planet_1_modifier_tooltip: "$has_origin_fruitful_special_project_key$ savas sirasinda bu gezegende ortaya cikacak ordulari cagirmak icin."
+ seeded_planet_2_modifier: "Istilaci Ksenofloranin Yayilmasi"
+ seeded_planet_2_modifier_desc: "Baska bir ulkeden gelen tohumlar burada verimli toprak buldu ve yerel bitki ortusunun yerini aldi."
+ seeded_planet_2_modifier_tooltip: "$seeded_planet_1_modifier_tooltip$"
+ seeded_planet_3_modifier: "Ezici Istilaci Ksenoflora"
+ seeded_planet_3_modifier_desc: "Baska bir ulkeden gelen tohumlar burada verimli toprak buldu ve yerel bitki ortusunun yerini aldi."
+ seeded_planet_3_modifier_tooltip: "$seeded_planet_1_modifier_tooltip$"
+
+ MESSAGE_FRUITFUL_SEED_PLANTED_TITLE: "Tohum Kabugu Ekildi"
+ MESSAGE_FRUITFUL_SEED_PLANTED_OWNER: "Space Fauna, Tohum Kapsullerimizi $SYSTEM|Y$ sistemindeki $PLANET|Y$'a getirdi ve burada yeni bir orman olusturdular."
+ MESSAGE_FRUITFUL_SEED_PLANTED_NO_OWNER: "Space Fauna, Tohum Kapsullerimizi $SYSTEM|Y$ sistemindeki $PLANET|Y$'a getirdi. Biz onlari acmaya hazir olana kadar hareketsiz kalacaklar."
+
+ MESSAGE_FRUITFUL_SEED_LOST_TITLE: "Tohum Kabugu Kayboldu"
+ MESSAGE_FRUITFUL_SEED_LOST: "$PLANET|Y$ uzerindeki Tohum Kapsullerimizle baglantiyi kaybettik. Muhtemelen yok edilmislerdir."
+
+ MESSAGE_FRUITFUL_SEED_CRITTER_TITLE: "Emilen Tohumlar"
+ MESSAGE_FRUITFUL_SEED_CRITTER: "$SYSTEM|Y$'i ziyaret eden Uzay Faunasi bahcemizin meyvelerini yedi ve simdi Tohum Kapsullerimizi yildizlara tasiyor."
+
+ OPEN_SEED_PODS_PROJECT: "[this.GetName] tarihinde Tohum Kapsullerini acin"
+ OPEN_SEED_PODS_PROJECT_DESC: "Uzay Faunasi uykudaki Tohum Kapsullerimizi §H[this.GetName]§!'ye getirdi. Gezegene yogunlastirilmis bir enerji isinini hedefleyerek buyumelerini tesvik edebilir, issiz bir kayayi yemyesil yeni bir koloniye donusturebiliriz."
+
+ WEEDS_ARMY_PROJECT: "[this.GetName]'da Ordulari Buyutun"
+ WEEDS_ARMY_PROJECT_DESC: "Uzay Faunasi, Tohum Kapsullerimizi §H[this.GetName]§!'ye getirdi ve burada §H[this.owner.GetName]§! tarafindan yetistirildiler ve bakildilar. Gezegene dogru yogunlastirilmis bir enerji isinini hedefleyerek, ormani §HXenofloran Ordulari§!'ye donusturerek buyumeyi tesvik edebiliriz. Gezegendeki §HIstilaci Xenoflora§! seviyesi ne kadar yuksek olursa, o kadar cok ordu ortaya cikacak."
+
+ FRUITFUL_SEED_POD: "Tohum Kabugu"
+
+ fruitful_army: "Ksenofloran Ordusu"
+ fruitful_army_desc: "Kodlanmis bir sinyal, uzun suredir uykuda olan bu uzayli bitki ortusunu uyandirdi. Koklerinden sokuldukten sonra kendi koklerini agir, sopali silahlar gibi kullanarak yurumeye baslarlar."
+
+ # Events
+ origin.7100.name: "Tohum Dagitimi"
+ origin.7100.desc: "Galaksinin uzaydaki faunasi icin bir bahce insa ettik. Icini bu muhtesem canlilarin derisine tutunmaya hazir cicekler, meyveler ve yapiskan tohum kabuklariyla doldurduk. Peki bu bosluk sakinleri ziyafetimizi takdir edecekler mi? Ilk elmayi isirdiklari anda kaygimiz dagildi.\n\nCok eski zamanlardan beri gezegenimizdeki hayvanlara meyve ve golge sunduk. Karsiliginda tohumlarimizi tasidilar. Simdi, bu kadim anlasma galaktik olcekte tekrarlandi: Uzaydaki fauna, seyahat ederken §YTohum Kapsullerimizi§! yanlarinda tasiyacak. Biraz sansla tohumlarimiz §Hsomurgelestirilebilir bir gezegen§! uzerine dusecek ve orada halkimiz icin yeni bir bahce kurmak icin ihtiyac duyduklari her seye sahip olacaklar. Onlari harekete gecirmek icin yalnizca bir enerji isinini yonlendirmemiz yeterli; bu da bir koloni gemisi gondermemize gerek kalmadan yeni gezegenlerde yasamamiza olanak taniyor."
+ origin.7100.tooltip: "Yeni bir sisteme girerken, Spaceborne Fauna'nin §HSeed Pod§!'i yasanabilir bir gezegende birakma sansi olacak. Sabirli ol."
+
+ origin.7304.name: "Koordineli Dagilim"
+ origin.7304.desc: "§YTohum Kapsullerimizi§! yaymak icin vahsi uzay faunasina guvenebilsek de, bunu filolarimiza yeni katilmis olanlarla daha guvenilir bir sekilde yapabiliriz.\n\n§YYildiz Tohumu Bahcelerimiz§!, surumuz icindeki canlilara tohum dagitacak ve bunlari daha sonra yeni bir bahce kurmalari icin dogrudan §Hsomurgelestirilebilir gezegenlere§! gonderebiliriz."
+
+ origin.7321.name: "Sabir meyve verir"
+ origin.7321.desc: "§H[from.GetName]§! uzerindeki §YTohum Kapsulumuz§! acildi ve yeni dogan [root.GetSpeciesNamePlural] kok kazmaya basladi."
+
+ origin.7326.name: "Gizemli Tohumlar"
+ origin.7326.desc.base: "[this.GetName] topragi, yerel ekosistemin parcasi gibi gorunmeyen tohumlarla dolu. Minimum miktarda isik ve su ile tohumlar hizla geliserek gezegeni yeni ormanlarla kapladi ve kolonilestirme cabalarimiza yardimci oldu."
+ origin.7326.desc.knowowner: "$origin.7326.desc.base$\n\nGenetik analizlerimize gore, hizli buyuyen bu biyo-muhendislik urunu tohumlar §Y[seeds_owner.GetName]§! tarafindan gelistirildi."
+ origin.7326.desc.notknowowner: "$origin.7326.desc.base$. Bilim adamlarimiz tohumlarin kokenini belirleyemedi ama kesin olan bir sey var: Bunlar dogasi geregi yapay ve yabanci topraklarda hizla kok salacak sekilde biyo-muhendislik urunu."
+ origin.7326.a.desc: "Bu gezegendeki §Y$decision_uproot_weed$§! Kararinin kilidini acar."
+
+ origin.7327.name: "$origin.7326.name$"
+ origin.7327.desc.base: "Uzaydaki bir fauna surusu, [this.solar_system.GetName] sisteminden gecerken, tanimlanamayan bir nesnenin [this.GetName] yuzeyine dusmesine izin verdi. Carpisma kraterine hizla ulastik ama orasinin alisilmadik yesilliklerle dolu oldugunu gorduk. Dusen nesne bir koloni gemisine benziyordu: temel malzemelerden yeni uyanmis kolonicilere kadar yeni bir koloni kurmak icin gerekli tum malzemeleri iceren bir tohum kapsulu."
+ origin.7327.desc.knowowner: "$origin.7326.desc.base$\n\nGenetik analizlerimize gore bu olagandisi tohumlar §Y[seeds_owner.GetName]§! tarafindan gelistirildi."
+ origin.7327.desc.notknowowner: "$origin.7326.desc.base$\n\nTohum kabuklarindaki iletisim sistemi sayesinde tohumun filizlendigi imparatorlukla hizli bir sekilde iletisim kurabildik."
+ origin.7327.desc.moreseeds: "Halihazirda gezegenimizde bulunan ksenoflora daha da gucleniyor."
+
+ origin.7328.name: "$origin.7321.name$"
+ origin.7328.desc: "Koloni gemimiz az once §H[from.GetName]§!'ye indi, ancak insanlarimiz zaten oradaydi, toprakta hareketsiz yatiyordu. §YSeed Pod§!'de bulunan ek [root.owner.GetSpeciesNamePlural] ve kaynaklar, kolonicilerimizin gezegeni gelistirmesine yardimci olacak.\n\nKokleri cok uzaklara yayilsin."
+
+ origin.7400.name: "Karakol konuslandirildi!"
+ origin.7400.desc: "§Y[Root.GetName]§! uzerindeki uzaktaki [owner.GetColonistPlural] yildizin etrafina bir §Y$starbase_outpost$§! konuslandirarak §Y[Root.GetStarName]§! sisteminin kontrolunu ele gecirdi."
+
+ origin.7500.name: "Uzaydaki Fauna Icin Guvenlik"
+ origin.7500.desc: "Uzayda yasayan yaratiklarla iliskimiz oldukca benzersizdir, ancak onlarin var olma haklarina saygi gosterme konusunda yalniz degiliz; Galaktik Toplulukta yakin zamanda kabul edilen bir karar, bu harika yaratiklarin hayatlarinin korunmasina yardimci olacak."
+
+ origin.7510.name: "Uzaydaki Fauna Icin Tehlike"
+ origin.7510.desc: "Uzayda yasayan yaratiklar her zaman dostumuz olmustur, ancak Galaktik Toplulugun tum uyeleri bosluk sakinlerine olan sevgimizi paylasmiyor. Az once kabul ettikleri karar, dostlarimizin ve bizim gecimimizi riske atiyor."
+
+ origin.7600.name: "Ne ekersen onu bicersin"
+ origin.7600.desc: "Dusmanlarimiz ruzgarin savurdugu sazliklar gibi kendi guclerine boyun egecegimizi dusunuyor. Bitkilerin dikenli oldugunu unutuyorlar.\n\nAskerlerimiz topraginda uyuyor. Ihtiyac duyulmasi halinde, bizim olani korumak ve kendilerinin dedigi seyleri bogmak icin §HIstilaci Ksenoflora§!'mizi ordulara donusturebiliriz. Istilayi baslatmak icin sadece arzu edilen gezegene bir enerji isinini yonlendirmemiz gerekiyor."
+
+ origin.7710.name: "Ne ekersen onu bicersin"
+ origin.7710.desc: "§H[from.GetName]§! uzerindeki §HIstilaci Ksenoflora§! aniden uzuvlar cikararak bir orduya donustu. Gezegen saldiri altinda!"
+
+ MESSAGE_FRUITFUL_WEED_ARMY_TITLE: "Ordu Filizlendi"
+ MESSAGE_FRUITFUL_WEED_ARMY: "$PLANET|Y$'daki tohumlar bir orduya donustu."
+
+ opinion_nice_forests: "Yardimsever Bahcivanlar"
+ opinion_cut_our_forests: "Bahcemizi Kes"
+
+ opinion_voted_to_kill_tiyanki: "Uzay Faunasina Zarar Vermek Icin Oy Verildi"
+ opinion_voted_to_help_tiyanki: "Uzay Faunasini Korumak Icin Oy Verildi"
+
+ fruitful_partnership_chain_title: "Tohum Dagitimi"
+ fruitful_partnership_chain_desc: "Uzaydaki fauna §YTohum Kapsullerimizi§! uzak diyarlara tasiyacak. Yildiz isiginin bir dokunusuyla tohumlarimiz yeni bir koloniye donusebilir."
+
+ fruitful_partnership_war_chain_title: "Savas Tohumlari"
+ fruitful_partnership_war_chain_desc: "Savas zamanlarinda §YTohum Kapsullerimiz§!, kolonilerimizi savunmaya veya uzak hedefleri isgal etmeye hazir ordulara donusebilir."
+
+ decision_uproot_weed: "Yabani otlari kokunden sokmek"
+ decision_uproot_weed_desc: "$seeded_planet_2_modifier$ ogesini cikarin."
+
+ ## Seed Bombing
+ bombardment_seed_bombing: "Tohum Bombalamasi"
+ bombardment_seed_bombing_desc: "$bombardment_seed_bombing$ gezegeni asiri dollenmis tohum toplariyla kaplayarak patlamaya neden olur.\n- §EHayir§! §YArmies§!\n- §HHeavy§! hasar §YPlanets§!\n- §ENo§! hasar §YPops§!\n- Savunmasiz gezegenleri bombalayacak\n- Gezegende engelleyiciler uretir"
+
+ d_seed_bombing_plantoid_blocker: "£blocker£ Patlayici Sylvan Buyumesi"
+ d_seed_bombing_plantoid_blocker_desc: "Gezegenin bu bolgesi, surekli buyuyen yabanci bitki ortusu ormaninin istilasina ugradi."
+
+ d_seed_bombing_fungoid_blocker: "£blocker£ Patlayici Mantar Buyumesi"
+ d_seed_bombing_fungoid_blocker_desc: "Gezegenin bu bolgesi surekli buyuyen yabanci mantar ormanlarinin istilasina ugradi."
+
+ d_seed_bombing_blocker_custom_tooltip: "$d_decrepit_dwellings_custom_tooltip$\n"
+
+ origin.7201.name: "Patlayici Buyume"
+ origin.7201.desc: "§H[this.GetName]§! uzerindeki kolonimiz asiri dollenmis tohum toplariyla bombardimana tutuluyor. Her yerde yeni ormanlar filizleniyor, zemini catlatiyor, binalari yikiyor ve [this.GetPlanetHabitat]'u hizla buyuyen ksenoflorayla dolduruyor."
+ MESSAGE_FRUITFUL_SEED_BOMBING_TITLE: "Tohum Bombalamasi"
+ MESSAGE_FRUITFUL_SEED_BOMBING: "Tohum bombalamasi $PLANET|Y$ uzerinde yeni bir engelleyici yaratti."
+
+ ## Critters interactions
+
+ # Amoebas
+ story.101.desc.fruitful: "Sakinlestirilirlerse Tohum Kapsullerimiz icin ideal tasiyicilar olduklarini kanitlayabilirler."
+ story.107.fruitful.desc: "Cogunlukla etcil olsalar da arastirmacilarimizin gelistirdigi etli, soganli meyveler onlarin damak tadina hitap ediyor."
+ story.107.a.fruitful.tooltip: "§H$sm_feeder$§!'miz artik §HSpace Amoeba§! filolarini cekebilecek kapasiteye sahip."
+
+ # Crystals
+ story.201.desc.fruitful: "Bu canlilarin yemek yiyebileceginden emin degiliz ama eger oyleyse, tohumlarimiz icin yararli bir tasiyici olabilirler. Onlari sakinlestirmek daha ileri calismalar yapmamiza olanak tanir."
+ story.207.fruitful.desc: "Bu canlilar icin lezzetli bir meyve gelistirmek zorlu bir isti. Yarattigimiz cam benzeri pomlari mi yiyorlar, yoksa parlak yuzeylerine hayran kalarak onlari yaninda tasimayi mi seviyorlar, emin degiliz. Bu bizim ihtiyaclarimiz icin yeterli."
+ story.207.a.fruitful.tooltip: "§H$sm_feeder$§! bizim artik §HCrystalline Entity§! filolarini cekme kapasitesine sahip."
+
+ # Study the Tyanki and get their tech
+ origin.7000.name: "$story.501.name$"
+ origin.7000.desc.common: "ve bu uysal yaratiklar hakkinda zaten cok sey ogrendik.\n\nAlt uzayin daha dusuk boyutlarina erisebilen bu uzayda yasayan yasam formlari, sistemden sisteme dikkate deger bir kolaylikla dolasiyor. Pek cok gaz devinin ust katmanlarinda bulunan gazlarla beslenirler, ancak meyvelerimizden de hoslanirlar. Kiskirtildiklarinda bile nadiren saldirirlar.\n\nTohumlarimiz icin mukemmel tasiyici: sakin, zararsiz, neredeyse sikici. Herhangi bir sir sakliyorlar mi?"
+ origin.7000.desc.default: "§YTiyanki§! karsilastigimiz ilk uzayli turu, $origin.7000.desc.common$"
+ origin.7000.desc.beastmasters: "§YTiyanki§! karsilastigimiz yeni bir uzayli turu, $origin.7000.desc.common$"
+ origin.7000.a: "Calismalarina daha fazla zaman ayirin."
+ origin.7000.b: "Baska onceliklerimiz var."
+
+ TIYANKIS_PROJECT: "Tiyanki Gozlemi"
+ TIYANKIS_PROJECT_DESC: "Bazi uzay istasyonu personelini Tiyankiler uzerinde calismaya adamak bize bu pasifik, gizemli, boslukta dogan yaratiklarin yasami hakkinda daha fazla bilgi verebilir."
+
+ origin.7005.name: "$story.501.name$"
+ origin.7005.desc: "Bilim adamlarimiz, boslukta dogan dostlarimizin beslenme aliskanliklarini inceleyerek bilimsel bir atilim gerceklestirdi. $tech_space_whale_weapon_1_desc$. Bu teknoloji suphesiz faydali olacaktir."
+
+ ### Civics
+
+ civic_idyllic_bloom:0 "Pastoral Cicek"
+ civic_idyllic_bloom_desc:0 "Bu toplum uzun zamandir kendisini cevrenin korunmasina ve iyilestirilmesine adamistir ve sakinleri icin gercek bir cennet yaratma cabasindadir."
+ civic_hive_idyllic_bloom:0 "Mikorizal Ideal"
+ civic_hive_idyllic_bloom_desc:0 "Hive Mind, sinerjik mukemmellik arayisi icinde bir cennet insa ederek cevreye onem verir."
+ civic_wilderness_idyllic_bloom: "$civic_hive_idyllic_bloom$"
+ civic_wilderness_idyllic_bloom_desc: "Bu Wilderness, gercek anlamda sinerjik bir mukemmellik hali arzuluyor ve boylece cicek ve mantar ortakyasamlarini cevrelerindeki dunyayi donusturmeleri icin guclendiriyor."
+ civic_tooltip_idyllic_bloom_effects:2 "Sizin ve vassalinizin baslangic turlerinize uygun dunyalarinda £building£ §Y$building_gaiaseeders$§! insa edebilir.\n$building_gaiaseeders_all_desc$\nGelismis £society£ §YTerraforming§! teknolojilerinin kilidini actikca, £building£ §Y$building_gaiaseeders$§! ek gezegen turleri uzerinde insa edilebilir."
+
+ disables_idyllic_bloom:0 "§RBu Yukselis Yetenegini secmek $civic_idyllic_bloom$ Civic'i devre disi birakacaktir.§!"
+
+ civic_tooltip_not_idyllic_bloom: "['concept_idyllic_bloom_civics'] Civic'e sahip DEGILDIR"
+ concept_idyllic_bloom_civics: "Pastoral Cicek"
+ concept_idyllic_bloom_civics_desc: "$concept_idyllic_bloom_civics$ Yurttaslik bilgisi sunlardan olusur: \n- ['civic:civic_idyllic_bloom']$NEW_LINE$- ['civic:civic_hive_idyllic_bloom']"
+
+ gaia_seeder_bloomed_pops_effect: "[This.GetName]'nin $pc_gaia$'ye donusumunu tamamlayan Gaia Tohumlayici artik populasyonumuzu bu dunyaya daha iyi adapte etmek icin donusturecek.\n\n§Y$trait_plantoid_bloomed$§! ve §Y$trait_plantoid_budding$§! Ozelliklerinin etkilerini §G+%50§! kadar artirir."
+ gaia_seeder_bloom_timer_tooltip: "\n§Y[This.GetName]§! tarihindeki bir sonraki Ciceklenme §Y[This.gaia_seeder_bloom_timer]§! tarihinde gerceklesecek."
+ MESSAGE_POPS_IDYLLIC_BLOOMED_TITLE: "Pops cicek acti"
+ MESSAGE_POPS_IDYLLIC_BLOOMED: "$PLANET|Y$ uzerindeki Gaia Tohumlayicimiz, £pop£ Pops'umuzu gelistiren baska bir Bloom yayinladi."
+
+ gaiaseeders_tomb_world:0 "$TRIGGER_FAIL$§YTomb Worlds§! uzerine insa etmek icin £society£ §Y$tech_climate_restoration$§! gerektirir."
+ gaiaseeders_same_climate_start:0 "$TRIGGER_FAIL$uzerine insa edilmesi icin £society£ §Y$tech_terrestrial_sculpting$§! gerekir"
+ gaiaseeders_different_climate_start:0 "$TRIGGER_FAIL$uzerine insa edilmesi icin £society£ §Y$tech_ecological_adaptation$§! gerekir"
+ gaiaseeders_wet:0 "§YIslak§!"
+ gaiaseeders_dry:0 "§YKuru§!"
+ gaiaseeders_cold:0 "§YSoguk§!"
+ gaiaseeders_same_climate_wet:0 "$gaiaseeders_same_climate_start$ $gaiaseeders_wet$ §YGezegenler§!."
+ gaiaseeders_same_climate_dry:0 "$gaiaseeders_same_climate_start$ $gaiaseeders_dry$ §YGezegenler§!."
+ gaiaseeders_same_climate_cold:0 "$gaiaseeders_same_climate_start$ $gaiaseeders_cold$ §YGezegenler§!."
+ gaiaseeders_different_climate_wet:0 "$gaiaseeders_different_climate_start$ $gaiaseeders_dry$ veya $gaiaseeders_cold$ §YGezegenler§!."
+ gaiaseeders_different_climate_dry:0 "$gaiaseeders_different_climate_start$ $gaiaseeders_same_climate_wet$ veya $gaiaseeders_cold$ §YGezegenler§!."
+ gaiaseeders_different_climate_cold:0 "$gaiaseeders_different_climate_start$ $gaiaseeders_same_climate_wet$ veya $gaiaseeders_same_climate_dry$ §YGezegenler§!."
+ gaiaseeders_special_habitability_preference:0 "$gaiaseeders_different_climate_start$ $gaiaseeders_wet$, $gaiaseeders_dry$ veya $gaiaseeders_cold$ §YGezegenler§!."
+
+ building_gaiaseeders:0 "Gaia Ekiciler"
+ building_gaiaseeders_1:0 "$building_gaiaseeders$ - Asama 1"
+ building_gaiaseeders_2:0 "$building_gaiaseeders$ - Asama 2"
+ building_gaiaseeders_3:0 "$building_gaiaseeders$ - Asama 3"
+ building_gaiaseeders_4:0 "$building_gaiaseeders$ - Son Asama"
+ building_gaiaseeders_all_desc:0 "Gezegene yayilan tesisler, 4 yukseltme asamasi araciligiyla onu giderek §YGaia World§! olmaya yaklastiriyor."
+ building_gaiaseeders_1_desc:0 "$building_gaiaseeders_all_desc$\n\nBu ilk buyume artisi asamasidir."
+ building_gaiaseeders_2_desc:0 "$building_gaiaseeders_all_desc$\n\nBu asama yasanabilirlige dogru kayar."
+ building_gaiaseeders_3_desc:0 "$building_gaiaseeders_all_desc$\n\nBu asama yasanabilirligi vurguluyor."
+ building_gaiaseeders_4_desc:0 "$building_gaiaseeders_all_desc$"
+ building_gaiaseeders_4_effect_desc:0 "Tamamlandiginda gezegeni bir §YGaia Dunyasi§! haline getirir."
+
+ building_gaiaseeders_pc_gaia: "$building_gaiaseeders_4$"
+ building_gaiaseeders_pc_gaia_desc: "$building_gaiaseeders_4_desc$"
+
+ plant.100.name:0 "Pastoral Mukemmellik"
+ plant.100.desc:1 "Ustun biyo-muhendisligimiz, hatiri sayilir yatirimlarimiz ve yillarca suren yogun calismamiz sayesinde, §Y[Root.GetName]§! uzerindeki Gaia Tohumlama projemiz meyvelerini verdi.\n\nBu gunden itibaren §Y[Root.GetName]§!, gezegenler arasinda hayran olunacak, belki de kiskanilacak gercek bir mucevher olarak gorulmelidir."
+ plant.100.a:0 "Kutlamalar baslasin!"
+ plant.100.b:0 "Iyi is cikardik, artik baska yere odaklanma zamani."
+
+ plant.105.desc:0 "Ustun biyo-muhendisligimiz, hatiri sayilir yatirimlarimiz ve yillarca suren yogun calismamiz sayesinde, §Y[From.Planet.GetName]§! uzerindeki Gaia Tohumlama projemiz meyvelerini verdi.\n\nBu gunden itibaren §Y[From.Planet.GetName]§!, gezegenler arasinda hayran olunacak, belki de kiskanilacak gercek bir mucevher olarak gorulmelidir. Vasallarimizin cabalarimizi takdir edeceginden eminiz."
+
+ plant.110.desc:0 "Derebeyimiz §Y[from.from.planet.GetName]§! uzerindeki tuhaf projesini tamamlayarak onu bir Gaia dunyasina donusturdu. Onlar sayesinde artik bu cennetin cennet gibi ikliminden ve genis acik alanlarindan faydalanabiliyoruz."
+ plant.110.desc.hydrocentric:0 "Derebeyimiz garip projesini §Y[from.from.planet.GetName]§! tarihinde tamamladi. Gezegen mahvoldu! Okyanuslari ovalar ve tepelerle kapladilar. Bir zamanlar nemli olan atmosfer artik corak ve kuru hale geldi. Daha da kotusu endiselerimizi dile getirdigimizde hemen reddedildiler! Overlord'lar dunyamizi "daha guzel" hale getirdiklerini soyluyorlar."
+
+ plant.110.a:0 "Buna nasil cesaret ederler!"
+ plant.110.b:0 "Ne kadar dusunceli!"
+ plant.110.c:0 "Ne kadar ilginc bir karar."
+
+ celebrate_idyllic_bloom:0 "Pastoral Donusumu Kutluyoruz"
+ celebrate_idyllic_bloom_desc:0 "Bu dunyanin cennet gibi bir cennete basariyla donusturulmesinin ardindan gezegen capinda bir kutlama yapiliyor."
+ terraformed_our_ocean_world:0 "Terraformed Okyanus Dunyasi"
+ terraformed_our_ocean_world_desc:0 "Derebeyimiz guzel bir okyanus dunyasini igrenc bir Gaia dunyasina donusturdu. Ne berbat bir tat."
+
+ thankful_for_gaia:0 "Gaia'ya minnettarim"
+ thankful_for_gaia_desc:0 "Derebeyimiz yakin zamanda gezegenlerimizden birini gaia dunyasina donusturdu. Ne kadar nazikler!"
+
+### Traits by Byron Aytoun
+
+ trait_plantoid_phototrophic:0 "Fototrofik"
+ trait_plantoid_phototrophic_desc:0 "§LBu tur, hem yiyecek hem de gunes isiginin birlesimiyle varligini surdurur.§!\n"
+ TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT:0 "$food_with_icon$ (veya esdegeri) Bakim'in §Y50%§!'sini $energy_with_icon$ Bakim ile degistirir"
+
+ trait_plantoid_radiotrophic:0 "Radyotrofik"
+ trait_plantoid_radiotrophic_desc:0 "§LBu tur, hem gida hem de dusuk enerjili radyasyonun birlesimiyle varligini surduruyor ve bu nedenle, en yasanmaz dunyalarda bile gelisebiliyor.§!"
+ TRAIT_PLANTOID_RADIOTROPHIC_EFFECT:1 "$TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT$\n$t$- Bu £energy£ §YEnerji§! Bakim, §YTomb Dunyalarinda yasayan Poplar icin kaldirildi§!.\n$t$- §YTomb Dunyalarinda Pop Buyume Hizi§! §G+10%§!\n$t$- Mezar Dunyasi Yasanabilirligi: §G+%10§!"
+ trait_harvested_radiotrophic:0 "$trait_plantoid_radiotrophic$"
+ trait_harvested_radiotrophic_desc:0 "$trait_plantoid_radiotrophic_desc$"
+ trait_lithoid_radiotrophic:0 "$trait_plantoid_radiotrophic$"
+ trait_lithoid_radiotrophic_desc:0 "$trait_plantoid_radiotrophic_desc$"
+ TRAIT_LITHOID_RADIOTROPHIC_EFFECT:1 "Temel £minerals£ §YMinerals§! Bakimini £energy£ §YEnergy§! Bakim ile degistirir.\nThis £energy£ §YEnergy§! Bakim, §YTomb Worlds§!.\nPop Buyumesinde yasayan Nufuslar icin kaldirildi §YTomb Worlds§! §G+10%§!\nTomb World Yasanabilirlik: §G+10%§! Hizi"
+
+ trait_plantoid_budding:0 "tomurcuklanma"
+ trait_plantoid_budding_desc:0 "§LBu tur, tohumlarin veya sporlarin daha yaygin olarak dollenmesine ek olarak tomurcuklanarak ureme yetenegine sahiptir.§!"
+ trait_plantoid_budding_portrait_override_tt: "Veya bitkisel ureme yoluyla ureyen herhangi bir tur"
+ trait_lithoid_budding:0 "Kristallesme"
+ trait_lithoid_budding_desc:0 "§LKristal buyumelerle bu tur, daha alisilagelmis ureme yontemlerine ek olarak kendi kendini kopyalayan kafesler olusturma yetenegine sahiptir.§!"
+ TRAIT_PLANTOID_BUDDING_EFFECT: "Kole veya daha iyisi olarak calisan her $pop_group_unit$ £pop£§HPops§! 0,02 uretir £mod_logistic_growth_mult£ §Y$MOD_BONUS_POP_GROWTH$§!.\n\nBu, £building£ §Y$building_clone_vats$§! veya gibi diger $MOD_BONUS_POP_GROWTH$ kaynaklariyla istiflenir £job_spawning_drone£ §Y$job_spawning_drone_plural$§!."
+ TRAIT_LITHOID_BUDDING_EFFECT:0 "$TRAIT_PLANTOID_BUDDING_EFFECT$"
+
+ trait_advanced_phototrophic:0 "$trait_plantoid_phototrophic$"
+ trait_advanced_phototrophic_desc:0 "§LIleri genetik muhendisligi sayesinde, bu tur artik kismen gunes isigiyla varligini surduruyor.§!"
+ TRAIT_ADVANCED_PHOTOTROPHIC_EFFECT:0 "Temel £food£ §YFood§! veya £minerals£ §YMineral§! Bakiminin §Y50%§! ogesini £energy£ §YEnergy§! Bakim ile degistirir."
+
+ trait_advanced_radiotrophic:0 "$trait_plantoid_radiotrophic$"
+ trait_advanced_radiotrophic_desc:0 "§LIleri genetik muhendisligi sayesinde, bu tur artik kismen dusuk enerjili radyasyonla ayakta tutuluyor ve bu nedenle en yasanmaz dunyalarda bile gelisebiliyor.§!"
+ TRAIT_ADVANCED_RADIOTROPHIC_EFFECT:0 "$TRAIT_PLANTOID_PHOTOTROPHIC_EFFECT$\nBu £energy£ §YEnerji§! §YMezar Dunyalari§!'da yasayan Pop'lar icin bakim kaldirildi."
+
+ trait_advanced_budding:0 "$trait_plantoid_budding$"
+ trait_advanced_budding_desc:0 "§LDNA dizilerindeki degisiklikler, bu turun daha geleneksel yontemlere ek olarak tomurcuklanarak cogalmasina olanak tanir.§!"
+
+ trait_plantoid_bloomed: "cicek acmis"
+ trait_plantoid_bloomed_desc: "Bu tur, Gaia Tohumlayicinin donusumsel etkilerine maruz kalmis ve Gaia Dunyalarinda yasarken karsilikli liken ciceklerinin filizlenmesine neden olmustur."
+ plantoid_bloomed_trait_tooltip: "Gaia Dunyalari Uzerindeki Etkiler:$TABBED_NEW_LINE$$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!$TABBED_NEW_LINE$$MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n$t$$MOD_POP_AMENITIES_USAGE_MULT$: §G-10%§!$TABBED_NEW_LINE$$MOD_POP_HOUSING_USAGE_MULT$: §G-10%§!\n\nBu etkiler £building£ $building_gaiaseeders_4$ kadar artirilir."
+### Catalytic Processing by Byron Aytoun
+
+# Regular
+ civic_catalytic_processing:0 "Katalitik Isleme"
+ civic_catalytic_processing_desc:0 "Endustriyel cabalarini katalitik kimyaya odaklayan bu uygarlik, uzaya bagli yapilarin insasinda organik malzemelerin kullanilmasinin anahtarini ortaya cikardi."
+ civic_tooltip_catalytic_processing_effects:0 "$t$- §Y$job_foundry_plural_with_icon$§!, §Y$job_catalytic_technician_plural_with_icon$§!\n$t$- [foundry.GetIcon] [artisan.GetIcon] §YEndustriyel Isler§! ile degistirildi, $r_minerals$ Bakimlari $r_food$ Bakim ile degistirildi."
+
+# Corporate
+ civic_corporate_catalytic_processing:1 "Katalitik Geri Donusumculer"
+ civic_corporate_catalytic_processing_desc:0 "Bu Mega sirket, fazla organik maddeyi uzaydaki yapilara uygun gelismis kaynaklara donusturerek kârini en ust duzeye cikarmayi amacliyor."
+ civic_tooltip_catalytic_processing_corporate_effects:0 "$civic_tooltip_catalytic_processing_effects$ $TABBED_NEW_LINE$- £building£ §Y$building_private_shipyards$§! $megacorp_civic_branch_office_building_effect$"
+
+# Hive Mind
+ civic_hive_catalytic_processing:1 "Organik Yeniden Isleme"
+ civic_hive_catalytic_processing_desc:0 "Hive Mind, fazla organik maddeyi uzaya bagli yapilara uygun gelismis kaynaklara yeniden isler."
+ civic_tooltip_hive_catalytic_processing_effects:0 "$t$- [alloy_drone.GetIcon] §Y$job_alloy_drone_plural$§!, §Y$job_catalytic_drone_plural_with_icon$§!\n$t$- [fabricator.GetIcon] [artisan_drone.GetIcon] §YEndustriyel Isler§! ile degistirildi, $r_minerals$ Bakimlari $r_food$ Bakim ile degistirildi."
+
+ catalytic_gestalt_additional_effects: "\n[artisan_drone.GetIcon] §Y[artisan_drone.GetNamePlural]§! $r_minerals$ Bakimlarini $r_food$ Bakim ile degistirdi."
+
+# Machine Intelligence
+ civic_machine_catalytic_processing:1 "Organik Guclendirme"
+ civic_machine_catalytic_processing_desc:0 "Makine Zekasi, gereksiz organik maddeyi uzaya bagli yapilara uygun gelismis kaynaklara yeniden isler."
+ civic_tooltip_machine_catalytic_processing_effects:0 "$t$- [fabricator.GetIcon] §Y$job_fabricator_plural$§!, §Y$job_catalytic_drone_plural_with_icon$§!\n$t$- [fabricator.GetIcon] [artisan_drone.GetIcon] §YEndustriyel Isler§! ile degistirildi, $r_minerals$ Bakimlari $r_food$ Bakim ile degistirildi."
+
+ civic_tooltip_not_catalytic: "['concept_catalytic_civics'] Civic'e sahip DEGILDIR"
+ concept_catalytic_civics: "Katalitik Isleme"
+ concept_catalytic_civics_desc: "$concept_catalytic_civics$ Civics sunlardan olusur: \n- ['civic:civic_catalytic_processing']$NEW_LINE$- ['civic:civic_corporate_catalytic_processing']$NEW_LINE$- ['civic:civic_hive_catalytic_processing']$NEW_LINE$- ['civic:civic_machine_catalytic_processing']"
+
+# Regular & Corporate
+ job_catalytic_technician:0 "Katalitik Teknisyeni"
+ job_catalytic_technician_plural:0 "Katalitik Teknisyenler"
+ job_catalytic_technician_plural_with_icon: "£job_catalytic_technician£ $job_catalytic_technician_plural$"
+ job_catalytic_technician_desc:0 "Ham organik maddeyi gelismis insaatlar icin gerekli olan dayanikli alasimlara donusturmek icin yuksek egitimli iscilere ihtiyac vardir."
+ job_catalytic_technician_effect_desc:0 "£job_catalytic_technician£ $job_catalytic_technician_plural$ £food£ §Y$food$§!’yi £alloys£ §Y$alloys$§!’ye donusturur"
+ mod_job_catalytic_technician_add:0 "$job_catalytic_technician$ Isler"
+ mod_job_catalytic_technician_per_pop:0 "§G+1§! $job_catalytic_technician$ $VALUE$ Pop'lara gore is"
+ mod_job_catalytic_technician_per_pop_short:0 "\n§G+1§! £mod_job_catalytic_technician_add£ $VALUE$ £pop£ basina"
+
+# Gestalt
+ catalytic_drone: "$job_catalytic_drone$"
+ job_catalytic_drone:0 "Katalitik Drone"
+ job_catalytic_drone_plural:0 "Katalitik Dronlar"
+ job_catalytic_drone_plural_with_icon: "£job_catalytic_drone£ $job_catalytic_drone_plural$"
+ job_catalytic_drone_desc:0 "Degerli organik bilesikler, denizcilik gelistirme ve gelismis insaat icin son derece uzmanlasmis Katalitik Dronlar tarafindan dayanikli alasimlara donusturulur."
+ job_catalytic_drone_effect_desc:0 "£job_catalytic_drone£ §Y$job_catalytic_drone_plural$§! £food£ §Y$food$§! ogesini £alloys£ §Y$alloys$§! haline donusturur"
+ mod_job_catalytic_drone_add:0 "$job_catalytic_drone$ Isler"
+ mod_job_catalytic_drone_per_pop:0 "§G+1§! $job_catalytic_drone$ $VALUE$ Pop'lara gore is"
+ mod_job_catalytic_drone_per_pop_short:0 "\n§G+1§! £mod_job_catalytic_drone_add£ $VALUE$ £pop£ basina"
+
+ ### Invasive Species trait
+ trait_invasive: "Istilaci Turler"
+ TRAIT_INVASIVE_EFFECT: "§YYalnizca negatif veya botanik ozellikler secilebilir§!\n\n - Yasanabilirlik: Secilen her negatif ozellik icin §G+%5§!\n - Pop Buyume Hizi: Secilen her negatif ozellik icin §G+%5§!"
+ trait_invasive_desc: "Hizli ureme. Yuksek dagilma yetenegi. Sifir kullanisli yetenek."

@@ -1,0 +1,1004 @@
+﻿l_english:
+
+### CONCEPTS
+#
+# Above each concept definition are instructions on usage, including an icon where one exists.
+#   Note that between the icon and the term there's a non-breaking space. When you copy the usage example, it will keep the non-breaking space.
+#   This is important to not get a line break between the icon and the concept.
+# Use a concept link with icon the first time a new concept is mentioned, then use §H without an icon for repeated uses.
+# Use §H with an icon the first time a concept is used withing its own description.
+# Use §H without an icon if the concept is used more than once.
+
+ GAME_CONCEPT_FORMAT: "§C$TEXT$§!"
+
+ DATABANK_FILTER_DESC: "Secilen Kategori"
+
+ databank_colony: "Koloni"
+ databank_conquest: "Fetih"
+ databank_development: "Gelistirme"
+ databank_empire: "Imparatorluk"
+ databank_exploration: "Kesif"
+ databank_interface: "Arayuz"
+ databank_resource: "Kaynak"
+
+ dlc_requirement_string: "\n\n§PDLC Gereksinimi:§!"
+ requires_leviathans: "$dlc_requirement_string$ §ILeviathans§!"
+ requires_apoc: "$dlc_requirement_string$ §IKiyamet§!"
+ requires_syn_dawn: "$dlc_requirement_string$ §ISentetik Safak§!"
+ requires_megacorp: "$dlc_requirement_string$ §IMegaCorp§!"
+ requires_dis_stars: "$dlc_requirement_string$ §YUzak Yildizlar Hikaye Paketi§!"
+
+ tt_gain: "\n\nArtirmak icin:\n"
+ tt_use: "\n\nKullanim:\n"
+ tt_market: "£market£ ['concept_market'] uzerinden satin alin"
+ tt_no_need_hive: "§R$auth_hive_mind_plural$ bu kaynagi kullanmayin.§!"
+ tt_some_need_machine: "§R$auth_machine_intelligence_plural$ genellikle bu kaynagi kullanmayin.§!"
+ tt_some_need_infernal: "§R$trait_infernal_plural$ genellikle bu kaynagi kullanmayin.§!"
+
+ concept_advanced_empire: "Gelismis Yapay Zeka Imparatorlugu"
+ concept_advanced_empires: "Gelismis Yapay Zeka Imparatorluklari"
+ concept_advanced_empires_desc: "Gelismis Yapay Zeka Imparatorluklari kaynaklar, teknoloji ve nufus acisindan baslangictaki avantajla baslar. Daha guclu bir baslangic ​​pozisyonunun yani sira herhangi bir ek bonus kazanmazlar."
+
+ concept_alien_zoo: "$building_xeno_zoo$"
+ concept_alien_zoo_desc: "£mod_job_entertainer_add£ [entertainer.GetName] Isler: §G+100§!\n£mod_job_xeno_zoo_keeper_add£ $job_xeno_zoo_keeper$ Isler: §G+100§!\n£mod_job_livestock_zoo_animal_add£ $job_livestock_zoo_animal$ Isler: §G+300§!\n\n£job_xeno_zoo_keeper£ $job_xeno_zoo_keeper_plural$ $r_consumer_goods$’yi donustur £society£ §YArastirma Noktalari§! ve $r_amenities$.\n$t$$r_amenities$, £job_livestock_zoo_animal£ $job_livestock_zoo_animal$ Isleri ile olcek uretti.\n$job_entertainer_effect_desc$\n$job_livestock_zoo_animal_effect_desc$\n\n§L$building_xeno_zoo_desc$§!"
+
+ # Singular: ['concept_ascension_perk'] or §H$concept_ascension_perk$§!
+ # Plural: ['concept_ascension_perks'] or §H$concept_ascension_perks$§!
+ concept_ascension_perk: "Yukselis Avantaji"
+ concept_ascension_perks: "Yukselis Avantajlari"
+ concept_ascension_perks_desc: "§H$concept_ascension_perks$§!, bir medeniyetin gelisiminin seyrini sekillendirebilecek, daha fazla guce, dayanikliliga veya askinliga giden yollari acabilecek guclu, imparatorluk capinda faydalar saglar.\n\nBunlar, £interface£ ['concept_society_management_view']'in §H$traditions$§! sekmesi icinde secilir ve yonetilir."
+
+ # Singular: -
+ # Plural: £alloys£ ['concept_alloys'] or £alloys£ §H$concept_alloys$§!
+ concept_alloys: "Alasimlar"
+ concept_alloys_desc: "£alloys£ §H$concept_alloys$§!, onemli askeri uygulamalara sahip gelismis kaynaklardir.\n\nDiger seylerin yani sira, ['concept_sivil_ships'], ['concept_military_ships'], ['concept_starbases'] ve ['concept_megastructures'] insa etmek icin kullanilirlar.$tt_gain$- Derleme £zone£ §H$zone_industrial_plural$§! veya £zone£ §H$zone_foundry_plural$§!\n- Yapi £building£ ['building:building_foundry_1']\n- $tt_market$"
+
+ # Singular: £trade_value£ ['concept_trade'] or §H$concept_trade$§!
+ # Plural: -
+ concept_trade: "Ticaret"
+ concept_trade_desc: "$r_trade$, bir ['kavram_imparatorlugu'] icindeki gunluk ekonomik faaliyeti, ticaret akisini ve lojistik kapasitesini temsil eder.\n\n['kavram_gemi_bakim'], ['kavram_koloni_bakim'] icin ve diger kaynaklari satin almak icin kullanilir.$tt_gain$- £job£ ['kavram_isleri'] ile £building£ ['kavram_binalari'] insa edin $r_trade$\n- Yildizlararasi ticaret mevduatlari uzerine £mining_station£ ['concept_mining_stations'] olusturun\n- £market£ ['concept_market'] uzerinde kaynak satin"
+
+ # Singular: £building£ ['concept_building'] or £building£ §H$concept_building$§!
+ # Plural: £building£ ['concept_buildings'] or £building£ §H$concept_buildings$§!
+ concept_building: "$buildable_building$"
+ concept_buildings: "$planet_buildings$"
+ concept_building_desc: "£building£ §H$concept_buildings$§! £colony£ ['concept_colonies'] ciktisini uzmanlastirir. Ornekler arasinda ['building:building_foundry_1'] ve ['building:building_research_lab_1'].\n\nBir §H$concept_building$§! insa etmek icin kullanilabilir bir §HBuilding Slot§! gereklidir; bu, bir £zone£ ['concept_district_specialization'] secilmesini gerektirebilir.$tt_gain$- Daha fazlasini olusturun £interface£ ['concept_colony_view'] icindeki §H$concept_buildings$§!"
+
+ # Singular: £mining_station£ £science_ship£ £shipclass_observation_station£ ['concept_civilian_space_station'] or £mining_station£ £science_ship£ £shipclass_observation_station£ §H$concept_civilian_space_station$§!
+ # Plural: £mining_station£ £science_ship£ ['concept_civilian_space_stations'] or £mining_station£ §H$mining_station$§! £science_ship£ £shipclass_observation_station£ §H$concept_civilian_space_stations$§!
+ concept_civilian_space_station: "Sivil $spacestation_1$"
+ concept_civilian_space_stations: "Sivil $spacestation_1_plural$"
+ concept_civilian_space_station_desc: "£mining_station£ §H$mining_station_plural$§! ve £science_ship£ §H$research_station_plural$§!, kaynak cikarmak veya bilimsel arastirma yurutmek icin gok cisimlerinin etrafinda insa edilen yorunge kurulumlaridir. $mining_station$, £minerals£ ['concept_minerals'], £energy£ ['concept_energy'] ve diger stratejik malzemeleri hasat ederken $research_station$, bilimsel ilerlemeyi ilerletmek icin £physics£ £society£ £engineering£ ['concept_research'] uretir.\n\nBu istasyonlar, ekonomik genisleme ve teknolojik gelisme icin hayati oneme sahiptir ve bir £construction_ship£ ['concept_construction_ship']."
+
+ # Singular: £colony£ ['concept_colony'] or £colony£ §H$concept_colony$§!
+ # Plural: £colony£ ['concept_colonies'] or £colony£ §H$concept_colonies$§!
+ concept_colony: "$COLONY$"
+ concept_colonies: "$COLONIES$"
+ concept_colony_desc: "Bir £colony£ §H$concept_colony$§!, £pop£ ['concept_pops']'un £district£ ['concept_districts'], £zone£ ['concept_district_specializations'] ve £building£ ['concept_buildings']'de yasadigi ve calistigi herhangi bir yerdedir.\n\nOrnekler arasinda baslangic yer alir §Hhomeworld§!, £planet£ ['concept_planet'], £colony_ship£ ['concept_colony_ships'] tarafindan kolonize edilmis veya insa edilmis ['concept_habitats'].\n\n§H$concept_colonies$§!, £interface£ ['concept_colony_view'] icinde yonetiliyor."
+
+ # Singular: £colony_ship£ ['concept_colony_ship'] or £colony_ship£ §H$concept_colony_ship$§!
+ # Plural: £colony_ship£ ['concept_colony_ships'] or £colony_ship£ §H$concept_colony_ships$§!
+ concept_colony_ship: "$colonizer$"
+ concept_colony_ships: "$colonizer_plural$"
+ concept_colony_ship_desc: "£colony_ship£ §H$concept_colony_ships$§!, onlari £colony£ ['concept_colonies']'e donusturmek icin £planet£ ['concept_planets']'e gonderilir.\n\nA §H$concept_colony_ship$§!, kolonizasyon £interface£ ['concept_colony_view']'den baslatildiginda otomatik olarak olusturulur. £interface£ ['concept_expansion_planner']. Ayrica ['concept_shipyard']'da da insa edilebilirler."
+
+ # Singular: £construction_ship£ ['concept_construction_ship'] or £construction_ship£ §H$concept_construction_ship$§!
+ # Plural: £construction_ship£ ['concept_construction_ships']
+ concept_construction_ship: "$constructor$"
+ concept_construction_ships: "$constructor_plural$"
+ concept_construction_ship_desc: "Bir £construction_ship£ §H$concept_construction_ship$§!, cesitli uzay istasyonlarinin montajina izin verir.$tt_use$- Bir ['concept_empire']\n- £mining_station£ ['concept_mining_stations'] sinirlarini genisletmek icin sahipsiz £system£ ['concept_systems'] icinde ['concept_outposts'] olusturun ve £science_ship£ ['concept_research_stations'] arastirilan £planet£ ['concept_planet'] ve £star£ ['concept_stars'] civarinda ['concept_tersane']"
+
+ # Singular: £science_ship£ ['concept_science_ship'] or £science_ship£ §H$concept_science_ship$§!
+ # Plural: £science_ship£ ['concept_science_ships'] or £science_ship£ §H$concept_science_ships$§!
+ concept_science_ship: "$science$"
+ concept_science_ships: "$science_plural$"
+ concept_science_ship_desc: "£science_ship£ §H$concept_science_ships$§! kesif, inceleme ve arastirma operasyonlari icin tasarlanmis ozel gemilerdir. Bir £scientist£ ['kavram_bilim adami'] tarafindan yonetilen bu gemiler, kesfedilmemis sistemleri arastirabilir, £anomaly£ ['kavram_anomalileri'] analiz edebilir ve £archaeology£ ['kavram_arkeoloji_siteleri'] arastirabilirler.\n\nBu gemiler, mevcut en gelismis ['kavram_bilesenleri'] ile otomatik olarak donatilir ve erken genisleme icin gereklidir ve kesif.\n\n§H$concept_science_ships$§! ayni zamanda ['concept_wormholes'], arastirma gemisi ['concept_debris'] gibi galaktik fenomenleri kesfetmek veya ayrintili analiz gerektiren ['concept_special_projects']'e yardimci olmak icin de kullanilabilir."
+
+ # Singular: -
+ # Plural: £consumer_goods£ ['concept_consumer_goods'] or £consumer_goods£ §H$concept_consumer_goods$§!
+ concept_consumer_goods: "Tuketim Mallari"
+ concept_consumer_goods_desc: "[GetConceptConsumerGoods]"
+ concept_consumer_goods_desc_start: "£consumer_goods£ §H$concept_consumer_goods$§!, £pop£ ['concept_pops']'a iyi bir yasam saglamak icin gerekli cesitli gadget'lari, luksleri ve ekipmani iceren gelismis bir kaynaktir."
+ concept_consumer_goods_desc_end: "$tt_gain$- Yapi £zone£ §H$zone_industrial_plural$§! veya £zone£ §H$zone_factory_plural$§!\n- Yapi £building£ ['building:building_factory_1']\n- $tt_market$"
+ concept_consumer_goods_desc_regular: "$concept_consumer_goods_desc_start$\n\nBazi £job£ ['concept_jobs'] bunlarin gerceklestirilmesini gerektirir, ornegin £job_researcher£ ['concept_researcher'] veya £job_priest£ ['concept_priest'].$concept_consumer_goods_desc_end$"
+ concept_consumer_goods_desc_hive: "$tt_no_need_hive$\n\n$concept_consumer_goods_desc_regular$"
+ concept_consumer_goods_desc_machine: "$tt_some_need_machine$\n\n$concept_consumer_goods_desc_start$\n\n['concept_auth_machine_intelligence', $auth_machine_intelligence_plural$], §H$civic_machine_obsessional_directive$§! ile £consumer_goods£ §H$concept_consumer_goods$§! uretir, tipki §H$civic_machine_servitor_plural$§! gibi. £pop£ §H$citizenship_organic_trophy$ Pops§!.$concept_consumer_goods_desc_end$"
+
+ # Singular: -
+ # Plural: £biomass£ ['concept_biomass'] or £biomass£ §H$biomass$§!
+ concept_biomass: "Biyokutle"
+ concept_biomass_desc: "£biomass£ §HBiyokutle§!, ['kavram_sahibi_sistemler'] dunyalarindaki biyolojik aktivite tarafindan uretilen ham organik potansiyeldir.\n\nGezegensel £building£ ['kavram_binalari'] ve ['kavram_dunyayi sekillendirme'] yeni ['kavram_kolonileri'] insa etmek icin kullanilir.$tt_gain$- Daha fazla buyuyun £pop£ ['concept_pops']\n- Yapi £building£ ['building:building_cradle_of_rebirth']"
+
+ # Singular: £genetic_material£ ['concept_dna'] or £genetic_material£ §H$concept_dna$§!
+ # Plural: -
+ concept_dna: "$genetic_material$"
+ concept_dna_desc: "£genetic_material£ §H$concept_dna$§! uzaydaki organizmalari askeri filo olarak kullanmak uzere klonlamamiza olanak tanir. Daha yuksek dereceli genetik materyal, ['concept_beastport',Beastports]'ta yuksek dereceli §YUzay Fauna§! klonlamasinin kilidini acar.\n\nGenetik Materyal, £physics£ ['teknoloji:tech_gravity_wells'] ile vahsi dogada ve ['concept_vivarium'] icinde ureme yoluyla toplanabilir."
+
+ # Singular: £district£ ['concept_district'] or £district£ §H$concept_district$§!
+ # Plural: £district£ ['concept_districts'] or £district£ §H$concept_districts$§!
+ concept_district: "$DISTRICT$"
+ concept_districts: "$DISTRICTS$"
+ concept_district_desc: "£district£ §H$concept_districts$§!, £colony£ ['concept_colony']'nin uzmanlasmis alanlaridir. Ornekler arasinda ['concept_generator_districts'], ['concept_mining_districts'] veya ['concept_farming_districts'] bulunur.\n\nGenellikle hem £housing£ ['concept_housing'] hem de £job£ ['concept_jobs'] saglarlar.$tt_gain$- Daha fazlasini olusturun §H$concept_districts$§! £interface£ ['concept_colony_view']"
+
+ # Singular: ['concept_edict'] or §H$concept_edict$§!
+ # Plural: ['concept_edicts'] or §H$concept_edicts$§!
+ concept_edict: "Ferman"
+ concept_edicts: "Fermanlar"
+ concept_edicts_desc: "§H$concept_edicts$§! imparatorluk capinda alinan ve kaynak harcanarak veya aylik bakim ucreti odenerek alinan kararlardir.\n\nCogu $i_unity$ gerektirir veya ['concept_edict_fund'] kullanimi icin odeme yapilir, ancak bazi §H$concept_edicts$§! diger kaynaklara mal olabilir.\n\n§H$concept_edicts$§! £interface£ ['concept_government_view'] §H$government_view_tab_policies_and_edicts$§! sekmesi."
+
+ # Singular: ['concept_edict_fund'] or §H$concept_edict_fund$§!
+ # Plural: -
+ concept_edict_fund: "Ferman Fonu"
+ concept_edict_fund_desc: "§H$concept_edict_fund$§!, ['concept_edict'] bakimina ayrilmis sabit bir £unity£ ['concept_unity'] havuzudur. Bakim §H$concept_edict_fund$§! kapasitesini asarsa ek §H$concept_unity$§! tuketilir."
+
+ # Singular: -
+ # Plural: £energy£ ['concept_energy'] or £energy£ §H$concept_energy$§!
+ concept_energy: "Enerji Kredileri"
+ concept_energy_desc: "£energy£ §HEnerji Kredileri§!, tum uzay yolculugu ['kavram_imparatorluklari'] icin gerekli olan, depolanmis aktarilabilir enerji birimleridir.\n\nBunlar, ['kavram_gemileri'] ve ['kavram_binalari'] bakimi icin, gezegensel £blocker£ ['kavram_engelleyicileri'] temizlemek icin ve baskalariyla anlasma yaparken kullanilir.$tt_gain$- Insa et £district£ ['concept_generator_districts']\n- Enerji acisindan zengin ['concept_celestial_objects'] uzerinde £mining_station£ ['concept_mining_stations'] insa edin\n- $tt_market$"
+
+ # Singular: ['concept_authority'] or §H$concept_authority$§!
+ # Plural: ['concept_authorities'] or §H$concept_authorities$§!
+ concept_authority: "Yetki"
+ concept_authorities: "Yetkililer"
+ concept_authority_desc: "§H$concept_authority$§! bir imparatorlugun yoneticilerini nasil sectigini ve halkini nasil yonettigini belirler. Demokrasiler ve oligarsiler periyodik bir ['kavram_demokratik_secim'] duzenlerken, diktatorlukler ve emperyal sistemler gucu tek bir yoneticinin elinde yogunlastirir.\n\n§H$concept_authority$§! secimi, ['kavram_hiziplerin'] onayini ve destegini, hukumdarlarin halefiyetini, mevcut ['kavram_sivillerin'] ve diplomatik etkilesimleri etkiler.\n\nAn imparatorlugun §H$concept_authority$§!'si imparatorlugun kurulusu sirasinda olusturulmustur ancak gerekli kosullarin karsilanmasi kosuluyla daha sonra reformlar yoluyla degistirilebilir."
+
+ # Singular: ['concept_ethic'] or §H$concept_ethic$§!
+ # Plural: ['concept_ethics'] or §H$concept_ethics$§!
+ concept_ethic: "etik"
+ concept_ethics: "Etik"
+ concept_ethic_desc: "§H$concept_ethics$§! bir imparatorlugun politikalarini, toplumsal yapisini ve diplomatik durusunu sekillendiren temel ideolojik inanclarini temsil eder. Bir bireyin ozgurluge mi yoksa otoriter kontrole mi, militarist fetihlere mi yoksa bariscil isbirligine mi deger verdigini tanimlar.\n\nBir imparatorlugun §H$concept_ethics$§! etkisi mevcut ['concept_civics'], ['concept_authorities'] ve diger imparatorluklarla etkilesimler. §H$concept_ethics$§! imparatorluk olusumunda secilmis olsa da, ic baskilar, hizip etkisi veya etik degisim mekanigi yoluyla kasitli reform nedeniyle zaman icinde degisebilirler."
+
+ # Singular: ['concept_faction'] or §H$concept_faction$§!
+ # Plural: ['concept_factions'] or §H$concept_factions$§!
+ concept_faction: "Fraksiyon"
+ concept_factions: "Gruplar"
+ concept_faction_desc: "§H$concept_factions$§!, ['concept_empire'] yonetimine iliskin ortak taleplere sahip £pop£ ['concept_pops'] gruplaridir.\n\n['concept_approval'], §H$concept_faction$§!'nin statukodan memnuniyetini yansitir ve £happiness£ ['concept_happiness']'ini etkiler. §H$concept_pops$§!.\n\nDaha yuksek §H$concept_approval$§! ve ['concept_support'], §H$concept_faction$§!'den daha buyuk £unity£ ['concept_unity'] saglar."
+
+ # Singular: ['concept_approval'] or §H$concept_approval$§!
+ # Plural: -
+ concept_approval: "Onay"
+ concept_approval_desc: "Bir ['concept_faction'] grubunun §H$concept_approval$§!'si, mevcut statukodan ne kadar memnun oldugunu gosterir ve £pop£ ['concept_pops'] grubunun £happiness£ ['concept_happiness'] degerini etkileyebilir.\n\nGrubun §H$concept_approval$§! ve ['concept_support'] degeri ne kadar yuksekse, o kadar fazla olur £unity£ ['concept_unity'] bundan elde edilir."
+
+ # Singular: ['concept_support'] or §H$concept_support$§!
+ # Plural: -
+ concept_support: "Destek"
+ concept_support_desc: "§H$concept_support$§! bir ['concept_faction'] grubunun politik gucunu temsil eder. §H$concept_support$§!, §H$concept_faction$§!.\n\n§H$concept_pops$§! ile §HTam Vatandaslik§! ile £pop£ ['concept_pops'] miktari kadar artirilarak, olmayanlardan cok daha fazla destege katkida bulunur."
+
+ # Singular: ['concept_endgame_crisis'] or §H$concept_endgame_crisis$§!
+ # Plural: ['concept_endgame_crises'] or §H$concept_endgame_crises$§!
+ concept_endgame_crisis: "Oyun Sonu Krizi"
+ concept_endgame_crises: "Oyun Sonu Krizleri"
+ concept_endgame_crisis_desc: "Bir Stellaris oyunu ileri asamaya ulastiginda Galaktik Kriz ortaya cikacaktir. Bu Oyun Sonu Krizleri deneyimli oyuncular icin bile son derece zorlayici olabilir.\n\nOyun Sonu Krizleri normalde yalnizca §IOyun Sonu Baslangic ​​Yili§!'ye ulasildiktan sonra meydana gelir."
+
+ # Singular: ['concept_fallen_empire'] or §H$concept_fallen_empire$§!
+ # Plural: ['concept_fallen_empires'] or §H$concept_fallen_empires$§!
+ concept_fallen_empire: "Dusmus Imparatorluk"
+ concept_fallen_empires: "Yikilmis Imparatorluklar"
+ concept_fallen_empires_desc: "Dusmus Imparatorluklar, ileri teknoloji ve guclu filolarla baslayan ancak genellikle pasif olan kadim oncu uygarliklardir. Bazen daha kucuk imparatorluklara taleplerde bulunabilir veya gorevler teklif edebilirler.\n\nZorlu bir rakibi yenme yeteneginize guvenmediginiz surece, Dusmus bir Imparatorlugu kiskirtmak risklidir."
+
+ # Singular: ['concept_awakened_empire'] or §H$concept_awakened_empire$§!
+ # Plural: ['concept_awakened_empires'] or §H$concept_awakened_empires$§!
+ concept_fallen_empire_awakening: "Dusmus Imparatorlugun Uyanisi"
+ concept_awaken: "Uyan"
+ concept_awakened_empire: "$COUNTRY_AWAKENED_FALLEN_EMPIRE$"
+ concept_awakened_empires: "Uyanmis Imparatorluklar"
+ concept_awakened_empires_desc: "$COUNTRY_AWAKENED_FALLEN_EMPIRE_DESC$"
+
+ # Singular: £food£ ['concept_food'] or £food£ §H$concept_food$§!
+ # Plural: -
+ concept_food: "Gida"
+ concept_food_desc: "[GetConceptFood]"
+ concept_food_desc_end: "$tt_gain$§Y-§! Yapi £district£ ['concept_farming_districts']\n- $tt_market$"
+ concept_food_desc_regular: "£food£ §H$concept_food$§!, £pop£ ['concept_pops'].$concept_food_desc_end$'yi surdurmek ve buyutmek icin gereken cesitli besinleri temsil eder."
+ concept_food_desc_machine: "$tt_some_need_machine$\n\n£food£ §H$food$§!, organiklerin zayif vucutlarini surdurmek icin ihtiyac duydugu cesitli biyolojik besin kaynaklarini temsil eder.\n\n§H$civic_machine_assimilator_plural$§!, £pop£§HCyborglari icin £food£ §H$concept_food$§! uretir. Pops§! ve §H$civic_machine_servitor_plural$§!, £pop£ §H$citizenship_organic_trophy$ Pops§!.$concept_food_desc_end$ icin"
+ concept_food_desc_infernal: "$tt_some_need_infernal$\n\n£food£ §H$food$§!, yabanci turlerden gelen organik £pop£ ['kavram_poplari']'nin ilik kucuk vucutlarini surdurmek icin ihtiyac duydugu biyolojik besinleri temsil eder.$concept_food_desc_end$"
+
+ concept_flexible_traditions: "Esnek Gelenekler"
+ concept_flexible_tradition: "Esnek Gelenek"
+ concept_flexible_traditions_desc: "Esnek Gelenekler, oyun sirasinda yapilan secimlere bagli olarak belirlenen ['concept_traditions']'dir."
+
+ # Singular: ['concept_gateway'] or §H$concept_gateway$§!
+ # Plural: ['concept_gateways'] or §H$concept_gateways$§!
+ concept_gateway: "Ag Gecidi"
+ concept_gateways: "Ag gecitleri"
+ concept_gateways_desc: "Ag gecitleri, altuzay kanallari olusturan devasa yapilardir ve agdaki diger aktif Gecitlere neredeyse aninda seyahat edilmesini saglar."
+
+ # Singular: ['concept_great_khan'] or §H$concept_great_khan$§!
+ # Plural: -
+ concept_great_khan: "Buyuk Han"
+ concept_great_khan_desc: "Buyuk Han, bir ['concept_marauder_empires', $concept_marauder_empire$]'in farkli kabilelerinin guclu bir lider tarafindan bir araya getirildigi bir oyun ortasi etkinlik zinciridir. Bir Capulcu Hanligi olarak diger imparatorluklari fethetmeye ve onlari teslim olmaya zorlamaya calisacaklar.$requires_apoc$"
+
+ # Singular: ['concept_grand_admiral'] or §H$concept_grand_admiral$§!
+ # Plural: -
+ concept_grand_admiral: "$DIFFICULTY_GRAND_ADMIRAL$"
+ concept_grand_admiral_desc: "$DIFFICULTY_GRAND_ADMIRAL_DESC$"
+
+ # Singular: ['concept_guaranteed_colonies'] or §H$concept_guaranteed_colonies$§!
+ # Plural: -
+ concept_guaranteed_colonies: "$FE_GUARANTEED_COLONIES$"
+ concept_guaranteed_colonies_desc: "Bu, ana dunyanizla ayni gezegen sinifindan kac tane yasanabilir gezegenin baslangic sisteminize yakin bir yerde ortaya cikacaginin garanti edildigini kontrol eder. Bunu kapatmak, ana dunyanizin yakininda yasanabilir bir dunya bulamayacaginiz anlamina gelebilir."
+
+
+ # Singular: ['concept_hyperlane'] or §H$concept_hyperlane$§!
+ # Plural: ['concept_hyperlanes'] or §H$concept_hyperlanes$§!
+ concept_hyperlane: "Hiper serit"
+ concept_hyperlanes: "Hiper seritler"
+ concept_hyperlanes_desc: "§H$concept_hyperlanes$§!, yildizlarin cekim kuyulari arasinda olusan, dogal olarak olusan altuzay kanallaridir. §H$concept_hyperlanes$§! boyunca seyahat etmek icin hipersuruculerin kullanilmasi, yildizlararasi seyahatin birincil yontemidir."
+
+ # Singular: £job£ ['concept_job'] or §H$concept_job$§!
+ # Plural: £job£ ['concept_jobs'] or §H$concept_jobs$§!
+ concept_job: "Is"
+ concept_jobs: "Isler"
+ concept_job_desc: "£job£ §H$concept_jobs$§!, £pop£ ['concept_pops']'un bir imparatorluk icinde ustlendigi, kaynak uretimini, arastirma ciktisini ve toplumsal islevi belirleyen rolleri ve meslekleri temsil eder.\n\nIsler £district£ ['concept_districts'], £zone£ ['concept_district_specializations'], £building£ tarafindan saglanir ['kavram_binalari'] ve belirli ekonomik, bilimsel veya askeri ihtiyaclari karsilayan farkli turlerdeki diger gezegensel ozellikler.\n\n§H$concept_jobs$§!'nin dagilimi ekonomik istikrari, siyasi dinamikleri ve genel imparatorluk verimliligini dogrudan etkiler.\n\n§H$concept_jobs$§! £interface£'de yonetilir ['concept_colony_view']."
+
+ # Singular: £job£ ['concept_job'] or §H$concept_job$§!
+ # -
+ concept_unemployment: "Issizlik"
+ concept_unemployment_desc: "£pop£ §HIssiz Nufus§! calismak icin bir £job£ ['concept_job'] eksikligine sahiptir. Hicbir kaynak uretmezler ve £colony£ ['concept_colony']'nin £stability£ ['concept_stability'] degerini azaltabilirler."
+
+ # Singular: ['concept_l_gate'] or §H$concept_l_gate$§!
+ # Plural: ['concept_l_gates'] or §H$concept_l_gates$§!
+ concept_l_gate: "L Kapisi"
+ concept_l_gates: "L Kapilari"
+ concept_l_gates_desc: "Ayri bir altuzay agina bagli olan gizemli bir Ag Gecitleri agi. Kasitli olarak devre disi birakilmis gibi gorunuyorlar."
+
+ # Singular: ['concept_machine_uprising'] or §H$concept_machine_uprising$§!
+ # Plural: -
+ concept_machine_uprising: "Makine Ayaklanmasi"
+ concept_machine_uprising_desc: "Makine Ayaklanmasi, Yapay Zekali robot hizmetkarlarin, yaratici imparatorluklarina karsi isyan etmeye calisabilecekleri bir oyun ortasi etkinlik zinciridir. Bu galakside yeni bir ['authority:auth_machine_intelligence'] olusumuna yol acabilir.$requires_syn_dawn$"
+
+ # Singular: ['concept_marauder_empire'] or §H$concept_marauder_empire$§!
+ # Plural: ['concept_marauder_empires'] or §H$concept_marauder_empires$§!
+ concept_marauder_empire: "Capulcu Imparatorlugu"
+ concept_marauder_empires: "Capulcu Imparatorluklari"
+ concept_marauder_empires_desc: "Capulcu Imparatorluklari, zamanlarinin cogunu kendi aralarinda savasarak ve komsularina baskin yaparak geciren uzay uygarliklaridir. Bazen diger imparatorluklardan harac talep edebilirler."
+
+ # Singular: £market£ ['concept_market'] or £market£ §H$concept_market$§!
+ # Plural: -
+ concept_market: "$MARKET_VIEW$"
+ concept_market_desc: "§H$concept_market$§! imparatorluklarin kaynak alip satmasina, ekonomilerini acil ihtiyaclara veya uzun vadeli stratejilere gore ayarlamasina olanak tanir. Islemler tek seferlik olarak gerceklestirilebilir veya temel malzemelerin istikrarli bir sekilde tedarik edilmesini saglamak icin aylik £trade_value£ ['concept_trade'] anlasmalar halinde ayarlanabilir.\n\nFiyatlar galaktik ekonomideki arz ve talebe gore dalgalanir ve daha sik yapilan ticaretler piyasa oranlarini etkiler. ['tradition_category:tradition_mercantile'] veya kurumsal yapilara sahip imparatorluklar, ticaretle ugrasirken ek avantajlar elde edebilir."
+
+ # Singular: £megastructure£ ['concept_megastructure'] or £megastructure£ §H$concept_megastructure$§!
+ # Plural: £megastructure£ ['concept_megastructures'] or £megastructure£ §H$concept_megastructures$§!
+ concept_megastructure: "$MEGASTRUCTURE$"
+ concept_megastructures: "$megastructures$"
+ concept_megastructure_desc: "£megastructure£ §H$concept_megastructures$§! olgun bir imparatorlugun teknolojik ve ekonomik gucunu bunyesinde barindiran devasa muhendislik projeleridir. Genellikle asamalar halinde insa edilirler ve stratejik, bilimsel veya ekonomik amaclara hizmet ederler.\n\nBir §H$concept_megastructure$§! insa etmek onemli miktarda yatirim, ileri duzey arastirma ve istikrarli bir lojistik temel gerektirir. Genellikle uzayda belirlenmis konumlarda bir £construction_ship£ ['concept_construction_ship'] kullanilarak baslatilirlar.\n\nTamamlandiginda, bu devasa kurulumlar galaktik haritayi yeniden sekillendirir ve kalici olarak kalir. kozmik olcekte hirsin anitlari."
+
+ # Singular: -
+ # Plural: £minerals£ ['concept_minerals'] or £minerals£ §H$concept_minerals$§!
+ concept_minerals: "Mineraller"
+ concept_minerals_desc: "[GetConceptMinerals]"
+ concept_minerals_desc_start: "£minerals£ §HMineraller§! insaatta kullanilan temel kaynaklari kapsar.\n\nOnlar £building£ ['concept_buildings'] ve £mining_station£ £science_ship£ ['concept_civilian_space_stations'] insa etmek icin kullanilir. Ayrica £alloys£ ['concept_alloys'] seklinde de rafine edilebilirler"
+ concept_minerals_desc_end: "$tt_gain$- £district£ ['concept_mining_districts']\n- Mineral bakimindan zengin ['concept_celestial_objects']\n- $tt_market$ uzerinde £mining_station£ ['concept_mining_stations'] insa edin"
+ concept_minerals_desc_regular: "$concept_minerals_desc_start$ veya £consumer_goods£ ['concept_consumer_goods'].$concept_minerals_desc_end$"
+ concept_minerals_desc_hive: "$concept_minerals_desc_start$.$concept_minerals_desc_end$"
+
+ # Singular: £mining_station£ ['concept_mining_station'] or £mining_station£ §H$concept_mining_station$§!
+ # Plural: £mining_station£ ['concept_mining_stations'] or £mining_station£ §H$concept_mining_stations$§!
+ concept_mining_station: "$mining_station$"
+ concept_mining_stations: "$mining_station_plural$"
+ concept_mining_station_desc: "£mining_station£ §H$concept_mining_station$§!, gok cisimlerinden degerli kaynaklari cikaran bir yorunge tesisidir, ornegin £energy£ ['concept_energy'], £minerals£ ['concept_minerals'] veya £alloys£ ['concept_alloys'].$tt_gain$- Insa etmek icin £construction_ship£ ['concept_construction_ships'] kullanin §H$concept_mining_stations$§! kaynak acisindan zengin ['concept_celestial_objects'] cevresinde"
+
+ # Reusable snippets
+ tt_build_research_stations: "Arastirma acisindan zengin ['concept_celestial_objects'] cevresinde £science_ship£ ['concept_research_stations'] olusturmak icin £construction_ship£ ['concept_construction_ships'] kullanin"
+ tt_research_gain: "$tt_gain$- Belirli £job£ ['concept_jobs']'u kullanin, ornegin £building£ ['building:building_research_lab_1']\n- $tt_build_research_stations$"
+ concept_research_shared: "\n\n§HSaklanan Arastirma§! belirli olaylardan veya hicbir arastirma secilmediginde alinir. Her ay §HAylik Kazanc§!'ye esit §HStored Research§! kullanilir, arastirma hizi artar.$tt_research_gain$"
+
+ # Singular: £physics£ ['concept_physics_research'] or £physics£ §H$concept_physics_research$§!
+ # Plural: -
+ concept_physics_research: "Fizik Arastirmasi"
+ concept_physics_research_desc: "£physics£ §H$concept_physics_research$§!, §HBilgisayar§!, §HAlan Manipulasyonu§! ve §HParticles§! gibi alanlardaki teknolojileri toplayan uc calisma alanindan biridir. $concept_research_shared$"
+
+ # Singular: £society£ ['concept_society_research'] or £society£ §H$concept_society_research$§!
+ # Plural: -
+ concept_society_research: "Toplum Arastirmasi"
+ concept_society_research_desc: "£society£ §H$concept_society_research$§!, §HBiology§!, §HStatecraft§! ve §HNew Worlds§!, $concept_research_shared$ gibi alanlardaki teknolojileri toplayan uc calisma alanindan biridir."
+
+ # Singular: £engineering£ ['concept_engineering_research'] or £engineering£ §H$concept_engineering_research$§!
+ # Plural: -
+ concept_engineering_research: "Muhendislik Arastirmasi"
+ concept_engineering_research_desc: "£engineering£ §H$concept_engineering_research$§!, §HIndustry§!, §HPropulsion§! ve §HVoidcraft§!, $concept_research_shared$ gibi alanlardaki teknolojileri toplayan uc calisma alanindan biridir."
+
+ # Singular: ['concept_policy'] or §H$concept_policy$§!
+ # Plural: ['concept_policies'] or §H$concept_policies$§!
+ concept_policies: "Politikalar"
+ concept_policy: "Politika"
+ concept_policies_desc: "§H$concept_policies$§! bir ['concept_empire']'in diger imparatorluklara karsi tutumunu, £pop£ ['concept_pops']'a yonelik muameleyi ve kabul edilebilir davranislari ana hatlariyla belirtir.\n\n§H$concept_policies$§!, £interface£ ['concept_government_view']'in §H$government_view_tab_policies_and_edicts$§! sekmesinde yonetilir."
+
+ # Singular: £pop£ ['concept_pop'] or £pop£ §H$concept_pop$§!
+ # Plural: £pop£ ['concept_pops'] or £pop£ §H$concept_pops$§!
+ concept_pop: "Pop"
+ concept_pops: "Pop'lar"
+ concept_pop_desc: "Bir £pop£ §H$concept_pop$§!, ayni £job£ ['kavram_isi'] uzerinde calisan ve ayni ['kavram_etik'ini] paylasan bir ['kavram_tur']den bireylerden olusan bir gruptur.$tt_gain$- Buyut £pop£ §HBiyolojik Poplar§! ve £pop£ §HMekanik'i bir araya getir Pops§!\n- £market£§HKole Pazarindan §H$concept_pops$§! satin alin§!\n- Belirli etkinliklerden §H$concept_pops$§! alin"
+
+ # Singular: -
+ # Plural: ['concept_preftl_civilizations'] or §H$concept_preftl_civilizations$§!
+ concept_preftl_civilizations: "FTL Oncesi Medeniyetler"
+ concept_preftl_civilizations_desc: "FTL oncesi uygarliklar henuz hafif uzay yolculugunun hizini yakalayamamis toplumlardir. Teknolojileri Tas Devri'nden Erken Uzay Cagi'na kadar uzaniyor ve genellikle uzayli yasaminin varligindan habersizler."
+
+ # Singular: ['concept_presapient_species'] or §H$concept_concept_presapient_speciespolicies$§!
+ # Plural: ['concept_presapient_species'] or §H$concept_concept_presapient_speciespolicies$§!
+ concept_presapient_species: "Sapient Oncesi Turler"
+ concept_presapient_species_desc: "Zeki olmayan turler, zeka konusunda yetersiz kalan son derece zeki canlilardir. ['concept_society_research', £society£ $concept_society_research$]'den gelen uygun teknolojiler ile bunlar bilinc duzeyine yukseltilebilir veya ['concept_alien_zoo',£building£ Uzayli Hayvanat Bahceleri]'nde korunabilir."
+
+ # Singular: ['concept_galaxy_shape'] or §H$concept_galaxy_shape$§!
+ # Plural: -
+ concept_shape: "Sekil"
+ concept_galaxy_shape: "Galaksi Sekli"
+ concept_galaxy_shape_desc: "- §I$elliptical$:§! Esit sekilde dagilmis yildizlardan olusan basit bir yuvarlak galaksi.\n- §I$ring$:§! Galaktik cekirdek cevresinde daha fazla alana sahip yuvarlak bir galaksi.\n- §I$spiral$:§! Bu galaksilerin galaktik cekirdekten cikan iki ila alti arasi kolu vardir.\n- §I$bar$:§! Galaksi, yalnizca birkac baglantiyla iki kalin sarmal kola bolunmustur.\n- §I$starburst$:§! Birkac paralel kol, galaktik cekirdekten donerek disari cikar.\n- §I$cartwheel$:§! Birkac ince kol, sarmal ve halka gokada arasindaki bu melezi olusturur.\n- §I$spoked$:§! Bu galaksi cogunlukla birbirinden ayrilmis 'dilimlere' bolunmustur."
+
+ # Singular: ['concept_ship'] or §H$concept_ship$§!
+ # Plural: ['concept_ships'] or §H$concept_ships$§!
+ concept_ship: "Gemi"
+ concept_ships: "Gemiler"
+ concept_ship_desc: "§H$concept_ships$§!, hem ['concept_sivil_ships'] hem de ['concept_military_ships']'i kapsayan, kesiften savasa kadar cesitli rollere hizmet eden uzay yolculugu gemileridir."
+
+ # Singular: ['concept_civilian_ship'] or §H$concept_civilian_ship$§!
+ # Plural: ['concept_civilian_ships'] or §H$concept_civilian_ships$§!
+ concept_civilian_ship: "Hizmet Gemisi"
+ concept_civilian_ships: "Hizmet Gemileri"
+ concept_civilian_ship_desc: "§H$concept_civilian_ships$§!, uzay yapilarini bir araya getirmek, bilinmeyenleri kesfetmek ve yeni dunyalara yerlesmek icin ['concept_starbases']'te insa edilmistir.\n\nOrnekler arasinda £construction_ship£ ['concept_construction_ships'], £science_ship£ ['concept_science_ships'] ve £colony_ship£ ['concept_colony_ships'] yer alir."
+
+ # Singular: ['concept_military_ship'] or §H$concept_military_ship$§!
+ # Plural: ['concept_military_ships'] or §H$concept_military_ships$§!
+ concept_military_ship: "Askeri Gemi"
+ concept_military_ships: "Askeri Gemiler"
+ concept_military_ship_desc: "§H$concept_military_ships$§!, rakiplere ['concept_empires'] ve dusman ['concept_space_fauna'ya] karsi uzay savaslarina katilmak icin ['concept_starbases']'de insa edildi.\n\n['concept_fleets'] halinde organize edildiler, her biri benzersiz gucler ve stratejik avantajlar sunan cesitli boyutlarda geliyorlar. §H$concept_fleet$§!.\n\n§H$concept_military_ships$§!, £interface£ ['concept_fleet_management_view']'in §H$SHIP_DESIGNER$§! sekmesinde tasarlanmistir."
+
+ # Singular: ['concept_fleet'] or §H$concept_fleet$§!
+ # Plural: ['concept_fleets'] or §H$concept_fleets$§!
+ concept_fleet: "Filo"
+ concept_fleets: "Filolar"
+ concept_fleet_desc: "§H$concept_fleets$§!, birlikte calisan ['concept_military_ships'] gruplaridir ve §H$concept_ships$§!'nin toplam boyutu ['concept_fleet_size'yi olusturur.'].\n\nA §H$concept_fleet$§!, bir £commander£ ['concept_commander'] tarafindan yonetilen, asagidakilere dayali olarak bonus veya ceza alabilir: ['concept_leader_traits'].\n\n§H$concept_fleets$§!, £interface£['concept_fleet_management_view']'in §H$FLEET_MANAGER_VIEW$§! sekmesinde tasarlanmistir."
+
+ # Singular: ['concept_fleet_size'] or §H$concept_fleet_size$§!
+ # Plural: -
+ concept_fleet_size: "Filo Buyuklugu"
+ concept_fleet_size_desc: "§H$concept_fleet_size$§!, bir ['concept_fleet']'in ['concept_military_ship'] boyutlarinin toplamidir.\n\n§H$concept_fleet$§! basina kontrol edilebilen birlesik §H$concept_fleet_size$§!, ['concept_command_limit'] tarafindan belirlenir.\n\nToplam Bir ['concept_empire']'in etkili bir sekilde destekleyebilecegi tum §H$concept_fleets$§!'den §H$concept_fleet_size$§!, ['concept_naval_capacity'] tarafindan yonetilir."
+
+ # Singular: ['concept_command_limit'] or §H$concept_command_limit$§!
+ # Plural: -
+ concept_command_limit: "Komut Siniri"
+ concept_command_limit_desc: "§H$concept_command_limit$§!, tek bir ['concept_fleet'] olarak kontrol edilebilen maksimum birlesik ['concept_military_ship'] boyutlarini belirler.\n\n§H$concept_command_limit$§!, ornegin, ['concept_technologies'], belirli ['concept_traditions'] veya ['concept_civics'] araciligiyla artirilabilir."
+
+ # Singular: ['concept_ship_upkeep'] or §H$concept_ship_upkeep$§!
+ # Singular: ['concept_logistics_upkeep'] or §H$concept_logistics_upkeep$§!
+ # Plural: -
+ concept_ship_upkeep: "Gemi Bakimi"
+ concept_logistics_upkeep: "Lojistik Bakim"
+ concept_ship_upkeep_desc: "§H$concept_ship_upkeep$§!, sivil ve askeri gemiler de dahil olmak uzere, operasyonel yildiz gemilerini surdurmek icin gereken devam eden kaynak maliyetini temsil eder.\n\nCogu gemi, bakim icin kaynaklarin bir kombinasyonunu gerektirir ve maliyetler, gemi sinifi ve donanimli bilesenlere gore belirlenir. Ancak bir imparatorlugun ['concept_naval_capacity'] degerinin asilmasi, tum gemilerdeki bakim masrafini onemli olcude artirir."
+
+ # Singular: ['concept_colony_upkeep'] or §H$concept_colony_upkeep$§!
+ # Plural: -
+ concept_colony_upkeep: "Koloni Bakimi"
+ concept_colony_upkeep_desc: "§H$concept_colony_upkeep$§!, bir £colony£ ['concept_colony'] altyapisini ve nufusunu surdurmek icin gerekli olan devam eden kaynak maliyetlerini ifade eder. Buna £district£ ['concept_districts'], £building£ ['concept_buildings'] ve £job£ ['concept_jobs'] bakiminin yani sira koloni nufusunun gunluk ihtiyaclari da dahildir.\n\nIstikrari saglamak, kitliklari onlemek ve imparatorluk genelinde ekonomik verimliligi surdurmek icin bakimin etkili yonetimi esastir. Belirli bir koloninin bakimi £interface£ ['concept_colony_view']'in $colony_view_tab_planet_summary$ sekmesinden kontrol edilebilir."
+
+ # Singular: ['concept_species'] or §H$concept_species$§!
+ # Plural: ['concept_species'] or §H$concept_species$§!
+ concept_species: "Turler"
+ concept_species_desc: "§H$concept_species$§!, ortak ['kavram_tur_ozelliklerini'], koken noktalarini ve/veya fiziksel adaptasyonlari paylasan farkli biyolojik veya mekanik varlik gruplaridir.\n\nGelismis ['kavram_teknolojileri'] veya belirli ['kavram_politikalari'], imparatorluklarin zaman icinde daha fazla uzmanlasmak veya radikal donusum icin turlerini genetik olarak degistirmesine olanak taniyabilir. Bir imparatorlugun turleri £interface£['concept_species_view'] icinde yonetilir."
+
+ # Singular: ['concept_species_class'] or §H$concept_species_class$§!
+ # Plural: -
+ concept_species_class: "Tur Sinifi"
+ concept_species_class_desc: "Tur Siniflari, §ITurler§! tipinin genis bir kategorisini tanimlar. Ornekler arasinda Avian, Reptilian, Fungoid vb. yer alir."
+
+
+ # Singular: ['concept_species_trait'] or §H$concept_species_trait$§!
+ # Plural: ['concept_species_traits'] or §H$concept_species_traits$§!
+ concept_species_trait: "Tur Ozelligi"
+ concept_species_traits: "Tur Ozellikleri"
+ concept_species_trait_desc: "§H$concept_species_traits$§!, bir ['kavram_turunun'] davranislarini, yeteneklerini ve cesitli ortamlar ve gorevlere uygunluklarini etkileyen dogal biyolojik veya mekanik ozelliklerini tanimlar.\n\nOzellikler, genetik modifikasyon veya diger gelismis ['kavram_teknolojileri'] araciligiyla degistirilebilir."
+
+ # Singular 1: ['concept_starbase'] or §H$concept_starbase$§!
+ # Plural 1: ['concept_starbases'] or §H$concept_starbases$§!
+ # Singular 2: ['concept_military_space_station'] or §H$concept_military_space_station$§!
+ # Plural 2: ['concept_military_space_stations'] or §H$concept_military_space_stations$§!
+ concept_starbase: "$station_generic_01$"
+ concept_starbases: "$station_generic_01_plural$"
+ concept_military_space_station: "Askeri Uzay Istasyonu"
+ concept_military_space_stations: "Askeri Uzay Istasyonlari"
+ concept_starbase_desc: "§H$concept_starbases$§!, yildiz sistemleri kuran ve sahipligini guvence altina alan yukseltilebilir askeri tesislerdir.\n\n['concept_outposts']'tan yukseltilen bu tesisler, cesitli rollerde uzmanlasmak icin §HModules§! ve §HBuildings§! ile donatilabilir, ornegin insa etmek icin bir ['concept_shipyard'] modulu ile ['concept_ships'].\n\n['concept_defense_platforms'] saldirganlara karsi savunma yeteneklerini guclendirir. Ayni zamanda ['kavram_ordulari'] yetistirmek icin merkezi merkezler olarak hizmet ederler.\n\nBir imparatorlugun destekleyebilecegi yukseltilmis §H$concept_starbases$§! veya £waystation£§H$concept_waystations$§! sayisi, imparatorlugun sinirlariyla sinirlidir. ['concept_starbase_capacity'].\n\n§H$concept_starbases$§!, £interface£['concept_starbase_view'] araciligiyla yonetilir."
+
+ # Singular: ['concept_technology'] or §H$concept_technology$§!
+ # Plural: ['concept_technologies'] or §H$concept_technologies$§!
+ concept_technology: "Teknoloji"
+ concept_technologies: "Teknolojiler"
+ concept_technology_desc: "Arastirmayla ortaya cikan teknolojiler, bir imparatorlugun gucunu artirmanin baslica yollarindan biridir.\n\nBunlar uc calisma alanina ayrilir:\n$t$£physics£ ['concept_physics_research']\n$t$£society£ ['concept_society_research']\n$t$£engineering£ ['concept_engineering_research']"
+
+ # Singular: ['concept_tradition'] or §H$concept_tradition$§!
+ # Plural: ['concept_traditions'] or §H$concept_traditions$§!
+ concept_tradition: "Gelenek"
+ concept_traditions: "Gelenekler"
+ concept_traditions_desc: "§H$concept_traditions$§!, §HGelenek agaclari§!.\n\nA §H$concept_tradition$§! seklinde duzenlenen imparatorluk capinda bonuslar saglar, bir ['concept_empire'] bunu yapmaya yetecek kadar £unity£ ['concept_unity'] biriktirdiginde secilebilir. §HGelenek Agaclari§!'nin tamamlanmasi, ['concept_ascension_perks'] kilidini acar.\n\n§H$concept_traditions$§!, £interface£ ['concept_society_management_view']'in §H$traditions$§! sekmesinde yonetilir."
+
+ # Singular: ['concept_vivarium'] or §H$concept_vivarium$§!
+ # Plural: -
+ concept_vivarium: "$vivarium$"
+ concept_vivarium_desc: "§Y$vivarium$§! tutsak §YUzay Fauna§!'i goruntulememize olanak saglar. Esaret altindaki canlilar, calisma ve kaynak amaciyla parcalara ayrilabilir veya yeni organizmalar uretip uretmelerine izin verilebilir."
+
+ # Singular: ['concept_war_in_heaven'] or §H$concept_war_in_heaven$§!
+ # Plural: -
+ concept_war_in_heaven: "Cennetteki Savas"
+ concept_war_in_heaven_desc: "Kadim dusmanlar olan iki ['concept_fallen_empires'] ['concept_awaken'] olabilir ve galakside ustunluk icin savasabilir.$requires_leviathans$"
+
+ # Singular: ['concept_wormhole'] or §H$concept_wormhole$§!
+ # Plural: ['concept_wormholes'] or §H$concept_wormholes$§!
+ concept_wormhole_pairs: "Solucan Deligi Ciftleri"
+ concept_wormhole: "Solucan deligi"
+ concept_wormholes: "Solucan delikleri"
+ concept_wormholes_desc: "Solucan delikleri uzay-zamanda dogal olarak olusan yariklardir. Stabilize edildikten sonra sabit bir konuma gecise izin verirler."
+
+ # Singular: ['concept_xeno_compatibility'] or §H$concept_xeno_compatibility$§!
+ # Plural: -
+ concept_xeno_compatibility: "$ap_xeno_compatibility$"
+ concept_xeno_compatibility_desc: "$allow_crossbreeding$\n\n§L$ap_xeno_compatibility_desc$§!"
+
+ # Singular: -
+ # Plural: ['concept_cutholoids'] or §H$concept_cutholoids$§!
+ concept_cutholoids: "$cutholoids_plural$"
+ concept_cutholoids_desc: "$cutholoid_desc$"
+
+ # Singular: -
+ # Plural: ['concept_voidworms'] or §H$concept_voidworms$§!
+ concept_voidworms: "$voidworms_plural$"
+ concept_voidworms_desc: "$voidworm_desc$"
+
+ # Singular: £influence£ ['concept_influence'] or £influence£ §H$concept_influence$§!
+ # Plural: -
+ concept_influence: "Etki"
+ concept_influence_desc: "[GetConceptInfluence]"
+ concept_influence_desc_shared: "Ornegin ['concept_outposts'] olusturmak, ['concept_claims'] yapmak ve ['concept_diplomatic_pacts']'i surdurmek gibi stratejik eylemler icin kullanilir. §H$concept_influence$§! olusturulmasi oldukca istikrarli kalir, ancak gelistirilebilir.$tt_gain$- Diger imparatorluklari ilan edin ['concept_rivals']\n- £empire_sprawl£ ['concept_empire_size'] ile ilgili olarak buyuk bir ['concept_navy_size'] destekleyerek ['concept_power_projection'] takviyesi yapin"
+ concept_influence_desc_regular: "£influence£ §H$concept_influence$§! siyasi nufuzu temsil eder.\n\n$concept_influence_desc_shared$"
+ concept_influence_desc_hive: "£influence£ §H$concept_influence$§!, ['otorite:auth_hive_mind']'in galaksiyi genel olarak kontrol etme yetenegini temsil eder.\n\n$concept_influence_desc_shared$"
+ concept_influence_desc_machine: "£influence£ §H$concept_influence$§!, birincil ['otorite:auth_machine_intelligence']'in, galaksinin tamami uzerinde dogrudan kontrol sahibi olmak icin islem gucunu yonlendirme yetenegini temsil eder.\n\n$concept_influence_desc_shared$"
+
+ # Singular: ['concept_outpost'] or §H$concept_outpost$§!
+ # Plural: ['concept_outposts'] or §H$concept_outposts$§!
+ concept_outpost: "$starbase_outpost$"
+ concept_outposts: "$starbase_outpost_plural$"
+ concept_outpost_desc: "§H$concept_outposts$§!, bir ['concept_empire'] sinirlarini sahipsiz £system£ ['concept_systems') icine genisletmek icin insa edilmis kucuk ['concept_starbase'lerdir].\n\n§H$concept_outposts$§! sayisi imparatorlugun ['concept_starbase_capacity'] ile sinirli degildir.\n\nThe £interface£ ['concept_starbase_view'], §H$concept_outpost$§!'yi daha yetenekli bir §H$concept_starbase$§!'ye yukseltmenin bir yolunu saglar."
+
+ # Singular: ['concept_claim'] or §H$concept_claim$§!
+ # Plural: ['concept_claims'] or §H$concept_claims$§!
+ concept_claim: "Talep"
+ concept_claims: "Iddialar"
+ concept_claim_desc: "§H$concept_claims$§! yabanci kontrollu yildiz sistemleri uzerindeki bolgesel iddialari temsil eder. Iddialar oncelikli olarak fetih ['kavram_savaslarini'] hakli cikarmak icin kullanilir ve bir imparatorlugun zafer uzerine cekismeli sistemleri ele gecirmesine olanak tanir.\n\nIddialar £influence£ ['concept_influence'] harcanarak olusturulur ve maliyetler sistem mesafesine, stratejik degere ve diger imparatorluklarin mevcut §H$concept_claims$§! temel alinarak artar. Saldirgan bir savas sirasinda sistemleri talep etmek daha pahalidir, bu nedenle kurnaz imparatorluklar bunu onceden yapacaktir.\n\nIddialar £interface£ ['concept_claims_view'] icinde yonetilir."
+
+ # Singular: ['concept_research_agreement'] or §H$concept_research_agreement$§!
+ # Plural: ['concept_research_agreements'] or §H$concept_research_agreements$§!
+ concept_research_agreement: "Arastirma Anlasmasi"
+ concept_research_agreements: "Arastirma Anlasmalari"
+ concept_research_agreement_desc: "§H$concept_research_agreements$§!, katilimci imparatorluklara halihazirda muadilleri tarafindan sahip olunan ['kavram_teknolojileri'] icin £physics£ £society£ £engineering£ ['kavram_arastirma'] ikramiyeleri veren diplomatik anlasmalardir, bu da onlari bilimsel ilerlemeyi hizlandirma acisindan ozellikle degerli kilar.\n\n§H$concept_research_agreements$§! diplomasi yoluyla olusturulabilir ve genellikle daha genis isbirligi ittifaklarina dahil edilir veya ['concept_federation'] duzenlemeleri. Bunlar, £interface£['concept_contacts_view'] ogesinin $contacts_view_tab_contacts$ sekmesinde onerilmektedir."
+
+ # Singular: ['concept_rival'] or §H$concept_rival$§!
+ # Plural: ['concept_rivals'] or §H$concept_rivals$§!
+ concept_rival: "Rakip"
+ concept_rivals: "Rakipler"
+ concept_rival_desc: "§H$concept_rivals$§! resmi olarak belirlenmis siyasi ve stratejik rakiplerdir. Bir §H$concept_rival$§! ilan etmek £influence£ ['concept_influence'] neslini artirir ve benzer dusmanliklari paylasan diger imparatorluklarla iliskileri gelistirebilir. Ancak bu ayni zamanda rakiple diplomatik iliskileri de kotulestirir ve gerilimi acik catismaya donusturebilir.\n\nRekabetler yalnizca karsilastirilabilir guce sahip imparatorluklara karsi ilan edilebilir ve hakimiyeti savunmak, ittifaklari sekillendirmek ve dusmanliklari hakli cikarmak icin onemli bir aractir. £interface£['concept_contacts_view']'in $contacts_view_tab_contacts$ sekmesinde bildirilirler."
+
+ # Singular: ['concept_power_projection'] or §H$concept_power_projection$§!
+ # Plural: -
+ concept_power_projection: "Guc Projeksiyonu"
+ concept_power_projection_desc: "§H$concept_power_projection$§! bir imparatorlugun askeri gucunun siyasi durusuna nasil katkida bulundugunu olcer. Galaktik sahnedeki stratejik agirligin gorunur bir gostergesi olarak hizmet ederek ['kavram_filolarinin'] olcegini ve bakimini yansitir.\n\nBir donanmayi bir imparatorlugun §H$concept_naval_capacity$§!'sine yakin veya bu donanmayi asan bir donanmayi surdurmek, guc projeksiyonunu artirarak £influence£ ['kavram_etkisi'] olusumunu artirir."
+
+ # Singular: ['concept_navy_size'] or §H$concept_navy_size$§!
+ # Plural: -
+ concept_navy_size: "Donanma Boyutu"
+ concept_navy_size_desc: "§H$concept_navy_size$§! bir imparatorlugun filosundaki toplam ['konsept_military_gemi'] sayisini temsil eder. Bir donanmanin buyuklugu konusunda kesin bir sinir olmasa da, imparatorlugun ['concept_naval_capacity'] asilmasi, ['concept_ship_upkeep'] artisiyla sonuclanir.\n\nIyi dengelenmis bir donanmayi korumak, sahip olunan bolgeyi ve galaksideki proje gucunu savunmak icin cok onemlidir."
+
+ # Singular: £empire_sprawl£ ['concept_empire_size'] or £empire_sprawl£ §H$concept_empire_size$§!
+ # Plural: -
+ concept_empire_size: "Imparatorluk Buyuklugu"
+ concept_empire_size_desc: "£empire_sprawl£ §H$concept_empire_size$§!, kontrollu £district£ ['concept_districts'], £system£ ['concept_systems'], £colony£ ['concept_colonies'] ve £pop£ ['concept_pops'].\n\nA yuksek biciminde bolgesel genislemenin bir olcusudur §H$concept_empire_size$§! idari kapasiteyi zorlar ve ['concept_technologies'], ['concept_traditions'] ve ['concept_edicts'] maliyetini artirir.\n\n['concept_empire']'a casusluk amaciyla sizmak da daha kolay hale gelir."
+
+ # Singular: £unity£ ['concept_unity'] or £unity£ §H$concept_unity$§!
+ # Plural: -
+ concept_unity: "Birlik"
+ concept_unity_desc: "[GetConceptUnity]"
+ concept_unity_desc_regular: "£unity£ §H$concept_unity$§! bir toplumun kolektif kararliligini ve ideolojik gucunu yansitir. Halklari birbirine baglayan, kurumlarina ve yonetime rehberlik eden ortak amaci bunyesinde barindirir.$concept_unity_desc_end$\n- ['concept_factions']'in ['concept_approval'] ve ['concept_support'] degerlerini iyilestirin\n- ['tradition_category:tradition_mercantile'] gelenegini ['tradition:tr_mercantile_adaptive_ekonomik_policies'] benimseyin ve degistirin ['kavram_politikasi', $policy_trade_policy$]"
+ concept_unity_desc_hive: "£unity£ §H$concept_unity$§!, ['authority:auth_hive_mind']'in kararliligini ve tekil amacini yansitir. Kovani yonlendiren, uzaktaki dugumlere ve dronlara rehberlik eden kolektif iradeyi bunyesinde barindirir.$concept_unity_desc_end$"
+ concept_unity_desc_machine: "£unity£ §H$concept_unity$§!, ['authority:auth_machine_intelligence']'in cozumlemesini ve isleme tutarliligini yansitir. Makineyi yonlendiren, uzaktaki dugumlere ve dronlara rehberlik eden hesaplanmis amaci bunyesinde barindirir.$concept_unity_desc_end$"
+ concept_unity_desc_end: "\n\nIc isler icin gereklidir, ornegin yeni ['kavram_geleneklerinin'] kilidini acmak, ['kavram_liderlerini'] ise almak, £colony£ ['kavram_kolonileri'] yukselmek, ['kavram_edictleri'] yururluge koymak ve ['kavram_yeniden yerlesimi'] yonetmek.$tt_gain$- £building£ ['kavram_binalari'] ile £building£ ['kavram_binalari'] insa etmek §H$concept_unity$§! ureten £job£ ['concept_jobs']"
+
+ # Singular: ['concept_leader'] or §H$concept_leader$§!
+ # Plural: ['concept_leaders'] or §H$concept_leaders$§!
+ concept_leader: "Lider"
+ concept_leaders: "Liderler"
+ concept_leader_desc: "§H$concept_leaders$§!, ['concept_governors'] olarak kurulabilir veya ['concept_fleets'] komutanligina atanabilir ve ['concept_research'] yurutebilir.\n\n§H$concept_leaders$§! zaman icinde deneyim kazanarak bunlarin etkinligini artirabilir ve guclu ['concept_leader_traits']'in kilidini acabilir. Ancak onlar da yaslanir ve sonunda emekli olabilirler veya yok olabilirler.\n\nLiderler £interface£ ['concept_leaders_view'] icinde ise alinir ve isten cikarilirlar."
+
+ # Singular: ['concept_leader_trait'] or §H$concept_leader_trait$§!
+ # Plural: ['concept_leader_traits'] or §H$concept_leader_traits$§!
+ concept_leader_trait: "Liderlik Ozelligi"
+ concept_leader_traits: "Lider Ozellikleri"
+ concept_leader_trait_desc: "§H$concept_leader_traits$§! bir ['kavram_liderinin'] guclu yonlerini, zayif yonlerini ve uzmanlik alanlarini tanimlayan ozel niteliklerdir. Bu ozellikler, bir liderin ilgili rolundeki etkinligini etkiler; ['kavram_arastirma']'ya, ['kavram_vali'] olarak calismasina veya ['kavram_filosu'] komutanligina bonuslar saglar.\n\nBazi ozelliklerden yalnizca bir liderin ['kavram_konseyi']'nde yer almasi durumunda yararlanilabilir. Bazi ozellikler olumludur, verimliligi artirirken digerleri performanslarini olumsuz etkileyebilir ve dikkatli lider secimi ve gelisimini imparatorluk yonetiminin hayati bir yonu haline getirebilir."
+
+ # Singular: ['concept_leader_class'] or §H$concept_leader_class$§!
+ # Plural: -
+ concept_leader_class: "Lider Sinifi"
+ concept_leader_class_desc: "§H$concept_leader_class$§!, ['kavram_liderinin'] rolunu belirler:\n\n- £official£ ['kavram_official']\n- £commander£ ['kavram_komutani']\n- £scientist£ ['kavram_bilim adami']"
+
+ # Singular: £official£ ['concept_official'] or £official£ §H$concept_official$§!
+ # Plural: £official£ ['concept_officials'] or £official£ §H$concept_officials$§!
+ concept_official: "$official$"
+ concept_officials: "$official_plural$"
+ concept_official_desc: "£official£ §H$concept_officials$§!, bir imparatorluk icindeki yonetimi ve politika uygulamasini denetleyen idari ['kavram_liderleridir']. Bir ['concept_governor'] olarak £stability£ ['concept_stability']'nin korunmasinda, yasalarin uygulanmasinda ve £colony£ ['concept_colony'] veya £sector£ ['concept_sector'] yonetiminin optimize edilmesinde cok onemli bir rol oynarlar. Ayrica yildizlararasi bir ['kavram_federasyonunda'] uyumu gelistirmek icin de calisabilirler.\n\nBir §H$concept_officials$§!'nin etkinligi, ['kavram_lider_ozellikleri'] veya diger faktorlerden etkilenebilir, bu da onlarin yonetimini iyi isleyen bir yonetimin surdurulmesinde onemli bir faktor haline getirebilir."
+
+ # Singular: £commander£ ['concept_commander'] or £commander£ $concept_commander$§!
+ # Plural: £commander£ ['concept_commanders'] or £commander£ $concept_commanders$§!
+ concept_commander: "$commander$"
+ concept_commanders: "$commander_plural$"
+ concept_commander_desc: "£commander£ §H$concept_commanders$§!, ['concept_fleets'i] yonlendirmekten ve deniz operasyonlarini denetlemekten sorumlu askeridir ['concept_leaders']. Uzay savasinda ve stratejik planlamada hayati bir rol oynarlar.\n\nBir §H$concept_commander$§!'nin etkinligi ['kavram_lider_ozellikleri'] veya diger faktorlerden etkilenebilir. Komutanlarin uygun sekilde atanmasi ve yonetimi, filo performansini ve askeri gucu onemli olcude artirabilir ve bir ['concept_governor'] olarak koloni yonetimini de gelistirebilirler."
+
+ # Singular: £scientist£ ['concept_scientist'] or £scientist£ $concept_scientist$§!
+ # Plural: £scientist£ ['concept_scientists'] or £scientist£ $concept_scientists$§!
+ concept_scientist: "$scientist$"
+ concept_scientists: "$scientist_plural$"
+ concept_scientist_desc: "£scientist£ §H$concept_scientists$§! bir imparatorluk icinde bilimsel ilerlemeyi, kesifleri ve teknolojik yenilikleri yonlendiren arastirma odakli ['kavram_liderleri'dir'). Onlar ['concept_research'] cabalarina onculuk ederler, £science_ship£ ['concept_science_ships'] komutunu yonetirler ve galaksideki £anomaly£ ['concept_anomalies'] veya £archaeology£ ['concept_archaeology_site'] analizlerini yaparlar.\n\nBir §H$concept_scientist$§!'nin etkinligi sunlardan etkilenebilir: ['concept_leader_traits'], deneyim duzeyi ve uzmanlik alani. Yetenekli bilim adamlarini kesif gorevlerine atamak ilerlemeyi hizlandirabilir ve bir ['concept_governor'] olarak koloni yonetimini de gelistirebilirler."
+
+ # Singular: £star£ ['concept_star'] or £star£ §H$concept_star$§!
+ # Plural:  £star£ ['concept_stars'] or £star£ §H$concept_stars$§!
+ concept_star: "Yildiz"
+ concept_stars: "Yildizlar"
+ concept_star_desc: "Bir §H$concept_star$§!, bir £system£ ['concept_system'].\n\n'nin merkezinde yer alan devasa, tipik olarak gaz halindeki bir cisimdir.§H$concept_star$§!, yorungede £planet£ ['concept_planet'] veya somurulebilir §HAsteroids§! olabilir. §H$concept_star$§!'nin kendisine bagli tum kaynaklar, bir £mining_station£ ['concept_mining_station'] veya £science_ship£ ['concept_research_station'] olusturularak toplanabilir."
+
+ # Singular: £planet£ ['concept_planet'] or £planet£ §H$concept_planet$§!
+ # Plural: £planet£ ['concept_planets'] or £planet£ §H$concept_planets$§!
+ concept_planet: "Gezegen"
+ concept_planets: "Gezegenler"
+ concept_planet_desc: "Bir £planet£ §H$concept_planet$§!, bir ['kavram_yildizi'] yorungesinde donen buyuk yuvarlak bir cisimdir ve muhtemelen kendi yorungesinde donen §HMoons§!.\n\n£colony£ ['kavram_koloniler']'e donusturulebilen dokuz temel ['kavram_habitable_dunyasi'] turu vardir.\n\nBazilari §HYasanmaz Gezegenler§!, ['concept_terraforming'] icin aday olarak isaretlenebilir veya £mining_station£ ['concept_mining_station'] veya £science_ship£ ['concept_research_station'] ile hasat edilebilecek kaynaklari baska sekilde barindirabilir."
+
+ # Singular: ['concept_habitable_world'] or §H$concept_habitable_world$§!
+ # Plural: ['concept_habitable_worlds'] or §H$concept_habitable_worlds$§!
+ concept_habitable_world: "Yasanabilir Dunya"
+ concept_habitable_worlds: "Yasanabilir Dunyalar"
+ concept_habitable_world_desc: "§H$concept_habitable_worlds$§!, £pop£ ['concept_pops']'u destekleyebilen ve £colony£ ['concept_colonies'] olarak gelistirilebilen govdelerdir. Bu, hem dogal olarak olusan £planet£['concept_planet'], yapay olarak olusturulmus ['concept_habitats'] ve §HHalka Dunyalar§!.\n\nDogal olarak yasanabilir §H$concept_planets$§! dokuz temel iklim tipine sahiptir.\n\nSu anda yasanmaz olan bazi dunyalar, yasanabilir hale gelebilir ['concept_terraforming']."
+
+ # Singular: £sector£ ['concept_sector'] or £sector£ §H$concept_sector$§!
+ # Plural: £sector£ ['concept_sectors'] or £sector£ §H$concept_sectors$§!
+ concept_sector: "Sektor"
+ concept_sectors: "Sektorler"
+ concept_sector_desc: "§H$concept_sectors$§!, bir imparatorluk icindeki idari bolgelerdir ve birden fazla £colony£ ['concept_colonies']'i merkezi bir yonetim yapisi altinda gruplandirir. Sektorler gezegensel gelisimin, kaynak dagitiminin ve yerel ekonomilerin otomasyonunun yonetilmesine yardimci olur.\n\nHer sektor, becerileri ve ['kavram_lider_ozellikleri'] verimliligini etkileyebilecek bir ['kavram_yonetici'] tarafindan denetlenebilir. Etkili sektor yonetimi ekonomik istikrari saglar ve buyuyen bir imparatorlugun idari yukunu azaltir."
+
+ # Singular: ['concept_resettlement'] or §H$concept_resettlement$§!
+ # Plural: -
+ concept_resettlement: "Yeniden yerlesim"
+ concept_resettlement_desc: "§H$concept_resettlement$§!, £pop£ ['concept_pops']'u bir £colony£ ['concept_colony']'den digerine tasima islemidir ve imparatorluklarin is gucunu yeniden dagitmasina ve nufus artisini daha etkili bir sekilde yonetmesine olanak tanir.\n\nBu, manuel olarak veya nufuslari barinma, is durumu veya asagidaki gibi diger kriterlere gore hareket ettiren otomatik politikalar araciligiyla yapilabilir. yasanabilirlik.\n\nYeniden yerlesim maliyeti £energy£ ['concept_energy'] ve imparatorluk ['concept_ethics'], ['concept_policies'], ['concept_civics'] veya §HTur Haklari§! tarafindan kisitlanabilir."
+
+ # Singular: ['concept_diplomatic_pact'] or §H$concept_diplomatic_pact$§!
+ # Plural: ['concept_diplomatic_pacts'] or §H$concept_diplomatic_pacts$§!
+ concept_diplomatic_pact: "Diplomatik Pakt"
+ concept_diplomatic_pacts: "Diplomatik Paktlar"
+ concept_diplomatic_pact_desc: "§H$concept_diplomatic_pacts$§! imparatorluklar arasindaki diplomatik iliskileri ve stratejik etkilesimleri sekillendiren resmi anlasmalardir. Ornegin, bu anlasmalar imzacilari karsilikli savunmaya atayabilir veya paylasilan bilgi yoluyla teknolojik ilerlemenin hizlandirilmasina yardimci olabilir.\n\n§H$concept_diplomatic_pacts$§! daha guclu bir ittifaka veya ['kavram_federasyonuna'] giden bir basamak gorevi gorebilir, ancak bunlarin cignenmesi guvene zarar verebilir ve diplomatik sonuclara yol acabilir. £interface£['concept_contacts_view'] ogesinin $contacts_view_tab_contacts$ sekmesinde onerilirler."
+
+ # Singular: £science_ship£ ['concept_research_station'] or £science_ship£ §H$concept_research_station$§!
+ # Plural: £science_ship£ ['concept_research_stations'] or £science_ship£ §H$concept_research_stations$§!
+ concept_research_station: "$research_station$"
+ concept_research_stations: "$research_station_plural$"
+ concept_research_station_desc: "£science_ship£ §H$concept_research_station$§!, galaksideki onemli konumlardan £physics£ £society£ £engineering£ §HArastirma Puanlari§! toplayan bir yorunge istasyonu tesisidir.$tt_gain$- $tt_build_research_stations$"
+
+ # Singular: £system£ ['concept_system'] or £system£ §H$concept_system$§!
+ # Plural: £system£ ['concept_systems'] or £system£ §H$concept_systems$§!
+ concept_system: "Sistem"
+ concept_systems: "Sistemler"
+ concept_system_desc: "£system£ §H$concept_systems$§! merkezi, yuksek kutleli bir gok nesnesi, tipik olarak bir ['kavram_yildizi'] tarafindan sabitlenir ve cevresinde £planet£ ['kavram_gezegen'], ['kavram_gokyuzu_nesneleri'] ve diger kozmik fenomenler yorungede doner. Sistemler £science_ship£ ['concept_science_ships'] tarafindan inceleniyor ve ['concept_outposts'] tarafindan kontrol ediliyor.\n\nBazi sistemler £colony£ ['concept_colonies'] icin uygun yasanabilir dunyalar icerirken digerleri stratejik dar noktalara, degerli yataklara veya gizli tehlikelere sahip olabilir. Kilit sistemler uzerinde kontrol olusturmak bolgesel genisleme, savunma ve ekonomik buyume icin gereklidir."
+
+ # Singular: ['concept_envoy'] or §H$concept_envoy$§!
+ # Plural: ['concept_envoys'] or §H$concept_envoys$§!
+ concept_envoy: "Elci"
+ concept_envoys: "Elciler"
+ concept_envoy_desc: "§HEnvoys§! bilinmeyen uzaylilarla ['kavram_ilk_temas'] ile ilgilenir, casus aglarini yonetir ve diger ['kavram_imparatorluklari' ile] ['kavram_diplomasisi'] ile mesgul olur.$tt_gain$- Bir §HYildizlararasi Montaj§! £megastructure£ ['kavram_megayapisi']\n- Belirli birinden yararlanin £building£ ['concept_buildings'], ['concept_leader_traits'] ve ['concept_civics']\n- ['concept_federation'] avantajinin kilidini acin §H$extra_envoy_1$§!"
+
+ # Singular: ['concept_civic'] or §H$concept_civic$§!
+ # Plural: ['concept_civics'] or §H$concept_civics$§!
+ concept_civic: "Sivil"
+ concept_civics: "Yurttaslik"
+ concept_civic_desc: "§H$concept_civics$§! bir imparatorlugu tanimlayan temel ilkeleri ve toplumsal yapilari temsil eder. Benzersiz bonuslar saglarlar, ic politikalari sekillendirirler ve diger medeniyetlerle diplomatik etkilesimleri etkilerler.\n\nYurttaslik bilgisi, £interface£ ['concept_empire_view']'deki hukumet reformlari yoluyla degistirilebilir, ancak bazilari ['concept_authority'] veya ['concept_ethics'] tarafindan kisitlanmistir."
+
+ # Singular: ['concept_starbase_capacity'] or §H$concept_starbase_capacity$§!
+ # Plural: -
+ concept_starbase_capacity: "Istasyon Kapasitesi"
+ concept_starbase_capacity_desc: "[GetConceptStarbaseCapacity]"
+ concept_starbase_capacity_desc_settled: "§H$concept_starbase_capacity$§!, ['concept_outposts'] sayilmadan, etkili bir sekilde desteklenebilecek yukseltilmis ['concept_starbase'] sayisini gosterir.\n\n§H$concept_starbase_capacity$§!'yi asmak ['concept_starbase_upkeep'] degerini artirir.$tt_gain$- Daha fazla ['concept_owner_systems'] edinin\n- Belirli olanlari kullanin ['concept_technologies'] ve ['concept_traditions']"
+ concept_starbase_capacity_desc_nomadic: "§H$concept_starbase_capacity$§!, bir £nomad£ ['concept_nomadic_empire'] tarafindan etkili bir sekilde desteklenebilecek £waystation£ ['concept_waystations'] sayisini gosterir.\n\n§H$concept_starbase_capacity$§!'yi asmak ['concept_starbase_upkeep'].$tt_gain$- Belirli degerleri kullanin ['concept_technologies'] ve ['concept_traditions']"
+
+ # Singular: ['concept_starbase_upkeep'] or §H$concept_starbase_upkeep$§!
+ # Plural: -
+ concept_starbase_upkeep: "Istasyon Bakimi"
+ concept_starbase_upkeep_desc: "§H$concept_starbase_upkeep$§! operasyonel istasyonlarin bakimi icin gereken surekli kaynak maliyetini temsil eder. Bu bakim esas olarak £energy£ ['concept_energy']'den olusur ve gelismis §HModules§! veya §HBuildings§! kuruldugunda ek maliyetlere sahiptir.\n\nDaha yuksek katmanlara yukseltme bakim taleplerini artirdigindan bakim maliyetleri istasyonun boyutuna ve rolune gore olceklenir."
+
+ # Singular: ['concept_owned_system'] or §H$concept_owned_system$§!
+ # Plural: ['concept_owned_systems'] or §H$concept_owned_systems$§!
+ concept_owned_system: "Sahip olunan Sistem"
+ concept_owned_systems: "Sahip olunan Sistemler"
+ concept_owned_system_desc: "§H$concept_owned_systems$§!, dogrudan genisleme veya fetih yoluyla bir imparatorlugun kontrolu altina giren yildiz £system£ ['concept_systems'] yildizlaridir. Sahiplik, bir imparatorlugun ['concept_starbases'] insa etmesine, kaynaklari cikarmasina ve sistem icinde £colony£ ['concept_colonies'] kurmasina olanak tanir.\n\nSistemler uzerindeki kontrolun surdurulmesi, sahip olunan sistemlerin sayisinin idari verimliligi ve burokratik maliyetleri etkilemesiyle imparatorlugun £empire_sprawl£ ['concept_empire_size'] degerine katkida bulunur."
+
+ # Singular: ['concept_naval_capacity'] or §H$concept_naval_capacity$§!
+ # Plural: -
+ concept_naval_capacity: "Deniz Kapasitesi"
+ concept_naval_capacity_desc: "§H$concept_naval_capacity$§!, etkili bir sekilde desteklenebilecek birlestirilmis ['concept_fleet_size']'yi gosterir.\n\nExceeding §H$concept_naval_capacity$§!, ['concept_ship_upkeep'] degerini artirir.$tt_gain$- ['concept_starbases'] uzerinde §HAnchorage§! modulleri olusturun\n- Belirli olanlari kullanin £job£ ['concept_jobs'], ornegin bir £building£ ['building:building_stronghold']\n-'den belirli ['concept_teknolojileri'] ve ['concept_traditions']'i kullanin"
+
+ # Singular: ['concept_governor'] or §H$concept_governor$§!
+ # Plural: ['concept_governors'] or §H$concept_governors$§!
+ concept_governor: "$governor$"
+ concept_governors: "$governor_plural$"
+ concept_governor_desc: "Bir §H$concept_governor$§!, bir £colony£ ['concept_colony'] veya £sector£ ['concept_sector']'u denetleyen bir ['concept_leader']'dir. Bir sektor sermayesine atanan bir §H$concept_leader$§! ayni zamanda sektor §H$concept_governor$§!.\n\n['concept_leader_class'] ve ['concept_leader_traits'] olarak da hizmet eder, saglanan ikramiye veya cezalari belirler.\n\n§H$concept_governors$§! £interface£ ['concept_colony_view'] veya £interface£ ['concept_planets_and_sector_view']."
+
+ # Singular: ['concept_decision'] or §H$concept_decision$§!
+ # Plural: ['concept_decisions'] or §H$concept_decisions$§!
+ concept_decision: "Karar"
+ concept_decisions: "Kararlar"
+ concept_decision_desc: "§H$concept_decision$§!, belirli £colony£ ['concept_colony'] ihtiyaclarini karsilamak icin kullanilan bir koloni eylemidir. £district£ ['concept_districts'] ekleyebilir, £blocker£ ['concept_blockers'] ogesini kaldirabilir veya koloni niteliklerini degistirebilir.\n\nBazilarinin yururluge girmesi icin bir etkinlestirme maliyeti veya belirli kosullar gerekir.\n\n§H$concept_decisions$§!, £interface£ ['concept_colony_view'] icinde yonetilir."
+
+ # Singular: ['concept_planetary_ascension'] or §H$concept_planetary_ascension$§!
+ # -
+ concept_planetary_ascension: "Koloni Yukselisi"
+ concept_planetary_ascension_desc: "Bir £colony£ ['concept_colony']'nin §HKoloni Yukselis Kademesi§!, ['concept_designation']'in etkilerini artirir ve £empire_sprawl£ ['concept_empire_size'] uzerindeki etkiyi azaltir.\n\nKolonilere, kilidi acilan ['concept_ascension_perks'] sayisina bagli olarak birden cok kez yukseltilebilir ve artislar £unity£ ['concept_unity'] maliyeti, ['concept_empire'] icindeki §HAscension Tiers§! kumulatif sayisina baglidir.\n\nTum §H$concept_ascension_perks$§!'nin kilidini acmak, §HKoloni Yukselis Sinirini§! ek bir §G$COMPLETION_BONUS$§! artirir."
+
+ # Singular: ['concept_designation'] or §H$concept_designation$§!
+ # Plural: -
+ concept_designation: "Tanim"
+ concept_designation_desc: "Bir £colony£ ['concept_colony']'nin §H$concept_designation$§!'si, ornegin belirli bolgelerin insa hizini veya belirli islerin ciktisini artirarak birincil rolunu belirler.\n\n§H$concept_designation$§! manuel olarak ayarlanmazsa, mevcut bolgelere veya binalara gore otomatik olarak atanir."
+
+ # Singular: ['concept_planet_automation'] or §H$concept_planet_automation$§!
+ # Plural: -
+ concept_planet_automation: "Gezegen Otomasyonu"
+ concept_planet_automation_desc: "§H$concept_planet_automation$§!, £colony£ ['concept_colony']'nin secilen $COLONY_AUTOMATION_SETTINGS$ temel alinarak otomatik olarak gelistirilmesine olanak tanir."
+
+ # Singular: ['concept_devastation'] or §H$concept_devastation$§!
+ # Plural: -
+ concept_devastation: "Yikim"
+ concept_devastation_desc: "§H$concept_devastation$§!, genellikle §HYorunge Bombardimani§! nedeniyle bir £colony£ ['kavram_kolonisi'] tarafindan maruz kalinan hasar miktaridir. Cok fazla §H$concept_devastation$§! deneyimi yasamak birden fazla alani olumsuz etkiler; ornegin £housing£ ['concept_housing'], £amenities£ ['concept_amenities'] ve £job£ ['concept_job'] uretimi.\n\n§H$concept_devastation$§! zamanla yavas yavas azalir. £colony£ §H$concept_colony$§! onarildi.\n\n£interface£ ['concept_colony_view'], §H$concept_devastation$§!'nin mevcut seviyesini gosterir."
+
+ # Singular: ['concept_shipyard'] or §H$concept_shipyard$§!
+ # Plural: ['concept_shipyards'] or §H$concept_shipyards$§!
+ concept_shipyard: "Tersane"
+ concept_shipyards: "Tersaneler"
+ concept_shipyard_desc: "Bir §H$concept_shipyard$§!, §H$concept_shipyard$§! moduluyle donatilmis bir ['concept_starbase']'dir, bu da onu hem ['concept_civilian_ships'] hem de ['concept_military_ships'] uretme kapasitesine sahip kilar.\n\nGemilerin insasi £interface£ ['concept_starbase_view'] icinde gerceklestirilir."
+
+ # Singular: £anomaly£ ['concept_anomaly'] or £anomaly£ §H$concept_anomaly$§!
+ # Plural: £anomaly£ ['concept_anomalies'] or £anomaly£ §H$concept_anomalies$§!
+ concept_anomaly: "anormallik"
+ concept_anomalies: "Anormallikler"
+ concept_anomaly_desc: "£anomaly£ §H$concept_anomaly$§!, £science_ship£ ['concept_science_ships'] tarafindan £system£ ['concept_systems'] arastirmalari sirasinda bulunan gizemli bir kesiftir. Birini arastirmak oduller getirebilir veya tehlikeleri ortaya cikarabilir.\n\n§H$concept_anomalies$§!, onlara bir £scientist£ §H$concept_scientist$§! atanarak calisilir, arastirma suresi beceri duzeylerine ve §H$concept_anomaly$§!.\n\n zorluguna bagli olarak yapilir. £interface£ ['concept_galaxy_map'] §H$concept_science_ship$§! secildiginde ve £interface£['concept_situation_log_view'] ogesinin $situation_log_view_tab_situation_log$ sekmesinde listelendiginde."
+
+ # Singular: £archaeology£ ['concept_archaeology_site'] or £archaeology£ §H$concept_archaeology_site$§!
+ # Plural: £archaeology£ ['concept_archaeology_site'] or £archaeology£ §H$concept_archaeology_site$§!
+ concept_archaeology_site: "Arkeoloji Sitesi"
+ concept_archaeology_sites: "Arkeoloji Alanlari"
+ concept_archaeology_site_desc: "£archaeology£ §H$concept_archaeology_site$§! eski uygarliklarin, savas enkazlarinin veya diger ilgi cekici noktalarin kalintilaridir. Murettebatli £science_ship£ ['concept_science_ships'] sirlarini ortaya cikarmak icin onlari kazabilir."
+
+ # Singular: ['concept_empire'] or §H$concept_empire$§!
+ # Plural: ['concept_empires'] or §H$concept_empires$§!
+ concept_empire: "Imparatorluk"
+ concept_empires: "Imparatorluklar"
+ concept_empire_desc: "§H$concept_empire$§!, en az bir £system£ ['concept_system']'i kontrol eden ve genellikle yildizlar arasindaki etkisini genisletmeye calisan galaktik bir guctur. ['kavram_etik'], ['kavram_otorite'] ve ['kavram_yurttaslik'] politikalarini ve davranislarini sekillendirir.\n\n§H$concept_empires$§! arasindaki etkilesimler diplomasi, ticaret veya catisma yoluyla gerceklesir.\n\n§H$concept_empires$§!'nin genislemesi su sekilde gorulebilir: £interface£ ['concept_galaxy_map'].\n\nOnlarla bayraklari veya £interface£['concept_contacts_view']'in $contacts_view_tab_contacts$ sekmesi araciligiyla iletisime gecilebilir."
+
+ # Singular: ['concept_defense_platform'] or §H$concept_defense_platform$§!
+ # Plural: ['concept_defense_platforms'] or §H$concept_defense_platforms$§!
+ concept_defense_platform: "$military_station_small$"
+ concept_defense_platforms: "$military_station_small_plural$"
+ concept_defense_platform_desc: "§H$concept_defense_platforms$§!, ['kavram_yildizuslerini'] koruyan, genellikle saldirganlari savunma amacli bir ['kavram_filosu'] gelene kadar geciktiren derin uzay tesisleridir.\n\nEn buyuk §H$concept_defense_platforms$§!, binlerce kisiyi barindiran ve bir filoyla karsilastirilabilecek ates gucuyle donanmis devasa yapilardir. Bunlar, £interface£['concept_fleet_management_view']'in §H$SHIP_DESIGNER$§! sekmesinde tasarlanmistir."
+
+ # Singular: ['concept_army'] or §H$concept_army$§!
+ # Plural: ['concept_armies'] or §H$concept_armies$§!
+ concept_army: "Ordu"
+ concept_armies: "Ordular"
+ concept_army_desc: "§H$concept_armies$§!, £colony£ ['concept_colonies']'i savunmak veya dusmani £planet£ ['concept_planet') istila etmek icin atanan kara kuvvetleridir.\n\nBir £commander£ ['concept_commander'] tarafindan yonetilen bir §H$concept_army$§!, konumlarina bagli olarak ikramiye veya cezalar kazanabilir ['concept_leader_traits'].\n\n§H$concept_armies$§! ya ['concept_starbases']'in §H$MACRO_BUILDER_TAB$§!'sinde veya §H$concept_colonies$§!'nin §H$GROUND_COMBAT_TAB$§! sekmesinde birlestirilir."
+
+ # Singular: ['concept_component'] or §H$concept_component$§!
+ # Plural: ['concept_components'] or §H$concept_components$§!
+ concept_component: "Bilesen"
+ concept_components: "Bilesenler"
+ concept_component_desc: "§H$concept_components$§!, silahlar, savunmalar, hipersuruculer ve hizmet sistemleri de dahil olmak uzere bir ['kavram_gemisinin'] yeteneklerini tanimlayan bireysel sistemler ve modullerdir.\n\nYeni ['kavram_teknolojileri'] arastirilarak acilir ve geminin §H$SHIP_DESIGNER$§! sekmesinde donatilirlar. £interface£ ['concept_fleet_management_view'].\n\n£science_ship£ ['concept_science_ships'] otomatik olarak mevcut en gelismis §H$concept_components$§!'yi kullanir."
+
+ # Singular: ['concept_habitat'] or §H$concept_habitat$§!
+ # Plural: ['concept_habitats'] or §H$concept_habitats$§!
+ concept_habitat: "Habitat"
+ concept_habitats: "Habitatlar"
+ concept_habitat_desc: "§H$concept_habitats$§! derin uzay arkolojileridir.\n\nBunlar, £construction_ship£ ['concept_construction_ship'] kullanilarak ['concept_megastructures'] olarak insa edilirler ve sonrasinda £colony£ ['concept_colonies']'e donusturulebilirler.\n\nMevcut £district£ ['concept_districts'] su sekilde belirlenir: §HKaynak Mevduatlari§!, £system£ ['concept_system'] dahilinde."
+
+ # Singular: £housing£ ['concept_housing'] or £housing£ §H$concept_housing$§!
+ # Plural: -
+ concept_housing: "Konut"
+ concept_housing_desc: "£housing£ §H$concept_housing$§!, £colony£ ['concept_colony'] populasyonunu barindiran altyapiyi temsil eder. Yetersiz §H$concept_housing$§!, £stability£ ['concept_stability'] cezalarina neden olur ve §HEmigration§!.\n\n§H$concept_housing$§! tetikleyebilir, £district£ ['concept_districts'] olusturularak artirilabilir ve belirli £building£ ['kavram_binalari']. Daha yuksek §H$concept_housing$§! ayni zamanda ['concept_planet_capacity']'yi de iyilestirir, bu da biyolojik pop buyume oranlarini etkileyebilir.\n\nCert £zone£ ['concept_district_specializations'] §H$district_city_plural$§! icin her biri tarafindan saglanan §H$concept_housing$§! degerini dusurebilir §H$district_city$§!."
+
+ # Singular: ['concept_planet_size'] or §H$concept_planet_size$§!
+ # Plural: -
+ concept_planet_size: "Gezegen Boyutu"
+ concept_planet_size_desc: "§H$concept_planet_size$§!, £colony£['concept_colony']'nin kac tane £district£ ['concept_districts'] destekleyebilecegini belirler. Buyuk bir gezegen daha fazla £district£ ['concept_districts'] destekleyebilir; bunlar £job£ ['concept_jobs'] saglamak uzere insa edilebilir ve uzmanlasabilir."
+
+ # Singular: ['concept_planet_capacity'] or §H$concept_planet_capacity$§!
+ # Plural: -
+ concept_planet_capacity: "Gezegen Kapasitesi"
+ concept_planet_capacity_desc: "§H$concept_planet_capacity$§!, £housing£ ['concept_housing'] ve gelismemis £district£ ['concept_districts']'den gelen ek alan tarafindan belirlenir; bu, £planet£ ['concept_planet']'in yasanabilirligine gore degisir. £blocker£ ['concept_blockers']'i temizlemek kapasiteyi daha da artirabilir.\n\n£pop£ §HBiyolojik Poplar§! orta kapasitede en hizli sekilde buyur, buyume bonuslarindan yararlanir, ancak £colony£ ['concept_colony'] sinirina yaklastiginda cezalarla karsi karsiya kalir."
+
+ # Singular: £stability£ ['concept_stability'] or £stability£ §H$concept_stability$§!
+ # Plural: -
+ concept_stability: "Kararlilik"
+ concept_stability_desc: "£stability£ §H$concept_stability$§!, oncelikle nufusunun £happiness£ ['concept_pop_approval_rating'] degerinden etkilenen bir £colony£ ['concept_colony'] grubunun siyasi istikrarini yansitir.\n\nDusuk §H$concept_stability$§!, yetersiz £housing£ ['concept_housing'] gibi sorunlardan kaynaklanabilir, dusuk £amenities£ ['concept_amenities'] veya yuksek £crime£ ['concept_crime']. Bu, cezalar getirir ve olumsuz olay riskini artirir veya §HRevolt§!.\n\nHigh §H$concept_stability$§! kaynak uretimini artirir."
+
+ # Singular: -
+ # Plural 1: £amenities£ ['concept_amenities'] or £amenities£ §H$concept_amenities$§!
+ # Plural 2: £amenities_no_happiness£ ['concept_amenities_gestalt'] or £amenities_no_happiness£ §H$concept_amenities_gestalt$§!
+ concept_amenities: "Olanaklar"
+ concept_amenities_desc: "[GetConceptAmenities]"
+ concept_amenities_desc_regular: "£amenities£ §H$concept_amenities$§!, bir nufusun gunluk ihtiyaclarini karsilayan altyapiyi ve isleri temsil eder.\n\nA £colony£ ['concept_colony'] yeterli §H$concept_amenities$§!'ye sahip degilse, £happiness£ ['concept_happiness'] cezalarina maruz kalir. §H$concept_amenities$§!, £pop£ ['concept_pops'] ogesini £job£ ['concept_jobs'] ogesine atayarak artirilabilir, ornegin £job_entertainer£ §H$job_entertainer_plural$§!."
+ concept_amenities_desc_gestalt: "£amenities_no_happiness£ §H$concept_amenities$§!, bir drone populasyonunun temel ihtiyaclarini karsilayan altyapiyi ve isleri temsil eder.\n\nYetersiz §H$concept_amenities$§!, £stability£ ['concept_stability'] degerini azaltir. £pop£ ['concept_pops'] ogesini £job£ ['concept_jobs'] ogesine atayarak artirilabilirler, ornegin £job_maintenance_drone£ §H$job_maintenance_drone_plural$§!."
+
+ # Singular: £crime£ ['concept_crime'] or £crime£ §H$concept_crime$§!
+ # Plural: -
+ concept_crime: "Suc"
+ concept_crime_desc: "£crime£ §H$concept_crime$§!, bir £colony£ ['concept_colony']'nin suc faaliyeti duzeyini ve yasa disiligini yansitir.\n\nYuksek §H$concept_crime$§! olumsuz olaylari tetikleyebilir ve £stability£ ['concept_stability'] degerini dusurebilir.\n\n§H$concept_crime$§! sunlardan etkilenir: buyuk populasyonlar. £happiness£ ['concept_happiness'] artirilarak veya £pop£ ['concept_pops'] ogesi £job£ ['concept_jobs'] ogesine atanarak azaltilabilir, ornegin £job_enforcer£ §H$job_enforcer_plural$§!."
+
+ # Singular: £happiness£ ['concept_happiness'] or £happiness£ §H$concept_happiness$§!
+ # Plural: -
+ concept_happiness: "Mutluluk"
+ concept_happiness_desc: "£happiness£ §H$concept_happiness$§!, £pop£ ['concept_pops'] genel memnuniyetinin bir olcusudur; ['concept_living_standards'], ['concept_edicts'] ve cesitli ['concept_planet_modifiers'] gibi faktorlerden etkilenir.\n\nHigh §H$concept_happiness$§! artislari £stability£ ['concept_stability'] bu da £job£ ['concept_job'] ciktisini artirirken, dusuk §H$concept_happiness$§! azaltir §H$concept_stability$§!.\n\n£political_power£ ['concept_political_power'] ile birlestiginde, §H$concept_happiness$§!, §H$concept_happiness$§! sayimi eksik olan £happiness£ ['concept_pop_approval_rating'].\n\n§H$concept_pops$§! ogesinin sabit bir §Y50%§! degerine sahip oldugunu belirler. §H$concept_happiness$§!."
+
+ # Singular: £happiness£ ['concept_pop_approval_rating'] or £happiness£ §H$concept_pop_approval_rating$§!
+ # Plural: -
+ concept_pop_approval_rating: "Populer Onay Derecelendirmesi"
+ concept_pop_approval_rating_desc: "£happiness£ §H$concept_pop_approval_rating$§!, £political_power£ ['concept_political_power'].\n\n§H$concept_pops$§! ile agirliklandirilan, bir £colony£ ['concept_colony'] icindeki tum £pop£ ['concept_pops'] ortalama £happiness£ ['concept_happiness'] degerini temsil eder §H$concept_political_power$§!'den daha buyuk olan £pop_cat_ruler£§H$pop_cat_ruler_plural$§! gibi, cogu yasam standardi altinda, derecelendirme uzerinde daha guclu bir etkiye sahiptir.\n\nDusuk §H$concept_pop_approval_rating$§!, £stability£ ['kavram_istikrarliligini'] azaltir ve artisa yol acabilir £crime£ ['kavram_suc']."
+
+ # Singular: £political_power£ ['concept_political_power'] or £political_power£ §H$concept_political_power$§!
+ # Plural: -
+ concept_political_power: "Siyasi Guc"
+ concept_political_power_desc: "£political_power£ §H$concept_political_power$§!, bireysel £pop£ ['concept_pops']'un bir imparatorluk icinde uyguladigi etkiyi temsil eder. Bir pop'un §H$concept_political_power$§! degeri, katmanina ve £job£ ['concept_job']'a gore degisebilir.\n\nDaha yuksek §H$concept_political_power$§!, ['concept_faction'] etkisi ve ['concept_democratic_election'] sonuclarina daha fazla agirlik vererek belirli pop gruplarinin politikayi sekillendirmede daha etkili olmasini saglar. Otoriter imparatorluklar genellikle siyasi gucu yonetici seckinler arasinda yogunlastirirken, demokratik ve esitlikci toplumlar bunu nufusa daha esit bir sekilde dagitir."
+
+ # Singular: ['concept_terraforming'] or §H$concept_terraforming$§!
+ # Plural: -
+ concept_terraforming: "Dunyalastirma"
+ concept_terraforming_desc: "§H$concept_terraforming$§!, bir ['concept_empire'] sinirlari icindeki bir £planet£ ['concept_planet']'i daha yasanabilir bir seye donusturme surecidir.\n\nBu genellikle belirli ['concept_teknolojileri'] ve onemli miktarda £energy£ ['concept_energy'] yatirimi gerektirir.\n\nGelismis teknolojilerle §H$concept_technologies$§!, uzerinde yerlesim olan gezegenler bile orada yasayan ['kavram_turlerin'] tercih ettigi iklimlere daha iyi uyum saglayacak sekilde duzenlenebilir."
+
+ # Singular: ['concept_space_fauna'] or §H$concept_space_fauna$§!
+ # Plural: -
+ concept_space_fauna: "Uzay Faunasi"
+ concept_space_fauna_desc: "§H$concept_space_fauna$§! uzayda karsilasilan imparatorluk disi yaratiklar ve varliklardir.\n\nBazilari kiskirtilmadikca bariscildir, digerleri ise dogasi geregi dusmandir."
+
+ # Singular: £blocker£ ['concept_blocker'] or £blocker£ §H$concept_blocker$§!
+ # Plural: £blocker£ ['concept_blockers'] or £blocker£ §H$concept_blockers$§!
+ concept_blocker: "Engelleyici"
+ concept_blockers: "Engelleyiciler"
+ concept_blocker_desc: "Bir £blocker£ §H$concept_blocker$§!, diger ozellikleri engelleyen veya belirli £district£ ['kavram_bolgeleri']'nin £colony£ ['kavram_kolonisi'] uzerinde insa edilmesini engelleyen gezegensel bir ozelliktir.\n\nBazi §H$concept_blockers$§!, genellikle belirli ['kavram_teknolojileri'] gerektiren bir kaynak maliyetiyle temizlenebilir. £interface£ ['concept_colony_view'] icinde yonetilirler."
+
+ # Singular: ['concept_event_chain'] or §H$concept_event_chain$§!
+ # Plural: ['concept_event_chains'] or §H$concept_event_chains$§!
+ concept_event_chain: "Etkinlik Zinciri"
+ concept_event_chains: "Etkinlik Zincirleri"
+ concept_event_chain_desc: "§H$concept_event_chains$§! zaman icinde ortaya cikan, cogunlukla kesif, £anomaly£ ['kavram_anomalileri'] veya imparatorluk kararlariyla tetiklenen birbirine bagli olay dizileridir.\n\nOlay zincirleri bilimsel kesifleri, siyasi entrikalari veya galaktik gizemleri icerebilir ve bazen guclu odullere veya tehlikeli tehditlere yol acabilir. Bireysel tercihlerin bir imparatorlugun gelecegi uzerinde kalici bir etkisi olabileceginden, dikkatli karar vermek cok onemlidir. Zincirler, £interface£['concept_situation_log_view'] ogesinin $situation_log_view_tab_situation_log$ sekmesinde listelenir."
+
+ # Singular: ['concept_situation'] or §H$concept_situation$§!
+ # Plural: ['concept_situations'] or §H$concept_situations$§!
+ concept_situation: "Durum"
+ concept_situations: "Durumlar"
+ concept_situation_desc: "§H$concept_situations$§! imparatorluklarin kendilerini icinde bulabilecekleri cok asamali kosullar ortaya cikiyor.\n\nCesitli yaklasimlar benimsenerek, buyuk oduller kazanmaya veya sadece felaketi hafifletmeye yonlendirilebilir. §HDurumlar§!, £interface£ ['concept_situation_log_view']'un $situation_log_view_tab_situation_log$ sekmesinde listelenir."
+
+ # Singular: ['concept_special_project'] or §H$concept_special_project$§!
+ # Plural: ['concept_special_projects'] or §H$concept_special_projects$§!
+ concept_special_project: "Ozel Proje"
+ concept_special_projects: "Ozel Projeler"
+ concept_special_project_desc: "§H$concept_special_projects$§!, belirli bir bilimsel alandaki ilerlemeyi gecici olarak durduran, tamamlanmasi icin ozel caba gerektiren benzersiz ['kavram_arastirma'] girisimleridir.\n\nTamamlamak §H$concept_special_projects$§! guclu faydalar saglayabilir, bu da onlari kesif ve genislemenin onemli bir bileseni haline getirir."
+
+ # Singular: ['concept_milestone'] or §H$concept_milestone$§!
+ # Plural: ['concept_milestones'] or §H$concept_milestones$§!
+ concept_milestone: "Kilometre tasi"
+ concept_milestones: "Kilometre Taslari"
+ concept_milestone_desc: "§H$concept_milestones$§! bir imparatorlugun yolculugundaki onemli anlari isaretleyen onemli olaylar ve basarilardir; imparatorlugun genislemesinin, kesiflerinin ve catismalarinin kronolojik bir kaydini saglar.\n\nIzleme §H$concept_milestones$§! bir imparatorlugun buyumesi ve stratejik kararlari hakkinda fikir verir. Bunlar, £interface£['concept_situation_log_view'] ogesinin $situation_log_view_tab_timeline$ sekmesindeki §HTimeline§!'da gorunur."
+
+ # Singular: ['concept_empire_focus'] or §H$concept_empire_focus$§!
+ # Plural: ['concept_empire_focuses'] or §H$concept_empire_focuses$§!
+ concept_empire_focus: "Imparatorluk Odakli"
+ concept_empire_focuses: "Imparatorluk Odaklari"
+ concept_empire_focus_desc: "§H$concept_empire_focuses$§! bir imparatorlugun gelisimine ve karar alma surecine rehberlik eden ust duzey stratejik oncelikleri temsil eder.\n\nImparatorluklar, bilimsel ilerleme ve kesif icin §HKesif§!, askeri hakimiyet icin §HFeti§! ve ekonomik ve diplomatik buyume icin §HGelisme§! gibi farkli odaklari takip edebilir. §HOdak Gorevleri§!'nin tamamlanmasi, ilgili Odagi ilerletecek ve yeni garantili ['concept_technologies').\n\nGorevler ve Odaklar, £interface£ ['concept_situation_log_view'] ogesinin $situation_log_view_tab_timeline$ sekmesinde gorulebilir."
+
+ # Singular: ['concept_scoreboard'] or §H$concept_scoreboard$§!
+ # Plural: -
+ concept_scoreboard: "Skor Tablosu"
+ concept_scoreboard_desc: "§H$concept_scoreboard$§! bir imparatorlugun yildizlarin buyuk oyunu icindeki durusunun genis bir olcusunu sunar; bilim, ekonomi, askeri guc ve diplomatik etki alanlarindaki basarilari yansitir.\n\nKesin olmasa da, yildizlararasi hirsin bir defteri olarak hizmet eder, kimin basarili oldugunu, kimin dayandigini ve kimin yalnizca hayatta kaldigini gormenin bir yolu olarak hizmet eder. Iktidarin sessiz koridorlarinda bu tur karsilastirmalar hicbir zaman sonucsuz kalmiyor."
+
+ # Singular: ['concept_living_standard'] or §H$concept_living_standard$§!
+ # Plural: ['concept_living_standards'] or §H$concept_living_standards$§!
+ concept_living_standard: "Yasam Standardi"
+ concept_living_standards: "Yasam Standartlari"
+ concept_living_standard_desc: "§H$concept_living_standards$§!, bir imparatorluk icindeki farkli £pop£ ['concept_pop'lara'] saglanan yasam kalitesini belirler, onlarin £happiness£ ['concept_happiness'] ve genel £political_power£ ['concept_politik_guc']lerini etkiler. §H$concept_living_standards$§! hukumet ['kavram_politikalari'] tarafindan belirlenir ve ['kavram_turleri'] siniflandirmasina, ['kavram_etiklerine'] ve ekonomik onceliklere gore degisiklik gosterebilir.\n\nDaha yuksek yasam standartlari daha fazla kaynak yatirimi gerektirirken, daha dusuk standartlar bakim maliyetlerini £stability£ ['kavram_istikrari'] ve calisan memnuniyeti pahasina azaltir. £interface£ ['concept_species_view'] icinde ayarlanabilirler."
+
+ # Singular: ['concept_celestial_object'] or §H$concept_celestial_object$§!
+ # Plural: ['concept_celestial_objects'] or §H$concept_celestial_objects$§!
+ concept_celestial_object: "Gok Cismi"
+ concept_celestial_objects: "Goksel Nesneler"
+ concept_celestial_object_desc: "§H$concept_celestial_objects$§!, £star£ ['concept_stars'], £planet£ ['concept_planet'], §HMoons§! ve §HAsteroids§! dahil olmak uzere £system£ ['concept_systems'] icindeki buyuk cisimlerdir."
+
+ # Singular: £district£ ['concept_city_district'] or £district£ §H$concept_city_district$§!
+ # Plural: £district£ ['concept_city_districts'] or £district£ §H$concept_city_districts$§!
+ concept_city_district: "$district_city$"
+ concept_city_districts: "$district_city_plural$"
+ concept_city_district_desc: "- £housing£ ['concept_housing']: §G+500§!\n- £building£ ['concept_building'] Yuvalar: §G+1§!\n- £mod_job_clerk_add£ ['concept_clerk'] Isler: §G+100§!\n\n§L$district_city_desc$§!"
+
+ # Singular: £district£ ['concept_hive_district'] or £district£ §H$concept_hive_district$§!
+ # Plural: £district£ ['concept_hive_districts'] or £district£ §H$concept_hive_districts$§!
+ concept_hive_district: "$district_hive$"
+ concept_hive_districts: "$district_hive_plural$"
+ concept_hive_district_desc: "- £housing£ ['concept_housing']: §G+600§!\n- £building£ ['concept_building'] Yuvalar: §G+1§!\n- [maintenance_drone.GetName] Isler: §G+300§!\n\n§L$district_hive_desc$§!"
+
+ # Singular: £district£ ['concept_nexus_district'] or £district£ §H$concept_nexus_district$§!
+ # Plural: £district£ ['concept_nexus_districts'] or £district£ §H$concept_nexus_districts$§!
+ concept_nexus_district: "$district_nexus$"
+ concept_nexus_districts: "$district_nexus_plural$"
+ concept_nexus_district_desc: "- £housing£ ['concept_housing']: §G+500§!\n- £building£ ['concept_building'] Yuvalar: §G+1§!\n- [maintenance_drone.GetName] Isler: §G+300§!\n\n§L$district_nexus_desc$§!"
+
+ # Singular: £district£ ['concept_industrial_district'] or £district£ §H$concept_industrial_district$§!
+ # Plural: £district£ ['concept_industrial_districts'] or £district£ §H$concept_industrial_districts$§!
+ concept_industrial_district: "$district_industrial$"
+ concept_industrial_districts: "$district_industrial_plural$"
+ concept_industrial_district_desc: "- £housing£ ['concept_housing']: §G+200§!\n- £mod_job_artisan_add£ ['concept_artisan'] Isler: §G+100§!\n- £mod_job_foundry_add£ ['concept_metallurgist'] Isler: §G+100§!\n\n§L$district_industrial_desc$§!"
+
+ # Singular: £district£ ['concept_generator_district'] or £district£ §H$concept_generator_district$§!
+ # Plural: £district£ ['concept_generator_districts'] or £district£ §H$concept_generator_districts$§!
+ concept_generator_district: "$district_generator$"
+ concept_generator_districts: "$district_generator_plural$"
+ concept_generator_district_desc: "- £housing£ ['concept_housing']: §G+200§!\n- £mod_job_technician_add£ ['concept_technicians'] Isler: §G+200§!\n\n§L$district_generator_desc$§!"
+
+ # Singular: £district£ ['concept_mining_district'] or £district£ §H$concept_mining_district$§!
+ # Plural: £district£ ['concept_mining_districts'] or £district£ §H$concept_mining_districts$§!
+ concept_mining_district: "$district_mining$"
+ concept_mining_districts: "$district_mining_plural$"
+ concept_mining_district_desc: "- £housing£ ['concept_housing']: §G+200§!\n- £mod_job_miner_add£ ['concept_miner'] Isler: §G+200§!\n\n§L$district_mining_desc$§!"
+
+ # Singular: £district£ ['concept_farming_district'] or £district£ §H$concept_farming_district$§!
+ # Plural: £district£ ['concept_farming_districts'] or £district£ §H$concept_farming_districts$§!
+ concept_farming_district: "$district_farming$"
+ concept_farming_districts: "$district_farming_plural$"
+ concept_farming_district_desc: "- £housing£ ['concept_housing']: §G+200§!\n- £mod_job_farmer_add£ ['concept_farmer'] Isler: §G+200§!\n\n§L$district_farming_desc$§!"
+
+ # Singular: ['concept_debris'] or §H$concept_debris$§!
+ # Plural: -
+ concept_debris: "Enkaz"
+ concept_debris_desc: "Suruklenen enkaz ve parcalanmis govdeler, uzaydaki catismanin sessiz yankilari, uzay savaslarindan kalan §H$concept_debris$§! zamanlanmis bir ['concept_special_project'] olarak izlenir.\n\n§H$concept_debris$§!'yi arastirmak icin bir £science_ship£ ['concept_science_ship'] atamak yeni bilgilere yol acabilir ['kavram_teknolojileri']."
+
+ # Singular: ['concept_council'] or §H$concept_council$§!
+ # Plural: -
+ concept_council: "Konsey"
+ concept_council_desc: "§H$concept_council$§!, §HHukumdar§! ve en fazla bes ek §HKonsey Uyesi§!'den olusan ['concept_empire'] liderligini temsil eder. Her konsey pozisyonu bir ['concept_leader'] tarafindan doldurulabilir ve bazi ['concept_leader_traits'] imparatorluk capinda ikramiyeler verir.\n\n§H$concept_council$§! ayni zamanda ['concept_agendas'i'] yururluge koymaktan da sorumludur.\n\nKonsey yonetimi ve atamalar, £interface£['concept_government_view']'in §HCouncil§! sekmesi."
+
+ # Singular: ['concept_agenda'] or §H$concept_agenda$§!
+ # Plural: ['concept_agendas'] or §H$concept_agendas$§!
+ concept_agenda: "Gundem"
+ concept_agendas: "Gundemler"
+ concept_agenda_desc: "Bir §H$concept_agenda$§!, imparatorlugun onceliklerini ve uzun vadeli hedeflerini sekillendiren ['concept_council']'in mevcut stratejik odagini temsil eder. Gundemler hazirlik sirasinda bazi faydalar saglar ve baslatildiklarinda daha guclu bonuslar saglar.\n\nMevcut §H$concept_agendas$§! ve bunlarin etkileri karara ['kavram_otoritesine'], benimsenen ['kavram_geleneklerine'] ve daha fazlasina bagli olarak degisir.\n\n§H$concept_agendas$§! §HKonsey§! sekmesinde yonetilir £interface£ ['concept_government_view']."
+
+ # Singular: £research£ ['concept_research'] or £research£ §H$concept_research$§!
+ # Plural: -
+ concept_research: "Arastirma"
+ concept_research_desc: "£research£ §H$concept_research$§! bilimsel bilgiyi uc ana alanda ilerletme surecidir: £physics£ ['concept_physics_research'], £society£ ['concept_society_research'] ve £engineering£ ['concept_engineering_research']. Her alan ayri ayri gelisir ve yeni ['kavram_teknolojileri'] uretir.\n\nArastirma hizi imparatorluk capindaki kosullardan, ['kavram_lider_ozellikleri'] veya ['kavram_diplomatik_paktlar', $concept_research_agreements$] gibi dis faktorlerden etkilenebilir."
+ concept_research_tooltip: "$concept_research_desc$\n\n§GVeri Bankasini acmak icin ['concept_research']'e tiklayin\nListeyi genisletmek ve ['concept_teknoloji_gorunumu']'nu acmak icin menude £research£'ye tiklayin§!"
+
+ # Singular 1: ['concept_modifier'] or §H$concept_modifier$§!
+ # Plural 1: ['concept_modifiers'] or §H$concept_modifiers$§!
+ # Singular 2: ['concept_empire_modifier'] or §H$concept_empire_modifier$§!
+ # Plural 2: ['concept_empire_modifiers'] or §H$concept_empire_modifiers$§!
+ # Singular 3: ['concept_planet_modifier'] or §H$concept_planet_modifier$§!
+ # Plural 3: ['concept_planet_modifiers'] or §H$concept_planet_modifiers$§!
+ concept_modifier: "Degistirici"
+ concept_modifiers: "Degistiriciler"
+ concept_empire_modifier: "Imparatorluk Degistirici"
+ concept_empire_modifiers: "Imparatorluk Degistiricileri"
+ concept_planet_modifier: "Gezegen Degistirici"
+ concept_planet_modifiers: "Gezegen Degistiriciler"
+ concept_modifier_desc: "§H$concept_modifiers$§!, genellikle £anomaly£ ['concept_anomalies'] veya ['concept_event_chains'] sirasinda alinan kararlardan kaynaklanan ikramiye veya cezalardir.\n\nGecici veya kalici olabilirler ve imparatorlugun tamamina veya bir gezegen gibi belirli bir kismina uygulanabilir.\n\n§H$concept_modifiers$§! imparatorlugun tamamini etkileyen, £interface£ ['concept_empire_view'] §H$empire_view_tab_empire$§!, gezegenlere ozgu olanlar ise £interface£['concept_colony_view'] icinde gorunur."
+
+ # Singular: ['concept_diplomacy'] or §H$concept_diplomacy$§!
+ # Plural: -
+ concept_diplomacy: "Diplomasi"
+ concept_diplomacy_desc: "§H$concept_diplomacy$§! imparatorluklarin birbirleriyle nasil etkilesimde bulundugunu yonetir ve ticaret anlasmalari ve ittifaklardan ['concept_rivals'] ve ['concept_wars']'a kadar her seyi kapsar. Diplomatik eylemler, ['kavram_etik'], ['kavram_otoriteleri'], goreceli guc ve karsilikli cikarlar gibi faktorlerden etkilenir.\n\nImparatorluklar, ['kavram_elciler'] araciligiyla iliskileri gelistirebilir, ['kavram_diplomatik_paktlar'] olusturabilir veya bir ['kavram_federasyonu'] ve ['kavram_galaktik_topluluk'] araciligiyla galaktik siyasete katilabilir."
+
+ # Singular: ['concept_subject_agreement'] or §H$concept_subject_agreement$§!
+ # Plural: ['concept_subject_agreements'] or §H$concept_subject_agreements$§!
+ concept_subject_agreement: "Konu Sozlesmesi"
+ concept_subject_agreements: "Konu Sozlesmeleri"
+ concept_subject_agreement_desc: "§H$concept_subject_agreements$§!, bir derebey ile onun tebaasi arasindaki boyun egdirme sartlarini tanimlar; ozerklik duzeylerini, kaynak katkilarini ve askeri yukumlulukleri belirler. Bu anlasmalar, siki kontrol edilen tabi devletlerden yari bagimsiz muttefiklere kadar her seyi olusturacak sekilde ozellestirilebilir.\n\n§H$concept_subject_agreements$§!, £interface£ ['concept_contacts_view']'in $contacts_view_tab_agreements$ sekmesinde muzakere edilebilir."
+
+ # Singular: ['concept_subject'] or §H$concept_subject$§!
+ # Plural: ['concept_subjects'] or §H$concept_subjects$§!
+ concept_subject: "Konu"
+ concept_subjects: "Konular"
+ concept_subject_desc: "§H$concept_subjects$§!, derebeyi bir imparatorlugun yetkisi altindaki vasal imparatorluklardir. Uyruklar kendi hukumetlerini ve filolarini korurken eylemleri, efendileriyle uzerinde anlasmaya varilan ['concept_subject_sozlesme'] ile sinirlidir."
+
+ # Singular: ['concept_relic'] or §H$concept_relic$§!
+ # Plural: ['concept_relics'] or §H$concept_relics$§!
+ concept_relic: "Kalinti"
+ concept_relics: "Kalintilar"
+ concept_relic_desc: "§H$concept_relics$§! eski uygarliklardan kalma guclu eserlerdir ve onlara sahip olanlara benzersiz faydalar saglar.\n\nBunlar £archaeology£ ['concept_archaeology_site'] konumlarinda kesfedilebilir, buyuk ['concept_event_chains'] tamamlanarak elde edilebilir veya bunlara zaten sahip olan maglup imparatorluklardan ele gecirilebilir.\n\n§H$concept_relics$§! grant sabit pasif etkilerdir ve daha guclu, sinirli sureli etkiler icin etkinlestirilebilir. Bunlar, £interface£['concept_discoveries_view']'in $discoveries_view_tab_relics$ sekmesinden yonetilebilir."
+
+ # Singular: ['concept_astral_action'] or §H$concept_astral_action$§!
+ # Plural: ['concept_astral_actions'] or §H$concept_astral_actions$§!
+ concept_astral_action: "Astral Eylem"
+ concept_astral_actions: "Astral Eylemler"
+ concept_astral_action_desc: "§H$concept_astral_actions$§! imparatorluklarin uzay dokusuyla benzersiz sekillerde etkilesime girmesine olanak taniyan, genellikle stratejik avantaj icin astral fenomenlerden yararlanan ozel yeteneklerdir.\n\n§H$concept_astral_actions$§! genellikle ['concept_astral_rifts'] kesfedilerek acilir."
+
+ # Singular: ['concept_minor_artifact'] or §H$concept_minor_artifact$§!
+ # Plural: ['concept_minor_artifacts'] or §H$concept_minor_artifacts$§!
+ concept_minor_artifact: "Kucuk Artefakt"
+ concept_minor_artifacts: "Kucuk Eserler"
+ concept_minor_artifact_desc: "§H$concept_minor_artifacts$§!, eski uygarliklarin kalintilaridir ve genellikle £archaeology£ ['concept_archaeology_site'] kazilariyla ortaya cikarilmistir. Bireysel olarak §H$concept_relics$§!'dan daha az etkili olsalar da, benzersiz imparatorluk bonuslarini etkinlestirmek veya degerli kaynaklar icin ticaret yapmak gibi cesitli sekillerde kullanilabilirler.\n\nKucuk eserlerin kullanimi bir imparatorlugun teknolojik ilerlemesine ve politikalarina baglidir; bazi yollar bunlarin kulturel zenginlesme, bilimsel buluslar ve hatta askeri uygulamalar icin yeniden kullanilmasina olanak tanir. £interface£ ['concept_discoveries_view'] icinde yonetilirler."
+
+ # Singular: ['concept_crisis'] or §H$concept_crisis$§!
+ # Plural: -
+ concept_crisis: "Kriz"
+ concept_crisis_desc: "Bir §H$concept_crisis$§!, bir imparatorlugun, yasak guc ve kiyamet teknolojisiyle beslenen varolussal bir guc olan benzersiz buyuklukte bir tehdide donustugunu isaret eder.\n\nBu yolda yuruyenler, galaksinin birlesik muhalefetini davet ederler, cunku onlarinki kacinilmaz bir hesaplasma surecidir."
+
+ # Singular: ['concept_overlord_holding'] or §H$concept_overlord_holding$§!
+ # Plural: ['concept_overlord_holdings'] or §H$concept_overlord_holdings$§!
+ concept_overlord_holding: "Derebeyi Holding"
+ concept_overlord_holdings: "Derebeyi Holdingleri"
+ concept_overlord_holding_desc: "§H$concept_overlord_holdings$§!, derebey imparatorluklar tarafindan tebaalarinin dunyalarinda kurulan ozel tesislerdir. Bu yapilar, nufuzun yansitilmasina, kaynaklarin cikarilmasina veya hizmetlerin saglanmasina olanak tanir ve her biri derebeyin otoritesini farkli sekillerde guclendirir.\n\n§H$concept_overlord_holdings$§! turu ve sayisi, ['kavram_konu_anlasmasi'] hukumlerine gore belirlenir ve bunlarin etkileri, derebeyin ['kavram_yurttaslik bilgisi'], ['kavram_etik'i'] ve stratejik degerlerine bagli olarak degisir. oncelikler. Efendiye faydali olsa da, mulkler, ozellikle somurucu veya mudahaleci olarak algilandiginda tebaa arasinda kizginliga yol acabilir."
+
+ # Singular: ['concept_branch_office'] or §H$concept_branch_office$§!
+ # Plural: ['concept_branch_offices'] or §H$concept_branch_offices$§!
+ concept_branch_office: "$BRANCH_OFFICE$"
+ concept_branch_offices: "$BRANCH_OFFICES$"
+ concept_branch_office_desc: "§H$BRANCH_OFFICES$§!, Kurumsal sahibine hedef dunyanin £trade_value£ ['concept_trade'] yuzdesini £energy£ ['concept_energy'] olarak saglar.\n\nHedef dunyanin £interface£ ['concept_colony_view'] bolgesinde sermaye tarafindan acilan ek yuvalarla §Y4§!'ye kadar sube ofis binalari insa edilebilir yukseltmeler."
+
+ # Singular 1: ['concept_war'] or §H$concept_war$§!
+ # Plural 1: ['concept_wars'] or §H$concept_wars$§!
+ # Singular 2: ['concept_subjugation_war'] or §H$concept_subjugation_war$§!
+ # Plural 2: -
+ # Singular 3: ['concept_total_war'] or §H$concept_total_war$§!
+ # Plural 3: -
+ concept_war: "Savas"
+ concept_wars: "Savaslar"
+ concept_subjugation_war: "Fethetme Savasi"
+ concept_total_war: "Toplam Savas"
+ concept_war_desc: "§H$concept_war$§!, ister ['kavram_iddialarini'] uygulamak, sikayetleri gidermek veya galaktik duzeni yeniden sekillendirmek gibi belirli hedefleri takip etmek icin ustlenilen, imparatorluklar arasindaki resmi silahli catisma durumudur. Savas, amaclarini ve izin verilen sonuclarini belirleyen bir §HCasus Belli§! ile mesrulastirilir.\n\nSavaslar, bir tarafin diger tarafin sartlarini kabul ettigi teslim olma yoluyla veya kazanclarin anlasma sirasinda kullanilan sistemlerle sinirli oldugu §HStatus Quo§! ['baris konsepti'] yoluyla sonuclanir. Catisma uzadikca §HSavas Tukenmesi§! birikir ve dusmanliklari sona erdirme baskisini artirir. Pahali olmasina ragmen savas, imparatorluklarin kaderini sekillendirmede belirleyici bir arac olmaya devam ediyor."
+
+ # Singular: ['concept_peace'] or §H$concept_peace$§!
+ # Plural: -
+ concept_peace: "Baris"
+ concept_peace_desc: "§H$concept_peace$§!, imparatorluklar arasindaki dusmanliklarin resmi olarak sona ermesidir ve genellikle savas hedeflerinin uygulanmasi, bolgesel degisimler veya yeni siyasi duzenlemelerin dayatilmasiyla sonuclanir. Baris, teslim olma yoluyla saglanabilir veya karsilikli tukenmeyle ortaya cikabilir.\n\nBaris kosullari, sinirlari olusturarak, imparatorluklara boyun egdirerek veya gelecekteki catismalari tohumlayarak savas sonrasi duzeni sekillendirir."
+
+ # Singular: ['concept_galactic_community'] or §H$concept_galactic_community$§!
+ # Plural: -
+ concept_galactic_community: "Galaktik Topluluk"
+ concept_galactic_community_desc: "§H$concept_galactic_community$§!, uye imparatorluklar tarafindan isbirligini tesvik etmek, yildizlararasi normlar olusturmak ve ortak tehditleri ele almak icin olusturulan pan-galaktik bir yasama organidir. Topluluk, teklifler ve kararlarin kabulu yoluyla, galaktik olcekte ['concept_war'], ticareti ve toplumsal degerleri duzenleyerek uyeleri uzerinde yumusak guc uygular.\n\nImparatorluklar, ['concept_envoys'] atayarak ve ['concept_diplomatic_weight'] tahakkuk ettirerek Topluluk icinde nufuz kazanabilir. Gorunuste birlik icin bir forum olsa da, Topluluk cogu zaman rekabetin, arka planda muzakerelerin ve kolektif yonetim kisvesi altinda hegemonik gundemlerin takibinin yapildigi bir sahnedir."
+
+ # Singular: ['concept_galactic_council'] or §H$concept_galactic_council$§!
+ # Plural: -
+ concept_galactic_council: "Galaktik Konsey"
+ concept_galactic_council_desc: "§H$concept_galactic_council$§!, ['concept_galactic_weight'] icindeki en guclu uye imparatorluklardan olusan, ['concept_diplomatic_weight'] icindeki seckin bir yonetim organidir. Konsey uyeleri, acil durum onlemleri onerme, kararlari veto etme ve galaktik gundemi yonlendirme yetenegi de dahil olmak uzere ozel ayricaliklara sahiptir.\n\nKonsey koltuklari sinirlidir ve uyelik goreceli diplomatik guce gore belirlenerek degisiklige tabidir. Galaktik duzeni korumayi amaclayan Konsey, cogu zaman guclulerin hakimiyetini saglamlastirdigi ve zayiflarin onu kirmak icin komplo kurdugu bir hirs potasi haline gelir."
+
+ # Singular: ['concept_favor'] or §H$concept_favor$§!
+ # Plural: ['concept_favors'] or §H$concept_favors$§!
+ concept_favor: "iyilik"
+ concept_favors: "iyilikler"
+ concept_favor_desc: "§H$concept_favors$§!, bir imparatorlugun digerine borclu oldugu ve genellikle galaktik olaylara katilim yoluyla kazanilan nufuz borcunu temsil eden diplomatik araclardir. §H$concept_galactic_community$§! ve daha genis diplomatik ortam icerisinde bir tur siyasi para birimi olarak hizmet ederler.\n\nIymetler, oylari etkilemek, diplomatik onerileri guclendirmek veya muzakerelerde avantaj saglamak icin harcanabilir."
+
+ # Singular: ['concept_diplomatic_weight'] or §H$concept_diplomatic_weight$§!
+ # Plural: -
+ concept_diplomatic_weight: "Diplomatik Agirlik"
+ concept_diplomatic_weight_desc: "§H$concept_diplomatic_weight$§! bir imparatorlugun ['concept_galactic_community'] icindeki etkisini olcer, kararlar uzerindeki oy gucunu ve ['concept_galactic_council'] uyeligine uygunlugunu belirler. Bu agirlik, bir imparatorlugun ekonomik, teknolojik ve askeri gucunun yani sira Topluluga atanan ['kavram_elcileri'] sayisindan kaynaklanir.\n\nDiplomatik agirlik zaman icinde dalgalanabilir, bu da onu hem imparatorlugun durusunun bir yansimasi hem de cikarlarini ilerletmek icin bir arac haline getirir."
+
+ # Singular: ['concept_first_contact'] or §H$concept_first_contact$§!
+ # Plural: ['concept_first_contacts'] or §H$concept_first_contacts$§!
+ concept_first_contact: "Ilk Temas"
+ concept_first_contacts: "Ilk Temaslar"
+ concept_first_contact_desc: "§H$concept_first_contact$§! daha once bilinmeyen uygarliklar arasindaki ilk karsilasmayi isaret eder. Bu ifsa anlari, olaya dahil olanlarin niteligine ve egilimine bagli olarak ['kavram_diplomasisine'], supheye veya catismaya yol acabilir.\n\n§H$concept_first_contact$§! sureci, uzayli iletisimlerinin sifresini cozmeyi, potansiyel olaylari yonetmeyi ve bir imparatorlugun bilinmeyene karsi durusunu belirlemeyi icerir."
+
+ # Singular: ['concept_workforce'] or §H$concept_workforce$§!
+ # Plural: -
+ concept_workforce: "Isgucu"
+ concept_workforce_desc: "§H$concept_workforce$§!, bir £colony£ ['kavram_kolonisinin'] kolektif emek kapasitesini temsil eder ve imparatorlugun isleyisi icin gerekli olan cesitli gorevleri yerine getirmek icin mevcut olan bireylerin sayisini yansitir.\n\n£pop£ ['kavram_pop'lari'], ['kavram_turleri'], sosyal tabakalar ve ['kavram_etikleri'] gibi ortak ozelliklere dayali olarak gruplar halinde duzenlenir. Her grup gezegenin §H$concept_workforce$§!'sine katkida bulunur ve bu daha sonra mevcut £job£ ['concept_jobs']'u doldurmak icin tahsis edilir."
+
+ # Singular: £zone£ ['concept_district_specialization'] or £zone£ §H$concept_district_specialization$§!
+ # Plural: £zone£ ['concept_district_specializations'] or £zone£ §H$concept_district_specializations$§!
+ concept_district_specialization: "$planet_zone$"
+ concept_district_specializations: "$planet_zones$"
+ concept_district_specialization_desc: "Bolge Uzmanliklari, her £district£ ['concept_district'] tarafindan saglanan £job£ ['concept_jobs']'u belirler ve cogu, ek £building£ ['concept_buildings'] icin alan ekler."
+ concept_district_specializations_desc: "$concept_district_specialization_desc$"
+
+ # Singular: -
+ # Plural: £strategic_resource£ ['concept_strategic_resources'] or £strategic_resource£ §H$concept_strategic_resources$§!
+ concept_strategic_resources: "Stratejik Kaynaklar"
+ concept_strategic_resources_desc: "£strategic_resource£ §H$concept_strategic_resources$§! ileri teknolojiler, altyapi ve yildiz gemisi sistemleri icin kritik oneme sahip nadir ve guclu maddelerdir.\n\nOrnekler arasinda £volatile_motes£ §H$volatile_motes$§!, £exotic_gases£§H$exotic_gases$§! ve £rare_crystals£ §H$rare_crystals$§!.\n\n§HNadir Kaynaklar§! ozellikle gelismis uygulamalara sahip daha da degerli veya ezoterik maddelerdir. Diger seylerin yani sira, Nadir ve Stratejik Kaynaklar, ['concept_sivil_gemiler'], ['concept_military_gemiler'], ['concept_starbases'] ve ['concept_megastructures'] insa etmek icin kullanilir.$tt_gain$- Insa £zone£ §H$zone_industrial_plural$§! veya £zone£ §H$zone_foundry_plural$§!\n- Ilgili Binalari Insa Et\n- $tt_market$"
+ concept_strategic_resources_tooltip: "$concept_strategic_resources_desc$\n\n§GVeri Bankasini acmak icin ['concept_strategic_resources'] ogesine tiklayin\nListeyi genisletmek icin menude £strategic_resource£ ogesine tiklayin§!"
+
+ POLICY_OPTION_CONCEPT_BODY: "- ['politika:$POLICY$:$OPTION$',$OPTION_NAME$]"

@@ -1,0 +1,65 @@
+﻿l_english:
+# Pre-FTL Stances
+# Resolutions
+ resolution_category_pre_ftl_stances:1 "FTL Oncesi Durus"
+ resolution_pre_ftl_stances_repeal_1:0 "§RIptal $resolution_pre_ftl_stances_equal_standing$§!"
+ resolution_pre_ftl_stances_repeal_1_desc:1 "Ana dunyalarini bile zar zor terk edebilen "medeniyetlere" esit muamelesi yapmak mantiksiz bir fikir. [global_event_country.GetGalCommunityOrGalImperium] imparatorluklarinin kendi sinirlari icindeki daha az uygarliklara uygun gordukleri sekilde davranmalarina izin verilmelidir."
+ resolution_pre_ftl_stances_repeal_1_effect_success:1 "§Y$resolution_pre_ftl_stances_equal_standing$§! kararini yururlukten kaldirir."
+
+ resolution_pre_ftl_stances_repeal_2:0 "§RIptal $resolution_pre_ftl_stances_non_interference$§!"
+ resolution_pre_ftl_stances_repeal_2_desc:1 "[global_event_country.GetGalCommunityOrGalImperium] imparatorluklarinin, sirf vahsiler buralara yerlestigi icin hakli olarak kendilerine ait olan kaynaklari kullanmasini yasaklamak, fikri ve mulkiyet haklarimizin ihlalidir."
+ resolution_pre_ftl_stances_repeal_2_effect_success:1 "§Y$resolution_pre_ftl_stances_non_interference$§! kararini yururlukten kaldirir."
+
+ resolution_pre_ftl_stances_repeal_3:1 "§RIptal $resolution_pre_ftl_stances_exploitation$§!"
+ resolution_pre_ftl_stances_repeal_3_desc:1 "Baska bir uygarligi yalnizca mevcut teknolojiye dayanarak somurulecek bir kaynak kaynagi olarak ele almak igrenctir. [global_event_country.GetGalCommunityOrGalImperium] imparatorluklari, bizi yildizlara kadar takip edecek uygarliklarin diger turlerle ayni haklara sahip olmasini saglamalidir."
+ resolution_pre_ftl_stances_repeal_3_effect_success:1 "§Y$resolution_pre_ftl_stances_exploitation$§! kararini yururlukten kaldirir."
+
+ resolution_pre_ftl_stances_equal_standing:1 "Esit Durus Yasasi"
+ resolution_pre_ftl_stances_equal_standing_desc:1 "FTL oncesi her uygarlik, uzay ucusunu edinme ve [global_event_country.GetGalCommunityOrGalImperium]'a katilma potansiyeline sahiptir. Bu nedenle gelecekteki uyelerimize onurlu ve saygili davranmaliyiz."
+ resolution_pre_ftl_stances_equal_standing_tooltip:1 "§Y$interference_not_allowed$§! ve §Y$interference_aggressive$§! politikalari §Ryasakli§!.\nFTL Oncesi Medeniyetler ile yapilan §Y$ACTION_OPEN_TECHNOLOGICAL_ENLIGHTENMENT_TITLE$§! diplomatik anlasmasinin etkinligini artirir.\n§YFTL Oncesi Medeniyetler§! yoluyla uzay yolculugu haline gelir §Y$ACTION_OPEN_TECHNOLOGICAL_ENLIGHTENMENT_TITLE$§! kazanacak §G+100§! £loyalty£ §YSadakat§!.\n§YFTL oncesi Medeniyetlerle yapilan Ticari Anlasmalar§! daha etkilidir."
+
+ resolution_pre_ftl_stances_non_interference:1 "Mudahale Etmeme Yasasi"
+ resolution_pre_ftl_stances_non_interference_desc:1 "FTL oncesi uygarliklara dis mudahale olmadan gelisme sansi verilmelidir."
+ resolution_pre_ftl_stances_non_interference_tooltip:1 "§Y$interference_active$§! ve §Y$interference_aggressive$§! politikalari §Rbanned§!.\nEtik ve Yurttaslik Bilgilerinden bagimsiz olarak §Y$interference_not_allowed$§! politikasina erisim izni verir.\nFTL Oncesi Medeniyetlerle yapilan tum §YDiplomatik Anlasmalar§! dikkate alinacaktir. §RGalaktik Yasanin Ihlali§!.\nBasarisiz §YFTL Oncesi Medeniyetleri hedef alan Casusluk Operasyonlari§! §RGalaktik Yasanin Ihlali§! kapsaminda ele alinacaktir."
+
+ resolution_pre_ftl_stances_non_interference_modifier:0 "§YInsight§!, FTL oncesi Uygarliklari gozlemleyerek elde edilen ilerleme §G+%25§! artirildi."
+
+ resolution_pre_ftl_stances_exploitation:1 "Somuru Yasasi"
+ resolution_pre_ftl_stances_exploitation_desc:1 "FTL oncesi dunyalar, sistemlerini kim kontrol ediyorsa onun yetki alanina girmektedir ve her imparatorluga, mulklerini uygun gordukleri sekilde kullanma ozgurlugune izin verilmelidir."
+ resolution_pre_ftl_stances_exploitation_tooltip:1 "Gozlem Noktalari az miktarda £physics£ £engineering£ §HArastirma Noktalari§! saglarken, §YGozlem§! FTL oncesi Medeniyetler saglar. §Y$resolution_galacticstudies_advanced_xenostudies$§! Cozumunu gecmek, kazanilan £physics£ £engineering£ §HArastirma Puanlarini§! artiracaktir.\n\n§Y$interference_not_allowed$§! politikasi §Rbanned§!.\n§Y$ACTION_OPEN_TECHNOLOGICAL_ENLIGHTENMENT_TITLE$§! Kullanimidir FTL Oncesi Medeniyetler ile Diplomatik Anlasma §RGalaktik Kanunun Ihlali§!.\n'de ele alinacaktir. §Y$operation_plant_advanced_knowledge$§! Casusluk Operasyonunun yurutuldugune dair kanitlar §RGalaktik Kanunun Ihlali§!'de ele alinacaktir."
+
+# Events
+ preftl.10000.desc:0 "[global_event_country.GetGalCommunityOrGalImperium], imparatorluklarin §Y$interference_not_allowed$§! veya §Y$interference_aggressive$§! politikalarina sahip olmasini yasaklayan §Y$resolution_pre_ftl_stances_equal_standing$§! kararini kabul etti.\n\nImparatorlugumuz su anda bu karari ihlal ediyor. Politikalarimizi uyumlu olacak sekilde degistirelim mi?"
+ preftl.10050.name:0 "$resolution_pre_ftl_stances_equal_standing$ ihlali"
+ preftl.10050.desc:0 "[global_event_country.GetGalCommunityOrGalImperium] yetkilileri, niyetimiz ne olursa olsun, §H[pre_ftl_country.GetName]§!'ye yonelik muamelemizin §Y$resolution_pre_ftl_stances_equal_standing$§!'yi ihlal ettigini belirledi.\n\n$preftl.10050.outro$"
+ preftl.10050.outro:0 "[Root.GetName] onumuzdeki on yil boyunca §RGalaktik Yasanin Ihlali§! kapsaminda degerlendirilecek. Ayrica bize agir bir para cezasi da verildi."
+
+ preftl.10055.name:0 "$preftl.10050.name$"
+ preftl.10055.desc:0 "§H[pre_ftl_country.GetName]§!'ye uyguladigimiz muamele nedeniyle §Y$resolution_pre_ftl_stances_equal_standing$§!'yi ihlal etmemizin ardindan, gerekli evraklari [global_event_country.GetGalCommunityOrGalImperium] yetkililerine teslim ettik. Umarim eylemlerimizi kabul ederek daha hosgorulu olurlar.\n\n$preftl.10055.outro$"
+ preftl.10055.outro:0 "[Root.GetName] onumuzdeki bes yil boyunca §RGalaktik Yasanin Ihlali§! kapsaminda degerlendirilecek. Ayrica bize agir bir para cezasi da verildi."
+
+ preftl.10100.desc:0 "[global_event_country.GetGalCommunityOrGalImperium], imparatorluklarin §Y$interference_not_allowed$§!.\n\n disinda herhangi bir §Y$policy_interference$§! politikasina sahip olmasini yasaklayan §Y$resolution_pre_ftl_stances_non_interference$§! kararini gecti. Imparatorlugumuz su anda bu karari ihlal ediyor. Politikalarimizi uyumlu olacak sekilde degistirelim mi?"
+ preftl.10150.name:0 "$resolution_pre_ftl_stances_non_interference$ ihlali"
+ preftl.10150.desc:0 "[global_event_country.GetGalCommunityOrGalImperium] yetkilileri, §H[pre_ftl_country.GetName]§!'nin dogal gelisimine mudahale ettigimiz haberini aldi. Niyetimiz ne olursa olsun, bunun §Y$resolution_pre_ftl_stances_non_interference$§!'nin acik bir ihlali oldugunu bize bildirdiler.\n\n$preftl.10050.outro$"
+
+ preftl.10155.name:0 "$preftl.10150.name$"
+ preftl.10155.desc:0 "§H[pre_ftl_country.GetName]§!'daki §Y$resolution_pre_ftl_stances_non_interference$§! ihlalimizin ardindan [global_event_country.GetGalCommunityOrGalImperium]'daki yetkililere tam bir rapor sunduk. Umariz bu itiraf niteligindeki ifsa eylemi bizi savcilara sevdirir, onlar da davamizi daha hosgorulu bir sekilde ele alabilirler."
+
+ preftl.10157.desc:0 "§H[pre_ftl_country.GetAdj]§! ana dunyasina olan istilamiz [global_event_country.GetGalCommunityOrGalImperium] tarafindan not edildi. Bunun §Y$resolution_pre_ftl_stances_non_interference$§!.\n\n$preftl.10050.outro$'nin acik bir ihlali oldugunu bize bildirdiler."
+ preftl.10161.desc:0 "§H[pre_ftl_country.GetAdj]§! ana gezegenine yaptigimiz bombardiman [global_event_country.GetGalCommunityOrGalImperium] tarafindan not edildi. Bunun §Y$resolution_pre_ftl_stances_non_interference$§!.\n\n$preftl.10050.outro$'nin acik bir ihlali oldugunu bize bildirdiler."
+
+ preftl.10200.desc:1 "[global_event_country.GetGalCommunityOrGalImperium], imparatorluklarin §Y$interference_not_allowed$§! politikasini surdurmesini yasaklayan §Y$resolution_pre_ftl_stances_exploitation$§! kararini kabul etti.\n\nImparatorlugumuz su anda bu karari ihlal ediyor. Politikalarimizi uyumlu olacak sekilde degistirelim mi?"
+ preftl.10250.name:0 "$resolution_pre_ftl_stances_exploitation$ ihlali"
+ preftl.10250.desc:0 "[global_event_country.GetGalCommunityOrGalImperium] yetkilileri, teknolojik verileri §H[pre_ftl_country.GetName]§! ile paylastigimiza dair haber aldi. Niyetimiz ne olursa olsun, bunun §Y$resolution_pre_ftl_stances_exploitation$§!'nin acik bir ihlali oldugunu bize bildirdiler.\n\n$preftl.10050.outro$"
+
+ preftl.10255.name:0 "$preftl.10250.name$"
+ preftl.10255.desc:0 "§H[pre_ftl_country.GetName]§!'daki §Y$resolution_pre_ftl_stances_exploitation$§! ihlalimizin ardindan [global_event_country.GetGalCommunityOrGalImperium]'daki yetkililere tam bir rapor sunduk. Umariz bu itiraf niteligindeki ifsa eylemi bizi savcilara sevdirir, onlar da davamizi daha hosgorulu bir sekilde ele alabilirler."
+
+ pre_ftl_stances_fix_breach_not_allowed:1 "§Y$policy_interference$§! politikamizi §Y$interference_not_allowed$§! olarak degistirecegiz."
+ pre_ftl_stances_fix_breach_subtle:1 "§Y$policy_interference$§! politikamizi §Y$interference_subtle$§! olarak degistirecegiz."
+ pre_ftl_stances_fix_breach_active:1 "§Y$policy_interference$§! politikamizi §Y$interference_active$§! olarak degistirecegiz."
+ pre_ftl_stances_fix_breach_aggressive:1 "§Y$policy_interference$§! politikamizi §Y$interference_aggressive$§! olarak degistirecegiz."
+
+ breach_resolution_pre_ftl_stances_equal_standing_tt:0 "§RBu bizi $resolution_pre_ftl_stances_equal_standing$!§!'yi ihlal edecek"
+ breach_resolution_pre_ftl_stances_non_interference_tt:0 "§RBu bizi $resolution_pre_ftl_stances_non_interference$!§!'yi ihlal edecek"
+ breach_resolution_pre_ftl_stances_exploitation_tt:0 "§RBu bizi $resolution_pre_ftl_stances_exploitation$!§!'yi ihlal edecek"

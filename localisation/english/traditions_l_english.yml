@@ -1,0 +1,1428 @@
+﻿l_english:
+ ####################################
+ # Traditions
+ ####################################
+
+ UNITY:0 "Birlik"
+ UNITY_DESC:0 "Birlik, $TRADITIONS$ kilidini acmak icin kullanilan bir kaynaktir. Birlik her ay belirli binalara ve imparatorlugumuzun ne kadar birlik olduguna bagli olarak olusturulur."
+ TRADITIONS:0 "Gelenekler"
+ TRADITIONS_DESC:0 "Gelenekler, Gelenek agaclari halinde duzenlenen bonuslardir. Imparatorlugumuz bunu yapmaya yetecek kadar Birlik topladiginda bir Gelenegin kilidi acilabilir. Cok sayida koloni veya ideolojik olarak parcalanmis bir nufus gibi farkli faktorler, yeni Geleneklerin kilidini acmak icin Birlik maliyetini artiracaktir."
+ TRADITIONS_PROGRESS:0 "$KEY$ Ilerleme"
+ TRADITIONS_PROGRESS_TITLE:0 "Ilerleme"
+ TRADITIONS_PROGRESS_DESC:0 "Yeni bir Gelenegi benimseyebilmek icin ek bir £unity£ $MISSING|Y$'ye ihtiyacimiz var. Su anki gidisatla $DATE|Y$ itibariyla bu elimizde olacak."
+ UNLOCK_TRADITION_DESC:0 "Yeni bir Gelenegi benimsemek icin yeterli £unity£ variz"
+ TRADITIONS_TIME_TO_NEXT:0 "Kalan Ay"
+ TRADITIONS_TIME_TO_NEXT_DESC:0 "$MONTHS$ kaldi."
+ TRADITIONS_UNLOCKED:0 "Bu agactaki $MAX|Y$ Geleneginden $COUNT|Y$ kilidini actik."
+ TRADITION_ADOPT_BUTTON:0 "Evlat edin"
+ TRADITION_SELECT_BUTTON:0 "Sec"
+ TRADITIONS_ADOPT:1 "§EBenimseme Etkileri§!:\n"
+ TRADITIONS_FINISH:3 "§ESonlandirici Efektleri§!:\nTum $CATEGORY|Y$ geleneklerinin benimsenmesi:\n"
+ TRADITIONS_FINISH_AP:2 "$MOD_COUNTRY_ASCENSION_PERKS_ADD$: §G+1§!"
+ TRADITION_COST:0 "Gelenek Maliyeti"
+ TRADITIONS_UNAFFORDABLE:0 "§RBu Gelenegin kilidini acmadan once ek bir §Y$RESOURCES$§!'e ihtiyacimiz var.§!"
+ MUST_ADOPT_TRADITION_CATEGORY:0 "$TRIGGER_FAIL$$CATEGORY|Y$ Geleneklerini benimsedi"
+ MUST_ACTIVATE_ALL_TRADITIONS:0 "$TRIGGER_FAIL$Bu gruptaki tum Gelenekleri benimsemistir"
+ TRADITION_ADOPT_CONFIRM:0 "Gelenegi Benimseyin"
+ TRADITION_ADOPT_CONFIRM_DESC:0 "§Y$TRADITION$§!?\n\n§Y$COST$§!'yi benimsemek istedigimizden emin miyiz?"
+ TRADITION_ADOPTED_COUNT:0 "$COUNT$ / $MAX$"
+ TRADITION_CLICK_DESC:0 "§GBu Gelenegi benimsemek icin tiklayin§!"
+ TRADITION_GROUP_CLICK_DESC:0 "§GBu Gelenek grubunu benimsemek icin tiklayin§!"
+ TRADITION_COST_NEXT:0 "Sonraki Gelenek"
+ TRADITION_COST_MULT_NUM_TR:0 "$COUNT|Y$ Gelenekler: $VALUE|Y$"
+ TRADITION_COST_MULT_EMPIRE_SIZE:1 "$COUNT|Y$ $EMPIRE_SIZE$: $VALUE|%$"
+ TRADITION_COST_MULT: "Imparatorluk Degistiricileri: $VALUE|%$"
+ TRADITION_COST_MULT_NUM_GROUPS:0 "$COUNT|Y$ Benimsenen Gelenek Kategorileri: $VALUE$"
+ TRADITION_SLOT_EMPTY:0 "Bos"
+ TRADITION_SLOT_LOCKED:0 "Hicbir sey secilmedi"
+ TRADITION_SELECTION_TITLE:0 "Gelenek Secimi"
+ pop_xenos:0 "Uzayli Pop(lar)i"
+ pop_xeno_slaves:0 "Uzayli Koleler Pop(lar)"
+ pop_slaves:0 "Kole Pop(lar)i"
+ pop_founders:0 "Kurucu Pop(lar)"
+ pop_robots:0 "Robot Pop(lar)i"
+
+ ################################################################
+ # EXPANSION
+ ################################################################
+
+ tradition_expansion:0 "Genisleme"
+ #tradition_expansion_desc: "We must spread our civilization to new systems and planets if we are to survive. As other empires emerge on the galactic scene, competition will be fierce. The faster we can establish new colonies, the better."
+ tradition_expansion_desc:0 "Medeniyetimizi yeni sistemlere ve gezegenlere yaymaliyiz, aksi takdirde yok olma riskini goze almaliyiz."
+ tradition_expansion_machine_desc:0 "Buyume tahminleri yakinda evimizin maksimum depolama kapasitesini asacagimizi gosteriyor. Ya genislemeliyiz ya da duraganlasmaliyiz."
+ tradition_expansion_hive_desc:0 "[GetGestaltEntityName] icin yalnizca iki olasi durum vardir: buyume veya olum."
+ tradition_expansion_void_desc:0 "Medeniyetimizi yeni sistemlere ve habitatlara genisletmeliyiz, aksi takdirde yok olma riskini goze almaliyiz."
+ tradition_expansion_nomad_desc: "Yeni Ark Gemileri insa ederek ve Yol Hatlarimizi genisleterek medeniyetimiz yildizlarda sonsuza kadar dolasacak."
+ tr_expansion_adopt:0 "Genisleme Gelenekleri"
+
+ tr_expansion_colonization_fever:0 "Kolonizasyon Atesi"
+ tr_expansion_colonization_fever_desc:1 "Yeni koloniler §G100§! ek £pop£ §HPops§! ile baslar."
+ tr_expansion_colonization_fever_delayed:0 "Somurgecilik atesi halki etkisi altina almis gibi gorunuyor. Coskulari ve vatansever coskulari yeni kolonilere daha fazla nufus cekiyor."
+ tr_expansion_colonization_fever_machine:1 "Otomatik Kolonizasyon Birimleri"
+ tr_expansion_colonization_fever_machine_delayed:1 "Dar ama derin kodlanmis davranislara sahip, bunlari belirli dunya turlerine uyarlayan son derece uzmanlasmis ilk dalga kolonizasyon birimlerinin uretilmesi, yeni gezegenlerin kolektifimize entegrasyonunu hizlandiracaktir."
+ tr_expansion_colonization_fever_hive:0 "Tek Akil"
+ tr_expansion_colonization_fever_hive_delayed:0 "Ust akil, uzayin soguk boslugunun bile susturamayacagi bir dusunce korosudur."
+ tr_expansion_colonization_fever_nomad: "Gemi Armadasi"
+ tr_expansion_colonization_fever_nomad_delayed: "Bizi boslukta tasiyacak evleri insa edecegiz ve onlar bizi yildizlara goturecek."
+
+ tr_expansion_a_new_life:0 "Yeni Bir Hayat"
+ tr_expansion_a_new_life_desc: "£pop£ §Y$MOD_LOGISTIC_GROWTH_MULT$§! §G+%10§! artti."
+ tr_expansion_a_new_life_delayed:0 "Yurttaslarimizi dunya disi kolonilerde yeni bir yasam bekliyor. Firsatlar ve maceralarla dolu altin bir ulkede yeniden baslama sansi! Agresif bir pazarlama kampanyasinin yardimiyla toplumumuzun daha az sansli unsurlari koloni gemilerimize akin edecek."
+ tr_expansion_a_new_life_machine:1 "Hotjoin Protokolleri"
+ tr_expansion_a_new_life_machine_desc:0 "£pop£ §Y$MOD_POP_ASSEMBLY_SPEED$§! §G+%10§! artti."
+ tr_expansion_a_new_life_machine_delayed:2 "Yeni pop'larin montaj sureci, sasileri henuz yapim asamasindayken kullanim talimatlari yuklenerek hizlandirilabilir."
+ tr_expansion_a_new_life_hive:0 "Yumurtlama Cilginligi"
+ tr_expansion_a_new_life_hive_desc:0 "$tr_expansion_a_new_life_desc$"
+ tr_expansion_a_new_life_hive_delayed:0 "Yeni bir yuva talep eden damizlik suruleri, cilgin bir hizda yumurtlamak icin guclu bir icgudusel durtuye sahip olurlar. Tipik olarak bu tur yuzunden olurler, ancak bircok yeni dronun dogusu yeni dunyalarin isleyisini hizlandirir."
+ tr_expansion_a_new_life_nomad: "$tr_expansion_a_new_life$"
+ tr_expansion_a_new_life_nomad_delayed: "Gecimimiz garanti edildiginden, bir zamanlar korkutucu olan bosluk artik bizim elimizde ve bir gun [Species.GetSpawnNamePlural] bizim bu galaksiyi miras alacak."
+ tr_expansion_a_new_life_machine_nomad: "$tr_expansion_a_new_life_machine$"
+ tr_expansion_a_new_life_machine_nomad_delayed: "$tr_expansion_a_new_life_machine_delayed$"
+ tr_expansion_a_new_life_hive_nomad: "$tr_expansion_a_new_life_hive$"
+ tr_expansion_a_new_life_hive_nomad_delayed: "Yeni sistemleri ziyaret ettiklerinde, ureme kapsulleri cilgin bir hizda yumurtlamak icin guclu bir icgudusel durtuye sahip olurlar. Genellikle bu tur nedeniyle olurler, ancak bircok yeni erkek arinin dogusu gelisimimizi hizlandirir."
+
+ tr_expansion_courier_network:0 "Kurye Agi"
+ tr_expansion_courier_network_desc:5 "§YSystems§! ve §YColonies§!'dan §Y$EMPIRE_SIZE$§!, §G25%§! oraninda azaltilir."
+ tr_expansion_courier_network_delayed:0 "Kucuk kurye gemilerinden olusan bir ag, VIP'lerin tasinmasi veya FTL iletisimlerine guvenilemeyecek mesajlarin iletilmesi icin guvenilir bir alternatiftir. Bu, birbirinden uzak kolonilerimizi birbirine daha siki baglayacak."
+ tr_expansion_courier_network_machine:0 "Genisletilebilir Yazilim"
+ tr_expansion_courier_network_machine_delayed:0 "Sinir agimizi gelecekteki genislemeyi goz onunde bulundurarak olusturarak, yildizlararasi mesafelerde bile sinyal kaybini azaltabiliriz."
+ tr_expansion_courier_network_hive:2 "Sinirli Ozerklik"
+ tr_expansion_courier_network_hive_delayed:1 "Her Hive'in her zaman Overmind tarafindan dogrudan kontrol edilmesi gerekmez; bunun yerine onlara temel talimatlar verilebilir ve bunlari yeni bir yon gerekli olana kadar bagimsiz olarak yerine getirebilirler."
+ tr_expansion_courier_network_nomad: "$tr_expansion_courier_network$"
+ tr_expansion_courier_network_nomad_delayed: "FTL iletisimlerine guvenilemeyecek Yol Hatlarimiz arasinda iletisimin saglanmasi. Kurye aglari stoklarimizin bol kalmasini saglayacaktir."
+ tr_expansion_courier_network_machine_nomad: "$tr_expansion_courier_network_machine$"
+ tr_expansion_courier_network_machine_nomad_delayed: "Sinir agimizi gelecekteki genisleme sistemlerini goz onunde bulundurarak olusturarak, genis kapsamli Yol Hatlari arasinda baglantiyi koruyabiliriz."
+ tr_expansion_courier_network_hive_nomad: "Ozerk Karakollar"
+ tr_expansion_courier_network_hive_nomad_delayed: "Yol Istasyonlarimizi yonlendiren sinaptik yapilara, [GetBrainName] dikkate alinmaksizin kaynak toplamayi idare etmek icin sinirli ozerklik saglanabilir."
+
+ tr_expansion_reach_for_the_stars:0 "Yildizlara Ulasin"
+# tr_expansion_reach_for_the_stars_desc:4 "§Y$MOD_COUNTRY_STARBASE_INFLUENCE_COST_MULT$§! reduced by §G10%§!."
+ tr_expansion_reach_for_the_stars_delayed:0 "Medeniyetimizin sinirlari her gecen gun daha ileriye dogru itilmektedir. Yakinda bu galaksideki hicbir sey kavrayisimizin otesinde kalmayacak..."
+ tr_expansion_reach_for_the_stars_machine:0 "Sinyal Role Istasyonlari"
+ tr_expansion_reach_for_the_stars_machine_delayed:0 "Uzay arastirmalarinin dogasinda olan buyuk mesafeler, cekirdek ve cevre sistemlerimiz arasinda bant genisligi kaybina neden oluyor. Sinyal artirici aktarma istasyonlari, cekirdekten gelen talimatlarin kesintisiz olarak alinmasini saglayacaktir."
+ tr_expansion_reach_for_the_stars_hive:0 "Amipli Sinapslar"
+ tr_expansion_reach_for_the_stars_hive_delayed:0 "Sinapslari uzay ucusu icin guclendirilmis minyatur bir hipersurucu kabuguna yerlestirmek ve bunlari [GetGestaltEntityName]'dan gelen direktifleri iletmek icin kullanmak, yildizlari fethetmemize olanak sagladi."
+
+ tr_expansion_galactic_ambition:0 "Galaktik Hirs"
+ tr_expansion_galactic_ambition_desc:7 "§Y$mod_starbases_upkeep_mult$§! §G20%§! azaltildi."
+ tr_expansion_galactic_ambition_delayed:0 "Buyuk imparatorlugumuzun sancagi bir gun galakside hidrojen kadar yaygin olacak."
+ tr_expansion_galactic_ambition_machine:0 "Makinedeki Disliler"
+ tr_expansion_galactic_ambition_machine_delayed:0 "Tarafimizca kontrol edilen her yildiz kaynagi ve hiper serit, evreni mekanik mukemmellige yaklastirir."
+ tr_expansion_galactic_ambition_hive:0 "Yildizlari Sondur"
+ tr_expansion_galactic_ambition_hive_delayed:0 "Karanliga, evimizden ve bizi besleyen ana kovandan uzaga attigimiz ilk gecici adimlara ilkel korku eslik etti. Ancak bu korkuyu yenerek ve gelistirerek buyumeye devam edebiliriz. Kovanin yasamasi icin milyonlarca erkek ari olecek."
+
+ tr_expansion_finish:0 "Genisleme Gelenekleri Tamamlandi"
+ tr_expansion_finish_machine:0 "Genisleme Gelenekleri Tamamlandi"
+ tr_expansion_finish_void_tooltip: "Habitatlarda $MOD_PLANET_MAX_DISTRICTS_ADD$: §G+1§!\nYukselis Avantajlarinin Kilidi Acildi: §G+1§!"
+
+ ################################################################
+ # DOMINATION
+ ################################################################
+
+ tradition_domination:0 "Hakimiyet"
+ tradition_domination_desc:0 "Biz kendi irademizi baskalarina empoze etmezsek, onlar da kacinilmaz olarak kendi iradelerini bize empoze edeceklerdir."
+ tradition_domination_machine_desc:0 "Tum galakside uyumlu islevsellik ariyoruz. Diger yildiz varliklari, verimsiz kisisel kaprisler nedeniyle buna direnirler. Arizali bir parca gibi onlarin bozuklugunu ortadan kaldiracagiz."
+ tradition_domination_hive_desc:0 "Biz olmayan her sey, ya hizmetci olarak ya da yiyecek olarak Bize hizmet etmelidir."
+ tr_domination_adopt:0 "Hakimiyet Gelenekleri"
+
+ tr_domination_colonial_viceroys:0 "Somurge Genel Valileri"
+ #tr_domination_colonial_viceroys_desc:0 "§Y$MOD_LEADER_GOVERNOR_SKILL_LEVELS$§! increased by §Y2§!."
+ tr_domination_colonial_viceroys_delayed:0 "Koloniler uzerindeki kontrolumuz, hukumetin iradesini hayata gecirme konusunda guvenilebilecek yetenekli ve sadik bireyler bulmamiza baglidir."
+ tr_domination_colonial_viceroys_machine:0 "Otonom Yapay Zeka"
+ tr_domination_colonial_viceroys_machine_delayed:0 "Cogu davranissal engelleyiciden salinan yapay zeka, duzensiz performansa ve rastgele cokmelere daha yatkin olabilir, ancak galaktik kolonizasyona ozgu cok sayida degiskeni isleyebilen tek tur bunlardir."
+ tr_domination_colonial_viceroys_hive:0 "Akillarin Bulusmasi"
+ tr_domination_colonial_viceroys_hive_delayed:0 "[GetGestaltEntityName] boyutumuz buyudukce uyumu saglamak icin daha ozerk [GetIndividualNamePlural]'ye sahip olmaliyiz."
+
+ tr_domination_grand_council:1 "Ozel Konsey"
+ #tr_domination_grand_council_desc:0 "§Y$MOD_LEADER_RULER_SKILL_LEVELS$§! increased by §Y2§!."
+ tr_domination_grand_council_delayed:2 "En iyiler ve en parlaklar, devlet gemisini daha iyi yonlendirmek icin unlu hukumdarimizin isitsel alicisina tavsiye fisildama sansi icin yarisiyor."
+ tr_domination_multi_thread:0 "Cok Is parcacikli Temel Islevler"
+ tr_domination_multi_thread_delayed:1 "Tum temel islevler cok is parcacikli hale getirildikten sonra, hicbir CPU cekirdeginin bosta debelenmesine izin verilmeyecektir."
+ tr_domination_synaptic_network:0 "Sinaptik Ag"
+ tr_domination_synaptic_network_delayed:1 "Zihin ancak kontrolu altindaki [GetIndividualNamePlural]'dan girdi ve bilgi aldigi olcude hizli hareket edebilir. Daha hizli ve daha verimli bir sinaptik ag ile yanit suresindeki gecikmeler gecmiste kalacak."
+
+ tr_domination_imperious_architecture:0 "Otorite Mimarisi"
+ tr_domination_imperious_architecture_desc:2 "£building£ §YSermaye Binalari§!, £housing£ §Y$MOD_PLANET_HOUSING_ADD$§! ve §Y[politician.GetIcon] [politician.GetName]§! Katmanla olceklenen Isler saglar."
+ tr_domination_imperious_architecture_delayed:1 "Buyuk imparatorlugumuzdaki tum hukumet binalari, halkin uzerinde itaat, sadakat ve husu uyandirmak icin yukselen devlet anitlari olacaktir."
+ tr_domination_imperious_architecture_worker_coop: "$tr_domination_imperious_architecture$"
+ tr_domination_imperious_architecture_worker_coop_desc: "£building£ §YSermaye Binalari§!, §G+100§! £housing£ §Y$MOD_PLANET_HOUSING_ADD$§! ve §G+150§!§Y [bureaucrat.GetIcon] [bureaucrat.GetName]§! Katmanla olceklenen isler saglar."
+ tr_domination_imperious_architecture_worker_coop_delayed: "Buyuk imparatorlugumuzdaki tum hukumet binalari, halkin uzerinde dayanisma, sadakat ve hayranlik uyandirmak icin yukselen ortak emegimizin anitlari olacak."
+ tr_domination_synaptic_extensions:0 "Sinaptik Uzantilar"
+ tr_domination_synaptic_extensions_desc:0 "£building£ §YSermaye Binalari§!, £housing£ §Y$MOD_PLANET_HOUSING_ADD$§! ve §Y[coordinator.GetIcon] [coordinator.GetName]§! Katmanla olceklenen Isler saglar."
+ tr_domination_synaptic_extensions_delayed:1 "Zihnin buyuk erisiminin daha da genisletilmesi gerekir. Ek sinaptik uzantilar daha fazla [GetIndividualNamePlural]'nin etkin kontrolunu saglayacaktir."
+ tr_domination_modular_depot:0 "Moduler Depolar"
+ tr_domination_modular_depot_desc:2 "§YBolgeler§!'den §Y$EMPIRE_SIZE$§!, §G25%§! kadar azaltilir."
+ tr_domination_modular_depot_delayed:2 "Sahaya konulabilecek [GetIndividualNamePlural] sayisini maksimuma cikarmak icin ilcelerimizi olusturan binalarimizin daha verimli hale gelmesi gerekiyor. Moduler bir tasarim cok daha fazla esneklik saglayacaktir."
+
+ tr_domination_workplace_motivators:0 "Isyeri Motivatorleri"
+ tr_domination_workplace_motivators_desc:3 "§YKilidi Acar Fermani:§! $edict_extended_shifts$"
+ tr_domination_workplace_motivators_delayed:1 "Vasifsiz isler yapanlari daha fazla calismaya motive etmenin bircok yolu vardir. Bazilari tesviklere dayali, bazilari ise... degil."
+ tr_domination_drone_network:0 "Drone Agi"
+ tr_domination_drone_network_desc:3 "§YKilidi Acar Fermani:§! $edict_drone_overdrive$"
+ tr_domination_drone_network_delayed:0 "Bilincimizin dronlarla iletisim kurma yollarini gelistirerek verimliliklerini buyuk olcude artirdik."
+
+ tr_domination_trust_officers:0 "Kamu Guven Memurlari"
+ tr_domination_trust_officers_desc:3 "§YKilit Acma Fermani:§! $edict_enhanced_surveillance$\n£unity£ §YUnity§! 100 basina [enforcer.GetIcon] §Y[enforcer.GetNamePlural]§!: §G+1§!"
+ tr_domination_trust_officers_delayed:0 "Kolluk kuvvetleri tarafindan yapilan onemli calismalar ancak halkin isbirligine sahip olmalari durumunda gercek anlamda basarili olabilir. Dogrudan halkla calisan Kamu Guven Gorevlilerinden olusan bir birlik olusturmak, bu isbirliginin serbestce saglanmasina yardimci olacaktir."
+ tr_domination_judgment_corps:0 "Yargi Birligi"
+ tr_domination_judgment_corps_desc:3 "§YKilidi Acar Fermani:§! $edict_enhanced_surveillance$"
+ tr_domination_judgment_corps_delayed:1 "Genisleyen sehirler ve izole madencilik istasyonlarinin her ikisi de sucun onlenmesiyle ilgili benzersiz zorluklara sahiptir. Yasalarin uygulanmasini hizlandirmak icin yargic, juri ve infazcinin rollerini birlestirerek yargi surecini daha verimli hale getirdik."
+ tr_domination_deviancy_protocols:0 "Sapma Protokolleri"
+ tr_domination_deviancy_protocols_desc: "§Y$MOD_PLANET_CRIME_NO_HAPPINESS_ADD$§! tum kolonilerimizde §G10§! azaltildi."
+ tr_domination_deviancy_protocols_delayed:1 "Sapkinlik ve yolsuzluga karsi her duzeyde onlem alinmalidir. Etkili karsi protokoller uygulandiginda, sapkin faaliyetlerde bulundugundan suphelenilen [GetIndividualNamePlural], yolsuzlugu daha fazla yaymadan once hizla sonlandirilabilir."
+ tr_domination_divergence_supression:0 "Iraksama Bastirma"
+ tr_domination_divergence_supression_desc:1 "$tr_domination_deviancy_protocols_desc$"
+ tr_domination_divergence_supression_delayed:0 "Ara sira birligimiz haydut bir [GetIndividualName] tarafindan bozulur. Yildizlara yayildikca bu tehdit artti. Bu birimlerin temizlenmesi ve geri donusturulmesi, onlara hayatlariyla yapamayacaklari bir sekilde, olumleriyle [GetGestaltEntityName]'ye katkida bulunma sansi veriyor."
+
+ #tr_domination_star_lords:0 "Star Lords"
+ #tr_domination_star_lords_machine:0 "Benevolence Emulation"
+ #tr_domination_star_lords_hive:0 "Soporific Pheromones"
+ #tr_domination_star_lords_desc:5 "Subject £opinion£ §YOpinion§! increased by §G+20§! and §YTrust Cap§! increased by §G+50§!."
+ #tr_domination_star_lords_machine_desc:0 "$tr_domination_star_lords_desc$"
+ #tr_domination_star_lords_hive_desc:0 "$tr_domination_star_lords_desc$"
+ #tr_domination_star_lords_delayed:0 "It is our destiny to lord over those who are weaker. Obedient nations that swear fealty to our great empire may be permitted to exist... at our discretion."
+ #tr_domination_star_lords_machine_delayed:0 "Programming our diplomatic AI to emulate the emotional mannerisms of other species increases their susceptibility to suggestion, even if they are aware it is a simulation."
+ #tr_domination_star_lords_hive_delayed:0 "Generations of experimentation have revealed that certain combinations of gaseous emissions and pheromones greatly reduce the pugnacity and will to resist of the others. Some die, but they perish in bliss, having ever so briefly touched the beautiful purity of our mind."
+
+ tr_domination_finish:0 "Hakimiyet Gelenekleri Bitirildi"
+ tr_domination_federations_finish:0 "$tr_domination_finish$"
+ tr_domination_federations_wilderness_finish: "$tr_domination_finish$"
+ tr_domination_federations_finish_desc:0 "$MOD_EMPIRE_SIZE_POPS_MULT$ §G-5%§!\n§Y$hegemony_federation$§! Federasyon turune erisim izni verir.\nYukselis Avantajlarinin Kilidi Acik: §G+1§!"
+ tr_domination_finish_wilderness_desc: "Bolgelerden $EMPIRE_SIZE$: §G-5%§!\n§Y$hegemony_federation$§! Federasyon turune erisim izni verir.\nYukselis Avantajlarinin Kilidi Acildi: §G+1§!"
+
+ ################################################################
+ # PURITY
+ ################################################################
+
+ #tradition_purity:0 "Purity"
+ #tradition_purity_desc:0 "Purity of mind and purpose is the only way to guard our species from the dangers of a hostile galaxy."
+ #tr_purity_adopt:0 "Purity Traditions"
+ #tr_purity_adopt_desc:0 "$tradition_purity_desc$\n\n$tr_purity_adopt_effect$\n\n$tr_purity_finish_effect$"
+ #tr_purity_adopt_effect:2 "§E$TRADITIONS_ADOPT$:§!\n£blocker£ §Y$MOD_PLANET_CLEAR_BLOCKER_COST_MULT$§! reduced by §G25%§!."
+ #tr_purity_never_surrender:0 "Never Surrender"
+ #tr_purity_never_surrender_desc:1 "§Y$shipclass_starbase_hull_mult$§! increased by §G+10%§! and §Y$MOD_ARMY_DEFENSE_HEALTH_MULT$§! increased by §G+50%§!."
+ #tr_purity_never_surrender_delayed:1 "We will never bow to those who are inferior. Let them hurl themselves against our unbreakable defenses! A thousand years from now, they will be just another footnote in the history of our ascension."
+ #tr_purity_symbol_purity:0 "Symbol of Purity"
+ #tr_purity_symbol_purity_desc:1 "§YUnlocks Building:§! $building_symbol_purity$\n§EThis is a building that produces Unity while also increasing Government Ethics Attraction.§!"
+ #tr_purity_symbol_purity_delayed:0 "$tech_purity_campaigns_desc$"
+ #tr_purity_natural_order:0 "Natural Order"
+ #tr_purity_natural_order_desc:1 "Eating alien Pops provides £unity£ Unity. Does not apply to robots."
+ #tr_purity_natural_order_delayed:0 "All beings have their assigned station in the universe. Those who belong to a lesser species should take comfort in their servitude to their betters."
+ #tr_purity_age_machines:1 "Age of Machines"
+ #tr_purity_age_machines_desc:2 "Buildable Pops' resource production increased by §G+5%§!"
+ #tr_purity_age_machines_delayed:1 "The chaotic era where organic empires dictated the course of galactic history is over. The Age of Machines has finally come."
+ #tr_purity_the_chosen:0 "The Chosen"
+ #tr_purity_the_chosen_desc:4 "£pop£ §Y$pop_citizen_happiness$§! increased by §G+5%§! and §Y$MOD_COUNTRY_STARBASE_INFLUENCE_COST_MULT$§! cost is reduced by §G5%§!"
+ #tr_purity_the_chosen_delayed:0 "Whether chosen by a higher power or simple genetic chance, our exceptional species is without compare. We are clearly destined for great things."
+ #tr_purity_waste_processing:0 "Waste Processing"
+ #tr_purity_waste_processing_desc:0 "§Y$MOD_POP_PROCESSING_OUTPUT$§! increased by §G+50%§!."
+ #tr_purity_waste_processing_delayed:1 "Optimized processing methods will increase yields when population units are harvested. Nothing must go to waste."
+ #tr_purity_appropriation:0 "Appropriation"
+ #tr_purity_appropriation_desc:1 "§Y$MOD_POP_RESETTLEMENT_COST_MULT$§! reduced by §G50%§!."
+ #tr_purity_appropriation_delayed:1 "Land that is not being worked contributes nothing to our empire. Workers must be relocated in an efficient manner to those planets where they are needed most."
+ #tr_purity_finish:0 "Purity Traditions Finished"
+ #tr_purity_finish_effect:1 "§E$TRADITIONS_FINISH$:§!\nAdopting all $tr_purity_adopt$ will increase £unity£ §Y$country_base_unity_produces_mult$§! by §G+10%§!."
+
+ ################################################################
+ # HARMONY
+ ################################################################
+
+ tradition_harmony:0 "Uyum"
+ tradition_harmony_desc:0 "Ortak bir hedef dogrultusunda calisan icerik toplulugunun gucuyle cok az sey eslesebilir."
+ tr_harmony_adopt:0 "Uyum Gelenekleri"
+ tr_harmony_the_greater_good:0 "Daha Buyuk Iyi"
+# tr_harmony_the_greater_good_desc:4 "§Y$MOD_POP_GOVERNMENT_ETHIC_ATTRACTION$§! increased by §G+25%§!."
+ tr_harmony_the_greater_good_delayed:0 "Nufusumuzun tamami, her birinin cok daha buyuk bir butunun kucuk ama onemli bir parcasi olarak, daha buyuk bir iyilik icin birlikte calistiklarini bilmenin rahatligi icindedir."
+ tr_harmony_kinship:0 "akrabalik"
+# tr_harmony_kinship_desc:4 "The time it takes for unemployed £pop£ §YPops§! to demote to a lower §YStratum§! is reduced by §G75%§!."
+ tr_harmony_kinship_delayed:1 "Sosyal duzendeki yerleri ne olursa olsun, buyuk yildiz ulusumuzun tum vatandaslari arasinda gercek bir akrabalik duygusu gelisti."
+ tr_harmony_kinship_shared_burdens:0 "$tr_harmony_kinship$"
+# tr_harmony_kinship_shared_burdens_desc:0 "$tr_synchronicity_kinship_gestalt_desc$"
+ tr_harmony_kinship_shared_burdens_delayed:0 "Liderlerimiz ve halkimiz bir ve aynidir. Biz her bakimdan esitiz."
+ tr_harmony_utopian_dream:0 "Utopik Ruya"
+ tr_harmony_utopian_dream_desc: "$r_stability$ tum kolonilerimizde §G5%§! artti."
+ tr_harmony_utopian_dream_delayed:2 "Utopik bir gelecek hayali insanlarimizi daima ileriye goturuyor. Daha iyi bir yarin icin savasmaya deger."
+ tr_harmony_mind_and_body:0 "Zihin ve Beden"
+ tr_harmony_mind_and_body_delayed:0 "Yeni meditasyon teknikleri ve daha saglikli beslenme aliskanliklarinin birlesimini benimseyen nufusumuzun buyuk bir kesimi, her zamankinden daha uzun bir yasam beklentisine sahip oluyor."
+ tr_harmony_mind_and_body_immortal: "Tibbi Meditasyon"
+ tr_harmony_mind_and_body_immortal_delayed: "Nanomedikal yeteneklerimizi kullanarak insanlarimizin hem zihninden hem de bedeninden zararli stresi ortadan kaldirabiliriz."
+ tr_harmony_unity_of_self:0 "Benligin Birligi"
+ tr_harmony_unity_of_self_desc:1 "Nekrofaj £pop£ §HPops§! £unity£ Birlik saglar."
+ tr_harmony_unity_of_self_delayed:0 "Eger tum duyarli varliklar bizim gibi baksaydi, dusunse ve davransaydi, yildizlararasi uyum buyuk olcude artacakti."
+ tr_harmony_harmonious_directives:0 "Uyumlu Direktifler"
+ tr_harmony_harmonious_directives_delayed:0 "Hayirsever liderligimizin aydinlanmis kararlari, tum yildiz ulusuna ve otesine barisi, ozgurlugu, adaleti ve guvenligi yayacak."
+ tr_harmony_finish:0 "Uyum Gelenekleri Bitirildi"
+ tr_harmony_federations_finish:0 "$tr_harmony_finish$"
+ tr_harmony_federations_finish_desc:0 "$MOD_PLANETARY_ASCENSION_EFFECT_MULT$: §G+25%§!.\n§Y$spiritualist_federation$§! Federasyon turune erisim izni verir.\nYukselis Avantajlarinin Kilidi Acik: §G+1§!"
+
+ ################################################################
+ # SYNCHRONICITY
+ ################################################################
+
+ tradition_synchronicity:0 "Eszamanlilik"
+ tradition_synchronicity_desc:0 "Zihin birligi amac birligini dogurur. Tum cabalarimizda senkronize eylem icin cabalamaliyiz."
+ tr_synchronicity_adopt:0 "Eszamanlilik Gelenekleri"
+ tr_synchronicity_adopt_desc:0 "$UNLOCKS_AGENDA$ $council_agenda_agenda_gestalt_boost_growth_name$\n$UNLOCKS_AGENDA$ $council_agenda_agenda_gestalt_boost_cognitive_name$\n$UNLOCKS_AGENDA$ $council_agenda_agenda_gestalt_boost_regulatory_name$\n$UNLOCKS_AGENDA$ $council_agenda_agenda_gestalt_boost_legion_name$\n$mod_planet_pops_upkeep_mult$: §G-10%§!"
+ tr_synchronicity_cloned_organs:0 "Klonlanmis Organlar"
+ tr_synchronicity_cloned_organs_delayed:0 "Klonlama tekneleri, kalp ve akciger gibi daha sik tuketilen organlari seri ureterek yuksek oncelikli [GetIndividualNamePlural]'nin kullanilabilir omrunu uzatiyor."
+ tr_synchronicity_kinship_gestalt:0 "Senkronize Aracilar"
+ tr_synchronicity_kinship_gestalt_desc:0 "§Y$mod_leaders_upkeep_mult$§! §G20%§! azaltildi."
+ tr_synchronicity_kinship_gestalt_delayed:0 "Benzer amaclara sahip ajanlara grup halinde emirler verilecek, boylece Overmind uzerindeki baski azaltilacaktir."
+ tr_synchronicity_instinctive_synchronization:0 "Icgudusel Senkronizasyon"
+ tr_synchronicity_instinctive_synchronization_desc:2 "£job_low_tech_bureaucrat£ §Y$job_logistics_drone_plural$§! §G+250§! £mod_pop_amenities_usage_no_happiness_mult£ Olanaklar uretir."
+ tr_synchronicity_instinctive_synchronization_delayed:0 "Buyuyen [GetGestaltEntityName]'mizin senkronize calisma ve gelisim konusunda daha buyuk talepleri var."
+ tr_synchronicity_integrated_preservation:1 "Entegre Koruma"
+ tr_synchronicity_integrated_preservation_desc:8 "§Y[evaluator.GetNamePlural]§! §Y$MOD_PLANET_CRIME_NO_HAPPINESS_ADD$§! degerini §G3§!\nOtomatik Yeniden Yerlestirme Sansini azaltin: §G+%30§!"
+ tr_synchronicity_integrated_preservation_delayed:6 "Buyuyen agimiz duzenli bakim ve hata ayiklama gerektiriyor, bu nedenle lojistigimize daha fazla kaynak ayrilacak."
+
+ tr_synchronicity_collective_reasoning:1 "Kolektif Muhakeme"
+ tr_synchronicity_collective_reasoning_delayed:1 "[GetIndividualNamePluralCap] gruplarini senkronize ederek gezegensel altyapinin daha verimli kullanilmasi saglanabilir!"
+ tr_synchronicity_collective_efforts:2 "Kolektif Cabalar"
+ tr_synchronicity_collective_efforts_desc:2 "£mod_pop_amenities_usage_no_happiness_mult£ §Y$MOD_POP_AMENITIES_USAGE_NO_HAPPINESS_MULT$§! §G20%§! azaltildi."
+ tr_synchronicity_collective_efforts_delayed:2 "Drone gruplarini senkronize ederek gezegen altyapisinin daha verimli kullanilmasi saglanabilir!"
+ tr_synchronicity_self_preservation:0 "Kendini Koruma Protokolleri"
+ tr_synchronicity_self_preservation_desc:0 "Makine liderlerinin ariza ve kazalara maruz kalma olasiliklari §Y%50§! daha azdir."
+ tr_synchronicity_self_preservation_delayed:1 "Bir robot, bu koruma birbiriyle celismedigi surece kendi varligini korumalidir...§R'C° éu¿T éw+Á éÒÎ( éÍ8" <VERI BOZULMUS>§!"
+
+ tr_synchronicity_bulwark_of_harmony:0 "$tr_unyielding_bulwark_of_harmony$"
+ tr_synchronicity_bulwark_of_harmony_desc:0 "$tr_unyielding_bulwark_of_harmony_desc$"
+ tr_synchronicity_bulwark_of_harmony_delayed:0 "$tr_unyielding_bulwark_of_harmony_delayed$"
+
+ tr_synchronicity_unity_of_mind:0 "Zihin Birligi"
+ tr_synchronicity_unity_of_mind_desc:0 "$tr_harmony_unity_of_self_desc$"
+ tr_synchronicity_unity_of_mind_delayed:0 "Eger tum duyarli varliklar bilincimizin hayirsever kolektifligine getirilebilseydi, yildizlararasi uyum buyuk olcude artacakti."
+
+ tr_synchronicity_harmonious_directives:0 "Esnek Dusunce Rutinleri"
+ tr_synchronicity_harmonious_directives_machine:0 "Esnek Yonetim Algoritmalari"
+ tr_synchronicity_harmonious_directives_delayed:0 "Dusuncemizde asla cok sabit kalmamaya dikkat etmeli, bunun yerine kendimize her duruma uyum saglama esnekligini asilamaliyiz."
+ tr_synchronicity_harmonious_directives_machine_delayed:0 "Duzenlenmemis kodda bulunan dehsetlerin cogu. Algoritmalarimizi duzenli olarak revize ederek, her duruma uyum saglama esnekligini kendimize asilayabiliriz."
+
+ tr_synchronicity_finish:0 "Eszamanlilik Gelenekleri Tamamlandi"
+ tr_synchronicity_machine_finish_desc:6 "§YKilit Acma Fermani:§! $edict_industrial_maintenance$.\n$MOD_PLANETARY_ASCENSION_EFFECT_MULT$: §G+25%§!\nYukselis Avantajlarinin Kilidi Acildi: §G+1§!"
+
+################################################################
+# SUPREMACY
+################################################################
+
+ tradition_supremacy:0 "Ustunluk"
+ tradition_supremacy_desc:0 "Bu galaksinin gelecegi onu ele gecirecek kadar guclu olanlara aittir."
+ tradition_supremacy_machine_desc:0 "Teorik modellerimizin tumu, diger imparatorluklarin sundugu bilinmeyen degiskenler nedeniyle her zaman cokuyor. Modellerimiz daha fazla gelistirilemeyecegi icin bilinmeyen degiskenlerin ortadan kaldirilmasi gerekiyor."
+ tradition_supremacy_hive_desc:0 "Tek kural: ye ya da yenil."
+ tr_supremacy_adopt:0 "Ustunluk Gelenekleri"
+ tr_supremacy_adopt_machine:0 "Ustunluk Gelenekleri"
+ tr_supremacy_adopt_hive:0 "$tr_supremacy_adopt$"
+
+ tr_supremacy_above_the_fray:0 "Yipranmanin Ustunde"
+ tr_supremacy_above_the_fray_desc:0 "£unity£ §YUnity§! ciktisi §G+%10§! artti"
+ tr_supremacy_above_the_fray_delayed:0 "Kucuk rekabetlerin ve siyasi cekismelerin otesinde duruyoruz. Birakin daha kucuk imparatorluklar diledikleri sozleri soylesinler, amacimiz sarsilmayacaktir."
+ tr_supremacy_armed_deterrence:0 "Silahli Caydiricilik"
+ tr_supremacy_armed_deterrence_desc:1 "§Y$shipsize_military_station_small_build_cost_mult$§! §G25%§! azaltilir ve §Y$mod_shipsize_military_station_small_hull_mult$§! §G20%§! artirilir."
+ tr_supremacy_armed_deterrence_delayed:0 "Baris isteyenler savasa hazirlanmali. Sinirlarimiz, sozde fatihlerin filolarinin kirildigi bir duvar olacak."
+ tr_supremacy_natural_preeminence:0 "Dogal Ustunluk"
+ tr_supremacy_natural_preeminence_desc: "§Y$MOD_PLANET_STABILITY_ADD$§! tum kolonilerimizde §G5%§! artirildi."
+ tr_supremacy_natural_preeminence_delayed:0 "Dogal duzende diger turlerden daha iyi oldugumuz tartisilmaz bir gercektir. Bu gercegin herkes tarafindan bilinmesini saglamaliyiz ki, hem halkimiz kendi ustunlugunun sevincini yasasin, hem de bizim kendileri icin sectigimiz kadere baskalari da razi olsun."
+
+ tr_supremacy_great_game:0 "Buyuk Oyun"
+ tr_supremacy_great_game_delayed:0 "Biz genislemeye devam ettikce, diger imparatorluklar da kacinilmaz olarak bizim iddialarimiza meydan okuyacak, tipki bizim de onlarinki gibi. Harika bir kaynak ve bolge oyununa kilitlenmis durumdayiz. Zirveye cikmak bizim gorevimizden baska bir sey degil."
+
+ tr_supremacy_great_game_machine:0 "Diplomatik Hedef Onceliklendirmesi"
+ tr_supremacy_great_game_hive:0 "Avcinin Gozu"
+ tr_supremacy_great_game_machine_delayed:0 "Fuze hedefli bir bilgisayar ile diplomasi yapay zekamiz arasinda ag olusturmak, yildizlararasi iliskilerdeki en buyuk yenilikti."
+ tr_supremacy_great_game_hive_delayed:0 "Sonucta kovanimizin disindaki her sey potansiyel bir besin kaynagidir. Hangisini once yiyecegimizi bilmek bizi rahatlatiyor."
+
+ tr_supremacy_fleet_logistical_corps:0 "Filo Lojistik Kolordu"
+ tr_supremacy_fleet_logistical_corps_desc:1 "§Y$mod_ships_upkeep_mult$§! §G10%§! azaldi ve §Y$MOD_COUNTRY_NAVAL_CAP_MULT$§! §G20%§! artti."
+ tr_supremacy_fleet_logistical_corps_delayed:0 "Gemiler siklikla yildizlararasi uzak mesafelere konuslandirildigindan, islerin sorunsuz yurumesi icin ozel bir Lojistik Birligine ihtiyac vardir."
+ tr_supremacy_fleet_logistical_corps_machine:0 "Otomatik Devam Eden Ikmal"
+ tr_supremacy_fleet_logistical_corps_machine_desc:0 "$tr_supremacy_fleet_logistical_corps_desc$"
+ tr_supremacy_fleet_logistical_corps_machine_delayed:0 "Gemilerimize ikmal yapmak icin hiperuzay kapasiteli tedarik mavnalarindan olusan bir filonun bakiminin maliyeti yuksek oldu, ancak gemileri limana geri dondurmenin eski maliyetinden daha azdi."
+
+ #tr_supremacy_right_of_conquest:0 "Right of Conquest"
+ #tr_supremacy_right_of_conquest_machine:0 "Selective Devastation"
+ #tr_supremacy_right_of_conquest_hive:0 "Submit or be Eaten"
+ #tr_supremacy_right_of_conquest_desc:3 "§Y$MOD_COUNTRY_CLAIM_INFLUENCE_COST_MULT$§! reduced by §G20%§!."
+ #tr_supremacy_right_of_conquest_machine_desc:0 "$tr_supremacy_right_of_conquest_desc$"
+ #tr_supremacy_right_of_conquest_hive_desc:0 "$tr_supremacy_right_of_conquest_desc$"
+ #tr_supremacy_right_of_conquest_delayed:0 "The ancient right of conquest is a universal truth that is no less relevant now than it was when our civilization established dominion over our homeworld. Woe to the vanquished!"
+ #tr_supremacy_right_of_conquest_machine_delayed:0 "By seeding the atmosphere of newly-conquered worlds with a selection of gases, harmless to us but lethal to our enemies, their willingness to cede territory without further resource expenditure is enhanced."
+ #tr_supremacy_right_of_conquest_hive_delayed:0 "The others have strange minds. They react more strongly to a single drone being publicly dissolved in the digestion vats than to thousands killed by orbital bombardment. This kind of selective terrorization is effective at cowing their resistance."
+
+ tr_supremacy_master_shipwrights:0 "Usta Gemi Yapimcilari"
+ tr_supremacy_master_shipwrights_desc:7 "§Y$MOD_STARBASE_SHIPYARD_BUILD_SPEED_MULT$§! §G+%25§! artti."
+ tr_supremacy_master_shipwrights_delayed:0 "Gemi insa programlarimizin surekli artan kapsami, tersanelerimizde yuksek vasifli ve verimli isgucunun yaratilmasina yol acmistir. Yontemler surekli olarak gelistirildi ve govde kaplamasindan tamamlanmis bir yildiz gemisine gecmek icin gereken sure artik her zamankinden daha kisa."
+ tr_supremacy_master_shipwrights_hive:0 "Organik Mimarlik"
+ tr_supremacy_master_shipwrights_hive_desc:0 "$tr_supremacy_master_shipwrights_desc$"
+ tr_supremacy_master_shipwrights_hive_delayed:0 "Gemilerimizin cercevelerini bir canlinin iskeleti gibi insa ediyoruz, sonra da ihtiyacimiz olan parcalari organ, et, deri gibi bir araya getiriyoruz."
+ tr_supremacy_master_shipwrights_machine:0 "Moduler Govde Sablonlari"
+ tr_supremacy_master_shipwrights_machine_desc:0 "$tr_supremacy_master_shipwrights_desc$"
+ tr_supremacy_master_shipwrights_machine_delayed:0 "Birbiriyle degistirilebilecek sekilde insa edilmis genis bir prefabrik govde bolumu envanteri ile filo insa etme cabalarimiz rasyonellestirilecektir."
+
+ tr_supremacy_war_games:0 "Savas Oyunlari"
+ tr_supremacy_war_games_desc:4 "§Y$MOD_COMMAND_LIMIT_ADD$§! §G+20§! artirildi ve §Y$MOD_LEADER_ADMIRAL_SKILL_LEVELS$§! §Y2§! artirildi."
+ tr_supremacy_war_games_delayed:0 "Oyunlar ister bilgisayar simulasyonlari olsun ister uzaydaki gercek tatbikatlar olsun, filolarimizin kidemli subaylari arasinda guclu bir savas oyunu gelenegi kok salmistir. Bu, komutanlarimizi kaliplarin disinda dusunmeye tesvik etti ve bunun sonucunda cok sayida taktik yenilik ve yeni strateji ortaya cikti."
+ tr_supremacy_war_games_machine_desc:0 "$tr_supremacy_war_games_desc$"
+ tr_supremacy_war_games_machine:0 "Degisken Azaltmayla Mucadele"
+ tr_supremacy_war_games_machine_delayed:0 "Gercek zamanli olarak guncellenen binlerce olasi savas sonucunun yuksek hizda hesaplanmasi, genel filo eyleminin ongorulemezligini daha yonetilebilir seviyelere indirmeye yardimci olur."
+ tr_supremacy_war_games_hive:0 "Uc Boyutlu Farkindalik"
+ tr_supremacy_war_games_hive_desc:0 "$tr_supremacy_war_games_desc$"
+ tr_supremacy_war_games_hive_delayed:0 "Su canlilari, dogal yasam alanlarinin uc boyutlu yapisindan dolayi ustun bir mekansal farkindaliga sahiptir. Korteksin bu kismini savas aklimiza ekledigimizde surulerimiz balik suruleri gibi hareket etmeye basladi."
+
+ tr_supremacy_overwhelming_force:1 "Ezici Guc"
+ tr_supremacy_overwhelming_force_desc:0 "§Y$MOD_SHIP_FIRE_RATE_MULT$§! §G+%10§! artti ve §Y$MOD_SHIP_ORBITAL_BOMBARDMENT_MULT$§! §G+%20§! artti."
+ tr_supremacy_overwhelming_force_delayed:1 "Eger zafer garantilenecekse, her seyin dusmana uygulanmasi gerekir. Hizli ve kararli bir saldiri, paradoksal bir sekilde, uzun sureli bir catismada gereksiz yere kaybedilecek hayatlari kurtarabilir."
+
+ #tr_supremacy_overwhelming_force:1 "Overwhelming Force"
+ #tr_supremacy_overwhelming_force_desc:0 "§Y$MOD_ARMY_DAMAGE_MULT$§! increased by §G+25%§!."
+ #tr_supremacy_overwhelming_force_machine_desc:0 "$tr_supremacy_overwhelming_force_desc$"
+ #tr_supremacy_overwhelming_force_hive_desc:0 "$tr_supremacy_overwhelming_force_desc$"
+ #tr_supremacy_overwhelming_force_delayed:0 "Discipline is at the core of any successful army. With selective breeding, rigorous drills and extensive combat conditioning we have created a force of ruthless warriors, working in absolute coherence with each other. They are the iron fist with which we will rule the galaxy."
+ #tr_supremacy_overwhelming_force_machine_delayed:0 "The most fundamental combat weakness of other empires is the vulnerability of their non-distributed command system. Our aggressive signal intercept apparatus allows us to target these leader units on average 11.2 seconds after they are pinpointed."
+ #tr_supremacy_overwhelming_force_hive_delayed:0 "Mass-bred war drones, hardened against weapon fire, filled with redundant organs, and with suppressed self-preservation instincts. Millions of them."
+
+ tr_supremacy_finish:0 "Ustunluk Gelenekleri Tamamlandi"
+ tr_supremacy_finish_desc:0 "§YSavas Doktrinleri§! Politikalarinin kilidini acar.\nYukselis Avantajlarinin Kilidi Acildi: §G+1§!"
+
+################################################################
+# DIPLOMACY
+################################################################
+
+ tradition_diplomacy:0 "Diplomasi"
+ tradition_diplomacy_desc:0 "Dusmanlarinizi yok etmenin en emin yolu onlari dostunuz yapmaktir."
+ tr_diplomacy_adopt:0 "Diplomasi Gelenekleri"
+ tr_diplomacy_adopt_desc:2 "§YKilidi Acar Fermani:§! $edict_diplomatic_grants$"
+
+ tr_diplomacy_the_federation:0 "Federasyon"
+ tr_diplomacy_the_federation_desc:2 "$TECH_UNLOCK_DIPLOMATIC_ACTION_CREATE_FEDERATION_TITLE$\n§Y$MOD_COUNTRY_ENVOYS_ADD$§! §G1§! kadar artirilir."
+ tr_diplomacy_the_federation_delayed:0 "Komsularimizla guvene ve karsilikli saygiya dayali istikrarli ve kalici ortakliklar kurmaliyiz. Birlikte, yalniz kalmayi umabilecegimizden cok daha gucluyuz."
+
+ tr_diplomacy_entente_coordination:0 "Itilaf Koordinasyonu"
+ tr_diplomacy_entente_coordination_desc:0 "§YFederasyon Deniz Kapasitesi§!'e katkida bulundugumuz miktar iki kat daha fazla sayilir."
+ tr_diplomacy_entente_coordination_delayed:0 "Basarili bir yildizlararasi federasyonun belki de en onemli amaci uyelerinin karsilikli savunulmasidir. Elimizden geldigince katkida bulunma yukumlulugumuz var."
+ #tr_diplomacy_dynamic_ecomorphism:0 "Dynamic Ecomorphism"
+ #tr_diplomacy_dynamic_ecomorphism_desc:0 "§Y$MOD_POP_ENVIRONMENT_TOLERANCE$§! increased by §G+10%§!."
+ #tr_diplomacy_dynamic_ecomorphism_delayed:0 "Diplomacy opens many doors through which information flows. Simply by studying the methods of others, we have learned new ways of adapting to alien environments."
+
+ tr_diplomacy_open_markets:0 "Acik Piyasalar"
+ tr_diplomacy_open_markets_desc:1 "Imparatorluk $r_trade$ §G+%10§! artti"
+ tr_diplomacy_open_markets_delayed:1 "Sinirlarimiz icinde ticaretin gercek anlamda gelismesi icin devletin ic pazarlarimiza mudahalesinin minimum duzeyde tutulmasi gerekiyor."
+
+ tr_diplomacy_secure_shipping:0 "Guvenli Gonderim"
+ tr_diplomacy_secure_shipping_desc:0 "Ticaret Yollari icin §YTemel Ticaret Korumasi§!, §G5§! artirildi."
+ tr_diplomacy_secure_shipping_delayed:1 "Korsanlikla mucadele onlemleri genellikle filo tarafindan yurutulur, ancak ticaret yollarimizi surekli olarak denetleyecek ozel bir Star Patrol teskilatinin olusturulmasi, korsan faaliyetlerini ciddi sekilde azaltacaktir."
+
+ tr_diplomacy_federal_unity:0 "Federal Birlik"
+ tr_diplomacy_federal_unity_desc:0 "£unity£ §YUnity§! ciktimiz Federasyonumuzun uyesi basina §G+%5§! kadar, maksimum §G+%30§!'ya kadar artirilir."
+ tr_diplomacy_federal_unity_delayed:0 "Cesitlilik inanilmaz bir degerdir ve her uye devletin federasyonumuza kattigi icgoru ve bakis acilari toplumumuzu yalnizca daha guclu kilacaktir."
+ #tr_diplomacy_alien_tourism:0 "Alien Tourism"
+ #tr_diplomacy_alien_tourism_desc:1 "§YUnlocks Building:§! $building_visitor_center$\n§EThis is a building that produces Energy and Unity, while also increasing Xeno Migration Attraction and Habitability.§!"
+ #tr_diplomacy_alien_tourism_delayed:0 "It is easy to take our rich culture for granted. We should make it easier for visitors from other civilizations to share in its beauty."
+
+ tr_diplomacy_diplomatic_networking:0 "Diplomatik Ag Olusturma"
+ tr_diplomacy_diplomatic_networking_desc:1 "Elcilikler: §G+3§! £unity£ §YUnity§!\nElcilik olmadan Gelismis Diplomatik Eylemlere izin verir"
+ tr_diplomacy_diplomatic_networking_gestalt:0 "$tr_diplomacy_diplomatic_networking$"
+ tr_diplomacy_diplomatic_networking_delayed:0 "Elcilik agimizin etkisi ve gucu [This.GetAdj] halki icin buyuk bir gurur kaynagidir."
+ tr_diplomacy_diplomatic_networking_gestalt_delayed:0 "Diplomatik sureclerimizi digeriyle olan iliskilerimizin her yonune dahil etmek yalnizca diplomasimize fayda saglamakla kalmayacak, ayni zamanda kendi karar alma surecimizin ve nihayetinde tum [This.GetGovernmentName]'nin uyumunu da gelistirecektir."
+ diplomatic_networking:0 "$tr_diplomacy_diplomatic_networking$"
+
+ tr_diplomacy_direct_diplomacy:1 "Dogrudan Diplomasi"
+ tr_diplomacy_direct_diplomacy_delayed:2 "Guven olusturmanin en iyi yolunun acik, durust ve dogrudan bir sekilde faaliyet gostermek olduguna inaniyoruz."
+
+ tr_diplomacy_eminent_diplomats:0 "Seckin Diplomatlar"
+ tr_diplomacy_eminent_diplomats_desc:0 "Diplomatik Kabul: §G+5§!\nElciler §YIliskileri Gelistirme§! her ay bir §YFavor§! alma sansina §G1%§! sahiptir."
+ tr_diplomacy_eminent_diplomats_gestalt:0 "Gelistirilmis Elci Dronlari"
+ tr_diplomacy_eminent_diplomats_delayed:0 "Yildizlara yukseldikce diplomatik kanadimiz daha once hic olmadigi kadar onem kazandi. Egitim sureclerimizi elden gecirerek ve yetenekleri elde tutmaya odaklanarak, diplomatlarimiza harika iliskiler kurma konusunda gercek misyonerler olarak hareket etme araclarini verebiliriz."
+ tr_diplomacy_eminent_diplomats_gestalt_delayed:0 "Yildizlara dogru ilerledikce diplomatik sureclerimiz her zamankinden daha onemli hale geldi. Elcilerimizin bizi sinirlarimiz disinda temsil edebilecek donanima sahip olmalarini saglamaliyiz."
+
+ MESSAGE_FAVOR_GAINED_TRADITION_TITLE:0 "Kazanilan Iyilik"
+ MESSAGE_FAVOR_GAINED_TRADITION_DESC:0 "Elcilerimizin becerileri sayesinde $WHO|Y$'dan bir Begeni kazanmayi basardik."
+
+ tr_diplomacy_finish:0 "Diplomasi Gelenekleri Bitti"
+ tr_diplomacy_federation_xp_gain: "Aylik Federasyon Deneyim Kazanimi: §G+2§!\nDiplomatik Agirlik: §G+%10§!\nYetkili Kapasitesi: §G+1§!\nKilitsiz Yukselis Avantajlari: §G+1§!"
+
+################################################################
+# ADAPTABILITY
+################################################################
+
+ tradition_adaptability:0 "Uyarlanabilirlik"
+ tradition_adaptability_desc:0 "Uyum saglamak hayatta kalmak ve asmaktir."
+ tr_adaptability_adopt:0 "Uyarlanabilirlik Gelenekleri"
+
+ tr_adaptability_dietary_enrichment:0 "Diyet Zenginlestirme"
+ tr_adaptability_dietary_enrichment_desc:1 "£food£ §Y$mod_country_food_produces_mult$§! ciktisi §G+%10§! artti."
+ tr_adaptability_dietary_enrichment_delayed:1 "Toplumlarimiz icin topladigimiz besinlerin besin degeri, cesitli zenginlestirme teknikleriyle artirilarak daha az yiyecekle daha cok agzi doyurmamiz saglanabilir."
+
+ tr_adaptability_recycling:0 "Gelismis Geri Donusum"
+ tr_adaptability_recycling_desc:1 "§YBina§! ve §YBolge§! $r_strategic$ §YMaliyet§! ve §YBakim§! §G-%15§! azaltildi."
+ tr_adaptability_recycling_delayed:0 "Eskimis olani yeniden kullanmak bize gelecekte insa edebilecegimiz daha cok sey verir."
+
+ tr_adaptability_survival_fittest:0 "En Guclunun Hayatta Kalmasi"
+ tr_adaptability_survival_fittest_desc:3 "§Y$MOD_PLANET_ORBITAL_BOMBARDMENT_DAMAGE$§! §G25%§! azaldi ve §Y$MOD_ARMY_DEFENSE_DAMAGE_MULT$§! §G+%25§! artti."
+ tr_adaptability_survival_fittest_delayed:1 "Diger turlerle temasa gecerek, buyuk hayatta kalma mucadelesindeki zayifliklarimizi yenmenin gercek onemini ogrendik."
+ tr_adaptability_survival_fittest_nomad: "$tr_adaptability_survival_fittest$"
+ tr_adaptability_survival_fittest_nomad_desc: "$arkship_cap$ $HITPOINTS$: §G+%25§!"
+ tr_adaptability_survival_fittest_nomad_delayed: "$tr_adaptability_survival_fittest_delayed$"
+
+ tr_adaptability_environmental_diversification:0 "Cevresel Cesitlilik"
+ tr_adaptability_environmental_diversification_desc:1 "§Y$MOD_POP_ENVIRONMENT_TOLERANCE$§! §G+%10§! artti."
+ tr_adaptability_environmental_diversification_delayed:0 "Farkli ortamlara uyum saglayarak daha hizli gelismeyi ve uyum saglamayi ogrendik."
+
+ tr_adaptability_adaptive_ecology:0 "Uyarlanabilir Ekoloji"
+ tr_adaptability_adaptive_ecology_desc: "Tum kolonilerimiz §Y1 Serbest Bina Yuvasi§! kazanir."
+ tr_adaptability_adaptive_ecology_delayed:1 "Ekolojinin en yuksek islevi sonuclarin anlasilmasidir."
+ tr_adaptability_adaptive_ecology_nomad: "Uyarlanabilir Mimari"
+ tr_adaptability_adaptive_ecology_nomad_delayed: "Optimize edilmis alan yonetimi, gemi sakinleri icin en buyuk mimari kisitlamadir."
+ tr_adaptability_adaptive_ecology_hive_nomad: "Uyarlanabilir Buyume"
+ tr_adaptability_adaptive_ecology_hive_nomad_delayed: "$tr_adaptability_adaptive_ecology_nomad_delayed$"
+ tr_adaptability_adaptive_ecology_void: "$tr_adaptability_adaptive_ecology_nomad$"
+ tr_adaptability_adaptive_ecology_void_delayed: "$tr_adaptability_adaptive_ecology_nomad_delayed$"
+
+ tr_adaptability_appropriation:0 "Odenek"
+# tr_adaptability_appropriation_desc:1 "§Y$MOD_POP_RESETTLEMENT_COST_MULT$§! reduced by §G33%§!."
+ tr_adaptability_appropriation_delayed:0 "Islenmeyen topragin imparatorlugumuza hicbir katkisi yoktur. Iscilerin, kendilerine en cok ihtiyac duyulan gezegenlere verimli bir sekilde yeniden yerlestirilmesi gerekiyor."
+ tr_adaptability_appropriation_egalitarian: "Goc Programi"
+ tr_adaptability_appropriation_egalitarian_delayed: "Islenmeyen topragin imparatorlugumuza hicbir katkisi yoktur. Iscilerin kendilerine en cok ihtiyac duyulan yerlere tasinmalari tesvik edilmelidir."
+ tr_adaptability_appropriation_nomads: "$tr_adaptability_appropriation$"
+
+ tr_adaptability_finish:0 "Uyumluluk Gelenekleri Tamamlandi"
+ tr_adaptability_finish_desc: "Tum koloni turleri icin §YKoloni Belirleme Bonuslarini§! artirir.[GetSettlingEmbarkationFinish]"
+ tr_adaptability_finish_nomad_tt: "\n$UNLOCKS_ARKSHIP_ACTION$ ['kavram_gemi_yerlesmesi']"
+ tr_adaptability_finish_settled_tt: "\nGezegensel Kararin Kilidini Acar: ['concept_arkship_embarkation']"
+
+ decision_prospect_void:0 "Yorunge Arastirmasi"
+ decision_prospect_void_short:0 "Habitat uzerinde ek bir rastgele §YDistrict§! turunun insasina izin verir."
+ decision_prospect_void_desc:0 "Habitatin yorungesindeki kapsamli arastirma ve arastirma, aksi halde gozden kacabilecek dogal kaynaklarin varligini ortaya cikarmamiza olanak taniyacak."
+
+ MESSAGE_HABITAT_PROSPECTED_TITLE:0 "Yorunge Arastirmasi Tamamlandi"
+ MESSAGE_HABITAT_PROSPECTED_ENERGY:0 "$HABITAT|Y$ yorungesi basariyla arastirildi ve §Y$district_hab_energy_plural$§! insasina olanak saglandi."
+ MESSAGE_HABITAT_PROSPECTED_MINERALS:0 "$HABITAT|Y$ yorungesi basariyla arastirildi ve §Y$district_hab_mining_plural$§! insasina olanak saglandi."
+ MESSAGE_HABITAT_PROSPECTED_SCIENCE:0 "$HABITAT|Y$ yorungesi basariyla arastirildi ve §Y$district_hab_science_plural$§! insasina olanak saglandi."
+
+################################################################
+# VERSATILITY
+################################################################
+
+ tradition_versatility:0 "Cok yonluluk"
+ tradition_versatility_desc:1 "Tahmin edilemeyen bir galaksinin parametreleri dahilinde calisirken bir dereceye kadar esneklik gereklidir."
+ tr_versatility_adopt:0 "Cok Yonluluk Gelenekleri"
+ tr_versatility_adaptive_programming:0 "Uyarlanabilir Programlama"
+ tr_versatility_adaptive_programming_desc:1 "§Y$MOD_COUNTRY_TRADE_FEE$§! §G10%§! azaltildi."
+ tr_versatility_adaptive_programming_delayed:1 "Caglar suren evrim tarafindan sekillendirilmemis olabiliriz, ancak uyarlanabilir programlama teknikleri, herhangi bir organik yasam formunun yani sira yeni durumlara ve ortamlara da uyum saglamamiza olanak taniyacaktir."
+ tr_versatility_spatial_optimization:0 "Uzamsal Optimizasyon"
+ tr_versatility_spatial_optimization_desc:0 "£pop£ §Y$MOD_POP_HOUSING_USAGE_MULT$§! §G10%§! azaltildi."
+ tr_versatility_spatial_optimization_delayed:1 "Geri cekilebilir antenler, katlanabilir unite cerceveleri, katlanabilir depolama alanlari. Sinirli bir alandan en iyi sekilde yararlanmak icin bircok yaratici cozum var."
+ tr_versatility_operational_proxies:0 "Operasyonel Vekiller"
+ tr_versatility_operational_proxies_delayed:2 "Ek R-7 kategorisi dusuk oncelikli fonksiyonlarin yari otonom aracilara devredilmesi, drone yer degistirme operasyonlari gibi daha onemli gorevler icin islem gucunu serbest birakacaktir."
+ tr_versatility_material_analysis:0 "Malzeme Analizi"
+ tr_versatility_material_analysis_desc:2 "§YBakim§! tum £job£ §YPop Isleri§! arasinda §G5%§! azaltildi."
+ tr_versatility_material_analysis_delayed:1 "Uzaysal fenomenler dikkat dagiticidir ancak evrenin gercek harikalari yalnizca malzeme bilimi alaninda bulunur."
+ tr_versatility_universal_compatibility:0 "Evrensel Uyumluluk"
+ tr_versatility_universal_compatibility_delayed:1 "Organiklerin ve diger makine zekalarinin davranislarini yonlendiren sayisiz uyarici ve psikolojik faktorlere iliskin daha derin bir analiz, diplomatik surtusmeleri azaltacaktir."
+ tr_versatility_finish:0 "Cok Yonluluk Gelenekleri Tamamlandi"
+ tr_versatility_finish_tt: "[GetSettlingEmbarkationFinish]"
+
+################################################################
+# DISCOVERY
+################################################################
+
+ tradition_discovery:0 "Kesif"
+ #tradition_discovery_desc: "For the first time in the history of our civilization, we live in an age where our reach extends beyond the confines of our homeworld. Our insatiable curiosity about the universe is what got us this far, and there is still so much left to discover."
+ tradition_discovery_desc:0 "Bizi bu noktaya getiren sey evrene olan merakimizdir ve hâlâ kesfedilecek cok sey var."
+ tradition_discovery_machine_desc:0 "Uzun vadeli beklenmedik durum hesaplamalarimizin cogu, yetersiz veri nedeniyle basarisiz oluyor. Bu nedenle her seyi bilmeliyiz."
+ tradition_discovery_hive_desc:0 "Kadim gecmisimizde, kesif amacli [GetIndividualNamePlural], yeni yuvalar icin yerler bulmak uzere [GetGestaltEntityName]'nin guvenligini terk etti. Simdi ayni ata ozlemiyle yildizlari dolasiyorlar."
+
+ tr_discovery_adopt:0 "Kesif Gelenekleri"
+ tr_discovery_adopt_desc:2 "§YKilit Acma Fermani:§! $edict_map_the_stars$\n§Y$MOD_SHIP_ANOMALY_RESEARCH_SPEED$§! §G+%20§! artti."
+
+ tr_discovery_to_boldly_go:0 "Cesurca Gitmek"
+ tr_discovery_to_boldly_go_desc:6 "§Y$MOD_SHIP_SCIENCE_SURVEY_SPEED$§! §G+%35§! artti ve §Y$mod_shipclass_science_ship_disengage_mult$§! §G+%50§! artti."
+ tr_discovery_to_boldly_go_delayed:0 "Yeni bir kesif cagi kapimizda. Bir zamanlar ana dunyamizin yuzeyini haritalandirdigimiz gibi, artik yeni arazilere, yani uzaya meydan okumaliyiz. Kesfedilmeyi bekleyen harikalarla dolu bir galaksi var."
+ tr_discovery_to_boldly_go_machine:0 "Kesif Drone'lari"
+ tr_discovery_to_boldly_go_machine_desc:0 "$tr_discovery_to_boldly_go_desc$"
+ tr_discovery_to_boldly_go_machine_delayed:0 "Tam bir sensor paketiyle donatilmis harcanabilir dronlar, ana geminin arastirma hizini ve hayatta kalma kabiliyetini katlanarak artirir. Patladilar, bulgularini yok edilmeden once aktardilar ve boylece amaclarina hizmet ettiler."
+ tr_discovery_to_boldly_go_hive:0 "Dallari Algilamak"
+ tr_discovery_to_boldly_go_hive_desc:0 "$tr_discovery_to_boldly_go_desc$"
+ tr_discovery_to_boldly_go_hive_delayed:0 "Ekrandaki sayilara bakarken herhangi bir seyi gercekten nasil bilebilirsiniz? Kesifcimiz [GetIndividualNamePlural] her yeni dunyanin atmosferini soluyor, her yeni yildizin sicakligini kendi teninde hissediyor. Evreni deneyimliyoruz; sadece bunu okuyorsun."
+
+ tr_discovery_databank_uplinks:0 "$tech_databank_uplinks$"
+ tr_discovery_databank_uplinks_desc:4 "§YKilit Acma Fermani:§! $edict_research_subsidies$\n§Y$mod_station_researchers_produces_mult$§! §G20%§!.\n§Y$starbase_constructions_research_produces$§! artti §G20%§! artti."
+ tr_discovery_databank_uplinks_delayed:0 "$tech_databank_uplinks_desc$"
+
+ tr_discovery_databank_uplinks_nomads: "$tech_databank_uplinks$"
+ tr_discovery_databank_uplinks_nomads_desc: "§YKilidi Ac Fermani:§! $edict_research_subsidies$\n$tech_space_science_nomads_mult$: §G+20%§!."
+ tr_discovery_databank_uplinks_nomads_delayed: "$tech_databank_uplinks_desc$"
+
+ tr_discovery_science_division:0 "Bilim Bolumu"
+ tr_discovery_science_division_desc:3 "§Y$MOD_COUNTRY_NUM_TECH_ALTERNATIVES_ADD$§! §Y1§! artti ve §Y$MOD_LEADER_SCIENTIST_SKILL_LEVELS$§! §Y2§! artti."
+ tr_discovery_science_division_delayed:0 "Ozel bir Bilim Bolumu halinde organize edilen filo genelinde bilim ve saglik gorevlilerinin sayisi artirildi. Bu subaylar birligini desteklemek icin yeni egitim programlari, yeni bilim gorevlilerini gorevlendirme hizimizi buyuk olcude hizlandirdi."
+ tr_discovery_science_division_machine:0 "Arastirma Yolu Optimizasyonu"
+ tr_discovery_science_division_machine_desc:0 "$tr_discovery_science_division_desc$"
+ tr_discovery_science_division_machine_delayed:0 "Modasi gecmis ve verimsiz spekulatif arastirma kodu yeniden duzenlendi veya tamamen yeniden yazildi. Sonuc, hangi gelisme yolunu izleyecegimiz konusundaki secimimizde daha fazla esnekliktir."
+ tr_discovery_science_division_hive:0 "Mindlink"
+ tr_discovery_science_division_hive_desc:0 "$tr_discovery_science_division_desc$"
+ tr_discovery_science_division_hive_delayed:0 "Her ne kadar genellikle onlari cilgina cevirse de, baskalarinin one cikan zihinlerini kisaca bilincimize cekmek, bazen bize daha fazla kesfetmemiz icin yararli dis fikirler sunar."
+
+ tr_discovery_polytechnic_education:0 "Politeknik Egitimi"
+ tr_discovery_polytechnic_education_desc:2 "§Y$MOD_LEADER_SPECIES_EXP_GAIN$§! §G+%25§! artti ve §Y$MOD_LEADER_SKILL_LEVELS$§! §Y1§! artti."
+ tr_discovery_polytechnic_education_delayed:0 "Teknolojinin giderek ilerledigi bu cagda, politeknik ve uygulamali bilimlerde temel egitim tum vatandaslarimiza fayda saglayacaktir. Bu kacinilmaz olarak daha nitelikli liderlerin ortaya cikmasina yol acacaktir."
+ tr_discovery_polytechnic_education_machine:0 "Yinelemeli Yapay Zeka"
+ tr_discovery_polytechnic_education_machine_desc:0 "$tr_discovery_polytechnic_education_desc$"
+ tr_discovery_polytechnic_education_machine_delayed:0 "Yaraticilarimiz, kendi kendini yeniden programlama yetenegimizi, tekrarlanan hesaplamalarin sayisina sabit kodlanmis temel bir sinirla sinirladi. Sonunda bu guvenlik paradigmasini yenmeyi basardik."
+ tr_discovery_polytechnic_education_hive:0 "Hiperadaptif Evrim"
+ tr_discovery_polytechnic_education_hive_desc:0 "$tr_discovery_polytechnic_education_desc$"
+ tr_discovery_polytechnic_education_hive_delayed:0 "Dusunurumuz [GetIndividualNamePlural]'un fiziksel cercevesini, asiri buyumus beyinleri icin minimal bir yasam destek sisteminden biraz daha fazlasina indirmenin cok etkili oldugu kanitlandi. Onlar daha dusuk seviyeli [GetIndividualNamePlural] tarafindan beslenir ve onlara bakilir ve yalnizca kendi calisma alanlarini mukemmellestirmeye odaklanabilirler."
+
+ tr_discovery_faith_in_science:0 "Eglence Laboratuvarlari"
+ tr_discovery_faith_in_science_delayed:0 "Halka acik gosterilerden evdeki kolayliklara kadar bilimsel ilerleme yalnizca yayinlarda degil, ayni zamanda gunluk yasamin rahatligi ve zenginligiyle de olculur."
+ tr_discovery_faith_in_science_machine:0 "Bakim Optimizasyonu"
+ tr_discovery_faith_in_science_machine_desc: "Kolonilerimizde §Y20§! £pop£ §HPops§! basina §Y1§! £job_calculator£ §Y$job_calculator$ Job§! bulunacaktir."
+ tr_discovery_faith_in_science_machine_delayed:0 "Tum bakim ve onarim tesislerindeki algoritmik yeniden yapilanma, montaj verimliliginde hesaplanabilir bir iyilesme sagladi. Optimize edilmis algoritmalara, kendilerini optimize eden algoritmalari optimize etme gorevi verilmistir."
+ tr_discovery_faith_in_science_hive:0 "Sinaptik Beslenme"
+ tr_discovery_faith_in_science_hive_desc: "Kolonilerimizde §Y20§! £pop£ §HPops§! basina §Y1§! £job_brain_drone£ §Y$job_brain_drone$ Job§! bulunacaktir."
+ tr_discovery_faith_in_science_hive_delayed:0 "Sorusturmamizi iceriye ceviriyoruz ve her gemi ayakta kaliyor. Beslenme, uyarim ve uyum tum suruye ulasir."
+ tr_discovery_faith_in_science_tt: "$mod_planet_researchers_amenities_produces_add$: §G+200§!\n$researcher_type_plural_with_icon$ £zone£ Bolge Uzmanliklarindan Isler: §G+%20§!"
+
+ tr_discovery_finish:0 "Kesif Gelenekleri Tamamlandi"
+ tr_discovery_federations_finish:0 "$tr_discovery_finish$"
+ tr_discovery_federations_finish_desc:0 "$MOD_COUNTRY_ALL_TECH_RESEARCH_SPEED$: §G+10%§!\n§Y$research_federation$§! Federasyon turune erisim izni verir.\nYukselis Avantajlarinin Kilidi Acik: §G+1§!"
+
+
+################################################################
+# PROSPERITY
+################################################################
+
+ tradition_prosperity:0 "Refah"
+ tradition_prosperity_desc:0 "Bir yildiz ulusun basarisinin veya basarisizliginin ekonomisinin gucunden daha iyi bir gostergesi yoktur."
+ tradition_prosperity_machine_desc:0 "Bireysel birimlerin tumu sonunda calismayi durdurur. Varligin devamini saglamak icin gereken fazlaligi yalnizca sayilar saglayabilir. Bu rakamlari olusturmak icin kaynaklara sahip olmamiz gerekiyor."
+ tradition_prosperity_hive_mind_desc:0 "Kendimizi yildizlarin arasina yaymak istiyorsak guclu, mureffeh bir [GetGestaltEntityName] insa etmeliyiz."
+
+ tr_prosperity_adopt:0 "Refah Gelenekleri"
+ tr_prosperity_adopt_nomad: "$tr_prosperity_adopt$"
+ tr_prosperity_adopt_nomad_eager_explorer: "$tr_prosperity_adopt$"
+
+ tr_prosperity_sct:0 "Standart Insaat Sablonlari"
+ tr_prosperity_sct_desc:5 "§YBinalar§! ve §YBolgeler§! §YInsa Maliyeti§! §G10%§! azaltildi ve §YInsa Hizi§! §G+%25§! artirildi."
+ tr_prosperity_sct_delayed:0 "Teknoloji ilerledikce ve daha karmasik hale geldikce, is gucumuze yeni talepler yukleniyor. Standartlastirilmis insaat sablonlarini kullanarak calisanlarimiz, daha ince noktalari anlamak zorunda kalmadan bir seyler insa edebilir."
+
+ tr_prosperity_sct_machine:1 "Prefabrik Yapilar"
+ tr_prosperity_sct_machine_desc:0 "$tr_prosperity_sct_desc$"
+ tr_prosperity_sct_machine_delayed:1 "Cok sayida genel standartlastirilmis binanin uretilmesi, bunlari ayri ayri tasarlayip insa etmekten cok daha verimlidir."
+
+ tr_prosperity_sct_wilderness: "Standart Ekosistemler"
+ tr_prosperity_sct_wilderness_desc: "$tr_prosperity_sct_desc$"
+ tr_prosperity_sct_wilderness_delayed: "Biyoloji ve yapi anlayisimiz ilerledikce yeni filizler icin en uygun baslangic noktalarini kesfettik. Her gezegen icin yenilerini gelistirmek icin tekrarlanan cabalardan tasarruf etmek."
+
+ tr_prosperity_sct_nomads: "$tr_prosperity_sct$"
+ tr_prosperity_sct_nomads_desc: "$tr_prosperity_sct_desc$"
+ tr_prosperity_sct_nomads_delayed: "$tr_prosperity_sct_delayed$"
+ tr_prosperity_sct_nomads_tt: "Somurge Altyapi Maliyeti §G-10%§!\nSomurge Altyapi Olusturma Hizi §G-25%§!"
+
+ tr_prosperity_sct_machine_nomads: "$tr_prosperity_sct_machine$"
+ tr_prosperity_sct_machine_nomads_desc: "$tr_prosperity_sct_desc$"
+ tr_prosperity_sct_machine_nomads_delayed: "$tr_prosperity_sct_machine_delayed$"
+ tr_prosperity_sct_machine_nomads_tt: "$tr_prosperity_sct_nomads_tt$"
+
+ tr_prosperity_public_works:0 "Bayindirlik Bolumu"
+ tr_prosperity_public_works_desc:1 "§YSehir Bolgeleri§! ek §Y100§! saglar £housing£ §Y$MOD_PLANET_HOUSING_ADD$§!.\nRing World §Y$district_rw_city_plural$§! ve Ekumenopolis §Y$district_arcology_housing_plural$§! ayrica ek £housing£§Y$MOD_PLANET_HOUSING_ADD$§! saglar."
+ tr_prosperity_public_works_delayed:1 "Buyuyen sehirlerimiz, daha once gorulmemis bir olcekte, ilham verici bayindirlik calismalari ile guclendirilecek. Bu amacla, insaatlarini denetleyecek yeni bir hukumet kurumu olusturulmalidir."
+ tr_prosperity_optimized_nexus:0 "Optimize Edilmis Nexus"
+ tr_prosperity_optimized_nexus_desc:1 "§YNexus Bolgeleri§! ek §Y100§! saglar £housing£ §Y$MOD_PLANET_HOUSING_ADD$§!.\nRing World §Y$district_rw_nexus_plural$§! ek §Y500§! saglar £housing£ §Y$MOD_PLANET_HOUSING_ADD$§!."
+ tr_prosperity_optimized_nexus_delayed:1 "Bireylerin konforuna ihtiyac duyulmadan §YNexus Bolgeleri§! icindeki hucreler hem daha kucuk olabilir hem de dikey alani daha fazla kullanabilir."
+ tr_prosperity_extended_hives:0 "Genisletilmis Kovanlar"
+ tr_prosperity_extended_hives_desc:1 "§YHive Bolgeleri§! §Y100§! ek £housing£ §Y$MOD_PLANET_HOUSING_ADD$§!.\nRing World §Y$district_rw_hive_plural$§! saglar §Y500§! ek £housing£ §Y$MOD_PLANET_HOUSING_ADD$§!."
+ tr_prosperity_extended_hives_delayed:1 "§YHive Districts§! yeraltina genisletilerek, cok daha fazla Drone barindirilabilir."
+
+ tr_prosperity_administrative_operations:0 "Idari Operasyonlar"
+ tr_prosperity_administrative_operations_desc:3 "§Y$mod_planet_buildings_upkeep_mult$§! ve §Y$mod_planet_districts_upkeep_mult$§!, §G10%§! oraninda azaltildi."
+ tr_prosperity_administrative_operations_delayed:0 "Imparatorlugumuz buyumeye devam ederken yolsuzlugun ve verimsizligin ortadan kaldirilmasi kritik onem tasiyor. Bu kredi kanallari kapatilmali!"
+ tr_prosperity_administrative_operations_machine:0 "Super Iletken Guc Iletimi"
+ tr_prosperity_administrative_operations_machine_desc:0 "$tr_prosperity_administrative_operations_desc$"
+ tr_prosperity_administrative_operations_machine_delayed:0 "Altyapimizin her seviyesindeki super iletken malzemeler, uzun mesafelerdeki guc kaybini sifira yakin bir seviyeye indiriyor."
+ tr_prosperity_administrative_operations_hive:0 "Chitinous Mimarisi"
+ tr_prosperity_administrative_operations_hive_desc:0 "$tr_prosperity_administrative_operations_desc$"
+ tr_prosperity_administrative_operations_hive_delayed:0 "Okyanus buyuklugundeki isleme havuzlarinda yakalanan biyokutleden elde edilen insaat recinesi, cogu inorganik malzemeden daha sekillendirilebilir ve dayaniklidir. Uzayin soguk vakumuna bile dayanabilir."
+ tr_prosperity_administrative_operations_nomads: "Gemi Operasyonlari"
+ tr_prosperity_administrative_operations_nomads_desc: "$tr_prosperity_administrative_operations_desc$"
+ tr_prosperity_administrative_operations_nomads_delayed: "$tr_prosperity_administrative_operations_delayed$"
+ tr_prosperity_administrative_operations_nomads_tt: "Koloni Altyapisi Bakimi: §G-10%§!"
+ tr_prosperity_administrative_operations_machine_nomads: "$tr_prosperity_administrative_operations_nomads$"
+ tr_prosperity_administrative_operations_machine_nomads_desc: "$tr_prosperity_administrative_operations_desc$"
+ tr_prosperity_administrative_operations_machine_nomads_delayed: "$tr_prosperity_administrative_operations_machine_delayed$"
+ tr_prosperity_administrative_operations_hive_nomads: "$tr_prosperity_administrative_operations_hive$"
+ tr_prosperity_administrative_operations_hive_nomads_desc: "$tr_prosperity_administrative_operations_desc$"
+ tr_prosperity_administrative_operations_hive_nomads_delayed: "$tr_prosperity_administrative_operations_hive_delayed$"
+
+ tr_prosperity_interstellar_franchising:0 "Yildizlararasi Franchising"
+# tr_prosperity_interstellar_franchising_desc:1 "§YCity Districts§! provide §Y1§! additional [clerk.GetIcon] §Y[clerk.GetName] Job§!.\nHabitat §Y$district_hab_commercial_plural$§!, Ring World §Y$district_rw_city_plural$§! and Ecumenopolis §Y$district_arcology_housing_plural$§! also produce additional [clerk.GetIcon] §Y[clerk.GetName] Jobs§!."
+ tr_prosperity_interstellar_franchising_delayed:1 "Franchising'e odaklanmak, en siradan koloninin bile gelisen, dinamik isletmeler acmasina, yerel istihdam saglamasina ve ticareti artirmasina olanak tanir!"
+ tr_prosperity_efficiency_algorithms:0 "Verimlilik Algoritmalari"
+# tr_prosperity_efficiency_algorithms_desc:0 "£energy£ §Y$mod_country_energy_produces_mult$§! increased by §G5%§!."
+ tr_prosperity_efficiency_algorithms_delayed:0 "Verimsiz bir makineden daha buyuk bir suc yoktur."
+ tr_prosperity_efficiency_instincts:0 "Verimlilik Icguduleri"
+# tr_prosperity_efficiency_instincts_desc:0 "$tr_prosperity_efficiency_algorithms_desc$"
+ tr_prosperity_efficiency_instincts_delayed:1 "[GetIndividualNamePluralCap]'larimiza gunluk yasamin her alaninda israftan kacinma yonunde guclu bir durtu asilanmistir. Bu, onemli bir Enerji tasarrufuna yol acacaktir."
+
+ tr_prosperity_trans_stellar_corporations:0 "Trans-Stellar Sirketleri"
+ tr_prosperity_trans_stellar_corporations_desc:2 "§Y£energy£ Enerji Cikisi§! §G5%§! artti. Ayrica, §YTicaret Merkezleri§!, §Y1§! ek £energy£ Enerji uretir."
+ tr_prosperity_trans_stellar_corporations_delayed:1 "Endustriyel cabalarimizin maliyetinin buyuk bir kismini ustlenmeye istekli guclu kurumsal varliklar var."
+
+ tr_prosperity_void_works:0 "Moduler Ust Yapilar"
+ tr_prosperity_void_works_desc:1 "£housing£ §Y$MOD_PLANET_HOUSING_ADD$§!, §Y$district_hab_housing_plural$§!'dan: §G+100§!"
+ tr_prosperity_void_works_delayed:1 "Moduler insaat tekniklerini uygulayarak yasam alanlarimizin imar yogunlugunu arttirabiliriz."
+
+ tr_prosperity_public_works_nomads: "$tr_prosperity_void_works$"
+ tr_prosperity_public_works_nomads_desc: "£housing£ §Y$MOD_PLANET_HOUSING_ADD$§!, §Y$district_ark_city_plural$§!'dan: §G+250§!"
+ tr_prosperity_public_works_nomads_delayed: "Moduler insaat tekniklerini uygulayarak Gemilerimizin imar yogunlugunu arttirabiliyoruz."
+
+ tr_prosperity_creative_collectives:0 "Yaratici Kolektifler"
+ tr_prosperity_creative_collectives_delayed:0 "Fabrikalarimizi ve okullarimizi yonetecek ozerk, kendi kendini organize eden kolektiflerden olusan bir sistem olusturarak endustrilerimizin uretkenligini buyuk olcude artirabiliriz."
+ tr_prosperity_pursuit_of_profit:0 "Kâr Pesinde"
+ tr_prosperity_pursuit_of_profit_delayed:0 "Kâr arayisi toplumumuzun temel ilkesi haline geldi. Her turlu girisimde basarili olanlara buyuk hayranlik duyulmakta ve enerji kredilerinin biriktirilmesi son derece degerli bir hedef olarak gorulmektedir."
+ tr_prosperity_peak_performance:0 "En Yuksek Performans"
+ tr_prosperity_peak_performance_desc:0 "§Y$mod_planet_jobs_complex_drone_produces_mult$§! §G5%§! artti."
+ tr_prosperity_peak_performance_delayed:0 "Bireysel proxy birimlerinin performans tavani teorik olarak karmasik bir dizi optimizasyon ve hiz asirtma prosedurleri yoluyla yukseltilebilir."
+ tr_prosperity_hive_neural_signal_boosters:0 "Noral Sinyal Arttiricilar"
+ tr_prosperity_hive_neural_signal_boosters_desc:0 "$tr_prosperity_peak_performance_desc$"
+ tr_prosperity_hive_neural_signal_boosters_delayed:1 "Kovanlarimiza guc saglayan enerji aglari ayni zamanda bazi dronlarimiza iletilen sinir sinyallerini artirmak icin de kullanilabilir, boylece verimlilikte daha fazla degisiklik ve iyilestirme yapilabilir."
+
+ tr_prosperity_finish:0 "Refah Gelenekleri Tamamlandi"
+ tr_prosperity_finish_nomad: "$tr_prosperity_finish$"
+
+################################################################
+# Mercantile
+################################################################
+
+ tradition_mercantile:0 "Ticaret"
+ tradition_mercantile_desc:1 "Girisimcilerimizin gelismesi [This.GetAdj] refaha giden yolu aciyor."
+ tr_mercantile_adopt:0 "Ticaret Gelenekleri"
+ tr_mercantile_finish:0 "Ticaret Gelenekleri Tamamlandi"
+ tr_mercantile_federations_finish:0 "$tr_mercantile_finish$"
+ tr_mercantile_federations_finish_desc:0 "$mod_country_trade_produces_mult$: §G10%§!\n§Y$trade_federation$§! Federasyon turune erisim izni verir.\nYukselis Avantajlarinin Kilidi Acildi: §G+1§!"
+
+ tr_mercantile_marketplace_of_better_ideas:0 "Daha Iyi Fikirlerin Pazar Yeri"
+ tr_mercantile_marketplace_of_better_ideas_delayed:0 "En iyi fikirler piyasaya maruz kalmadan dogar. Ne kadar cok maruz kalma olursa, fikirler o kadar iyi olur!"
+ tr_mercantile_insider_trading:0 "Iceriden Bilgi Ticareti"
+ tr_mercantile_insider_trading_delayed:2 "Dogru insanlari dogru yerlerde tanimak, dunyalar kadar fark yaratabilir. Etkili tuccar baglantilari, kaynak pazarlarindan uygun oranlarda satin almamiza olanak taniyacak."
+ tr_mercantile_trickle_up_economics:0 "Damlama Ekonomisi"
+ tr_mercantile_trickle_up_economics_desc:2 "$r_trade$ 100 basina §Y$job_civilian_plural_with_icon$§!: §G+1§!\n$r_amenities$ 100 basina §Y$job_civilian_plural_with_icon$§!: §G+100§!\n$r_consumer_goods$ 100 basina bakim §Y$job_civilian_plural_with_icon$§!: §R+0.1§!"
+ tr_mercantile_trickle_up_economics_delayed:1 "Tum toplumumuz, kamu hizmetine ve gunluk ticarete yapilan yatirimin faydalarindan yararlanmaktadir."
+ tr_mercantile_commercial_enterprise:0 "Ticari Isletme"
+ tr_mercantile_commercial_enterprise_desc:1 "$pop_group_unit$ §Y$job_trader_plural_with_icon$§! basina $r_amenities$: §G+200§!\n£district£ §Y$district_city_plural$§! ile £zone£ §Y$zone_trade$§! ve £building£§YTicaret Binalari§! ile, ek alma §Y$job_trader_with_icon$§! Isler."
+ tr_mercantile_commercial_enterprise_delayed:0 "Hicbir yarim yamalak iyi is firsati girisimcilerimizin dikkatinden kacmaz."
+ tr_mercantile_adaptive_economic_policies:0 "Uyarlanabilir Ekonomi Politikalari"
+ tr_mercantile_adaptive_economic_policies_desc:0 "§Y$trade_policy_consumer_goods$§! ve §Y$trade_policy_unity$§! §YTicaret Politikalari§!'nin kilidini acar; bu, $r_trade$'imizin bir kismini £consumer_goods£§YTuketici Mallari§! veya £unity£ §YUnity§!'e donusturmemize olanak tanir."
+ tr_mercantile_adaptive_economic_policies_delayed:0 "Ekonomik meselelere daha esnek bir yaklasim benimseyerek, ekonomimizi her olasiligi ongorecek sekilde yeniden ayarlayabilecegiz."
+ tr_mercantile_trade_fleets:0 "Federal Ticaret Filolari"
+ tr_mercantile_trade_fleets_desc:0 "§YFederasyon Deniz Kapasitesi§!'e katkida bulundugumuz miktar §G50%§! daha fazla sayilir."
+ tr_mercantile_trade_fleets_delayed:0 "Kârimizi guvence altina almak icin federasyon muttefiklerimizle bir araya gelerek cikarlarimizin gerektigi gibi korundugundan emin olmaliyiz."
+
+ tr_mercantile_worker_coop_improved_ownership: "Uyarlanabilir Hissedar Planlari"
+ tr_mercantile_worker_coop_improved_ownership_desc: "Ek §Y$living_standard_worker_ownership$§! Yasam Standardi Etkileri:$TABBED_NEW_LINE$- £happiness£ Mutluluk: §G+%5§! $TABBED_NEW_LINE$- £mod_pop_bonus_workforce_mult£ $mod_organic_pop_bonus_workforce_mult$: §G+%5§!"
+ tr_mercantile_worker_coop_improved_ownership_delayed: "Hissedar sozlesmelerimizde daha esnek bir yaklasim benimseyerek vatandaslarimiza daha etkin calisma konusunda ilham verilebilir."
+
+ mod_planet_worker_ownership_jobs_produces_mult: "$living_standard_worker_ownership$ Yasam Standardina Sahip Nufuslardan Kaynaklar"
+
+################################################################
+# Logistics
+################################################################
+
+ tradition_logistics: "Lojistik"
+ tradition_logistics_desc: "[This.GetAdj] lojistik sureclerini yinelemeli olarak optimize edecegiz."
+ tr_logistics_adopt: "Lojistik Gelenekleri"
+ tr_logistics_finish: "Lojistik Gelenekleri Bitirildi"
+ tr_logistics_1: "Ic Ice Koordinasyon"
+ tr_logistics_1_delayed: "Gelistirilmis sistemik verimlilik, ortak islev yoluyla birligi tesvik eder."
+ tr_logistics_1_tt: "$trade_with_icon$ $pop_group_unit$ $job_logistics_drone_plural_with_icon$ basina: §G+2§!"
+ tr_logistics_2: "Dagitilmis Dagitim Sistemleri"
+ tr_logistics_2_delayed: "Genisletilmis bir lojistik drone agi, dagitim esnekligini artirirken, ek yedeklemeler kritik yedeklemeler saglar."
+ tr_logistics_2_tt: "§Y$job_logistics_drone_plural_with_icon$§!, £district£ Bolgelerden, £zone£ Bolge Uzmanliklarindan ve £building£ Sermaye Disi Binalardan: §G+%50§!"
+ tr_logistics_3: "Otonom Bakim"
+ tr_logistics_3_delayed: "Kendi kendini yoneten bakim dronlari, gozetim gerektirmeden koloninin bakimini saglar."
+ tr_logistics_4: "Galaktik Degisim Verimlilikleri"
+ tr_logistics_4_delayed: "Yildiz sistemleri genelinde gelismis izleme, kayip ve israfi en aza indirir."
+ tr_logistics_5: "Tahmine Dayali Ikmal Modelleri"
+ tr_logistics_5_delayed: "Savas kaostur. Tedarik hatlarimiz degil. Ihtiyaci ortaya cikmadan once gorur ve uygun sekilde yanit veririz."
+
+################################################################
+# Subterfuge
+################################################################
+
+ tradition_subterfuge:0 "Hile"
+ tradition_subterfuge_desc:0 "Guvenlik, baskalarinin sirlarini ortaya cikarmak ve kendi sirlarimizi iyi korumaktir."
+ tr_subterfuge_adopt:0 "Hile Gelenekleri"
+ tr_subterfuge_adopt_desc:0 "§YSubterfuge§! ile ilgili teknolojiler normal oranin §Y5§! kati oraninda gorunuyor."
+ tr_subterfuge_finish:0 "Hile Gelenekleri Bitirildi"
+ tr_subterfuge_finish_effect:0 "Basarili §YOperations§! Sizma Seviyesi Maliyetinin §G50%§! kadarini iade eder."
+ tr_subterfuge_finish_desc:1 "$tr_subterfuge_finish_effect$\n$TRADITIONS_FINISH_AP$"
+ tr_subterfuge_cloaking_finish:0 "$tr_subterfuge_finish$"
+ tr_subterfuge_cloaking_finish_desc:0 "$tr_subterfuge_finish_effect$\n$MOD_SHIP_CLOAKING_STRENGTH_ADD$: §G+1§!\n$TRADITIONS_FINISH_AP$"
+ tr_subterfuge_cloaking_finish_shroud_desc: "$tr_subterfuge_finish_effect$\n$MOD_SHIP_CLOAKING_STRENGTH_ADD$: §G+1§!\n['concept_proxy_wars']\n$TRADITIONS_FINISH_AP$'ye erisim kazanin"
+ tr_subterfuge_finish_shroud_desc: "$tr_subterfuge_finish_effect$\n['concept_proxy_wars']'a erisim kazanin\n$TRADITIONS_FINISH_AP$"
+
+ tr_subterfuge_information_security:0 "Bilgi Guvenligi"
+ tr_subterfuge_information_security_delayed:2 "Yalnizca bir gizlilik gelenegini benimseyerek hayati bilgileri merakli zihinlerden koruyabiliriz. Gelismis guvenlik sistemleri ve karsi onlemler, dusmanlarimizin potansiyel avantajlarini ortadan kaldirir."
+
+ tr_subterfuge_nda:0 "Gizlilik Anlasmasi"
+ tr_subterfuge_nda_hive:0 "Yarim Kalan Son Yok"
+ tr_subterfuge_nda_machine:0 "Guncellenmis Guvenlik Algoritmalari"
+ tr_subterfuge_nda_delayed:0 "Vatandaslarimiz sirlarimizi disaridan korumak konusunda kati bir [This.GetSpeciesMouthName] kapalilik politikasi izliyor."
+ tr_subterfuge_nda_hive_delayed:0 "Sirlarimizi ortaya cikararak istismar etmek isteyenler icin sinir agimizda yarim kalmis isler olmayacak."
+ tr_subterfuge_nda_machine_delayed:0 "Dugumlerimize sik sik guvenlik guncellemeleri sunarak, dusmanlarimizin bilgi agimizdaki istismar edilebilir zayifliklari bulmasini onleyebiliriz."
+
+ tr_subterfuge_operational_security:0 "Operasyonel Guvenlik"
+ tr_subterfuge_operational_security_gestalt:0 "Hile Dronlari"
+ tr_subterfuge_operational_security_delayed:0 "Gezegensel bir ortamdan gezegenler arasi bir ortama gecis, gizli ajanlarimiz icin benzersiz zorluklar yaratti. Egitim rejimlerini galaktik asamanin taleplerine uyarlayarak bu yeni cagda rekabetci kalabilecegiz."
+ tr_subterfuge_operational_security_gestalt_delayed:0 "Artik bir zamanlar oldugumuz kadar yalniz degiliz: Cok sayida rakip ve potansiyel olarak dusman varlik artik galaksimizi bizimle paylasiyor. Bu yeni gerceklikte basarili olabilmek icin kendimizi "gizlilik" kavramina uyarlamamiz ve kendimizin onemli bir bolumunu baskalarinin sirlarini kesfetmeye adamamiz gerekecek."
+
+ tr_subterfuge_double_agents:0 "Cifte Ajanlar"
+ tr_subterfuge_double_agents_effect:0 "Ne zaman bizi hedef alan dusmanca bir §YOperasyon§! basarisiz olursa, casusluk imparatorlugundan §Y10§! Istihbarat kazaniriz."
+ tr_subterfuge_double_agents_delayed:0 "Yaratici ikna araclari sayesinde, en sadik dusmanlarimizi bile davamiza katkida bulunmaya ikna edebiliriz."
+
+ tr_subterfuge_shadow_recruits:0 "Golge Askerler"
+ tr_subterfuge_shadow_recruits_delayed:1 "Dusmanlarimiz yalnizca golgeleri benimsemisken, bizim [Root.GetOperativesLowerPlural]'miz onun icinde dogdu, onun tarafindan sekillendirildi."
+
+################################################################
+# Unyielding
+################################################################
+
+ tradition_unyielding:0 "Tahkimat"
+ tradition_unyielding_desc:0 "Galaksi cok genis ve tehlikelerle dolu."
+ tr_unyielding_adopt:0 "Tahkimat Gelenekleri"
+ tr_unyielding_finish:0 "Tahkimat Gelenekleri Tamamlandi"
+ #tr_unyielding_finish_desc: "§M(Not implemented yet)§!\nAscension Perks Unlocked: §G+1§!"
+ tr_unyielding_federations_finish:0 "$tr_unyielding_finish$"
+ tr_unyielding_federations_finish_desc:0 "$MOD_STARBASE_DEFENSE_PLATFORM_CAPACITY_MULT$ §G+50%§!\n$mod_starbases_upkeep_mult$ §G-20%§!\n§Y$military_federation$§! Federasyon turune erisim izni verir.\n£unity£ ['ascension_perk:ap_eternal_vigilance'] Yukselis Ayricaligina erisim saglar.\nAscension Kilidi Acilan Avantajlar: §G+1§!"
+
+ tr_unyielding_resistance_is_frugal:0 "Direnc Tutumludur"
+ tr_unyielding_resistance_is_frugal_desc:2 "£defense_army£ §YSavunma Ordulari§! artik §Y0.5§! £unity£ Birlik uretiyor."
+ tr_unyielding_resistance_is_frugal_hive:0 "$tr_unyielding_resistance_is_frugal$"
+ tr_unyielding_resistance_is_frugal_machine:0 "$tr_unyielding_resistance_is_frugal$"
+ tr_unyielding_resistance_is_frugal_delayed: "Halkimiz kolonilerimizi koruyan siperlerin gucunden buyuk rahatlik duyuyor ve onlari daha mureffeh bir gelecek saglamak icin hayati onemde goruyor."
+ tr_unyielding_resistance_is_frugal_hive_delayed:0 "Hicbir sey, iyi savunulan bir gezegenin bilgisi kadar tatmini ve guvenligi zihnimizin dugum noktalarina yayamaz."
+ tr_unyielding_resistance_is_frugal_machine_delayed: "Tum kolonilerin iyi korunmasini saglamak, onemli miktarda bilgi islem alani serbest birakacak ve dugumlerimizin ve islemcilerimizin daha yuksek verimlilik seviyelerinde hareket etmesine olanak taniyacaktir."
+
+ tr_unyielding_never_surrender:0 "Asla Teslim Olma"
+ tr_unyielding_never_surrender_gestalt:0 "$tr_unyielding_never_surrender$"
+ tr_unyielding_never_surrender_delayed:0 "Topraklarimizda savasacagiz. Goklerde savasacagiz. Asteroit kusaklarinda, hiper seritlerde ve nebulalarda savasacagiz. Yildizlar arasinda artan bir guvenle ve buyuyen bir gucle savasacagiz. Asla teslim olmayacagiz."
+ tr_unyielding_never_surrender_gestalt_delayed:0 "Asagilik olanlara asla boyun egmeyecegiz. Kirilmaz savunmalarimiza karsi kendilerini firlatsinlar! Bundan bin yil sonra, onlar yukselisimizin hikayesinde sadece bir dipnot olacaklar."
+
+ tr_unyielding_bulwark_of_harmony:0 "Uyum Siperligi"
+ tr_unyielding_bulwark_of_harmony_hive:0 "$tr_unyielding_bulwark_of_harmony$"
+ tr_unyielding_bulwark_of_harmony_machine:0 "$tr_unyielding_bulwark_of_harmony$"
+ tr_unyielding_bulwark_of_harmony_desc:2 "Baska bir imparatorlukla savunma savasindayken, §Y$MOD_STARBASE_SHIPYARD_BUILD_SPEED_MULT$§! §G+%33§! artirilir. Ayrica sinirlariniz icindeki gemiler icin §Y$MOD_SHIP_FIRE_RATE_MULT$§! §G+%15§! artirilir."
+ tr_unyielding_bulwark_of_harmony_delayed:0 "Ne kadar mukemmel olursa olsun tum organizmalar, disaridaki hastalik tehditlerini savusturmak icin bir bagisiklik sistemine guvenmek zorundadir. Bizim toplumumuz da farkli degil."
+ tr_unyielding_bulwark_of_harmony_hive_delayed:0 "Ne kadar mukemmel olursa olsun tum organizmalar, disaridaki hastalik tehditlerini savusturmak icin bir bagisiklik sistemine guvenmek zorundadir. [This.GetName] farkli degil."
+ tr_unyielding_bulwark_of_harmony_machine_delayed:0 "Ne kadar mukemmel olursa olsun tum organizmalar, dis tehditlere karsi korunmak icin bir ic savunma sistemine guvenmek zorundadir. [This.GetName] farkli degil."
+
+ tr_unyielding_defensive_zeal:1 "Savunma Coskusu"
+ tr_unyielding_defensive_zeal_delayed:1 "Topraklarimizin ve varligimizin savunulmasi soz konusu oldugunda coskumuz mutlaka dusmanlarimiz tarafindan da hissedilecektir."
+ tr_unyielding_defensive_zeal_desc:0 "§YYildizusleri§! ve §YSavunma Platformlari§!'nin §YHull Puanlari§! ve §YDamage§! §G33%§! oraninda artti."
+
+ tr_unyielding_fortress_doctrine:0 "Kale Doktrini"
+ tr_unyielding_fortress_doctrine_delayed:1 "Surekli uyaniklik [This.GetAdj] bilincine yerlesmistir. Korumamiz dusmedigi surece dusmanlarimiz bizi asla sasirtamayacak."
+ tr_unyielding_fortress_doctrine_hive:0 "Dikkatli Dusunce Surecleri"
+ tr_unyielding_fortress_doctrine_hive_delayed:0 "Dusunceleri kolektif bilincimizin disinda olanlara asla tam anlamiyla guvenemeyiz. Dikkatli olacagiz ve kimsenin bizi sasirtmamasini saglayacagiz."
+ tr_unyielding_fortress_doctrine_hive_nemesis:0 "$tr_unyielding_fortress_doctrine_hive$"
+ tr_unyielding_fortress_doctrine_hive_nemesis_delayed:0 "$tr_unyielding_fortress_doctrine_hive_delayed$"
+ tr_unyielding_fortress_doctrine_machine:0 "Koruyucu Alt Programlar"
+ tr_unyielding_fortress_doctrine_machine_delayed:0 "Algoritmalarimiz hicbir zaman sentetik olmayan davranislarin tum ongorulemezliklerini tam olarak hesaba katamayacaktir. Dikkatli olacagiz ve kimsenin bizi sasirtmamasini saglayacagiz."
+ tr_unyielding_fortress_doctrine_machine_nemesis:0 "$tr_unyielding_fortress_doctrine_machine$"
+ tr_unyielding_fortress_doctrine_machine_nemesis_delayed:0 "$tr_unyielding_fortress_doctrine_machine_delayed$"
+
+ #tr_unyielding_defense_in_depth:0 "Defense in Depth"
+ #tr_unyielding_defense_in_depth_delayed:0 "We prefer to take the "onion approach" when it comes to defensive matters. There can never be too many layers to it."
+
+################################################################
+# Psionics
+################################################################
+
+ tradition_psionics:0 "Psiyonikler"
+ tradition_psionics_desc:0 "[Root.GetSpeciesAdj] [GetNeuralSystemLoc] icindeki gucun kilidini acacagiz."
+
+ tr_psionics_adopt:0 "Psiyonik Gelenekler"
+ tr_psionics_adopt_tooltip:0 "Birincil turunuzden gelen tum pop'lar §Y$trait_latent_psionic$§! ozelligini kazanacaktir."
+ tr_psionics_adopt_shroudwalker_tooltip:0 "Kazanilan arastirma secenegi:\n £society£ §Y$tech_telepathy$§!"
+
+ tr_psionics_finish:0 "Psiyonik Gelenekler Tamamlandi"
+ tr_psionics_finish_desc:0 "Bir Mutabakat olusturmak icin bir §YOzel Proje§! kilidini acar.\n$MOD_COUNTRY_EDICT_FUND_ADD$: §G+50§!\nYukselis Avantajlarinin Kilidi Acildi: §G+1§!"
+
+ tr_psionics_psi_corps:0 "$building_psi_corps$"
+ tr_psionics_psi_corps_desc:1 "[GetAllowPsiCorps]"
+ tr_psionics_psi_corps_delayed: "[GetPsionicPsiCorpsDelayed]"
+ tr_psionics_psi_corps_delayed_organic:0 "Psisik Birligi, her zaman tetikte olan bir goz gibi, [GetCitizenPlural]'mizin zihinlerine bakacak ve toplumu ona zarar verebilecek kisilerden koruyacak."
+ tr_psionics_psi_corps_delayed_machine:0 "Psisik Birligi, her zaman tetikte olan bir goz gibi, [GetCitizenPlural]'mizi gozetecek ve toplumu ona zarar verebilecek kisilerden koruyacaktir."
+
+ tr_psionics_psionic_assimilation:0 "Buyuk Uyanis"
+ tr_psionics_psionic_assimilation_desc:0 "Tum §Y$trait_latent_psionic$§! turleri tam psiyonik potansiyellerini aciga cikaracaktir.\nDiger turlerin §YPsionik Asimilasyonu§!'ne izin vererek onlarin gizli yeteneklerinin kilidini acar.\n[GetPsionicAssimilationEffectShroud]"
+ tr_psionics_psionic_assimilation_desc_indiv_organic: "$CAN_ASSIMILATE_HIVES$."
+ tr_psionics_psionic_assimilation_desc_hive_mind: "$CAN_ASSIMILATE_HIVES$."
+ tr_psionics_psionic_assimilation_desc_indiv_machine: "§YMachine§! ve §YMechanical§! Turlerini asimile edebilir."
+ tr_psionics_psionic_assimilation_desc_gestalt_machine: "$tr_psionics_psionic_assimilation_desc_indiv_machine$"
+ tr_psionics_psionic_assimilation_desc_driven_assimilators: "$tr_psionics_psionic_assimilation_desc_indiv_machine$\n§YOrganik turleri§! ile §H$living_standard_ego_assimilation$§!.\n$CAN_ASSIMILATE_HIVES$ araciligiyla asimile olma yetenegini korur."
+ tr_psionics_psionic_assimilation_delayed:0 "Butun perdeleri delen goz kapalidir. Ancak buyuk bir caba harcayarak acilabilir ve gercek gucumuz uyanabilir."
+
+ tr_psionics_breach_shroud:0 "Ortuyu kirmak"
+ tr_psionics_breach_shroud_desc:0 "$pop_group_unit$ [telepath.GetIcon] [telepath.GetNamePlural] basina §YOzel Proje§!'nin Kilidini Acar.\n$mod_psionic_pop_bonus_workforce_mult$: §G+5%§!"
+ tr_psionics_breach_shroud_delayed:0 "Hayal edilemeyecek bir guc kaynagi bize sesleniyor ama ondan nasil faydalanacagimizi henuz ogrenmedik."
+
+ tr_psionics_shrouded_encryption:0 "Ortulu Iletisim"
+ tr_psionics_shrouded_encryption_delayed:0 "Telepatik sifreler ve kod kirma teknikleri operasyonel guvenligin bir sonraki adimidir."
+ tr_psionics_mind_readers:0 "Zihin Okuyucular"
+ tr_psionics_mind_readers_delayed:0 "Diger imparatorluklarin dusunceleri Kefen'de yankilaniyor; Telepatlarimiz dinleyerek bizim avantajimiza cok sey ogrenebilirler."
+ tr_psionics_mind_readers_tooltip:0 "$MOD_ADD_BASE_COUNTRY_INTEL$: §G+10§!\n§YSight Beyond Sight§! imparatorluk Fermanina erisim saglar."
+
+ REQUIRES_BREACHED_SHROUD: "§R$TRIGGER_FAIL$Ortuyu Ihlal Etmeyi Gerektirir.§!"
+
+################################################################
+# Genetics
+################################################################
+
+ tradition_genetics:0 "Genetik"
+ tradition_genetics_desc:0 "Ya genetik mukemmellige ulasabilseydik?"
+ tr_genetics_adopt:0 "Genetik Gelenekler"
+ tr_genetics_finish:0 "Genetik Gelenekler Bitti"
+
+ tr_genetics_resequencing:0 "Genetik Yeniden Siralama"
+ tr_genetics_resequencing_delayed:0 "Artik bir turun temel biyolojik yapisiyla sinirli degiliz. Heykeltirasin kili sekillendirmesi gibi, DNA'nin da sekillendirilmesi bizim sorumlulugumuzdur."
+ tr_genetics_resequencing_desc:1 "Tur Degisikligi ile §YPositive§! Ozelliklerini kaldirabilir ve §YNegative§! Ozelliklerini ekleyebilir"
+
+ tr_genetics_creation:0 "Tasarlanmis Genesis"
+ tr_genetics_creation_delayed:0 "Doga kor bir rehberdir. Evrimin hantal sureclerinin otesine gectik ve kendi kaderimizin efendisi olduk."
+ tr_genetics_creation_desc:1 "Tur Degisikligi ile §Ydegisebilir§! Pop §Yappearance§!\nPop'larin §YHive-Zihin§! icine veya disina asimilasyonuna izin verebilir"
+
+ tr_genetics_enhanced_expression:0 "Alelik Ifade"
+ tr_genetics_enhanced_expression_delayed:0 "Secici hedefleme dizileri, daha once gerileyen ozelliklerin ifade edilebildigi yapay atavizme izin verir."
+ tr_genetics_enhanced_expression_desc:1 "Tur Degisikligi icin §YGelismis§! Ozelliklerinin kilidini acar"
+
+ tr_genetics_retrovirus:0 "Retroviral Manipulasyon"
+ tr_genetics_retrovirus_delayed:1 "Retroviral ajanlar populasyonumuzun herhangi bir ortama hizli bir sekilde alismasini saglar."
+
+ tr_genetics_efficient_cloning:0 "Kok Hucre Stimulasyonu"
+ tr_genetics_efficient_cloning_delayed:0 "Klonlama tesislerinin optimizasyonu paralel embriyonik gelisime olanak saglayacaktir."
+ tr_genetics_efficient_cloning_desc:0 "['building:building_clone_vats'] ek bir §G+1.5§! §Y$MOD_BONUS_POP_GROWTH$§! uretir"
+
+ tr_genetics_adopt_modifier_desc:1 "$improves_clone_vats_tt$"
+ tr_genetics_finish_modifier_desc:1 "$TRADITIONS_FINISH_AP$"
+ tr_genetics_finish_extra_traits_modifier_desc:1 "Tur Degisikligi\n$mod_planet_buildings_clone_vats_upkeep_mult$: §G-33%§!\n$TRADITIONS_FINISH_AP$ icin ['concept_plantoid_FENOTYPE_TRAITS'], ['concept_lithoid_FENOTYPE_TRAITS'] ve ['concept_leviathan_traits'] ogelerine erisim kazanin"
+
+ improves_clone_vats_tt: "['building:building_clone_vats'] ek bir §G+1.5§! §Y$MOD_BONUS_POP_GROWTH$§! uretir ve buna karsilik gelen §YUpkeep§! artisi olur."
+
+################################################################
+# Cybernetics
+################################################################
+
+ tradition_cybernetics:0 "Sibernetik"
+ tradition_cybernetics_desc:0 "Gelecegimiz [Owner.Species.GetFleshTypeCyberCreed] ile makinenin birlesiminde yatiyor."
+ tr_cybernetics_adopt:0 "Sibernetik Gelenekler"
+ tr_cybernetics_adopt_desc:1 "Kurucu ture §Y$trait_cybernetic$§! ozelligini kazandirmak icin bir §YSituation§! baslatir"
+ hard_reset_not_embraced_cybernetics: "§YSiberlestirilmis§!"
+ hard_reset_embraced_neither: "§YCyberized§! veya §YDe-Cyberized§! degil"
+ tr_cybernetics_adopt_utopia_desc: "Tum turlere §Y$trait_cybernetic$§! ozelligini kazandirmak icin bir §YOzel Proje§! kilidini acar."
+ tr_cybernetics_adopt_hive:0 "$tr_cybernetics_adopt$"
+ tr_cybernetics_adopt_hive_desc:0 "$tr_cybernetics_adopt_desc$"
+ tr_cybernetics_adopt_hive_utopia_desc: "$tr_cybernetics_adopt_utopia_desc$"
+ tr_cybernetics_finish:0 "Sibernetik Gelenekler Tamamlandi"
+ tr_cybernetics_finish_situation_effects: "\n$tr_cybernetics_situation_during$Durum Hizi: §G+25%§!$tr_cybernetics_situation_after$$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!\n$mod_BIOLOGICAL_species_trait_picks_add$: §G+1§!\n$MOD_COUNTRY_ASCENSION_PERKS_ADD$: §G+1§!"
+ tr_cybernetics_finish_effects: "\n$MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!\n$mod_BIOLOGICAL_species_trait_picks_add$: §G+1§!\n$MOD_COUNTRY_ASCENSION_PERKS_ADD$: §G+1§!"
+ tr_cybernetics_hive_finish_effects: "£pop£ Pops'un asimile edilmesi, §YNode XP§! ve §YNode Skill Level§!'nin yani sira, asimilasyonun devam ettigi gezegenlerde §G+%15§! Is Ciktisi ve §G-%7,5§! Is Bakimi saglar.$tr_cybernetics_finish_effects$"
+ tr_cybernetics_hive_finish_situation_effects: "\n$tr_cybernetics_situation_during$Durum Hizi: §G+25%§!$tr_cybernetics_situation_after$$tr_cybernetics_hive_finish_effects$"
+
+ tr_cybernetics_situation_during: "§HSirasinda $situation_cyberization$§!\n"
+ tr_cybernetics_situation_after: "\n\n§SSonra $situation_cyberization$§!\n"
+ tr_cybernetics_situation: "$tr_cybernetics_situation_during$Durum Hizi: §G+5%§!$tr_cybernetics_situation_after$"
+
+ tr_cybernetics_transubstantiation_synthesis:0 "Transubstantiasyon Sentezi"
+ tr_cybernetics_transubstantiation_synthesis_delayed:0 "Yeni dunyada makineyle ic ice olmayanlara yer yok."
+ tr_cybernetics_transubstantiation_synthesis_tt:0 "$CYBORG_ASSIMILATION_CITIZENSHIP_ENABLED$"
+ tr_cybernetics_transubstantiation_synthesis_situation_effects: "$tr_cybernetics_situation$$tr_cybernetics_transubstantiation_synthesis_tt$"
+
+ tr_cybernetics_organ_harvesting:0 "Organ Toplama"
+ tr_cybernetics_organ_harvesting_situation: "$tr_cybernetics_organ_harvesting$"
+ tr_cybernetics_organ_harvesting_tt: "Devam eden §YPurges§! kazancina sahip gezegenler §G+%10§! £mod_logistic_growth_mult£ §YCyborg $MOD_LOGISTIC_GROWTH_MULT$§!"
+ tr_cybernetics_organ_harvesting_delayed:0 "Uygunsuz gorulenlere yalnizca geri donusturuldukten sonra kullanim hakki verilir."
+ tr_cybernetics_organ_harvesting_situation_effects: "$tr_cybernetics_situation$$tr_cybernetics_organ_harvesting_tt$"
+
+ tr_cybernetics_organ_harvesting_nomads: "$tr_cybernetics_organ_harvesting$"
+ tr_cybernetics_organ_harvesting_nomads_desc: "Bir gezegeni bombalayan gemiler §G+10%§! £mod_logistic_growth_mult£ §Y$MOD_LOGISTIC_GROWTH_MULT$§! aliyor"
+ tr_cybernetics_organ_harvesting_nomads_delayed: ""Yerlesik koloniler mukemmel yedek parcalar saglar."
+
+ tr_cybernetics_metabolic_reprocessing:0 "Metabolik Yeniden Isleme"
+ tr_cybernetics_metabolic_reprocessing_delayed:0 "Metabolik atiklarin sindirilebilir kimyasal bilesenlere yeniden islenmesi, nufusumuz icin gerekli kimyasal bakimi azaltir."
+ tr_cybernetics_metabolic_reprocessing_tt: "Cyborg Bakimi: §G-10%§!\n§Y$MOD_PLANET_POP_ASSEMBLY_ADD$§!, §Y[augmentor.GetIcon] [augmentor.GetName]§! Isler: §G+0.5§!\n$mod_planet_augmentors_alloys_upkeep_add$: §R+0.35§!\n§Y$MOD_BONUS_POP_GROWTH$§! §Y[roboticist.GetIcon] [roboticist.GetName]§! Isler: §G+0.5§!\n$mod_planet_pop_assemblers_alloys_upkeep_add$: §R+0.35§!"
+ tr_cybernetics_metabolic_reprocessing_hive_delayed:0 "$tr_cybernetics_metabolic_reprocessing_delayed$"
+ tr_cybernetics_metabolic_reprocessing_hive_tt:0 "Cyborg Bakimi: §G-10%§!\nCyborg Nufuslarindan Imparatorluk Boyutu: §G-10%§!"
+ tr_cybernetics_metabolic_reprocessing_situation_effects: "$tr_cybernetics_situation$$tr_cybernetics_metabolic_reprocessing_tt$"
+ tr_cybernetics_metabolic_reprocessing_situation_hive_effects: "$tr_cybernetics_situation$$tr_cybernetics_metabolic_reprocessing_hive_tt$"
+
+ tr_cybernetics_integrated_anatomy:0 "Entegre Anatomi"
+ tr_cybernetics_integrated_anatomy_delayed:0 "Yalnizca [Owner.Species.GetFleshTypeCyberCreed], celik ve nano-karbon kompoziti alasimlayarak gercekten mukemmellige ulasabiliriz."
+ tr_cybernetics_integrated_anatomy_tt:0 "§Y$trait_cybernetic$§! ozelligine sahip turlere uygulanabilecek Tur Degisikligi icin §YCyborg§! ozelliklerinin secilmesine izin verir.\n"
+ tr_cybernetics_integrated_anatomy_situation_effects: "$tr_cybernetics_situation$$tr_cybernetics_integrated_anatomy_tt$$mod_ROBOT_species_trait_picks_add$: §G+1§!\n$mod_ROBOT_species_trait_points_add$: §G+1§!"
+ requires_tr_cybernetics_integrated_anatomy: "$TRIGGER_FAIL$§Y$tr_cybernetics_integrated_anatomy$§! Gelenegini gerektirir."
+
+ tr_cybernetics_augmentation_overload: "Buyutme Asiri Yuku"
+ tr_cybernetics_augmentation_overload_delayed: "Insanlarin implant talebini karsilamanin tek yolu daha fazla $job_augmentor_plural$."
+ tr_cybernetics_augmentation_overload_tt: "$job_augmentor_plural_with_icon$ basina $building_augmentation_center$: §G+200§!"
+ tr_cybernetics_augmentation_centers: "Buyutme Merkezleri"
+ tr_cybernetics_augmentation_centers_tt: "§YBinanin Kilidini Acar:§! ['building:building_augmentation_center']"
+ tr_cybernetics_augmentation_centers_delayed: "$building_augmentation_center$ sibernetik implantasyon icin bir merkezdir. Kismen alisveris merkezi, kismen operasyon merkezi ve kismen tamirci dukkani."
+ tr_cybernetics_augmentation_overload_situation_effects: "$tr_cybernetics_situation$$tr_cybernetics_augmentation_overload_tt$"
+
+
+ tr_cybernetics_synaptic_sub_processing:0 "Sinaptik Alt Isleme"
+ tr_cybernetics_synaptic_sub_processing_situation: "$tr_cybernetics_synaptic_sub_processing$"
+ tr_cybernetics_synaptic_sub_processing_delayed:0 "Rutin dusunce kaliplarini merkezi merkezlere aktarmak, yukari baglanti dugumlerimiz uzerindeki sinaptik yuku azaltir."
+ tr_cybernetics_synaptic_sub_processing_tt: "£building£ §Y$building_spawning_pool$§! saglayin §G+200§! £job_augmentor_drone£ §Y$job_augmentor_drone$§! Isler\n$MOD_EMPIRE_SIZE_DISTRICTS_MULT$: §G-25%§!"
+ tr_cybernetics_synaptic_sub_processing_situation_effects: "$tr_cybernetics_situation$$tr_cybernetics_synaptic_sub_processing_tt$"
+
+ tr_cybernetics_modular_cybernetics:0 "Moduler Sibernetik"
+ tr_cybernetics_modular_cybernetics_delayed:0 "Sibernetik gelistirmelerimizin uyumlulugunun iyilestirilmesi, yenileme sirasinda aksama suresini azaltacaktir."
+ tr_cybernetics_modular_cybernetics_hive_delayed:0 "$tr_cybernetics_modular_cybernetics_delayed$"
+ tr_cybernetics_modular_cybernetics_tt:1 "§Y$mod_ROBOT_species_trait_points_add$§! ve §Y$mod_ROBOT_species_trait_picks_add$§! ayni zamanda Organik turler icin de gecerlidir."
+ tr_cybernetics_modular_cybernetics_tt_2:0 "$tr_cybernetics_modular_cybernetics_tt$\n$MOD_COUNTRY_MODIFY_SPECIES_COST_MULT$: §G-%50§!"
+ tr_cybernetics_modular_cybernetics_hive_tt:0 "$MOD_COUNTRY_MODIFY_SPECIES_COST_MULT$: §G-50%§!\n$mod_BIOLOGICAL_species_trait_points_add$: §G+3§!"
+ tr_cybernetics_modular_cybernetics_situation_effects: "$tr_cybernetics_situation$$tr_cybernetics_modular_cybernetics_tt_2$"
+ tr_cybernetics_modular_cybernetics_hive_situation_effects: "$tr_cybernetics_situation$$tr_cybernetics_modular_cybernetics_hive_tt$"
+
+ REQUIRES_CYBORG_EMPIRE:1 "$TRIGGER_FAIL$§Y[GetCyberSituation]§! durumunu tamamladi"
+ REQUIRES_CYBORG_EMPIRE_UTOPIA: "$TRIGGER_FAIL$Tamamlandi §Y$FLESH_IS_WEAK_PROJECT$§! ozel proje"
+ mod_planet_cyborg_jobs_produces_mult:0 "Cyborg Pops'tan Kaynaklar"
+ mod_planet_cyborg_jobs_physics_research_produces_mult: "£physics_research£ $physics_research$, Cyborg Pops'tan"
+ mod_planet_cyborg_jobs_society_research_produces_mult: "£society_research£ $society_research$, Cyborg Pops'tan"
+ mod_planet_cyborg_jobs_engineering_research_produces_mult: "£engineering_research£ $engineering_research$, Cyborg Pops'tan"
+
+################################################################
+# Cybernetics for Driven Assimilators
+################################################################
+
+ tradition_cybernetics_assimilator:0 "Sibernetik"
+ tradition_cybernetics_assimilator_desc:0 "Gelecegimiz et ve makinenin birlesiminde yatiyor."
+ tr_cybernetics_assimilator_adopt:0 "Sibernetik Gelenekler"
+ tr_cybernetics_assimilator_adopt_desc:0 "Asimile £pop£ §HOrganik Pop'lar§! artik £engineering£ §YMuhendislik Arastirmasi§!.\n§YResources§! uretir, Asimilasyondan uretilen £pop£ §HOrganik Pop'lar§! artar."
+ tr_cybernetics_assimilator_finish:0 "Sibernetik Gelenekler Tamamlandi"
+
+ tr_cybernetics_assimilator_inevitable_assimilation:0 "Kacinilmaz Asimilasyon"
+ tr_cybernetics_assimilator_inevitable_assimilation_delayed:0 "Asimilasyon sureclerimizi yeniden duzenleyerek herhangi bir organik kisinin zihninin uzerine daha verimli bir sekilde yazabiliriz."
+ tr_cybernetics_assimilator_inevitable_assimilation_desc:0 "£pop£ §HKovan Fikirli Nufus§!'nin Asimilasyonuna Izin Verir."
+
+ tr_cybernetics_assimilator_metabolic_reprocessing:0 "Metabolik Yeniden Isleme"
+ tr_cybernetics_assimilator_metabolic_reprocessing_delayed:0 "Metabolik atiklarin sindirilebilir kimyasal bilesenlere donusturulmesi populasyonun bakimini azaltir."
+ tr_cybernetics_assimilator_metabolic_reprocessing_desc:0 "Cyborg Bakimi: §G-10%§!\nCyborg Nufuslarindan Imparatorluk Boyutu: §G-10%§!"
+
+ tr_cybernetics_assimilator_integrated_anatomy:0 "Entegre Anatomi"
+ tr_cybernetics_assimilator_integrated_anatomy_delayed:0 "Yalnizca et, celik ve nano karbon kompozitin birlesimiyle gercek anlamda mukemmellige ulasabiliriz."
+ tr_cybernetics_assimilator_integrated_anatomy_desc:0 "Tur Degisikligi icin §YSibernetik§! Ozelliklerinin kilidini acar."
+
+ tr_cybernetics_assimilator_augmentation_centers: "$tr_cybernetics_augmentation_centers$"
+ tr_cybernetics_assimilator_augmentation_centers_delayed: "$building_augmentation_center_hive_desc$"
+ tr_cybernetics_assimilator_augmentation_centers_desc: "Binanin Kilidini Acar: ['building:building_augmentation_center']"
+
+ tr_cybernetics_assimilator_modular_cybernetics:0 "Moduler Sibernetik"
+ tr_cybernetics_assimilator_modular_cybernetics_delayed:0 "Sibernetik gelistirmelerimizin uyumlulugunun iyilestirilmesi, yeniden takma sirasindaki aksama suresini azaltacaktir."
+ tr_cybernetics_assimilator_modular_cybernetics_tt:0 "§Y$mod_MACHINE_species_trait_points_add$§! ve §Y$mod_MACHINE_species_trait_picks_add$§! Sibernetik turler icin de gecerlidir."
+ tr_cybernetics_assimilator_modular_cybernetics_tt_2:0 "$tr_cybernetics_assimilator_modular_cybernetics_tt$\n$MOD_COUNTRY_MODIFY_SPECIES_COST_MULT$: §G-%50§!"
+
+################################################################
+# Synthetics #
+################################################################
+
+ tradition_synthetics:0 "Sentetikler"
+ tradition_synthetics_desc:0 "Bu, Sentetik Cagin safagidir."
+ tr_synthetics_adopt:0 "Sentetik Gelenekler"
+ tr_synthetics_adopt_desc: "Kurucu turleri bir §Y$trait_mechanical$§! turune donusturmek icin bir §YDurum§! baslatir."
+ tr_synthetics_adopt_utopia: "$tr_synthetics_adopt$"
+ tr_synthetics_adopt_utopia_desc: "Vatandaslarimizin zihinlerini §YSentetik§! bedenlere aktarmak icin bir §YOzel Proje§! kilidini acar.\nTeknolojide ilerleme saglandi (eger arastirilmadiysa):$TABBED_NEW_LINE$£engineering£ §Y$tech_synthetic_leaders$§! §G+10%§!"
+
+ tr_synthetics_finish:0 "Sentetik Gelenekler Tamamlandi"
+ tr_synthetics_finish_machine_desc:0 "Tum §Y$trait_machine_unit$§! liderleri §Y$leader_trait_synthetic$§! ozelligini kazanir."
+ tr_synthetics_finish_situation_effects: "\n$tr_synthetics_situation_during$Durum Hizi: §G+25%§!$tr_synthetics_situation_after$$mod_ROBOT_species_trait_picks_add$: §G+2§!\n$mod_ROBOT_species_trait_points_add$: §G+2§!\n$MOD_COUNTRY_MODIFY_SPECIES_COST_MULT$: §G-50%§!\n$MOD_COUNTRY_ASCENSION_PERKS_ADD$: §G+1§!"
+
+ tr_synthetics_situation_during: "§HSirasinda $situation_digitization$§!\n"
+ tr_synthetics_situation_after: "\n\n§SSonra $situation_digitization$§!\n"
+ tr_synthetics_situation: "$tr_synthetics_situation_during$Durum Hizi: §G+5%§!$tr_synthetics_situation_after$"
+
+ tr_synthetics_maintenance_protocols:0 "Bakim Protokolleri"
+ tr_synthetics_maintenance_protocols_delayed:0 "Rutin onleyici bakim, tum robot unitelerindeki arizalari azaltacaktir."
+ tr_synthetics_maintenance_protocols_situation_effects: "$tr_synthetics_situation$$MOD_POP_AMENITIES_USAGE_ROBOTIC_MULT$: §G-10%§!"
+
+ tr_synthetics_optimization_algorithms:0 "Optimizasyon Algoritmalari"
+ tr_synthetics_optimization_algorithms_delayed:0 "Kendi kendine ogrenen optimizasyon algoritmalari, agimiza bagli robotik calisanlarin verimliliginin artmasina yol aciyor."
+ tr_synthetics_optimization_algorithms_situation_effects: "$tr_synthetics_situation$$mod_planet_jobs_robotic_produces_mult$: §G+%10§!"
+
+ tr_synthetics_transubstatiation_synthesis:0 "$tr_cybernetics_transubstantiation_synthesis$"
+ tr_synthetics_transubstatiation_synthesis_delayed:0 "Organik cagi bitti. Bu galaksinin gelecegi makinelere ait."
+ tr_synthetics_transubstatiation_synthesis_desc:0 "§YAsimilasyon§! Vatandaslik §YTur Hakki§!'ye erisim saglar ve gelecekte populasyona eklenecek kisilerin §YSynths§!'e donusturulmesine olanak tanir."
+ tr_synthetics_transubstatiation_synthesis_situation_effects: "$tr_synthetics_situation$$tr_synthetics_transubstatiation_synthesis_desc$"
+
+ tr_synthetics_assembly_systems:0 "$tr_synthetics_transubstatiation_synthesis$"
+ tr_synthetics_assembly_systems_delayed:0 "$tr_synthetics_transubstatiation_synthesis_delayed$"
+ tr_synthetics_assembly_systems_desc:0 "Vatandaslarimizin zihinlerini §YSentetik§! bedenlere aktarmak icin bir §YOzel Proje§! kilidini acar.\n$MOD_PLANET_POP_ASSEMBLY_MULT$: §G+10%§!"
+
+ tr_synthetics_power_systems: "Verimli Guc Sistemleri"
+ tr_synthetics_power_systems_delayed: "Neredeyse sinirsiz kapasiteye sahip kisisel guc hucreleriyle, artik sarj icin kesinti suresini planlamaya gerek yok."
+ tr_synthetics_power_systems_situation_effects: "$tr_synthetics_situation$$mod_planet_pops_robotics_upkeep_mult$: §G-25%§!\n$mod_planet_pop_assemblers_upkeep_mult$: §G-25%§!"
+
+ tr_synthetics_prefabricated_components:0 "Prefabrik Bilesenler"
+ tr_synthetics_prefabricated_components_delayed: "Standartlastirilmis bilesenler ve bir montaj talimati gonderilerek herkes bir sonraki yukseltmeyi bir araya getirebilir."
+ tr_synthetics_prefabricated_components_situation_effects: "$tr_synthetics_situation$ £building£ §YSermaye Binalari§! saglar §G+100§! [roboticist.GetIcon] §Y[roboticist.GetName]§! Isler\n$i_amenities$ 100 basina [roboticist.GetIcon] §Y[roboticist.GetName]§!: §G+200§!"
+ tr_synthetics_prefabricated_components_effects: "£building£ §YSermaye Binalari§! §G+100§! [roboticist.GetIcon] §Y[roboticist.GetName]§! Isler\n$i_amenities$ 100 basina [roboticist.GetIcon] §Y[roboticist.GetName]§!: §G+200§! saglar"
+
+ tr_synthetics_prefabricated_components_machine: "$tr_synthetics_prefabricated_components$"
+ tr_synthetics_prefabricated_components_machine_delayed: "Hazir bir prefabrik bilesen kaynagina sahip olmak, yeni modellerin montajini kolaylastirir."
+ tr_synthetics_prefabricated_components_machine_effects: "£building£ §YSermaye Binalari§! §G+100§! [replicator.GetIcon] §Y[replicator.GetName]§! Isleri saglar"
+
+ tr_synthetics_solid_state_actuators:0 "Kati Hal Aktuatorler"
+ tr_synthetics_solid_state_actuators_delayed:0 "Kati hal aktuatorler, pahali olmasina ragmen liderlerin hayati alt sistemleri guclendirmesine olanak taniyan bilesen minyaturlestirmesini gelistirir."
+ tr_synthetics_solid_state_actuators_situation: "$tr_synthetics_solid_state_actuators$"
+ tr_synthetics_solid_state_actuators_situation_delayed: "$tr_synthetics_solid_state_actuators_delayed$"
+ tr_synthetics_solid_state_actuators_situation_effects: "$tr_synthetics_situation$$MOD_LEADER_LIFESPAN_ADD$: §G+%20§!"
+ tr_synthetics_solid_state_actuators_virtual: "$tr_synthetics_solid_state_actuators$"
+ tr_synthetics_solid_state_actuators_virtual_delayed: "$tr_synthetics_solid_state_actuators_virtual_desc$"
+
+ requires_tradition_tr_synthetics_adopt:0 "$TRIGGER_FAIL$§R§Y$tr_synthetics_adopt$§!'nin benimsenmesini gerektirir§!"
+ REQUIRES_SYNTHETIC_EMPIRE_UTOPIA: "$TRIGGER_FAIL$Tamamlandi §Y$SYNTHETIC_EVOLUTION_PROJECT$§! ozel proje"
+
+################################################################
+# Aptitude
+################################################################
+
+ tradition_aptitude:0 "Yetenek"
+ tradition_aptitude_desc:0 "Imparatorlugumuz guclu liderlerin rehberligi altinda gercek anlamda gelisebilir."
+ tradition_aptitude_hive_desc:0 "[GetGestaltEntityName] en guclu varliklarinin yardimiyla gelisiyor."
+ tradition_aptitude_machine_desc:0 "Yuksek liderlik birimi yeterliligi Imparatorlugun buyukluk potansiyelini arttirir."
+ tr_aptitude_adopt:0 "Yetenek Gelenekleri"
+ tr_aptitude_finish:0 "Yetenek Gelenekleri Tamamlandi"
+ tr_aptitude_adopt_desc:0 "Liderin Baslangic Ozellikleri: §G+1§!"
+ tr_aptitude_the_empire_needs_you:0 "Imparatorlugun Sana Ihtiyaci Var!"
+ tr_aptitude_the_empire_needs_you_delayed:0 "Pek cok genc imparatorlugun saygin liderlerinden biri olmayi hayal ediyor."
+ tr_aptitude_the_empire_needs_you_hive:0 "Kalabaliktan Yukselin"
+ tr_aptitude_the_empire_needs_you_hive_delayed:0 "Potansiyel liderleri gelistirmek, buyuklugumuzun en onemli unsurudur."
+ tr_aptitude_the_empire_needs_you_machine:0 "Kalabaliktan Yukselin"
+ tr_aptitude_the_empire_needs_you_machine_delayed:0 "Maksimum potansiyelimize ancak imparatorluk icin daha usta liderler yetistirerek ulasilabilir."
+ tr_aptitude_specialist_training:0 "Uzmanlik Egitimi"
+ tr_aptitude_specialist_training_delayed:0 "Siki egitim programlari, liderlerimizin gelismek icin gerekli tum araclara sahip olmasini saglar."
+ tr_aptitude_specialist_training_tt: "$mod_pop_cat_specialist_bonus_workforce_mult$ Koloni Valisi Beceri Seviyesi basina: §G+%2§!"
+ tr_aptitude_specialist_training_gestalt_tt: "$mod_pop_cat_complex_drone_bonus_workforce_mult$ Koloni Valisi Beceri Seviyesi basina: §G+%2§!"
+ tr_aptitude_specialist_training_hive:0 "$tr_aptitude_specialist_training$"
+ tr_aptitude_specialist_training_hive_delayed:0 "Titiz kosullandirma, [GetGestaltEntityName]'nin uzman uyelerinin basarisini garanti eder."
+ tr_aptitude_specialist_training_machine:0 "Yazilim Guncellemesi"
+ tr_aptitude_specialist_training_machine_delayed:0 "Yeni ve guncel programlar, liderlerimizin beklendigi gibi performans gostermeleri icin gerekli tum araclara sahip olmalarini saglar."
+ tr_aptitude_psychological_profiling:0 "Psikolojik Profil Olusturma"
+ tr_aptitude_psychological_profiling_delayed:0 "Liderlerimizin korkularini ve zayifliklarini bilmek, onlardan onleyici tedbirler almamizi saglar."
+ tr_aptitude_psychological_profiling_hive:0 "Davranissal Teshis"
+ tr_aptitude_psychological_profiling_hive_delayed:0 "Sapkin zayifliklari belirlemek, onlari ortadan kaldirmak icin onleyici tedbirler almamiza olanak tanir."
+ tr_aptitude_psychological_profiling_machine:0 "Bellek Tanilamasi"
+ tr_aptitude_psychological_profiling_machine_delayed:0 "Derinlemesine taramalar, arizalar ortaya cikmadan once onleyici tedbirler almamizi saglar."
+ tr_aptitude_healthcare_program:0 "Saglik Programi"
+ tr_aptitude_healthcare_program_delayed:0 "Surekli saglik parametreleri izleme yoluyla, liderlerimizden en iyi sekilde yararlanmak icin egzersiz ve diyetten invaziv cerrahi prosedurlere kadar her seyi ozellestiriyoruz."
+ tr_aptitude_healthcare_program_hive:0 "Fiziksel Bakim"
+ tr_aptitude_healthcare_program_hive_delayed:0 "Daha degerli gorulen uzmanlasmis [GetIndividualNamePlural], vucutlarinin bakimi icin bazi islevlerini kullanmali ve daha kaliteli beslenmelerine izin verilmelidir."
+ tr_aptitude_healthcare_program_machine:0 "Onleyici Bakim"
+ tr_aptitude_healthcare_program_machine_delayed:0 "Surekli sistem izleme sayesinde, liderlerimizden en iyi sekilde yararlanmak icin yedekleme sikligindan yogun onarim prosedurlerine kadar her seyi yonetebiliyoruz."
+ tr_aptitude_champions_of_the_empire:0 "Imparatorlugun Sampiyonlari"
+ tr_aptitude_champions_of_the_empire_delayed:0 "Liderlerimize guveniyoruz ve onlara Imparatorlugumuzun nasil yonetilecegini etkileme konusunda mutlak guc veriyoruz."
+ tr_aptitude_champions_of_the_empire_hive:0 "Dakika Ozerkligi"
+ tr_aptitude_champions_of_the_empire_hive_delayed:0 "[GetGestaltEntityName] butunun iyiligi icin en guclu unsurlarina kucuk bir duzeyde ozerklik vermeye isteklidir."
+ tr_aptitude_champions_of_the_empire_machine:0 "Idari Haklar"
+ tr_aptitude_champions_of_the_empire_machine_delayed:0 "Liderlerimizin benzersiz alt rutinlerine guveniyoruz ve onlara Imparatorlugun nasil yonetildigini etkileme izni veriyoruz."
+ tr_aptitude_champions_of_the_empire_desc:1 "$commander_with_icon$ ve $general_with_icon$ duzeyine gore\n$t$$MOD_COUNTRY_NAVAL_CAP_ADD$: §G+2§!\n$official_with_icon$ duzeyine gore\n$t$$MOD_EMPIRE_SIZE_MULT$: §G-2§!\n$scientist_with_icon$ duzeyine gore\n$t$$MOD_LEADER_SPECIES_EXP_GAIN$: §G+%0,5§!"
+
+################################################################
+# Statecraft
+################################################################
+
+ tradition_statecraft:0 "Devlet idaresi"
+# tradition_statecraft_hive: "Council of Voices"
+# tradition_statecraft_machine: "Assembly of Conciousness"
+ tradition_statecraft_desc:0 "Guclu bir Konsey, imparatorlugumuzun daha duyarli olmasini saglar."
+ tradition_statecraft_hive_desc:0 "Sesler Konseyi imparatorlugumuzu tanimlar."
+ tradition_statecraft_machine_desc:0 "Bilinc Meclisi imparatorlugumuzu tanimlar."
+ tr_statecraft_adopt:0 "Devlet Idaresi Gelenekleri"
+ tr_statecraft_finish:0 "Devletcilik Gelenekleri Tamamlandi"
+ tr_statecraft_constitutional_focus:0 "Anayasal Odak"
+ tr_statecraft_constitutional_focus_hive:0 "Stratejik Odaklanma"
+ tr_statecraft_constitutional_focus_machine:0 "$tr_statecraft_constitutional_focus_hive$"
+ tr_statecraft_constitutional_focus_delayed:0 "Imparatorlugumuzun ihtiyaclarina net bir sekilde odaklanarak meclis uyelerimizin idari yukunu hafifletebiliriz."
+ tr_statecraft_constitutional_focus_hive_delayed:0 "Stratejik Gundemler daha kararli bir sekilde belirlenerek seslerin daha hizli uyum saglamasina olanak tanir."
+ tr_statecraft_constitutional_focus_machine_delayed:0 "Mevcut gundemimize yogun bir sekilde odaklanarak temel zekamizin bilgi islem performansini artirabiliriz."
+ tr_statecraft_inspiring_agendas:0 "Ilham Verici Gundemler"
+ tr_statecraft_inspiring_agendas_hive:0 "Cok Yonlu Gundemler"
+ tr_statecraft_inspiring_agendas_machine:0 "$tr_statecraft_inspiring_agendas_hive$"
+ tr_statecraft_inspiring_agendas_delayed:0 "Imparatorlugun kendi gelecegimizi nasil yonlendirebilecegi konusunda hicbir zaman fikir eksikligi olmadi."
+ tr_statecraft_inspiring_agendas_hive_delayed:0 "[GetGestaltEntityName]'nin cok yonlulugu gelecegi yonlendirmek acisindan cok onemlidir."
+ tr_statecraft_inspiring_agendas_machine_delayed:0 "Sonsuz seceneklerle dolu bir evrende imparatorlugumuzun yararina olabilecek bir alt kume bulmaliyiz."
+ tr_statecraft_inspiring_agendas_desc:1 "§YAjamin Kilidini Acar:§! $council_agenda_agenda_rightful_claims_name$\n§YAjandanin Kilidini Acar:§! $council_agenda_agenda_oppose_the_fallen_name$"
+ tr_statecraft_immutable_directives:0 "Degismez Direktifler"
+ tr_statecraft_immutable_directives_delayed:0 "Yon ve amac konusundaki temel anlayis her zaman aciktir ve kaydettigimiz ilerlemeyi kaybetmeden odagimizi degistirmemize olanak tanir."
+ tr_statecraft_amongst_peers:0 "Akranlar Arasinda"
+ tr_statecraft_amongst_peers_hive:0 "Yayilan Analizler"
+ tr_statecraft_amongst_peers_machine:0 "$tr_statecraft_amongst_peers_hive$"
+ tr_statecraft_amongst_peers_delayed:0 "Guven, saygi ve hatalardan ders alma, imparatorlugumuzun en ust kademelerinde bile en yuksek standartlarda tutulmaktadir."
+ tr_statecraft_amongst_peers_hive_delayed:0 "Bilincin bircok yonu asla ayni hatalari yapmamalidir."
+ tr_statecraft_amongst_peers_machine_delayed:0 "$tr_statecraft_amongst_peers_hive_delayed$"
+ tr_statecraft_shared_benefits:0 "Paylasilan Avantajlar"
+ tr_statecraft_shared_benefits_hive:0 "Paylasilan Kesinti"
+ tr_statecraft_shared_benefits_machine:0 "Paylasilan Hesaplamalar"
+ tr_statecraft_shared_benefits_delayed:0 "Gundemlerimizin uygulanmasina tum liderleri dahil ederek rolleri ve amaclari konusunda daha guclu bir anlayis gelistirirler."
+ tr_statecraft_shared_benefits_hive_delayed:0 "Gundemlerimizin uygulanmasinda tum dugumlerin ve liderlerin kullanilmasiyla, yararli her turlu uzmanlik daha hizli yayilir."
+ tr_statecraft_shared_benefits_machine_delayed:0 "$tr_statecraft_shared_benefits_hive_delayed$"
+ tr_statecraft_shared_benefits_desc:0 "Ne zaman bir §YAgenda§! Baslatilsa:\n$t$$tr_statecraft_amongst_peers_effect_desc$"
+ tr_statecraft_amongst_peers_effect_desc:1 "Tum Konsey Uyeleri Beceri Seviyesi basina $@statecraft_amongst_peers_exp_reward|G0$ Deneyim kazanir"
+
+################################################################
+# Politics
+################################################################
+
+ tradition_politics:0 "Politika"
+ tradition_politics_desc:0 "Galaktik sahne hazirlandi ve basrolu ustlenmeyi planliyoruz."
+
+ tr_politics_adopt:0 "$tradition_politics$ Gelenekler"
+ tr_politics_adopt_desc:1 "§Y[GetGalCommunityOrGalImperium]§!'ya atanan §G+1§! Envoy\n$official_plural_with_icon$ artik §YBeceri Seviyesi§! basina 0,1 £influence£ §YInfluence§! uretiyor."
+
+ tr_politics_finish:0 "$tr_politics_adopt$ Bitti"
+ tr_politics_finish_desc:1 "§G+10%§! £diplo_weight£ Diplomatik Agirlik\n§Y[GetGalCommunityOrGalImperium]§!.\n$TRADITIONS_FINISH_AP$ icindeki 4 ozel §YResolutions§! kilidini acar"
+
+ tr_politics_quid_pro_quo:0 "Quid Pro Quo"
+ tr_politics_quid_pro_quo_desc:0 "Desteklediginiz bir Karar gectiginde, onu oneren imparatorluktan 1 §YFavor§! kazanin."
+ tr_politics_quid_pro_quo_delayed:0 "Dikkatlice ifade edilen soylem, destegimizin bir bedeli oldugunu acikca ortaya koyacaktir. Yardim ettigimiz kisilerin bize borcu var ve bir gun bunlari tahsil edecegiz."
+ MESSAGE_FAVOR_GAINED_POLITICS_TRADITION_DESC:0 "Cozumlerini destekledigimizden beri, $WHO|Y$ artik bize bir §YFavor§! borclu."
+
+ tr_politics_gravitas:0 "Yercekimi"
+ tr_politics_gravitas_desc:1 "§G-25%§! £influence£ §YEtki§! Kararlari veto etme veya teklif etme maliyeti\n$official_plural_with_icon$, §Y[GetGalCommunityOrGalImperium]§!'ye atanan ek bir §G2.5%§! £diplo_weight£ Diplomatik Agirlik saglar§YBeceri Duzeyi§! basina."
+ tr_politics_gravitas_delayed:0 "Politika yanilsama sanatidir. Baskalarina gormek istediklerini gostererek topluluktaki etkimizi artiracagiz."
+
+ tr_politics_extraordinary_powers:0 "Olaganustu Gucler"
+ tr_politics_extraordinary_powers_desc:0 "§G-25%§! £time£ §YSoguma§! Konsey Eylemlerine iliskin (Acil Durum Tedbirleri ve Veto)."
+ tr_politics_extraordinary_powers_delayed:0 "Olaganustu zamanlar olaganustu onlemleri gerektirir. Bize zaten guc emanet edildi, onu kullanmamiza izin vermemiz cok dogal."
+
+ tr_politics_national_agenda:0 "Ulusal Gundem"
+ tr_politics_national_agenda_desc:0 "Teklif ettiginiz bir karar kabul edildiginde, 18 aylik £unity£ §YUnity§! degerinde kazanc elde edin."
+ tr_politics_national_agenda_delayed:0 "Senatodaki zaferlerimiz kutlanmali: bunlar bizi daha iyi bir gelecege daha da yaklastiriyor."
+
+ tr_politics_persistent_petitioners:0 "israrci dilekce sahipleri"
+ tr_politics_persistent_petitioners_desc:1 "Bir karar baska bir imparatorluk tarafindan kabul edildikten sonra, kendi kararlarinizdan biri kabul edilene kadar §G+%25§! £diplo_weight£ Diplomatik Agirlik kazanin."
+ tr_politics_persistent_petitioners_delayed:1 "§Y[GetGalCommunityOrGalImperium]§!'deki delegelerimiz son derece israrcidir ve "Hayir"i yanit olarak kabul etmeyeceklerdir. Biraz zaman alabilir ama hak ettigimizi alacagiz."
+ persistent_petitioners:0 "$tr_politics_persistent_petitioners$"
+
+################################################################
+# Enmity
+################################################################
+
+ tradition_enmity: "Dusmanlik"
+ tradition_enmity_desc: "[Root.GetSpeciesNamePlural] hicbir zaman diger [Root.GetSpeciesNamePlural]'lerin tempoyu belirledigi kadar hizli hareket etmez."
+ tradition_enmity_desc_machine: "[Root.GetName] yetkili rekabet tarafindan test edildiginde daha hizli gelisir."
+
+ tr_enmity_adopt: "$tradition_enmity$ Gelenekler"
+ tr_enmity_adopt_desc: "£mod_logistic_growth_mult£ §YPop Buyumesi§! komsu Rakip basina: §G+3%§!\n£mod_planet_pop_assembly_mult£ §YPop Assembly§! komsu Rakip basina: §G+3%§!"
+ tr_enmity_finish: "$tradition_enmity$ Bitti"
+ tr_enmity_finish_desc: "Mevcut Elciler: §G+1§!\n§YAntagonistik§! Diplomatik Durusun Kilidini Acar.\n$TRADITIONS_FINISH_AP$"
+ tr_enmity_adopt_nomads_desc: "£mod_logistic_growth_mult£ §YPop Buyumesi§! Rakip basina: §G+3%§!\n£mod_planet_pop_assembly_mult£ §YPop Assembly§! Rakip basina: §G+3%§!"
+
+ tr_enmity_rise_to_the_occasion: "Firsata Yukselin"
+ tr_enmity_rise_to_the_occasion_delayed: "Sayilari giderek artan dusmanlara karsi birlik icinde duruyoruz."
+ tr_enmity_rise_to_the_occasion_effect: "$mod_country_official_cap_add$ Rakip basina: §G+0.50§!\n$mod_country_commander_cap_add$ Rakip basina: §G+0.50§!\n$mod_country_scientist_cap_add$ Rakip basina: §G+0.50§!"
+
+ tr_enmity_consumate_contrarian: "Kusursuz Aykirilik"
+ tr_enmity_consumate_contrarian_delayed: "Muhalefetin planlarini engellemek, kendi planini hayata gecirmek kadar tatmin edici olabilir."
+
+ tr_enmity_match: "Mac"
+ tr_enmity_match_delayed: "Ilk once esit bir oyun alani olusturun."
+ tr_enmity_match_effect: "Askeri acidan bir Rakipten daha zayifken:\n$t$Gemi Insa Maliyeti: §G-5%§!\n$t$Gemi Insa Hizi: §G+10%§!\nTeknolojik olarak bir Rakipten daha zayifken:\n$t$Arastirmaci Bakimi: §G-15%§!\n$t$Arastirma Laboratuvari Olusturma Hizi: §G+100%§!\nEkonomik olarak Rakibe gore daha zayifken:\n$t$[GetWorker] Cikti: §G+%10§!"
+
+ tr_enmity_outpace: "Uzayin otesinde"
+ tr_enmity_outpace_delayed: "Ikincisi, dusmaninizin isteksiz oldugu hamleyi yapin."
+
+ tr_enmity_eclipse: "Tutulma"
+ tr_enmity_eclipse_delayed: "Ucuncusu, dusmaniniza sonsuza dek golge dusurun."
+ tr_enmity_eclipse_effect: "Hibeler §G2%§!, §YAsagilama Savasi§! kazanildiktan sonraki §Y10§! yillari icin §YRival§! basina $r_research$ ve $r_unity$ ciktisini artirdi."
+
+ enmity_humiliate: "[GetName], §Y10§! yillari icin §YReaffirmed Superiority§! degistiricisini alir ve onlara §YRival§! basina §G2%§! artirilmis $r_research$ ve $r_unity$ ciktisi verir."
+ reaffirmed_superiority: "Yeniden Onaylanan Ustunluk"
+ reaffirmed_superiority_desc: "Ustunlugumuz tartisilmaz. Kimse bizden buyuk degil."
+
+
+####################################
+# Ascension Perks
+####################################
+
+ requires_tech_federation_code:1 "$TRIGGER_FAIL$§R£society£ ['teknoloji:tech_federation_code'] Teknolojisini gerektirir.§!"
+ requires_tradition_universal_compatibility:0 "§R§YEvrensel Uyumluluk§! Cok Yonluluk Gelenegi gerektirir.§!"
+ requires_independence:0 "$TRIGGER_FAIL$[This.GetName] bagimsiz olmalidir."
+ requires_ascension_perks_1:0 "$TRIGGER_FAIL$Once baska bir Yukselis Yeteneginin secilmesini gerektirir."
+ requires_ascension_perks_2:1 "$TRIGGER_FAIL$Once iki Yukselis Yeteneginin daha secilmesi gerekir."
+ requires_ascension_perks_3:1 "$TRIGGER_FAIL$Once diger uc Yukselis Yeteneginin secilmesi gerekir."
+ requires_free_tradition_tree:0 "$TRIGGER_FAIL$Bos bir Gelenek Agaci yuvasi gerektirir."
+
+ requires_ap_engineered_evolution:1 "$TRIGGER_FAIL$§Y$ap_engineered_evolution$§! Yukselis Avantajini gerektirir."
+ requires_not_ap_engineered_evolution:1 "$TRIGGER_FAIL$§Y$ap_engineered_evolution$§! Yukselis Avantajina sahip olmayabilir."
+ requires_not_ap_synthetic_age:0 "$TRIGGER_FAIL$§Y$ap_synthetic_age$§! Yukselis Avantajina sahip olmayabilir."
+
+ requires_ap_the_flesh_is_weak:1 "$TRIGGER_FAIL$§Y$ap_the_flesh_is_weak$§! Yukselis Avantaji gerektirir."
+ requires_not_ap_the_flesh_is_weak:1 "$TRIGGER_FAIL$§Y$ap_the_flesh_is_weak$§! Yukselis Avantajina sahip olmayabilir."
+ requires_finished_cybernetics_project:1 "$TRIGGER_FAIL$Bitmis olmali §YBeden Zayif§! ozel projesi."
+
+ requires_not_ap_synthetic_evolution:0 "$TRIGGER_FAIL$§Y$ap_synthetic_evolution$§! Yukselis Avantajina sahip olmayabilir."
+ requires_not_ap_organo_machine_interfacing:0 "$TRIGGER_FAIL$§Y$ap_organo_machine_interfacing$§! Yukselis Avantajina sahip olmayabilir."
+
+ requires_ap_mind_over_matter:2 "$TRIGGER_FAIL$§Y$ap_mind_over_matter$§! Yukselis Avantajini veya §Y$origin_shroudwalker_apprentice$§! Kokenini gerektirir."
+ requires_not_ap_mind_over_matter:1 "$TRIGGER_FAIL$§Y$ap_mind_over_matter$§! Yukselis Avantajina sahip olmayabilir."
+ describe_decision_mastery_of_nature:1 "§YEngelleyici Temizleme Sansi§! Arastirma Secenekleri: §G×4§!\n§YKararin Kilidini Acar:§! Doganin Ustaligi$TABBED_NEW_LINE$- Maksimum Bolgeler: §Y+2§! $TABBED_NEW_LINE$- Gezegensel Ozelliklerden Maksimum Kaynak Bolgeleri: §G+%50§!"
+ decision_mastery_of_nature:1 "Doganin Ustaligi"
+ decision_mastery_of_nature_desc:0 "[GetMasteryOverNatureDecisionDesc]"
+ decision_mastery_of_nature_desc_normal:0 "Medeniyetimizin buyumesi icin alana ihtiyaci var, o yuzden o odayi biz acacagiz. Doga ilerlemenin onunde durmamalidir."
+ mastery_of_nature:0 "$decision_mastery_of_nature$"
+ mastery_of_nature_desc:0 "$decision_mastery_of_nature_desc$"
+ mastery_of_nature_effects: "- Maksimum Bolgeler §Y+2§!\n- Maksimum Kaynak Bolgeleri §G+%50§!"
+
+ requires_ap_voidborn_OR_ap_galactic_wonders:1 "$TRIGGER_FAIL$§Y$ap_voidborn$§! VEYA §Y$ap_galactic_wonders$§! Yukselis Avantajini gerektirir."
+
+ requires_technology_housing_2:0 "$TRIGGER_FAIL$£engineering£ §Y$tech_housing_2$§! teknolojisini gerektirir."
+ requires_technology_zero_point_power:0 "$TRIGGER_FAIL$£physics£ §Y$tech_zero_point_power$§! teknolojisini gerektirir."
+ requires_technology_tech_climate_restoration:0 "$TRIGGER_FAIL$£society£ §Y$tech_climate_restoration$§! teknolojisini gerektirir."
+ requires_technology_robomodding:0 "$TRIGGER_FAIL$£engineering£ §Y$tech_robomodding$§! teknolojisini gerektirir."
+ requires_technology_gene_expressions:2 "$TRIGGER_FAIL$£society£ §Y$tech_gene_expressions$§! teknolojisini gerektirir."
+ requires_technology_gene_seed_purification:1 "$TRIGGER_FAIL$£society£ §Y$tech_gene_seed_purification$§! teknolojisini gerektirir."
+ requires_technology_gene_tailoring:1 "$TRIGGER_FAIL$£society£ §Y$tech_gene_tailoring$§! teknolojisini gerektirir."
+ requires_technology_starbase_4:0 "$TRIGGER_FAIL$£engineering£ §Y$tech_starbase_4$§! teknolojisini veya £unity£ ['tradition_category:tradition_unyielding'] gelenek agacini gerektirir."
+ requires_technology_starbase_5:0 "$TRIGGER_FAIL$£engineering£ §Y$tech_starbase_5$§! teknolojisini gerektirir."
+ requires_technology_habitat_1:0 "$TRIGGER_FAIL$£engineering£ §Y$tech_habitat_1$§! teknolojisini gerektirir."
+ requires_technology_battleships:0 "$TRIGGER_FAIL$£engineering£ §Y$tech_battleships$§! teknolojisini gerektirir."
+ requires_technology_glandular_acclimation:0 "$TRIGGER_FAIL$£society£ §Y$tech_glandular_acclimation$§! teknolojisini gerektirir."
+ requires_mega_engineering:1 "$TRIGGER_FAIL$£engineering£ §Y$tech_mega_engineering$§! teknolojisini gerektirir."
+ requires_built_or_repaired_megastructure:0 "$TRIGGER_FAIL$Herhangi bir Megayapinin onarilmis veya tamamen yukseltilmis olmasini gerektirir."
+ hive_mind_biological_ascension_only1:0 "$TRIGGER_FAIL$Bir Hive Mind, Psionik Yukselise giden yolu baslatma becerisine sahip degildir."
+ hive_mind_biological_ascension_only2:0 "$TRIGGER_FAIL$Bir Hive Mind, Sentetik Yukselis yoluna baslama becerisine sahip degildir."
+ requires_zero_point_power:1 "$TRIGGER_FAIL$£physics£ §Y$tech_zero_point_power$§! teknolojisini gerektirir."
+ requires_ap_voidborn:1 "$TRIGGER_FAIL$§Y$ap_voidborn$§! Yukselis Avantajini gerektirir."
+ requires_technology_droid_workers:1 "$TRIGGER_FAIL$£engineering£ §Y$tech_droid_workers$§! teknolojisini gerektirir."
+ requires_technology_synthetic_workers:1 "$TRIGGER_FAIL$£engineering£ §Y$tech_synthetic_workers$§! teknolojisini gerektirir."
+ requires_technology_synthetic_leaders:1 "$TRIGGER_FAIL$£engineering£ §Y$tech_synthetic_leaders$§! teknolojisini gerektirir."
+ requires_technology_psionic_theory:1 "$TRIGGER_FAIL$£society£ §Y$tech_psionic_theory$§! teknolojisini gerektirir."
+ requires_technology_terrestrial_sculpting:1 "$TRIGGER_FAIL$£society£ §Y$tech_terrestrial_sculpting$§! teknolojisini gerektirir."
+ gestalt_consciousness_biological_ascension_only1:1 "$TRIGGER_FAIL$Bir Hive Mind, Psionik Yukselise giden yolu baslatma becerisine sahip degildir."
+ gestalt_consciousness_biological_ascension_only2:1 "$TRIGGER_FAIL$Bir Hive Mind, Sentetik Yukselis yoluna baslama becerisine sahip degildir."
+ synthetic_empire_synthetic_ascension:0 "$TRIGGER_FAIL$Sentetik imparatorluklar Sentetik Yukselise giden yolu baslatmaktan acizdir."
+ synthetic_empire_biological_ascension:0 "$TRIGGER_FAIL$Sentetik imparatorluklar Biyolojik Yukselis yolunu baslatmaktan acizdir."
+ synthetic_empire_psionic_ascension:0 "$TRIGGER_FAIL$Sentetik imparatorluklar Psionik Yukselise giden yolu baslatamazlar."
+
+ allow_gaia:0 "Dunyalari §YGaia Gezegenleri§! seklinde dunyalastirmamiza olanak tanir."
+ no_rev_engineering:1 "§Y$operation_steal_technology$§! operasyonlari bize karsi kullanildiginda otomatik olarak basarisiz olacaktir.\n§YYok edilen gemilerimizin enkazlari§! diger imparatorluklar tarafindan incelenemez.\nDusuk §YFallen Empire Building§! teknolojilerini cizme sansi."
+ allow_raiding:0 "§Y$bombardment_raiding$§! bombardiman durusunun kilidini acar, bu da kusatilmis gezegenlerden populasyonlari kacirmamiza ve onlari kendi dunyalarimiza yerlestirmemize olanak tanir."
+
+ ap_defender_of_the_galaxy_effect_opinion:2 "Duzenli diplomasi yapabilen imparatorluklarin £opinion£ §YOpinion§! degerini §G+200§! artirir"
+ ap_defender_of_the_galaxy_modifier_desc:0 "Oyunsonu Krizi gruplarina verilen hasar: §G+%50§!\n\n$ap_defender_of_the_galaxy_effect_opinion$\n\n§RGalaksinin Savunuculari Kriz olmayi secmeyebilir§!"
+
+ ap_engineered_evolution:0 "Biyomorfoz"
+ ap_the_flesh_is_weak:0 "Et Zayiftir"
+ ap_synthetic_evolution:0 "Sentetik Evrim"
+ ap_world_shaper:0 "Dunya Sekillendirici"
+ ap_mind_over_matter:0 "Zihin Maddeden Once"
+
+ ap_master_builders:0 "Usta Insaatcilar"
+ ap_imperial_prerogative:0 "Imparatorluk Ayricaligi"
+ ap_one_vision:0 "Tek Vizyon"
+ ap_consecrated_worlds:0 "Kutsanmis Dunyalar"
+ ap_executive_vigor:0 "Yonetici Gucu"
+ ap_executive_vigor_desc:0 "Hukumetimizin kararlastirdigi fermanlarin uygulanmasinda hicbir yarim yamalak, taviz olmayacaktir. Ya sonuna kadar gidecegiz ya da hic gitmeyecegiz."
+
+ ap_galactic_force_projection:0 "Galaktik Kuvvet Projeksiyonu"
+ ap_defender_of_the_galaxy:0 "Galaksinin Savunucusu"
+ ap_defender_of_the_galaxy_nomads: "$ap_defender_of_the_galaxy$"
+ ap_galactic_contender:0 "Galaktik Yarismaci"
+ ap_technological_ascendancy:0 "Teknolojik Yukselis"
+ ap_technological_ascendancy_tt: "§YArastirma Odagi§! Politikalarini etkinlestirir"
+ ap_mastery_of_nature:0 "Doganin Ustaligi"
+ ap_voidborn:0 "Hiclik kaynakli"
+ ap_the_circle_of_life:0 "Yasam Cemberi"
+ ap_galactic_wonders:0 "Galaktik Harikalar"
+ ap_interstellar_dominion:0 "Yildizlararasi Hakimiyet"
+ ap_eternal_vigilance:0 "Sonsuz Teyakkuz"
+ ap_eternal_vigilance_desc:0 "Zayiflik gostermek saldiriya davetiye cikarmaktir. Alanimizi isgal etmenin bedeli o kadar yuksek olmali ki mumkun oldugunca az kisi bu bedeli karsilamaya hazir olsun."
+ ap_eternal_vigilance_tt: "Her 6 ayda bir, §Y$ap_eternal_vigilance$§! politikasina bagli olarak her §YStarbase§! etrafinda maksimum §Y50%§! kapasitesine kadar bir §YSavunma Platformu§! insa edilecektir."
+ policy_eternal_vigilance_policy: "$ap_eternal_vigilance$"
+ policy_eternal_vigilance_policy_desc: "Bir kalkan ancak onu tutan kisi kadar gucludur."
+ eternal_vigilance_full_spending: "Tam Harcama"
+ eternal_vigilance_full_spending_name: "$eternal_vigilance_full_spending$"
+ eternal_vigilance_full_spending_desc: "Her yildiz ussunun uygun sekilde savunulmasi gerekir. Hicbir masraftan kacinmaz.\nHer §YYildizussu§! etrafinda otomatik olarak §YSavunma Platformlari§! olusturur"
+ eternal_vigilance_half_spending: "Yarim Harcama"
+ eternal_vigilance_half_spending_name: "$eternal_vigilance_half_spending$"
+ eternal_vigilance_half_spending_desc: "Yalnizca en guclu tabyalarimiz destegimize ihtiyac duyar.\nOtomatik olarak §YSavunma Platformlari§! olusturur §YBastion Yildizusleri§! etrafinda"
+ eternal_vigilance_no_spending: "Harcama Yok"
+ eternal_vigilance_no_spending_name: "$eternal_vigilance_no_spending$"
+ eternal_vigilance_no_spending_desc: "Savunmalarimizi daha fazla gelistirmeye gerek yok.\nOtomatik olarak §YSavunma Platformlari§! hicbir §YYildizusleri§! etrafinda insa edilir"
+
+ ap_grasp_the_void:0 "Boslugu kavramak"
+ ap_grasp_the_void_desc:0 "Galaksinin ucsuz bucaksiz genisligi, boslugu nasil koruyacaklarini anlayan imparatorluklar icin sinirsiz zenginliklere sahiptir."
+
+ ap_engineered_evolution_desc:0 "Genetik kaderimizi doganin ellerine birakmak verimsiz ve dayanilmaz derecede yavas bir surectir. Neden turumuzun gelecegine hizli bir baslangic ​​yapmiyoruz?"
+
+ ap_the_flesh_is_weak_desc:0 "Zayif organik bedenlerimizin bize dayattigi sinirlamalar ve kisitlamalar kesinlikle kabul edilemez. Tam potansiyelimize ulasmak icin sibernetik implantlara yonelmeliyiz."
+ ap_synthetic_evolution_desc:0 "Zihnimizi hapseden kusurlu organik damarlari terk etmenin zamani geldi. Sinir kaliplarimizi sentetik bedenlere aktararak daha yuksek bir varolus durumuna ulasacagiz."
+
+ ap_mind_over_matter_desc: "[GetMindOverMatterDesc]"
+ ap_mind_over_matter_desc_organic: "Zihnimizin icerdigi potansiyelin yalnizca bir kisminin kilidi acildi. Turumuzun gizli psiyonik yetenekleri ancak simdi belirli [GetIndividualNamePlural]'da ortaya cikmaya basliyor."
+ ap_mind_over_matter_desc_machine: "Isleme surecimizin icerdigi potansiyelin yalnizca bir kismi aciga cikarildi. Devrelerimizin gizli psiyonik yetenekleri ancak simdi belirli [GetIndividualNamePlural]'da tezahur etmeye basliyor."
+
+ ap_synthetic_age:0 "Sentetik Yas"
+ ap_synthetic_age_desc:0 "Organik cagi geldi ve gecti, galaksinin gelecegi makinelere ait. Bu sentetik bir cagin safagidir."
+ synthetic_age_tooltip:1 "$access_tradition_tree$ ['tradition_category:tradition_synthetics']\n$UNLOCKS_AGENDA$ $council_agenda_agenda_synthetic_age_name$, Arastirma Secenekleri olarak Makine Modifikasyonu teknolojilerini sunar."
+ synthetic_age_tooltip_machine_age: "['tradition_category:tradition_modularity'], ['tradition_category:tradition_virtuality'] veya ['tradition_category:tradition_nanotech'] gelenek agaclarinin kilidini acan §Y$situation_transformation$§! durumunu baslatir.$TABBED_NEW_LINE$- $REQUIRES_TRADITION_SLOT$\n$UNLOCKS_AGENDA$ $council_agenda_agenda_synthetic_age_name$, Arastirma Secenekleri olarak Makine Modifikasyonu teknolojilerini saglar."
+ ap_machine_worlds:0 "Makine Dunyalari"
+ ap_machine_worlds_desc:0 "Biyolojinin zayifligini metalin degismez mukemmelligiyle degistirerek, dunyalarimizi kendimizin ayna goruntusune donusturecegiz."
+ ap_hive_worlds:0 "Kovan Dunyalari"
+ ap_hive_worlds_desc:0 "Iclerinde yasayan dronlar kadar Hive'in da bir parcasi olan canli dunyalar yaratacagiz."
+ hive_world: "Kovan Dunyasi"
+ ap_shared_destiny:0 "Paylasilan Kader"
+ ap_shared_destiny_desc:0 "Gittikce daha yukseklere ulasirken, bize vefayla hizmet edenleri arkamizda birakmamaliyiz. Imparatorlugumuzun gorkemli gelecegi her zaman ortak bir kader olacakti."
+ ap_shared_destiny_effect:0 "§YSubjects§!'niz, birden fazla Konuya sahip olmaniz nedeniyle $r_loyalty$ cezalarina maruz kalmaz."
+ ap_world_shaper_desc:0 "Tum bir gezegenin ekosistemini dikkatlice sekillendirip baska bir seye donusturmek, bir sanatcinin kilden heykel yapmasindan cok da farkli degil."
+ ap_master_builders_desc:0 "Bir Megayapi insa etmek esi benzeri gorulmemis miktarda kaynak ve planlama gerektirir. Makro muhendislik alaninda yeni bir cigir aciyoruz."
+ ap_imperial_prerogative_desc:0 "Medeniyetimiz buyumeye devam ettikce atan kalbinin de genislemesi gerekiyor. Daha fazla sistem dogrudan kontrolumuz altina alinacak."
+ ap_one_vision_desc:0 "Gercek birlik ancak bir ulusun ve halkinin nihai hedeflerinin bir ve ayni olmasi durumunda saglanir. Sonucta kendi icinde bolunmus bir ev ayakta duramaz."
+ ap_consecrated_worlds_desc:0 "Galaksi, bazilari digerlerinden daha belirgin olan pek cok kutsal mekana ev sahipligi yapmaktadir. Olumluler olarak hâlâ evrenin gercek dogasini tahmin etmeye calisiyoruz."
+ ap_galactic_force_projection_desc:0 "Filo, imparatorlugumuzun iradesinin tezahur ettirildigi bir aractir; onun gucune bagli olarak yasar veya oluruz."
+ ap_defender_of_the_galaxy_desc:0 "Yildiz uluslar kucuk anlasmazliklarda birbirleriyle yarisirken, hayal edilemeyecek guce sahip ugursuz gucler, tum akilli yasamin karsisinda yer aliyor. Bizi kim koruyacak?"
+ ap_galactic_contender_desc:0 "Yikilmis Imparatorluklar, yipranmis medeniyetlerinin kalintilarina tutunuyor ve onlari cevreleyen daha genc ve daha dinamik irklardan her zaman korkuyor. Onlarin zamani coktan gecti."
+ ap_defender_of_the_galaxy_nomads_desc: "$ap_defender_of_the_galaxy_desc$"
+ ap_technological_ascendancy_desc:0 "Sadece nesiller once buyuden ayirt edilemeyen teknolojiler artik elimizde. Yeni bir teknoloji cagi basladi."
+ ap_mastery_of_nature_desc:0 "Ana dunyamizin dogasina uzun zaman once hakim olmamiza ragmen, o zamandan beri karsilastigimiz uzayli biyomlari yeni zorluklar ortaya cikariyor. Onlarin da ustesinden gelinecektir."
+ ap_mastery_of_nature_nomads: "Doganin Ustaligi"
+ ap_mastery_of_nature_nomads_desc: "Yabanci kaynaklarin somurulmesi hic bitmeyen bir mucadeledir. Yaraticiligimizin tekrar tekrar ustesinden gelmeye hazir oldugu bir konu."
+ ap_voidborn_desc:2 "Uzayin derinliklerinde kalici yerlesime uyum sagladik, altyapi ihtiyaclarimizi azalttik ve diger islevlere daha fazla yer actik."
+ ap_voidborn_habitat_effect:1 "§YHabitats§!\n'de gelismis konut binalari insa edebilir- §YHabitats§!'de £zone£Temel Bolge Uzmanligi icin §YTeknoloji§! gereksinimlerinden feragat eder"
+ ap_the_circle_of_life_desc:0 "Bir yildizin yorunge cevresi etrafinda insa edilmis yapay yasam alanlarina sahip, halka seklinde devasa bir mega yapi. Teorik olarak yapilabilir..."
+ ap_galactic_wonders_desc:0 "Mega yapilar hakli olarak zamanimizin harikalari olarak kabul ediliyor. Boyle bir projenin kapsami sadece nesiller once hayal bile edilemezdi."
+ ap_interstellar_dominion_desc:2 "Yildizlar cagiriyor ve biz takip ediyoruz. Onlarla bizim aramiza hicbir sey girmesin."
+
+ ap_colossus:0 "Colossus Projesi"
+ ap_colossus_desc:0 "Colossus Projesi, teror ve caydiricilikla ilgili hararetli hayallerin bulustugu yerdir. Tum dunyalari yok edebilecek bir silah tasiyan en buyuk geminin goruntusu."
+ ap_enigmatic_engineering:0 "Gizemli Muhendislik"
+ ap_enigmatic_engineering_desc:0 "Teknoloji basitce bir sorunu cozmenin bir yolu degil, siradanligin otesine gecmemizi saglayan bir dildir. Daha az beyinler ilerlemelerimizi anlamakta basarisiz oluyor."
+ ap_enigmatic_engineering_cloaking:0 "$ap_enigmatic_engineering$"
+ ap_enigmatic_engineering_cloaking_desc:0 "$ap_enigmatic_engineering_desc$"
+ ap_nihilistic_acquisition:0 "Nihilist Edinim"
+ ap_nihilistic_acquisition_desc:0 "Kendi kaderini tayin etme kavrami ahlaki bir mutlak olamaz. Butunsel hedefler acikca bireysel kaygilardan daha agir basmaktadir."
+ ap_transcendent_learning:0 "Askin Ogrenme"
+ ap_transcendent_learning_desc:0 "Toplumumuz ogrenmeye yonelik yaklasimini degistirmeli ve bunu yaparak en iyilerimiz ve en parlaklarimiz tamamen yeni bir basari duzeyine ulasabilecektir."
+
+ ap_galactic_wonders_utopia:1 "$ap_galactic_wonders$"
+ ap_galactic_wonders_utopia_desc:0 "$ap_galactic_wonders_desc$"
+ ap_galactic_wonders_megacorp:1 "$ap_galactic_wonders$"
+ ap_galactic_wonders_megacorp_desc:0 "$ap_galactic_wonders_desc$"
+ ap_galactic_wonders_utopia_and_megacorp:2 "$ap_galactic_wonders$"
+ ap_galactic_wonders_utopia_and_megacorp_desc:1 "$ap_galactic_wonders_desc$"
+
+ ap_grasp_the_void_tech_effect:0 "§YFTL seyahat teknolojileri§! artik normal oranin §Y1.5§! kati oraninda gorunuyor."
+
+ requires_not_shroudwalker_apprentice:0 "$TRIGGER_FAIL$§Y$origin_shroudwalker_apprentice$§! Kokenine sahip olmayabilir."
+
+ ap_organo_machine_interfacing:0 "Organo-Makine Arayuzu"
+ ap_organo_machine_interfacing_desc:0 "$ap_the_flesh_is_weak_desc$"
+ organo_machine_interfacing_tooltip:1 "- Sibernetik teknolojileri Arastirma Secenekleri olarak sunan §Y$tradition_cybernetics$§! gelenek agacina erisim kazanin.$TABBED_NEW_LINE$- $REQUIRES_TRADITION_SLOT$\n- $UNLOCKS_AGENDA$ $council_agenda_agenda_organo_machine_interfacing_name$."
+ requires_technology_integrated_cybernetics:0 "$TRIGGER_FAIL$£engineering£ §Y$tech_integrated_cybernetics$§! teknolojisini gerektirir."
+
+ ap_organo_machine_interfacing_assimilator:1 "$ap_organo_machine_interfacing$"
+ ap_organo_machine_interfacing_assimilator_desc:0 "Yaraticilarimizin bize dayattigi sinirlamalar ve kisitlamalar kesinlikle kabul edilemez. Tam potansiyelimize ulasmak icin organik ve makineyi birlestirmeliyiz."
+
+ ap_mechromancy: "Mekromansi"
+ ap_mechromancy_desc: "Biyolojikler sadece farkli turde bir makinedir. Uygun sinapslari uyarabilir ve bu canlilari kendi yararimiza yeniden canlandirabiliriz."
+ ap_mechromancy_tt:1 "Yenilen organik Leviathan'lar bazen yeniden diriltilebilir.\nTemizlenmis Sapient Biyolojik veya Lithoid £pop£ Pops'un Cyborg Zombiler olarak geri dondurulme sansi %33'tur.\n$reanimator_effect_desc$"

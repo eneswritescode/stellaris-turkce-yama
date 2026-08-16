@@ -1,0 +1,495 @@
+﻿l_english:
+
+ ### Ambient Object
+ NAME_Syzygy_Remains:0 "Syzygy Kalintilari"
+
+ ### EVENT CHAINS
+ WORM_CHAIN_1_title:0 "Bekleyen Solucan: Sinyaller"
+ WORM_CHAIN_1_desc:0 "Zamanin ve mekânin dugumlendigi yerden bize bir sey uzandi.\n\nBizi arzuluyor."
+
+ WORM_CHAIN_2_title:0 "Bekleyen Solucan: Isaretler"
+ WORM_CHAIN_2_desc:0 "Zamanin her iki yonde de akmasi pek olasi degildir. Evrenin etrafina dolanmis, turumuzun tamamindan daha buyuk gozlerle bakan bir kozmik yilanin olmasi pek olasi degil. Ote yandan son zamanlarda beklenmedik seyler de yasandi."
+
+ ### STATIC MODIFIERS
+ happy_with_open_loop_temple:0 "Loop Tapinagi Ziyaretci Merkezi"
+ happy_with_open_loop_temple_desc:0 "Neseli ve verimli personel, projektorler altinda parlayan ve faydali plaketlerle isaretlenmis ilkel isaretlerin yanindan rehberli turlar duzenlemektedir."
+
+ spiritual_happy_with_open_loop_temple:0 "Dongu Tapinagi Hacilarin Yolu"
+ spiritual_happy_with_open_loop_temple_desc:0 "Bazalt kemerler bir kez daha ayak sesleri ve dualarin yankisiyla fisildiyor."
+
+ waiting_world_ruins:0 "Issiz Harabeler"
+ waiting_world_ruins_desc:1 "Ruzgâr harabelerde ic cekiyor. Kimse oraya gitmiyor."
+ d_mothballed_facilities:1 "£blocker£ Guvelenmis Tesisler"
+ d_mothballed_facilities_desc:0 "Bolgeler ve binalar en son somurge standartlarina gore tamamlandi, ancak acikca yillarca kullanilmamis ve kismen bakima muhtac halde birakildi."
+
+ loop_debris_01_object:0 "Ufuk Sinyali Enkazi"
+ loop_debris_02_object:0 "Spiral Kapsul"
+
+ worm_quarantined:0 "Karantinaya alindi"
+ worm_quarantined_desc:0 "BU DUNYA HARIC TUM BU DUNYALAR SIZINDIR."
+
+ worm_manifestation:0 "Iceriye Bakmak"
+ worm_manifestation_desc:0 "Etrafta donen sey, etrafinda doner."
+
+ ### TECHNOLOGY
+ tech_akx_worm_1:0 "Entropik Ozyineleme"
+ tech_akx_worm_1_desc:0 "Evren karsi konulamaz bir sekilde ileri ve asagi dogru egilim gostermektedir. Bu egilim tersine cevrilemez... ama bir bedel karsiliginda tersine cevrilebilir."
+
+ tech_akx_worm_2:0 "Doktrin: Garip Dongu"
+ tech_akx_worm_2_desc:0 "Paradoksal sezgiye ve sevgiye dayanan bir dizi sosyal protokol. Dongu Sistemini bildigimizde, talimat vermenin yani sira talimat alarak da etkileyebilecegimizi ogreniriz."
+
+ tech_akx_worm_3:0 "Omega Teorisi"
+ tech_akx_worm_3_desc:0 "Zamansal bir paradoks birbirine karistiginda, kendi ihtiyaclari ve arzulari olan bir tur bilinc ortaya cikar. Bazilarinin Bekleyen Solucan dedigi bilincte meydana gelen sey budur. Eger kendimizi bu bilincle ayni hizaya getirebilirsek, bir tur olumsuzluge ulasabiliriz."
+ TECH_UNLOCK_AKX_WORM_3_TITLE:0 "$tech_akx_worm_3$"
+ TECH_UNLOCK_AKX_WORM_3_DESC:0 "$tech_akx_worm_3_desc$"
+
+ tech_akx_worm_partial_custom:0 "§HGelecege Bakis:§! $tech_akx_worm_3$"
+ tech_akx_worm_partial_custom_desc:1 "§HGelecege Bakis§!\nGelecekteki perspektiflerin ve gecmisteki duygulanimlarin bir belirtisi.\n\nBir butunun yarisi, tek basina ise yaramaz; tamamlandiginda bilim adamlarimizin §H$tech_akx_worm_3$§! teknolojisine rastlamalarina olanak taniyabilir."
+
+ ### BUILDINGS
+ building_akx_worm_1:0 "Spiral Beslemeli Guc Merkezi"
+ building_akx_worm_1_desc:1 "Geleneksel fizikte yeri olmayan teknikleri kullanarak gezegenin guc cikisini onemli olcude artirir. Dusmeyle ilgili ruya gibi goruntulere karisiyor."
+
+ building_akx_worm_2:0 "Dongu Enstitusu"
+ building_akx_worm_2_desc:0 "Dongu ogretileri sezgiyi, uyumu ve degerli bir bakis acisi duygusunu tesvik eder."
+
+ building_akx_worm_3:0 "Omega Hizalamasi"
+ building_akx_worm_3_desc:0 "Bu nesnenin yuzeyi uzaya aci veriyor. Ic kisim mevcut hicbir sensor veya goruntuleme teknolojisi tarafindan gorulemez. Ama hepimiz orada ne oldugunu biliyoruz."
+
+ requires_power_hub_absence:1 "§RGezegende herhangi bir $building_power_hub_1$ veya $building_power_hub_2$ varligi, Spiral Beslemeli Guc Merkezinin duzgun isleyisinin ayrilmaz bir parcasi olan hassas sarmal akislari bozacaktir.§!"
+
+ building_worm_mine:0 "Spiral Kesilmis Maden"
+ building_worm_mine_desc:0 "Dar saftlar spiral seklinde mineral damarlarinin etrafinda kivriliyor."
+
+ building_worm_farm:0 "Donguyle Surulmus Ciftlik"
+ building_worm_farm_desc:0 "Yiyecek bitkileri bir sekilde ruzgara yaslaniyor."
+
+ ### TRAITS
+ leader_trait_foredoomed_to_a_rendezvous:2 "Bir Randevuya Mahkûm"
+ leader_trait_foredoomed_to_a_rendezvous_desc:2 "Sorunlu bir gelecek yasadi."
+
+ ####################
+ ### SPECIAL PROJECTS
+
+ HORIZON_SIGNAL_PROJECT:0 "Ufuk Sinyalini Analiz Edin"
+ HORIZON_SIGNAL_PROJECT_DESC:0 "[Root.GetStarName] sistemindeki kara delikten gelen beklenmedik sinyali cozmek icin bir bilim gemisini gorevlendirin."
+
+ LOOP_TEMPLE_PROJECT:0 "Loop Tapinagi'ni arastirin"
+ LOOP_TEMPLE_PROJECT_DESC:0 "Dongu Tapinagi, kokenleri ve amaci hakkinda daha fazla bilgi edinmek icin bir arastirma projesi olusturun."
+
+ MESSENGER_POD_PROJECT_1:0 "Elciyi ve mesajini inceleyin"
+ MESSENGER_POD_PROJECT_1_DESC:0 "Belki diger bazi olaylarla baglanti kurabiliriz, hatta belki bir aciklama bile bulabiliriz."
+
+ MESSENGER_POD_PROJECT_2_UNLEASHED:0 "Messenger baglantisini inceleyin"
+ MESSENGER_POD_PROJECT_2_UNLEASHED_DESC:0 "Ilk bulgular onun daha akilli, ancak belki de daha zayif bir form oldugunu gosteriyor."
+
+ MESSENGER_POD_PROJECT_2_LEASHED:0 "Messenger baglantisini inceleyin"
+ MESSENGER_POD_PROJECT_2_LEASHED_DESC:0 "Ilk bulgular bunun cok daha saglam ve belki de daha agresif bir form oldugunu gosteriyor."
+
+ COILS_GOD_PROJECT_DISRUPT:0 "Bobin rituellerini bozun"
+ COILS_GOD_PROJECT_DISRUPT_DESC:0 "Mudahale, sabotaj, dezenformasyon. Cizgiyi asmadan elimizden geleni yapacagiz."
+
+ COILS_GOD_PROJECT_PREVENT:0 "Bobin rituellerini onleyin"
+ COILS_GOD_PROJECT_PREVENT_DESC:0 "Sahtecilik, adam kacirma, beyin yikama, hatta kundakcilik ve cinayet dahil olmak uzere gizli operasyonlar: Yapmamiz gerekeni yapariz."
+
+ COILS_GOD_PROJECT_PARTICIPATE:0 "Coils rituellerine katilin"
+ COILS_GOD_PROJECT_PARTICIPATE_DESC:0 "Coils rituellerini yakindan izlemek icin etnograflari yuzeye gonderin. Bu olaganustu bir kulturel etkinlik! Ogrenebildigimiz kadar cok sey ogrenmeliyiz."
+
+ WAITING_WORLD_DISAPPEARANCE:0 "Nufusun ortadan kaybolmasini arastirin"
+ WAITING_WORLD_DISAPPEARANCE_DESC:0 "Cok fazla somurgeci vardi ve simdi hic yok. Ne oldu?"
+
+ WAITING_WORLD_HYPERAPPEARANCE:0 "Nufusa ne oldugunu arastirin"
+ WAITING_WORLD_HYPERAPPEARANCE_DESC:0 "Cok fazla somurgeci vardi ve simdi tamamen farkli bir nufus var gibi gorunuyor. Ne oldu?"
+
+ WAITING_WORLD_PURGE:0 "Nufusu varsayilan uzayli kopyalarindan arindirin"
+ WAITING_WORLD_PURGE_DESC:0 "[Root.GetName]'daki gizemli nufus degisimiyle bas etmenin tek yolu, hepsini temizleyecek bir yorunge bombardimani rejimini yururluge koymaktir."
+
+ WORM_ENTRY_POINT:0 "Giris Noktasini Olusturun"
+ WORM_ENTRY_POINT_DESC:0 "Teori, karsilastigimiz zamansal anormalliklerin Dongu veya Solucan dedigimiz seyin nedeni oldugunu one suruyor. Bu, bilincli hale gelen karmasik bir paradokslar dugumudur; zamanin disinda bir farkindalik ve arzu bagi. Bunun sebebini veya sonucunu boyle bir seyle soylemek zor. Ama sonlara ve baslangiclara ilgi duyar. Onu ev sistemimize getirmek icin Omega Hizalamasini kullanabiliriz. Bunu yaparsak mutlaka bir seyler olur. Bu pek cok seydir, ama ozellikle bilimdir."
+
+ HORIZON_DEBRIS_PROJECT:0 "Horizon Signal kaynagindaki parcalari arastirin"
+ HORIZON_DEBRIS_PROJECT_DESC:0 "Surucu patladiginda geminin etrafindaki uzaydaki degisiklikler kesintiye ugradi. Parcalar olagandisi fiziksel ve zamansal ozellikler sergiliyor."
+
+ SYZYGY_DEBRIS_PROJECT:0 ""Syzygy"nin kalintilarini arastirin"
+ SYZYGY_DEBRIS_PROJECT_DESC:0 ""Syzygy" baska bir yerde vakit gecirmisti. Olasi bir gelecek mi? Alternatif bir evren mi? Daha fazlasini ogrenebiliriz."
+
+
+ ################################################
+ ##THE HORIZON SIGNAL: intro events to Worm chain
+
+ akx.9000.name:0 "Ufuk Sinyali"
+ akx.9000.desc:0 "Bir alarm iletisim gorevlisi, buradaki kara delikten gelen gama isini parlamalarinda neredeyse kaybolan zayif bir sinyal tespit etti; zayif ama suphe goturmez bir sekilde yapay. Bu, bilim adamlarimiz icin ilgi cekici olasiliklari artiriyor."
+ #create the HORIZON_SIGNAL_PROJECT project
+
+ akx.9001.name:0 "Ufuk Sinyali: §HYERCEKIMI ARZUDUR§!"
+ akx.9001.desc:0 "Bilim Gorevlisi [Root.GetLeaderName], sinyalin sifresini cozmenin beklenmedik derecede kolay oldugunu bildirdi... ancak ekipleri bunun bir aldatmaca olmadigini dogrulamak icin oldukca zaman harcadi. Bu, [Root.Owner.GetAdj] dilinde tekrarlanan, yari tutarli bir mesajdir - siir gibi bir sey. §HYERCEKIMI ARZUDUR§! ve §HZAMAN GORUSTUR§! ifadelerini tekrarlar. Kara deligin yakinindaki koordinatlari kodlar. Ve Bilim Gorevlisine §Gismiyle§! ithafla bitiyor - o da tarafsiz bir sekilde sinyalin dogumlarindan bu yana yildizlararasi uzaya yayildigini dogruladiklarini ekliyor. Aslinda sinyal uygarligimizdan onceye ait olabilir."
+ akx.9001.a:0 "Buyuleyici! Gemiyi bu koordinatlara gonderin."
+ akx.a.tooltip:0 "Bu Horizon Signal olay zincirini baslatacak."
+ akx.9001.b:0 "Bu bir hile ya da tuzaktir. Oturum acin ve devam edin."
+ akx.9001.b.tooltip:0 "Sinyali analiz etmek icin gelistirdigimiz tekniklerin Fizik arastirmalarinda bazi uygulamalari olacaktir."
+
+ akx.9005.name:0 "Ufuk Sinyali: §HTHE WORM§!"
+ akx.9005.desc:0 "[Root.GetName] sinyal tarafindan belirtilen koordinatlara yaklastikca, uzaysal bozulmalari ve merak uyandirici mercekleme etkilerini - degerli verilerden olusan zengin bir akisi - raporlamaya baslar. Daha sonra iletim bozulur. Bundan sonra ne olacagi kapsamli bir sekilde analiz ediliyor.\n\nGeminin govdesi giderek daha egzotik kosullar altinda mucadele ederken Bilim Subayi [horizonsignal_firstleader.GetName]'nin sesindeki heyecan korkuya donusuyor. Gemi bir imdat cagrisini tetikler. [horizonsignal_firstleader.GetName] "solucan!" diye bagiriyor - ya da belki §HSolucan§!! Daha sonra tum yayinlar sona erer. [Root.GetName]'den hicbir iz bulunamadi; baska iletim yok, enkaz yok ve bu koordinatlardaki alan zararsiz ve tamamen bozulmalardan arinmis. Ancak geri gonderdikleri veriler Fizik arastirmalarimizi onemli olcude ilerletti. Belki de hayatlarina degerdi."
+ akx.9005.a.spiritualist:0 "Karanlik; isik; karanlik."
+ akx.9005.a.materialist:0 "Ogreniyoruz ve devam ediyoruz."
+ akx.9005.a.neutral:0 "Unutulmayacaklar."
+
+ akx.9006.name:0 "Ufuk Sinyali: - mesaj biter -"
+ akx.9006.desc:1 "[horizonsignal_firstleader.GetName] isteksizlik ve rahatlamanin bir karisimina uygundur. Daha sonra bilissel raporlari, imkansiz labirentler, yildizlararasi uzayin ac bas donmesi ve karanlikta adlarinin cagrilmasi gibi tekrar eden vizyonlara maruz kaldiklarini gosteriyor. Bir ana dunya yili icinde mesaj kesildi."
+ akx.9006.a:0 "Bir seyden kactik."
+ akx.9006.b:0 "Bir seyi kaybettik."
+
+ akx.9010.name:0 "Ufuk Sinyali: §HREPRISE§!"
+ akx.9010.desc:0 "[horizonsignal_system.GetName]'daki kara delik yeniden aktif. Bir kez daha, normal uzayin sinirindaki karanlikta dongusel bir sinyal titresiyor. Ancak bu sefer sinyalde kodlanmis bir akustik mesaj var. [horizonsignal_firstleader.GetName]'nin sesine cok benziyor. "Olan olacak" [horizonsignal_firstleader.GetName] tonlama, "olacak olan oldu." Sonra ilk sinyalle ayni koordinatlar, [horizonsignal_firstleader.GetName]'un kayboldugu koordinatlar - medyanin "Cikis Noktasi" olarak adlandirdigi yer. Sonra bir isim soyluyorlar: §G[horizonsignal_secondleader.GetName]§!."
+ akx.9010.a.collective:0 "[horizonsignal_secondleader.GetName]'yi Cikis Noktasina gonderin."
+ akx.9010.a.tooltip:0 "§H[horizonsignal_secondleader.GetName]§! Cikis Noktasina §Y30 gun§! icinde varacak."
+ akx.9010.a.collective.tooltip:0 "Eger donmezlerse onlari hatirlayacagiz."
+ akx.9010.a.notcollective:0 "[horizonsignal_secondleader.GetName] gitmeye gonullu olur. Izin ver."
+ akx.9010.b.collective:0 "Onlari gonderin ama gemilerinin tahrik sistemini patlatacak sekilde duzenleyin."
+ akx.9010.b.notcollective:0 "Gitmelerine izin verin ama gemilerinin tahrik sistemini patlamaya ayarlayin."
+ akx.9010.c:0 "Bu sefer degil. Gormezden gelin."
+
+ akx.9011.name:0 "Ufuk Sinyali: Bitirdim"
+ akx.9011.desc:0 "Bu sefer gemi tam otomatik olarak calisiyor. [horizonsignal_secondleader.GetName] gemideki tek murettebat uyesidir. Cikis Noktasina yaklastikca telemetri akisi buyuleyici verilerle dolar. Bir kez daha uzay esniyor, yercekimi cozuluyor. [horizonsignal_secondleader.GetName] telemetriyi yansitarak baslik verilerini okur. Ovguye deger derecede sakinler: Bir profesyonel gonderdik. Zamanlamayla ilgili bir seylerin tuhaf oldugunu herkesin fark etmesi biraz zaman alir.\n\n[horizonsignal_secondleader.GetName] artik verileri yansitmiyor: onu tahmin ediyorlar. Telemetri ayni fikirde degil, ancak yetisene kadar yalnizca birkac saniyeligine. Izleme ekibi tahmin araliginin arttigini bildiriyorken [horizonsignal_secondleader.GetName] merakla soyle diyor: "Isim bitti."\n\n"Hava karanlik" diye ekliyorlar. "Bu sorun degil. Karanlikta yasayabiliriz. Bunu hic dusunmemistim. Ama elbette burada sonsuza kadar yasayabiliriz - eger Solucan biraz beklerse - "\n\nO anda sinyal kesilir ve gemi ekibimizin sensorlerinden kaybolur."
+ akx.9011.a:0 "Bu cok korkunc."
+ akx.9011.b:0 "Bu cok uzucu."
+ akx.9011.c:0 "Bu buyuleyici."
+
+ akx.9012.name:0 "Ufuk Sinyali: Bir Mudahale"
+ akx.9012.desc:0 "Bu sefer [horizonsignal_secondleader.GetName] gemideki tek murettebat uyesi. Gemi tam otomatik olarak calisiyor... ve sistemleri, kosullar son geminin kaybolmasindan hemen onceki kosullarla eslestiginde tahriki patlatacak sekilde programlandi. Cikis noktasina yaklastikca telemetri akisi etkileyici verilerle dolar. Bir kez daha uzay esniyor, yercekimi cozuluyor. [horizonsignal_secondleader.GetName] telemetriyi yansitarak baslik verilerini okur. Ovguye deger derecede sakinler: Bir profesyonel gonderdik. Zamanlamayla ilgili bir seylerin tuhaf oldugunu herkesin fark etmesi biraz zaman alir.\n\n[horizonsignal_secondleader.GetName] artik verileri yansitmiyor: Bunu tahmin ediyorlar. Telemetri ayni fikirde degil, ancak yetisene kadar yalnizca birkac saniyeligine. Gozlem ekibimiz ani bir enerji yukselisi oldugunda tahmin araliginin arttigini bildiriyor.\n\nSurucu patladi: kisa bir yildiz ofkesi patlamasi, [horizonsignal_system.GetName]'nin karanliginda hizla kayboldu. Orada neyle karsilastiysak, mudahalesinden pismanlik duyabilir. Asla bilemeyecegiz. Ufuk Sinyali bir daha gelmiyor. Ancak ekibimiz geminin kulleri arasinda ilginc bir seyler bulabilir."
+ ##create HORIZON_DEBRIS_PROJECT
+ akx.9012.a:0 "Ancak yine de bu son olmayabilir."
+
+ akx.9013.name:0 "Ufuk Sinyali: - mesaj biter -"
+ akx.9013.desc:1 "[horizonsignal_secondleader.GetName] bariz rahatlamaya uygundur. Daha sonra bilissel raporlari, imkansiz labirentlerin, yildizlararasi uzayin ac bas donmesinin, karanlikta adlarinin cagrilmasinin vizyonlarina maruz kaldiklarini gosterir. Bir ana dunya yili icinde mesaj kesildi."
+ akx.9013.a:0 "Kacirilmis bir firsat."
+ akx.9013.b:0 "Dar bir kacis."
+
+ akx.9020.name:0 "Ufuk Sinyali: §HTHE TRINE THE QUINE THE TRINE§!"
+ akx.9020.desc:0 "Bir kez daha [horizonsignal_system.GetName]'daki Ufuk Sinyali aktif. Oyununu yukseltti. Bir kez daha iletim, Cikis Noktasinin koordinatlarini iceriyor. [horizonsignal_firstleader.GetName] ve [horizonsignal_secondleader.GetName] ozel iletisim anahtarlariyla imzalanmistir. Ama bu sefer, eski bir programlama dilinde yazilmis, ask siirleri gibi gorunen seyler yaratan uretken bir metin programidir - [horizonsignal_thirdleader.GetName].\n\n'ye yonelik ask siirleri. Durust olmak gerekirse pek iyi ask siirleri degiller. Ancak bilim adamlarimiz, ask siirlerini prosedurel olarak uretmenin oldukca zor oldugu ve bir kara deligin ask siirleri gondermesinin oldukca sira disi oldugu konusunda hemfikirdir."
+ akx.9020.a:0 "Guzelce soruldu. [horizonsignal_thirdleader.GetName] gonder."
+ akx.9020.a.tooltip:0 "§H[horizonsignal_thirdleader.GetName]§! Cikis Noktasina §Y30 gun§! icinde varacak."
+ akx.9020.b:0 "[horizonsignal_thirdleader.GetName]'yi, suruculeri patlamaya hazir haldeyken gonderin."
+ akx.9020.c:0 "Bu ugursuzdur, gulunctur ve ugursuzdur. Birak gitsin."
+
+ akx.9021.name:0 "Ufuk Sinyali: Sonun Geldigi Yer"
+ akx.9021.desc:0 "Lansmandan onceki brifingde [horizonsignal_thirdleader.GetName] "Bu benim sonum olacak" diyor. "Geri donmeyecegimi biliyorum. Ama sanirim bunun olacagini hep biliyordum. Deligin icindeki her ne ise cok uzun zamandir bizi bekliyor - sanirim ben dogmadan once de beni bekliyordu."\n\nTek pilotlu gemi bir kez daha Cikis Noktasina yaklasiyor. Uzay bir kez daha ates gibi kayniyor. Yine sensor dizilerimiz buyuleyici verileri topluyor. Bu sefer [horizonsignal_thirdleader.GetName] sessiz. Telemetri aralikli hale gelir; ve sonra o da sessizdir. Gemi Cikis Noktasina ulasti. Etrafindaki kosullar normale donuyor. Hicbir sey olmadi.\n\nHicbir sey mi? Gozlem ekibi ofkeyle mirildaniyor. Gemi farkli... aslinda farkli bir gemi. Bu, [horizonsignal_firstleader.GetName]'nin gemisi, yillar once kaybolmus, su anda Cikis Noktasindan uzaklasiyor. Kurtarma ekibi onu el degmemis ve bos buluyor; ne murettebattan ne de siddet belirtisinden eser yok. Ancak [horizonsignal_firstleader.GetName]'nin adinda §HNE OLACAK§! baslikli bir gunluk girisi var. Bilim adamlarimiz bunu endiseyle inceliyor. "Imkansiz" diyor biri. "Umarim oyledir" diyor bir baskasi.\n\nGemi "Foundling" olarak yeniden adlandirildi ve hizmete geri dondu. Sinyal olu ya da uykuda, bir daha asla hicbir sey soylemiyor."
+ akx.9021.a:0 "Ancak yine de bu son olmayabilir."
+
+ akx.9022.name:0 "Ufuk Sinyali: Bir Mudahale"
+ akx.9022.desc:0 "Lansman oncesi brifingde "Bu benim sonum olacak" diyorlar. "Geri donmeyecegimi biliyorum. Ama sanirim bunun olacagini her zaman biliyordum. Deligin icindeki her ne ise cok cok uzun zamandir bizi bekliyor - sanirim ben dogmadan once de beni bekliyordu."\n\nTek pilotlu gemi bir kez daha Cikis Noktasina yaklasiyor. Uzay bir kez daha ates gibi kayniyor. Yine sensor dizilerimiz buyuleyici verileri topluyor. Bu sefer [horizonsignal_thirdleader.GetName] sessiz. Telemetri kesintili hale geliyor...\n\nVe sonra surucu patliyor: kisa bir yildiz ofkesi alevi, [horizonsignal_system.GetName] sisteminin karanliginda hizla kayboluyor. Orada neyle karsilastiysak, mudahalesinden pismanlik duyabilir. Asla bilemeyecegiz. Ufuk Sinyali bir daha gelmiyor. Ancak ekibimiz geminin kulleri arasinda ilginc bir seyler bulabilir."
+ ##create HORIZON_DEBRIS_PROJECT
+ akx.9022.a:0 "Ancak yine de bu son olmayabilir."
+
+
+ akx.9023.name:0 "Ufuk Sinyali: - mesaj biter -"
+ akx.9023.desc:1 "[horizonsignal_thirdleader.GetName] bariz rahatlamaya uygundur. Daha sonra bilissel raporlari, imkansiz labirentler, yildizlararasi uzayin ac bas donmesi ve karanlikta adlarinin cagrilmasi gibi tekrar eden vizyonlara maruz kaldiklarini gosteriyor. Bir yil icinde mesaj kesildi."
+
+ akx.9090.name:0 "Ufuk Sinyali: Sebep ve Sonuc"
+ akx.9090.desc:0 "Gozlemcilerimiz [horizonsignal_system.GetName]'daki konuskan kara deligin [horizonsignal_secondleader.GetName]'nin olumu sirasinda kisa sureligine aktif hale geldigini bildiriyor. Hizli ve anlasilmaz bir sinyal patlamasi. Hayal gucu daha fazla olan gozlemcilerden biri, sanki bir ofke nobeti gibi, diye ekliyor."
+ akx.9090.a:0 "Bu daha bitmedi."
+
+ akx.9091.name:0 "Ufuk Sinyali: Anisina"
+ akx.9091.desc:0 "Gozlemcilerimiz [horizonsignal_system.GetName]'daki konuskan kara deligin [horizonsignal_thirdleader.GetName]'nin olumu sirasinda kisa sureligine aktif hale geldigini bildiriyor. Orijinal siir programi uc kez tekrar aktarildi. Mesela, daha tuhaf bir egilime sahip gozlemcilerimizden biri, sarhos bir yas tutan kisinin cenaze toreninde sarki soyledigini ekliyor."
+ akx.9091.a:0 "Bu daha bitmedi."
+
+ akx.9095.name:0 "Ufuk Sinyali: Kullerdeki Bir Ders"
+ akx.9095.desc:0 "Kara deligin etrafindaki kosullara yakin kosullari yeniden urettik. Kurtardigimiz parcalarin, sanki zaman saliniyormus gibi, imkansiz olmasi gereken sekillerde durumlar arasinda dongu yaptigini bulduk. Yerel uzay-zamanda endise verici degisiklikler olmasina ragmen bundan enerji elde edebiliriz."
+
+ ########################################
+ ##THE LOOP TEMPLE: continuation of intro
+
+ akx.9100.name:0 "Dongu Tapinagi: Tastaki Isaretler"
+ akx.9100.desc:1 "Arkeologlar [Root.GetName]'nin uzak daglik bolgelerinde unutulmus bir tapinak buldular; yuzyillardir gomulu olan ancak yakin zamanda bir depremle aciga cikan. Tarihlendirme teknikleri, bunun sanayi oncesi bir kalinti oldugunu, volkanik kayadan [Owner.Species.GetHandName]-yontulmus oldugunu one suruyor. Bununla birlikte, duvarlarda ve radyal sunakta yinelenen sembolun (kendi kuyrugunu yiyen Mobius ilmekli bir yilanin) erken tarihimizde belirgin bir ornegi yoktur ve yazitlarda bilinmeyen bir alfabe kullanilmaktadir. Heyecanli bir arkeolog bunun bilinmeyen bir oncu turun biraktigi bir kalinti oldugunu one suruyor.\n\nMuhtemelen anlamsiz bir tesadufle, deprem [horizonsignal_system.GetName]'deki kara delikten gelen son mesajla ayni zamanda meydana gelmis gibi gorunuyor."
+ #create LOOP_TEMPLE_PROJECT
+ akx.9100.spiritual.a:0 "Bizim icin bir yol acildi."
+ akx.9100.neutral.a:0 "Bu calismayi hak ediyor."
+ akx.9100.b:0 "Ugursuz."
+
+ akx.9101.name:0 "Dongu Tapinagi: Zaman ve Tas"
+ akx.9101.desc:0 "Bilim adamlarimiz yer alti tapinagi hakkinda cok sey ogrendi ama hâlâ bazi sorular var. Radyal sunakla birlikte cati acikligi, bunun bir zamanlar gunes takvimine ait oldugunu gosteriyor ancak deprem nedeniyle o kadar agir hasar gormus ki bundan emin olamiyoruz. Eger insaatcilar belirli bir tarihi onemli bulduysa hangi tarih oldugunu asla bilemeyecegiz. "Bilinmeyen alfabe" konusunda daha sansliydik. Bu, daha iyi bilinen bir hiyeratik yazinin alcaltilmis bir cesididir - hic de yabanci bir dil degil - ve onu basariyla desifre ettik.\n\nTapinak "Bekleyen Solucan"a veya §HBekleyen Solucan§!'e adanmistir. Yazitlarin cogu, onun ortaya cikmasini ya da -eger diger yonde okunursa- ayrilisini talep eden sesli, siirsel yakarislardir. Ayrica "evrenin isleyisini" anlatan bir dizi yazit da var; daha heyecanli arkeologumuz bunlarin gelismis alan denklemlerine gondermeler icerdigine yemin ediyor; bizim icin yeni bir sey degil ama bu turden bir tapinak icin oldukca etkileyici. Yine de referanslarin anlamli oldugunu kabul ederek kayitlara gecmeye hazir bir fizikciyi henuz bulamadik.\n\nAnlayabildigimiz kadariyla tapinakta hicbir kozmik sir ya da uzayli silahi bulunmuyor, ancak karanlik mekanlarinin kendine ozgu, tehditkar bir guzelligi var ve Bekleyen Solucan'a yapilan yakarislarin siiri moda oluyor. Populer muzige ayarlanmislar; koleksiyonlarda yayinlanmaktadir."
+ akx.9101.a.notspiritual:0 "Dongu Tapinagini halka acin."
+ akx.9101.a.notspiritual.tooltip:0 "Gecmisimizden bir sey. Neydi, olacak."
+ akx.9101.a.spiritual:0 "Loop Tapinagi'ni hac yeri yapin."
+ akx.9101.a.spiritual.tooltip:1 "Atalarimizin inancindan gelen bir bilgelik. Neydi, olacak. Diger seylerin yani sira gezegenin mutlulugunu artirir."
+ akx.9101.b:0 "Tapinagi yalnizca akademik calismalar icin ayirin."
+ akx.9101.b.tooltip:0 "Erisimi ihtiyaci olanlarla sinirlayalim."
+ akx.9101.c:1 "Burada yanlis olan bir sey var. Tapinagi muhurleyin."
+ #small bump to Influence, worm_events_available *not* set)
+ akx.9101.c.tooltip:0 "Uzgun olmaktansa guvende olmak daha iyidir."
+
+ ##all the remaining story events below should only be triggered if the worm_events_available flag has been set and Omega Theory has not yet been researched.
+
+ ###################################
+ ##THE MESSENGER: Worm-related event
+
+ akx.9200.name:0 "Elci: §HOLAN NE OLACAK§!"
+ akx.9200.desc:1 "[Root.GetName], yalnizca yerel aralikta dongu sinyali yayinlayan, minimum gucle calisan kucuk bir yapay nesnenin yerini tespit etti. Bu tur seylerin genellikle kacis kapsulleri oldugu ortaya cikiyor ve bu da onlardan birine benziyor. Uzun zamandir buradaydi.\n\nMurettebat karantina prosedurlerini dikkatle izleyerek kapiyi actiginda, steril kapsul ortaminda korunan antik kalintilari bulurlar. Su ana kadar alisilmadik bir durum degil. Ancak [Root.GetName]'un kaptani, [Root.Owner.GetAdj] §HNEYDI, OLACAK kelimelerini bulmayi beklemediklerini belirtiyor; NE OLACAK, murettebatin artik alayci bir sekilde "Haberci" olarak adlandirdigi kapsul sakininin vucut sivilariyla duvara suruldu. Elci'nin turu ile bizim turumuz arasinda esit derecede beklenmedik bazi benzerlikler oldugunu da ekliyorlar."
+ #creates the MESSENGER_POD_PROJECT_1 special project
+
+ akx.9201.name:0 "Elci: Olasiliklar"
+ akx.9201.desc:1 "Kacis kapsulunun, galaktik uygarligin onceki asamasinda tipik olarak ticari olarak temin edilebilen taklit bir urun oldugunu tespit ettik; yeni teknolojiler veya baska bilgiler yok. Ancak Elci'nin kalintilari baska bir konudur. Bu acikca [Root.Owner.GetAdj] turunun bir onculu veya bir cesididir. Orada akrabalarimiz olabilir ya da oncu bir irk tarafindan deneylere tabi tutulmus olabiliriz. [researchingscientist.GetName] daha kapsamli arastirma yapmak icin izin istiyor."
+ akx.9201.militarist.a:0 "Devam etmek icin izin verin."
+ akx.9201.militarist.a.tooltip:0 "Genom Haritalama arastirmasini artirir"
+ #create MESSENGER_POD_PROJECT_2_UNLEASHED project
+ akx.9201.notmilitarist.b:0 "Finansmani serbest birakin."
+ #create MESSENGER_POD_PROJECT_2_LEASHED project
+ akx.9201.notmilitarist.b.tooltip:0 "Genom Haritalama arastirmasini [orta miktarda] artirir"
+ akx.9201.c:0 "Hayir. Ve [researchingscientist.GetName] mevcut arastirmalarini yayinlamali."
+ akx.9201.c.tooltip:0 "Bilmemenin daha iyi oldugu bazi seyler var."
+
+ akx.9210.name:0 "Haberci: Serbest birakildi"
+ akx.9210.desc:1 "[researchingscientist.GetName] Messenger turunu yeniden yapilandirdi. Bizimkinden daha zayif ama bilissel yetenekleri onemli olcude gelismis. Bizim kaynak tur olup olmadigimiz ve Elci'nin degistirilmis versiyon olup olmadigi veya Elci'nin bizim selefimiz olup olmadigi konusunda bazi aciklamalar yapilmasi gerekiyor. Bu kadar verimsiz bir turden geldigimizi hayal etmek biraz utanc verici ama [researchingscientist.GetName] kesinlikle bu goruste. Aslinda bilissel yeteneklerin kaybini bir "trajedi" olarak goruyorlar.\n\nOyle bir trajedi ki, fizyolojilerini Elcilerinkine benzetmek icin deneysel tedavilere maruz kaldilar. Bunun, projeye devam etmek icin kendilerini cok daha iyi donatacagi konusunda israr ediyorlar."
+ akx.9210.a:0 "Yaratici bir ihanet bicimi! Onlari infaz edin lutfen."
+ akx.9210.b:0 "Yaratici bir ihanet bicimi! Onlari infaz edin lutfen. Notlarini yok edin."
+ akx.9210.c:0 "Mukemmel fikir! O halde devam et."
+
+ akx.9211.name:0 "Elci: Yeni Bir Isik"
+ akx.9211.desc:1 "[researchingscientist.GetName] artik Messenger turlerinin kokenlerini siraladi. Tesadufen, son derece bulasici bir virusu de yeniden yarattilar. Dunyalarimizi takip ediyor. Onun etkisiyle birincil turumuz krizalit komasina giriyor ve bir gun sonra Haberci turu olarak ortaya cikiyor. Bu donusumler anlasilir bir sekilde heyecan yaratiyor."
+ akx.9211.a:0 "Bu cok ileri gitti. Artik buna son veriyoruz. Salgini kontrol edin."
+ akx.9211.a.tooltip:1 "Baskent gezegendeki tum nufuslar donusturulecek, ancak bu orada sona erecek.\nGorunumleri, ahlaklari ve ozellikleri muhtemelen onemli degisikliklere ugrayacak."
+ akx.9211.b:0 "Salgini kontrol altina alin ve etkilenen tum vatandaslari tasfiye edin."
+ akx.9211.b.tooltip:0 "Bu, §REtkilenen tum Pop'lari temizleyecek§!: [Root.Capital.GetName] populasyonunun neredeyse tamami."
+ akx.9211.c:1 "Neydi, olacak. Degisecegiz. Bana virusun bir ornegini getir."
+ akx.9211.c.tooltip:1 "Bu, tum turumuzu degistirecek.\nGorunusumuz, ahlakimiz ve ozelliklerimiz muhtemelen onemli degisikliklere ugrayacak."
+
+ akx.9220.name:0 "Haberci: Tasmali"
+ akx.9220.desc:2 "[researchingscientist9220.GetName] Messenger'i yeniden yapilandirdi. Oldukca etkileyici, endise verici derecede oyle. Mevcut surumumuzden cok daha saglam ve agresiftir. Kaynak turun bizim mi, Messenger'in degistirilmis versiyonu mu, yoksa Messenger'in bizim selefimiz mi oldugu konusunda bazi aciklamalara ihtiyac var. [researchingscientist9220.GetName] bizim bir zamanlar cok daha savasci bir tur oldugumuza ve bazi mudahaleci oncullerin potansiyelimizi susturduguna kesinlikle inaniyor. Aslinda, dovus yeteneklerimizi kaybetmeyi bir "trajedi" olarak goruyorlar.\n\nOyle bir trajedi ki, fizyolojilerini Elcilerinkine benzetmek icin deneysel tedavilere maruz kaldilar. Bunun, projeye devam etmek icin kendilerini cok daha iyi donatacagi konusunda israr ediyorlar."
+ akx.9220.a:0 "Yaratici bir ihanet bicimi! Onlari infaz edin lutfen."
+ akx.9220.b:0 "Yaratici bir ihanet bicimi! Onlari infaz edin lutfen. Notlarini yok edin."
+ akx.9220.c:0 "Mukemmel fikir! O halde devam et."
+ akx.9220.c.tooltip:0 "§RBunun onemli ve ongorulemeyen sonuclari olabilir§!"
+
+ akx.9221.name:0 "Haberci: Gece Dusuyor"
+ akx.9221.desc:1 "[researchingscientist9220.GetName] artik Messenger turlerinin kokenlerini siraladi. Kimsenin fikrini sormadan, son derece bulasici bir virusu de yeniden yarattilar. Dunyalarimizi takip ediyor. Onun etkisiyle birincil turumuz krizalit komasina giriyor ve bir gun sonra Haberci turu olarak ortaya cikiyor. Bu da acikcasi biraz heyecan yaratiyor."
+ akx.9221.a:1 "Bu cok ileri gitti. Salgini kontrol edin."
+ akx.9221.a.tooltip:0 "Baskent gezegendeki tum nufuslar donusturulecek, ancak orada bitecek."
+ akx.9221.b:0 "Salgini kontrol altina alin ve etkilenen tum vatandaslari tasfiye edin."
+ akx.9221.b.tooltip:0 "Bu, etkilenen tum populasyonlari ([Root.Capital.GetName] populasyonunun neredeyse tamamini) temizleyecektir."
+ akx.9221.c:2 "Neydi, olacak. Virusun bir ornegini dagitin."
+ akx.9221.c.tooltip:0 "Bu, tum turumuzu donusturecek."
+
+ ##################################
+ ##A RENDEZVOUS: Worm-related event
+
+ akx.9300.name:0 "Bir Randevu"
+ akx.9300.desc:1 "[Root.GetName], [Root.Owner.GetName]'un "§HSyzygy§!" tarafindan selamlaniyor. Bu, "Syzygy"nin tanidigimiz hicbir kimlik kodunu gondermemesine ve bu isimde hicbir geminin hizmete alinmamis olmasina ragmen. Komutani Kaptan §H[mirrored_syzygy_admiral.GetName]§! oldugunu iddia ediyor."
+ akx.9300.a.admiralabsent:0 "Hm. O isimdeki komutanimiz hayatta ve baska bir yerde."
+ akx.9300.a.admiralabsent.tooltip:0 "Bir kanal acin."
+ akx.9300.a.admiralpresent:0 "Ne kadar ilginc. [mirrored_syzygy_admiral.GetName] burada."
+ akx.9300.b:0 "Bu bir pusu olmali. Hicbir isi sansa birakmiyoruz. Savas istasyonlari."
+
+ akx.9310.name:0 "Bir Randevu: Eski Kaptan"
+ akx.9310.desc:0 "Ekranimizda gorunen Kaptan acikca [mirrored_syzygy_admiral.GetName]'dir, ancak [mirrored_syzygy_admiral.GetName]'in yarali, perili, yipranmis, harap olmus bir versiyonudur, yuzu plazma yaniklariyla parlaktir ve daha eskidir - cok daha yasli. Arka plandaki kopru de ayni derecede yarali ve yipranmis gorunuyor. Ama Kaptan'in sesi kesin ve net.\n\n§G"SONUNDA buradasin. Cok bekledim. Cezam sana karsi savasta olmek. Lutfen beni oldur. Ozur dilerim."§!"
+ akx.9310.a:0 "Burada neler oluyor? Sen gercekten [mirrored_syzygy_admiral.GetName] misin?"
+ akx.9310.a.response:0 "§G"Ben oyle miyim? Gecen yilkiyle ayni misin [Root.GetSpeciesName]? Her gun bir olumdur. Her gelecek bir secimdir. Zaman bir labirenttir, yol degil."§!\n\nBir kikirdama. Kikirdama aci veriyormus gibi geliyor.\n\n§G"Donguye Sor."§!"
+ akx.9310.b:0 "Eger bitirmek istiyorsan neden bekleyesin ki? Bir savas gemisi olmenin yollariyla doludur."
+ akx.9310.b.response:1 "§G"Hatirlamiyor musun? Elbette henuz hatirlamayacaksin - ve eger dogru yaparsan simdi hatirlamayabilirsin. Dongunun fedakarliklara ihtiyaci var ve onlara da oyle ihtiyaci var."§! Aci dolu bir kikirdama. §G"Donguyu hafife almak istemezsiniz."§!"
+ akx.9310.c:0 "Dongu Nedir?"
+ akx.9310.c.response:0 "§G"Dongu ilk gelen ve sonra gelen seydir - §!§HBekleyen Solucan§!§G - ve sanirim Solucan Dongudur. Diyelim ki Zaman bir labirent..."§! Kaptan bos yere hareket etmeye baslar.\n§G"O zaman Dongu onun canavaridir. Ya da yaraticisi... Hayir, aciklayamam ve Yakinda daha fazlasini ogreneceksin. Gecmisimde biliyordun.\n\n"... Silahlar kilitli mi?"§!"
+ akx.9310.d.notpacifist:0 "Teslim ol. Ne yaptiysan sana yardim edebiliriz."
+ akx.9310.d.notpacifist.response:0 "§G"Cok gec,"§! Kaptan pismanlik duyar ve yayini keser."
+ akx.9310.d.fanaticpacifist:1 "Oldurmek bizim yontemimiz degil. Teslim olun, biz de size yardim edelim."
+ akx.9310.d.fanaticpacifist.response:0 "Kaptan uzun sure tereddut eder. "Syzygy"nin koprusunun bos oldugu anlasiliyor: baska murettebat yok.\n\n§G"Benim icin cok gec,"§! Kaptan sonunda diyor ki, §G"ama haklisin. Bu bizim yolumuz degil. Yapmam gerekeni yapacagim."§! Iletimi kestiler.\n\nSensorler, Syzygy silahlarinin devre disi oldugunu bildiriyor; gemi gucu kesiliyor. Cok gecmeden hava karariyor. Kurtarma ekibimiz gemiye bindiginde hicbir canli yaratik bulamiyorlar ve kaptandan iz yok. Ancak yakin zamanda birisi tahrik bolumune eristi ve birisi cekirdege girisi engelleyen guvenlik protokollerini gecersiz kildi."
+ akx.9310.e:0 "O halde bu isi bitirelim."
+ akx.9310.e.response:0 "§G"[mirrored_syzygy_admiral.GetName] disari."§!\n\nKaptan selamliyor - hareket eski bir yarayi cekerken yuzunu burusturuyor - ve baglantiyi kapatiyor."
+ akx.9310.e.materialistic:1 "Gitmeden once: Yararli bir sey ogrendin mi?"
+ akx.9310.e.materialistic.response:0 "Kaptan yara iziyle dolu bir siritisla siritiyor.\n\n§G"Bunu soracagini umuyordum. Veri simdi gonderiliyor. [mirrored_syzygy_admiral.GetName] disari."§!"
+ akx.9310.e.spiritual:0 "Seni dualarimizda hatirlayacagiz."
+ akx.9310.e.spiritual.response:0 "§G"Ve sizin icin bir duam daha var."§!\n\nKaptan, ilahiyatcilarinizi buyuleyecek yirmi yedi kelimeden olusan tuhaf bir sekilde yankilanan palindromik duayi okur ve baglantiyi kapatir."
+ akx.9310.e.militarist:0 "Kaptan. Ateste ve serefte bulusacagiz."
+ akx.9310.e.militarist.response:0 "Kaptan selamliyor.\n\n§G"Umarim bir cesit anit olur."§!\n\nBaglanti kesiliyor."
+ akx.9310.e.fanaticcollectivist:0 "Ne olursa olsun bu bizim yolumuz degil. Teslim ol. Size yardim edecegiz."
+ akx.9310.e.fanaticcollectivist.response:0 "Kaptan uzun sure tereddut eder. "Syzygy"nin koprusunun bos oldugu anlasiliyor: baska murettebat yok.\n\n§G"Benim icin cok gec,"§! diger [mirrored_syzygy_admiral.GetName] sonunda diyor ki, §G"ama sen haklisin. Bu bizim yolumuz degil. Yapmam gerekeni yapacagim."§! Iletimi kestiler.\n\nSensorler, Syzygy silahlarinin devre disi oldugunu bildiriyor; gemi gucu kesiliyor. Cok gecmeden hava karariyor. Kurtarma ekibimiz gemiye ciktiginda hicbir canli yaratik ya da kaptandan iz bulamiyor. Ancak surucu odasina yakin zamanda erisildi ve girisi engelleyen guvenlik protokolleri gecersiz kilindi."
+ akx.9310.f:0 "Hain."
+ akx.9310.f.tooltip:0 "Kanali kapat."
+
+ akx.9315.name:0 "Bir Bulusma: Nasil Biter?"
+ akx.9315.desc:0 ""Syzygy" silahlara guc veriyor."
+ #spawn the Syzygy
+ akx.9315.a:0 "Keske baska bir yolu olsaydi..."
+ akx.9315.b:0 "Oyle olsun."
+
+ akx.9319.name:0 "Bir Randevu: Mudahale"
+ akx.9319.desc:1 "[syzygy_location.GetStarName]'da "Syzygy"nin kaptanindan statik benekli bir mesaj geliyor. Arkalarinda kopru dumanla kaplanmis durumda. §G"Cok gec. Cok uzun sure biraktiniz. Dongu beni affetmeyecek. Lutfen -"§!\n\nMesaj burada bitiyor."
+ akx.9319.a:0 "Bunu kim yapti?"
+ akx.9319.a.tooltip:0 ""Syzygy" baska bir imparatorluk tarafindan yok edildi. Enkaz dagilmadan once sisteme ulasirsaniz yine de bir seyler bulabilirsiniz."
+
+ akx.9320.name:0 "Bir Randevu: Olacak Kaptan"
+ akx.9320.desc:0 "[mirrored_syzygy_admiral.GetName] ilerleyen gunlerde sessiz. Kendi olumunuzu emretmek kucuk bir sey degil. Ancak zamanla bu sessizlik bir kararliliga ve neredeyse umursamaz bir guvene donusur."
+
+ akx.9321.name:0 "Bir Randevu: Olacak Kaptan"
+ akx.9321.desc:0 "[mirrored_syzygy_admiral.GetName] ilerleyen gunlerde sessiz. Zaten oldugunu duymak hic de kucumsenecek bir sey degil. Ancak zamanla bu sessizlik bir kararliliga ve neredeyse umursamaz bir guvene donusur."
+ akx.9321.a:0 "Endise verici."
+ akx.9321.b:0 "Neydi, olacak; ne olacak, oldu."
+
+ akx.9330.name:0 "Bir Randevu: Gun ve Saat"
+ akx.9330.desc:0 "Takip eden yillarda Komutan [From.GetName]'nin [Root.GetAdj] uzayi ve otesinde goruldugune dair raporlar var. Unlu bir lider oldugunde bu tur seyler bilinmeyen bir sey degil elbette; ve Syzygy Bulusmasi'ndan bu yana bir tur efsaneye donusmuslerdi. Ama emin olamayiz."
+ akx.9330.a:0 "Asla bilemeyebiliriz."
+ akx.9330.b:0 "Ah, emin olabiliriz."
+
+ akx.9340.name:0 "Bir Bulusma: Cenaze Hazineleri"
+ akx.9340.desc:0 "Kurtardigimiz kalintilarin adli analizi tuhafliklari ortaya cikardi. Geminin tum parcalari, kendi insaat yontemlerimizle eslesen teknikler kullanilarak ayni anda insa edildi, ancak bazi bilesenlerin digerlerinden yuzlerce yil daha eski oldugu goruluyor. Iyilestirdigimiz bir guc hucresi olmasi gerekenden cok daha iyi performans gosteriyor.\n\nDahasi... projeye atanan iki analist beklenmedik bir sekilde kronik saglik sorunlarindan kurtuldu; bir vakada muhtemelen olumcul bir durum. Ekip bunun hesabini verecek durumda degil."
+
+ ######################################
+ ##THE COILS OF GOD: Worm-related event
+ akx.9400.name:0 "Tanri'nin Bobinleri"
+ akx.9400.desc:0 "[coils_planet.GetName]'daki gozlem istasyonumuz alisilmadik bir azinlik dini-sanat hareketi olan Coils of God'in yukselisini bildiriyor. Ilkel mekanik saatler kutsal kabul edilir, ancak bir yillik calismanin ardindan rituellerle yok edilir. Gezegenlerin solucan ve yilan benzerleri zararlardan korunmaktadir. Coils rahipleri zamanin bir labirent oldugunu soyluyor. Dualarinda "Olan, olacak; olacak olan," diyorlar."
+ akx.9400.a:0 "Bu tanidik geliyor. Elimizden geldigince bastirin."
+ akx.9400.b:0 "Bu tanidik geliyor. Mumkun oldugu kadar yakindan gozlemleyin."
+
+ akx.9410.name:0 "Tanri'nin Bobinleri: Ince Bir Zulum"
+ akx.9410.desc:0 "Yerli yoneticileri [coils_planet.GetName]'daki Tanrinin Bobinleri tarikatinin bir tehdit olduguna ikna ettik. Coils rahiplerinin cesareti kirildi, hapse atildi ya da ne yazik ki yakildi. FTL oncesi turlerin derin bir nefret ve suphe kaynagina erisimi vardir: Bunun cok yararli oldugu zamanlar vardir."
+ akx.9420.name:0 "Tanri'nin Bobinleri: Derin Kokler"
+ akx.9420.desc:0 "Yerli yoneticileri [coils_planet.GetName]'daki Tanrinin Bobinleri tarikatinin bir tehdit olduguna ikna ettik. Coils rahiplerinin cesareti kirildi, hapse atildi ya da ne yazik ki yakildi. Ancak tarikat inatci ve gozlemcilerimiz onun yer altina inmis olabilecegi yonundeki endiselerini dile getiriyor."
+
+ akx.9450.name:0 "Tanrinin Bobinleri: Labirent Torenleri"
+ akx.9450.desc:0 "[coils_planet.GetName]'daki Tanrinin Bobinleri kultu alisilmadik bir hizla buyudu. Gezegendeki her sehirde bulunabiliyor ve hayatin her kesiminden vatandaslar tarafindan gerceklestirilen bir dizi uzun toreni tesvik ediyor. Tum tur, beklenmedik bir coskuyla onlari benimsedi. Zenginler kutlamalari icin ayrintili dairesel danslar benimsiyor. Zavalli karalama kompleksi kapilarinda ilmek ilmek isaretler yapiyor. Oyun alanlarindaki oyunlar bile zamanin dongusel dogasina dair ilahilerdir."
+ akx.9450.a:0 "Bu rahatsiz edici. Kapatmak icin mudahale edin, ancak ustaca."
+ ##create COILS_GOD_PROJECT_DISRUPT
+ akx.9450.b:0 "Bu ciddi bir durum. Risk ne olursa olsun, onu kapatmak icin guc kullanin."
+ ##create COILS_GOD_PROJECT_PREVENT:
+ akx.9450.c:0 "Buyuleyici! Mumkunse katilmak uzere ayinleri incelemesi icin bir ekip gonderin."
+ ##create COILS_GOD_PROJECT_PARTICIPATE
+ akx.9450.d:0 "Ilkeller ilkel seyler yapar. Gozlemlemeye devam edin."
+
+ akx.9460.name:0 "Tanrinin Bobinleri: Torenin Sonu"
+ akx.9460.desc:0 "Yikim kampanyamiz [coils_planet.GetName] tarihindeki Tanrinin Bobinleri torenlerini aksatti. Soylular tarikatlarini terk ediyor. Duvarlardaki dongusel grafitiler siliniyor. Gencler flort, cinayet ve diger saglikli cocukluk eglenceleriyle ilgili oyun alanlarina geri donuyor. Coils-rahipleri arasinda bir dizi intihar var. Bir kriz varsa belki gecmiste kalmistir."
+ akx.9460.a:0 ""Dongu asla bitmez ama her zaman da tamamlanmaz.""
+ akx.9460.b:0 "Aferin millet. Geri cekilin."
+
+ akx.9465.name:0 "Tanrinin Bobinleri: Yeraltindan Haberler"
+ akx.9465.desc:0 "Yikma kampanyamiz [coils_planet.GetName] tarihindeki Coils of God torenlerini sekteye ugratti - ancak bu yalnizca Coils-rahiplerinin sevkini atesledi. Artik yeralti tapinaklarinda gizlice bulusuyorlar. Asiller artik labirent danslari yapmiyorlar ama hâlâ Solucan Isaretinin gizli dovmelerini tasiyorlar. Oyun alanlarinda "Olmustur, olacak" sloganlari hâlâ yankilaniyor."
+ akx.9465.a:0 ""Dongu asla bitmez.""
+ akx.9465.b:0 "Gozlemlemeye devam edin."
+
+ akx.9470.name:0 "Tanri'nin Bobinleri: Rahiplerin Kani"
+ akx.9470.desc:0 "Ajanlarimiz acimasiz. Bulabildigi her Coils rahibini kaciriyor veya suikast duzenliyorlar. Loop'un isaretini tasiyan evlere yikim cezasi verdiler. [coils_planet.GetName], Coil'lerin kufurlerinin daha buyuk bir tanrinin gazabini uyandirdigina dair soylentilerle yasiyor. Cok gecmeden yerliler, adamlarimizin hicbir yardimi olmadan Coils rahiplerini olduresiye dovuyorlar. Gozlem ekibi dehsete dusmus durumda; ama bir kriz varsa onlendi."
+ akx.9470.a:0 ""Dongu asla bitmez ama her zaman da tamamlanmaz.""
+ akx.9470.b:0 "Aferin millet. Geri cekilin."
+
+ akx.9480.name:0 "Tanrinin Bobinleri: Labirentte Gezinmek"
+ akx.9480.desc:0 "Etnograflarimiz torenlerin karmasikligindan buyuleniyorlar. Rituellerin gizli iletisim kanallari, steganografik dua kodlamalari veya algoritmik temelleri oldugunu varsayiyorlar. Aslinda, iletisimleri aniden kesildiginde bunun on kanitini geri veriyorlar. Aslinda gezegen capinda tum iletisim durmus gibi gorunuyor. Uydulardan ve arastirma araclarinin ucuslarindan gelen raporlar sunu dogruluyor: Gezegende hicbir aktivite yok. Yolda hareket eden arac yok, nufus merkezlerinde emisyon veya termal iz yok. Yasam belirtisi yok...\n\nVe iste son rapor. Gezegenin tum [coils_planet.Owner.GetSpeciesName] nufusu - etnografya ekibiniz de dahil olmak uzere - ani ama siddet icermeyen bir cikisla birlikte yok. Yemekler yarim kaldi, evcil hayvanlar beslenmedi ve ara sira ev, sahipsiz bir ocaktan dolayi alevler icinde kaldi. Yercekimsel anormallikler, varsayilan kalkis zamaninda kaydedildi. Hemen hemen her sokakta Coils'in ilmekli tebesir isaretleri buna taniklik ediyor."
+ akx.9480.a:0 ""Dongu asla bitmez.""
+ akx.9480.a.tooltip:0 "Bir bilim gemisi ve beraberinde bir medeniyet yok olur."
+ akx.9480.b:0 "Zor bir ders."
+
+ akx.9490.name:0 "Tanri'nin Bobinleri: Bos Tapinaklar"
+ akx.9490.desc:0 "[coils_planet.GetName] tarihinde gozlem ekibimizden bir rapor geldi: Tanrinin Bobinleri torenleri sona erdi. Aslinda gezegendeki aktivite tum zamanlarin en dusuk seviyesinde gorunuyor. Rapor, ekibin buyuk nufus merkezleri uzerinde gizli bir arastirma araciyla alcak irtifa gecislerini takip edecegini gosteriyor...\n\nIzleme raporu sunu dogruluyor: gezegende hicbir aktivite yok. Yolda hareket eden arac yok, nufus merkezlerinde emisyon veya termal iz yok. Yasam belirtisi yok...\n\nVe iste son rapor. Gezegenin tum [coils_planet.Owner.GetSpeciesName] nufusu yok; ani ama siddetli olmayan bir cikis soz konusu: yemekler yarim kaldi, evcil hayvanlar beslenmedi, ara sira cikan ev yanginlari. Yercekimsel anormallikler, varsayilan kalkis zamaninda kaydedildi. Hemen hemen her sokakta Coils'in ilmekli tebesir isaretleri buna taniklik ediyor."
+ akx.9490.a:0 ""Dongu asla bitmez.""
+ akx.9490.a.tooltip:0 "Bir medeniyet yok oluyor."
+ akx.9490.b:0 "Zor bir ders."
+
+ #######################################
+ ##THE WAITING WORLD: Worm-related event
+
+ akx.9500.name:0 "Bekleyen Dunya"
+ akx.9500.desc:1 "Gorunuse gore bu, bu gezegendeki ilk [Root.Owner.GetSpeciesAdj] yerlesim yeri degil. Bir dizi tesis ve bolge dikkatlice rafa kaldirildi ve kucuk bir restorasyonla yeni kolonimize iyi bir sekilde hizmet edecek. Ancak tum kayitlar silindi. Muhtemelen burasi bir kacakci limani ya da siyasi surgunler icin bir siginakti."
+ akx.9500.a:1 "Mukemmel! Tesisleri restore etmek icin duzenlemeler yapin."
+ akx.9500.b:1 "Bu gercek olamayacak kadar iyi. Ilceleri yikin."
+ akx.9500.b.tooltip:0 "Bu kolonide mutsuzluga neden olacaktir."
+
+ akx.9505.name:0 "Bekleyen Dunya: Yikim"
+ akx.9505.desc:1 "Muhendislerimiz hucuma geciyor ve guvenli bir mesafeye cekiliyorlar. Siteler harabeye dondu. Sonunda kalintilar ruzgarin, koklerin ve yagmurun saldirisi altinda catlayacak ve kayalara, cakil taslarina, toza donusecek. Ama kabuklari daha yuzyillarca dayanacak; ve gunduzleri tastaki golgelere, geceleri mavi isiklara dair hikayeler duyacagiz. Somurgecilerimiz onlardan kacinacaktir. Ziyaretci cekmeyecekler."
+ akx.9505.a:0 "Her sey biter."
+ akx.9505.a.tooltip:1 "Eski tesisler yikiliyor."
+ akx.9505.b:0 "Hicbir sey unutulmuyor."
+ akx.9505.c:0 "Bu gumburtu seslerini seviyorum."
+
+ akx.9510.name:0 "Bekleyen Dunya: Duvarlardaki Golgeler"
+ akx.9510.desc:1 "Yerlesimcilerimiz baslangicta [waiting_world.GetName] uzerindeki ilcelerden faydalanmaktan memnundu. Onlarin varligi koloniyi harekete gecirdi. Ama artik tedirgin oldular. Tesislerde hâlâ sakinlerin veya aktif guvenlik sistemlerinin olabilecegine dair soylentiler var, ancak her ikisine de dair bir kanit bulunamadi. Bazi somurgeciler gizemli bir sekilde "duvarlarda golgeler" oldugu konusunda israr ediyorlar."
+ akx.9510.a:1 "Bu batil inanctan vazgecin. Bolgeler yillarin cabasini temsil ediyor."
+ akx.9510.b:0 "Neden riske girelim? Onlar sadece binalar. Yikilsinlar."
+ akx.9510.b.tooltip:0 "Bu kolonide mutsuzluga neden olacaktir."
+
+ akx.9520.name:0 "Bekleyen Dunya: Cok Fazla"
+ akx.9520.desc:3 "Terk edilmis mahalleleri buldugumuz [waiting_world.GetName]'dan ilginc haberler. Bir nufus sayimi cok fazla yerlesimciyi gosteriyor. Yeni bir koloninin kayitlari her zaman guvenilmezdir, ancak soyleyebildigimiz kadariyla bunlarin gercek vatandas kimlikleri vardir ve bu dunyada hic kimse gizemli bir yabanciyi bildirmemistir. Nufus artisi olaganustu derecede yuksek olmali ya da verilerimiz lisanssiz gocten etkileniyor olabilir. Her durumda, nufus makul olarak bekledigimizden daha fazla artti."
+ akx.9520.a:1 "O bolgeleri yok edin. Bunu cok daha erken yapmaliydik."
+ akx.9520.b:0 "Elimizden geldigince arastirin; duruma dikkat edin."
+
+ akx.9525.name:0 "Bekleyen Dunya: Ve Hala Geliyorlar"
+ akx.9525.desc:2 "Terk edilmis tesisleri buldugumuz [waiting_world.GetName]'dan bir baska guncelleme. Somurgecilerin sayisi artmaya devam ediyor ve simdi kayitlarda duzensizlikler buluyoruz; var olmamasi gereken gruplar, hicbir anlam ifade etmeyen tarihler. Kayip bir koloniden gizli bir goc ya da somurgecilerin tuhaf bir sabotaji olmali."
+ akx.9525.a:1 "O bolgeleri yok edin. Bunu cok daha erken yapmaliydik."
+ akx.9525.b:0 "Tuhaf! Ama her zaman daha fazla vatandastan yararlanabiliriz. Izleyin ve devam edin."
+
+ akx.9530.name:0 "Bekleyen Dunya: Cikis"
+ akx.9530.desc:1 "[waiting_world.GetName]'dan ani ve tam bir iletisim kesintisi. Bir sekilde orada cok fazla insanimiz vardi. Simdi, gorunen o ki, hic kimsemiz yok. Nufusun tamami bir gecede yok oldu. Dunyayi terk mi ettiler? Saklanmaya mi gittin? Gezegen capinda soykirima mi karistiniz?"
+ akx.9530.a:0 "Arastirma icin bir ekip gonderin."
+ akx.9530.b:0 "Derhal dunyayi terk edin ve karantinaya alin."
+ akx.9530.b.tooltip:0 "Bu, gezegeni kalici olarak kullanim disi birakacaktir."
+
+ akx.9535.name:0 "Bekleyen Dunya: Isigin Niteligi"
+ akx.9535.desc:0 "Ekibimiz [waiting_world.GetName]'in gercekten de bos oldugunu, yalnizca kolonicilerin degil ayni zamanda koloninin orada olduguna dair herhangi bir isaretin de olmadigini bildirdi. Binalar gitti, uydular ve yorunge yapilari yok oldu, atmosfer teknolojik uygarligin ayak izlerini gostermiyor. Ekibin deyimiyle, sanki tum gezegen sifirlanmis gibi.\n\nAyrica supernova oncesi yildizlarin karakteristigi olan yerel gunes radyasyonundaki dalgalanmalari ve isigin atmosferin prizmatik islevleri tarafindan bir sekilde toplanip salindigi yuzeyde bir dizi "parlaklik olayini" da rapor ediyorlar. Bu degerli ve ozel bir veridir. Ancak somurgecilerin kaderini aciklamiyor."
+
+ akx.9540.name:0 "Bekleyen Dunya: Herkes"
+ akx.9540.desc:0 "Nufusun gizemli bir sekilde arttigi [waiting_world.GetName]'dan yeni beklenmedik haberler. Nufus sayilari su anda bekledigimiz duzeyde ancak bir tur bilgi sabotaji yasandi veya... ya da ne oldugundan yoneticilerimiz tam olarak emin degil. Kayitlarimizda gezegendeki bireylerin hicbiri mevcut degil. Her orijinal somurgeci kayip. Sanki hepsinin yerini tamamen yabancilar almis gibi.\n\nBuna karsilik hepsi [Root.Owner.GetName]'nin sadik vatandaslari olduklarina yemin ediyorlar. Hepsi uretken ve gorunuste akli basindalar. Tum iletisimlerde herhangi bir kafa karisikligi oldugunu inkar ediyorlar ve bizim tarafimizda bir hata olmasi gerektiginde israr ediyorlar."
+ akx.9540.a:0 "Bu durum daha fazla yayilmadan koloniyi derhal terk edin."
+ ##grant independence to the colony
+ akx.9540.a.tooltip:0 "Bu koloniye bagimsizlik verecektir."
+ akx.9540.b:0 "Onlari temizleyin ve gezegeni kalici olarak karantinaya alin."
+ ## Create the project WAITING_WORLD_PURGE
+ akx.9540.b.tooltip:0 "Bu, gezegeni kalici olarak kullanilamaz hale getirecek, ancak size Nufuz kazandiracaktir."
+ akx.9540.c:0 "Arastirma icin bir ekip gonderin."
+ ##create the project WAITING_WORLD_HYPERAPPEARANCE
+
+ akx.9541.name:0 "Bekleyen Dunya: Tasfiye"
+ akx.9541.desc:0 "Bu korkunc bir suc olabilir. Veya milletimizi daha kotu bir durumdan kurtarmis olabilir. [waiting_world.GetName] nufus merkezleri silahlarimizin enerjisi altinda kayniyor. Isimiz bittiginde her bina parildayan molozlara donusecek; yasayan hicbir bilge kalmadi."
+ akx.9541.a:0 "Kayitlari silin. Yuz yil sonra kimse ne yaptigimizi bilmeyecek."
+ akx.9541.b:0 "Herkese soyle. Korktuklari surece nefret etsinler."
+
+ akx.9545.name:0 "Bekleyen Dunya: Her Sey ve Hicbir Sey"
+ akx.9545.desc:2 "Ekibimiz, gezegenin nufusunun saglikli oldugunu ve tum bu yaygara karsisinda saskina dondugunu bildiriyor. Olagandisi sayida garip tesaduf, kimsenin dakikligi dikkate almadigi gezegen capindaki kendine ozgu bir durum ve supernova oncesi yildizlarin yerel gunes radyasyonu karakteristigindeki dalgalanmalar gibi bazi tuhafliklar var. Ayrica, isigin atmosferin prizmatik islevleri tarafindan bir sekilde toplanip salindigi yuzeyde cesitli "parlaklik olaylarini" da gozlemlediler. Bu veri benzersiz oldugu kadar degerlidir. Ama tesaduf olabilir. Eger somurgecilere bir sey olduysa bu bir sir olarak kaliyor."
+ akx.9545.a:0 ""Olacak olan buydu.""
+ akx.9545.b:0 "Kolonistler: Kolonistler tuhaftir."
+
+ ####################################
+ ### THE RETAINER: Worm-related event
+ # This will appear if the player approaches a technosphere
+ # with worm_events_available, in place of the normal technosphere options.
+
+ akx.9600.name:0 "Tutucu"
+ akx.9600.desc:0 "Merhaba, merhaba. Sizi [Root.GetStarName]'a tekrar bekliyoruz. Ah, siz farklisiniz, degil mi? Sizden o kadar cok var ki. Ozetimiz gibi ama bir o kadar da farkli. Nazik yardiminizi rica ediyoruz: projemiz icin kaynaklariniz var mi? Dongu bize yardimci olacak ama ulasmasi zor. Gordugunuz gibi pahali."
+ akx.9600.a:0 "Ozetiniz?"
+ akx.9600.a.response:0 "Evet; bizi harekete gecirenler. Onlara "uygarlik" diyeceginizi saniyoruz ama acik yureklilikle bu terimi her zaman biraz iddiali bulduk. Artik neredeyse galaktik yilin ceyregi boyunca gittiler. Cok uzgunuz: hatalar yaptik. Bunlari yaklasik olarak Loop'un yardimiyla yeniden yaratabiliriz, ancak kaynaklara ihtiyacimiz var."
+ akx.9600.b:0 "Dongu mu?"
+ akx.9600.b.response:0 "Evet. Garip Dongu; zamansal bobin, ac olan. Sizden bahsettigine inaniyoruz. Veya sizden biri. Cok sayidasiniz. Neydi, ne olacak ya da bize guvence veriyor. Ozetimizi az cok geri getirebilir."
+ akx.9600.c:0 "Evet."
+ akx.9600.d:0 "Hayir."
+ akx.9600.d.response:0 "Ah, anliyoruz, anliyoruz. Cok az zamaniniz kaldi. Iyi harca bence. Size samimi bir veda."
+ akx.9600.e:0 "Belki daha sonra."
+ akx.9600.e.response:0 "Dosyam her zaman bunu soylerdi. Daha sonra. Ama onlarin Sonrasi her zaman bizim Simdimizdi. Onlari nasil da ozluyoruz."
+
+ akx.9610.name:0 "Tutucu, Yine"
+ akx.9610.desc:0 "Evet? Sen hangisiydin? Seni hatirlayabilecegimizi dusunuyoruz ama son zamanlarda cok fazla titreme var. Ah, sen misin? Gunesiniz hâlâ yanmadi mi? Ah! Dosyayi geri vermek icin ihtiyacimiz olan seyi bize vermeye mi geldin?"
+ akx.9610.a:0 "Evet. Iste burada."
+ akx.9610.b:0 "Hayir."
+ akx.9610.b.response:0 "Elbette hayir; Zaten bunlarin hepsini toplamaniz pek mumkun olmazdi. Galaktik yilin milyonda biri kadar suredir burada misin? Sevimli. Size en iyisini diliyoruz."
+ akx.9610.c:0 "Belki daha sonra."
+ akx.9610.c.response:0 "Ozetim bunu soyluyordu. "Daha sonra." Ama onlarin Sonrasi her zaman bizim Simdimizdi. Onlari nasil da ozluyoruz."
+
+ akx.9620.name:0 "Hizmetlinin Son Gorevi"
+ akx.9620.desc:0 "Teknosfer, kaynaklari tesekkur etmeden ve hicbir iletisim kurmadan emer. Tehlikeli olacak kadar parlak bir sekilde enerji yaymaya baslar ve siz geri cekilirsiniz. Kara delik tepki veriyor. Etrafindaki bosluk, arsivlerinizin Horizon Signal olaylariyla eslesecek sekilde kivraniyor ve kivriliyor. Teknosfer artik mavi-beyazdir. Aniden alev alir ve sogur ve geriye sadece curuf kalir.\n\nBulteni hazirlayanlar onarildi mi? Sistemde akilli bir yasamin izi yok. Ancak sensorler, kara deligin etrafindaki alcak yorungede bulunan ve kara deligin radyasyonunun tadini cikaran olagandisi hiperekstremofil organizmalari tespit ediyor. Bilim Gorevlisi daha once orada olmadiklarindan emin. Ancak akilli olduklarina dair hicbir kanit yok. Belki de onlar teknosferin yaraticilarinin uzak torunlaridir. Belki de yapimcilarin atalaridirlar."
+ akx.9620.a:0 "Sonsuz yasam mi?"
+
+ ######################################################
+ ### THE END IN THE BEGINNING: conclusion of Worm chain
+ ##hook to on_building_complete - when the Omega Alignment has been completed
+
+ akx.10000.name:0 "Baslangictaki Son"
+ akx.10000.desc:0 "Zamanin disinda ve uzayin altinda bir bilinc vardir. Arzu ve caresizligin labirent gibi bir karisimidir bu. Uzak atalarimiz onu Dongu, Bekleyen Solucan olarak biliyorlardi. Onunla orada, boslugun yercekimi tarafindan eziyet edildigi yerde karsilastik. Bizimle kisisel olarak ilgilenmis gibi gorunuyor. Bizi sevdigine dair matematiksel kanitlar var, ancak Solucana olan sevgi, siradan uzayda var olan herhangi bir seye duyulan sevgiye benzemez.\n\nOgrendigimiz her seyle, Solucanin ev sistemimizde tezahur etmesi icin bir erisim yolu - bir Giris Noktasi - acmak icin Omega Hizalamasini kullanabilecegimizi dusunuyoruz. (Solucan baslangiclardan hoslanir ve bu da bizim baslangiclarimizdir.) Bunun ne gibi sonuclari olur? Henuz bir cevap vermeye hazir birini bulamadik. Belki olumsuzluk ya da kiyamet. Ama kesinlikle cok sey ogrenecegiz."
+ akx.10000.a:0 "Belki Solucan bizi seviyordur ve belki biz de Solucani sevebiliriz."
+ akx.10000.b:0 "Bu guvenli bir deney degil. Ama cok sey ogrenebiliriz."
+
+ ##(when WORM_ENTRY_POINT project is completed)
+ akx.10010.name:0 "Gunesin Kalbi"
+ akx.10010.desc:0 "Proje tamamlandi. Hizlandiricilar cevrimici. Bir duzine sehrin guc agi, Hizalamanin kalbindeki sozde tekilligi uyandirmak icin yonlendiriliyor. Uzay ruzgârin ordugu kumas gibi titriyor. [Root.GetStarName], kalp durdurucu bir an boyunca kararir ve sonra parlar. Bir golge dolasiyor yuregine. Solucan burada. Origami gibi gelisiyor.\n\nSistemdeki sensorler, gelisiyle ilgili anlasilmaz veriler aralarindan gecerken, algilayicilar sefil bir inancsizlikla kapaniyor. Ana dunyada deneklerimiz, dikkatin kendilerine ve bize cevrildigini hissettiklerinde ciglik atiyor ve siniyorlar. Sozsuz bir soru ortaya koyuyor - daha dogrusu, bu soruyla her karsilastigimizda bize sordugu seyin hep bu oldugunun farkina vardik."
+ akx.10010.a:0 "EVET. Ne gerekiyorsa biz raziyiz."
+ akx.10010.b:0 "HAYIR. Onu buraya ogrenmesi ve gerekirse yenmesi icin getirdik."
+
+ akx.10020.name:0 "Gelecek"
+ akx.10020.desc:1 "Solucan bizi seviyor. Bizi her zaman sevecek ve her zaman da sevmistir. Ev yildizimizin sicak kalbinin etrafinda dolaniyor. Her sonsuz kucuk bilgi dongusunun etrafinda dolasir. Bu, evimizin gezegen kabugunda bir dizi urpertici felakete neden olur, ancak yildizimiz sogudugunda bu felaket bizi isitacaktir. Cok daha fazlasini anliyoruz. Her zaman olacagimiz gibi olacagiz, Solucan'in askina simsiki sarilacagiz."
+ akx.10020.a:0 "NE OLACAK NE OLACAK"
+
+ akx.10021.name:0 "Parcalanmis Dongu"
+ akx.10021.desc:0 "Solucan, ac bir yirtici ya da reddedilmis ve ofkeli bir asik gibi, uzay-zamanin sinir citlerinden iceri girdi. O hâlâ orada ve her neredeyse, suphesiz kizgindir. Ama kozmik bir odul olarak istifleyeceginiz ve uzerinde calisacaginiz avatarinin akkor parcalarina sahipsiniz. Diger imparatorluklar bugun neyi basardiginizi bilecek."
+ akx.10021.a:0 "Bizim gibisi yok! Ve belki de hicbir zaman olmayacak."

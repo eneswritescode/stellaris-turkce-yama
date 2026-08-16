@@ -1,0 +1,394 @@
+﻿l_english:
+ ### Pre-FTL Espionage Operations
+ diplomacy_wrong_interference_policy:0 "$TRIGGER_FAIL$§R§Y$policy_interference$ Politikamiz§! burada Casusluk yapmamiza izin vermiyor.§!"
+
+ operation_requires_observation_outpost:0 "$TRIGGER_FAIL$§RKendi gezegenlerinin yorungesinde bir §YGozlem Karakolu§! gerektirir.§!"
+ operation_has_disguise:0 " " # Intentionally empty string
+ operation_no_disguise_bio:0 "§H§Y$tech_gene_tailoring$§! eksikligi, ajanlarimizin kendilerini yerel halk olarak gizlemelerini zorlastiracak ve rastgele olumsuz olay riskini artiracaktir.§!"
+ operation_no_disguise_machine:0 "§H§Y$tech_robomodding$§! eksikligi, ajanlarimizin kendilerini yerel halk olarak gizlemelerini zorlastiracak ve rastgele olumsuz olaylarin olasiligini artiracaktir.§!"
+ operation_wrong_tech_level:0 "$TRIGGER_FAIL$§RBu medeniyetin teknoloji seviyesi imparatorlugumuza katilmak icin yeterince gelismis degil.§!\n\n"
+ operation_is_gestalt:0 "$TRIGGER_FAIL$§ROnlar bir §YGestalt Bilinci§!'dir. Baska toplumlarla butunlesemiyorlar.§!\n\n"
+ operation_gestalt_cant_indoctrinate:0 "$TRIGGER_FAIL$§RBiz bir §YGestalt Bilinciyiz§!. Onlari ceviremiyoruz.§!\n\n"
+ operation_gestalt_mismatched:0 "$TRIGGER_FAIL$§RBizimkinden bu kadar kokten farkli bir imparatorluk turune sizamayiz.§!\n\n"
+ operation_wrong_interference_policy:0 "$TRIGGER_FAIL$§RBizim §Y$policy_interference$ Politikamiz§! bu Operasyona izin vermiyor.§!\n\n"
+ operation_wrong_enlightenment_policy:0 "$TRIGGER_FAIL$§RBizim §Y$policy_enlightenment$ Politikamiz§! bu Operasyona izin vermiyor.§!\n\n"
+ operation_same_ethos:0 "$TRIGGER_FAIL$§RBu medeniyet zaten bizim Ahlakimizi paylasiyor.§!\n\n"
+ operation_failed_infiltration:0 "$TRIGGER_FAIL$§RSon eylemlerimiz bolge sakinlerini yuksek alarm durumuna gecirdi.§!\n\n"
+
+ operation_awareness_risk:0 "\nCasusluk Operasyonlarimiz sirasinda [from.target.GetName]'nin £awareness£ §YFarkindalik§! kazanma riski artti." # event tooltip
+ operation_random_event_resolved:0 "§YOperasyon [from.GetName]§! zamanlamasina devam edecek."
+ operation_random_event_resolved_poor:0 "§YOperasyon [from.GetName]§!, bu §Rnegatif§! aksamaya ragmen devam edecek."
+ operation_random_event_resolved_good:0 "§YOperasyon [from.GetName]§! devam edecek ve daha §Gpozitif§! sonuca dogru ilerleyecek."
+ operation_random_event_resolved_excellent:0 "§YOperasyon [from.GetName]§! devam edecek ve muhtemelen §Gpozitif§! sonucu olacak."
+
+ operation_infiltrate_government:0 "Hukumete sizma"
+ operation_infiltrate_government_desc:0 "Toplumlarina sizmak icin gonderilen ajanlar yavas yavas dunya liderlerinin yerini alacak ve gezegeni ilhak icin hazirlayacak."
+ operation_infiltrate_government_on_success:0 "$IF_SUCCESSFUL|E$\nGezegeni ilhak edin ve yerlilere buyuk ama gecici bir Mutluluk artisi saglayin.\n\n[owner.GetDisguiseState]"
+
+ operation_indoctrinate_society:0 "Endoktrin Toplumu"
+ operation_indoctrinate_society_desc:1 "Operatorlerimiz, [target.GetName] icindeki daha kucuk nufus gruplarini etkileyerek tum toplumu bizim dusunce tarzimiza getirebilir."
+ operation_indoctrinate_society_on_success:0 "$IF_SUCCESSFUL|E$\nNufusun Etik Degerlerini bizimkine dogru degistirir.\n\n[owner.GetDisguiseState]"
+
+ operation_plant_advanced_knowledge:0 "Tesis Ileri Bilgisi"
+ operation_plant_advanced_knowledge_desc:0 "[target.GetName] FTL oncesi bir toplum olabilir, ancak yildizlara ulasma kapasitesine sahiptirler. Tek ihtiyaclari olan biraz itmek."
+ operation_plant_advanced_knowledge_on_success:0 "$IF_SUCCESSFUL|E$\nHedefin Teknolojik Ilerlemesini artirir.\n\n[owner.GetDisguiseState]"
+
+ operation_increase_awareness:0 "Farkindaligi Artirin"
+ operation_increase_awareness_desc:0 "[root.target.GetName]'nun evrende yalniz olmadiklarini anlamalarinin zamani geldi."
+ operation_increase_awareness_on_success:0 "$IF_SUCCESSFUL|E$\n[root.target.GetName].\n\n[owner.GetDisguiseState] Farkindalik Duzeyini Artirir"
+
+ operation_spread_disinformation:0 "Dezenformasyonu Yaymak"
+ operation_spread_disinformation_desc:0 "Gercek ortada ama [root.target.GetName] henuz buna hazir degil."
+ operation_spread_disinformation_on_success:0 "$IF_SUCCESSFUL|E$\n[root.target.GetName].\n\n[owner.GetDisguiseState] Farkindalik Duzeyini Dusurur"
+
+ operation_infiltrate_hive:0 "Kovana Sizin"
+ operation_infiltrate_hive_desc:0 "Dugum dronlarini stratejik olarak degistirerek bilincimiz, yerel kovan kumesinin kritik islevlerini yavas yavas ozumseyebilir."
+ operation_infiltrate_hive_on_success:0 "$IF_SUCCESSFUL|E$\nYerel dronlari bilincimize eklerken gezegeni ilhak edin.\n\n[owner.GetDisguiseState]"
+
+### Operation Events
+
+ preftl_operation.1000.name:0 "[from.GetName]: Operatorler Hazir" # Operation name, i.e. 'Infiltrate Government'
+ preftl_operation.1000.desc.okay:0 "[target.capital_scope.GetName]'deki tum [target.GetSpeciesName] onemli liderlerin yerini kendi temsilcilerimiz aldi. Sizma hucreleri artik [target.capital_scope.GetPlanetHabitat] uzerindeki cabalarimizi pekistiriyor. Harekete gecme zamani geldi."
+ preftl_operation.1000.desc.good:0 "[target.capital_scope.GetName]'daki gizli ajanlarimizin sayisi artik binlere ulasti ve [root.target.capital_scope.GetPlanetHabitat]'nin her yonune sizdilar. Bircogu yerel hiyerarside lider pozisyonlara yukseldi ve halihazirda diger ajanlara fayda saglamak icin pozisyonlarinin etkisini kullaniyor."
+ preftl_operation.1000.desc.poor:0 "[target.capital_scope.GetName] yuzeyindeki operatorlerimizin sayisi su anda binlerce olmasina ragmen ilerleme yavas oldu. [target.GetName]'yi olusturan buyuk yerlesim yerlerinden birini devirme girisimi felaketle sonuclandi ve olaya karisan tum ajanlar oldu ya da kendi kendini yok etti.\n\nYerel yetkililerin cesetleri bulmasini ve gezegendeki calismalarimizi ifsa etmesini engelleyen yalnizca uyuyan bir hucrenin kahramanca cabalariydi."
+ #preftl_operation.1001.name:1 "Shaping the Future"
+ #preftl_operation.1001.desc:1 "Our operatives have successfully embedded themselves within the [infiltrated_country_species.GetAdj] political leadership. We now hold control over every world power, and can shape the future of [infiltrated_country_planet.GetName] to our will."
+ #preftl_operation.1002.name:1 "Influencing Affairs"
+ #preftl_operation.1002.desc:1 "Our operatives have covertly gained a foothold over the [infiltrated_country_species.GetAdj] political leadership. We are now in a position of great influence regarding the internal affairs of [infiltrated_country_planet.GetName]. The mission was a success."
+ #preftl_operation.1003.name:1 "Minor Influence"
+ #preftl_operation.1003.desc:1 "After a poor start, our operatives were able to infiltrate the governments of [infiltrated_country_planet.GetName]. We were unable to secure many high ranking roles within the political leadership, but we are now in a position to influence minor tactical decisions concerning the [infiltrated_country_species.GetName]."
+#  observation.3008.desc:1 "While our agents have successfully replaced most of the local leaders on [root.target.GetSpeciesName], a stubborn few remain. A concerted effort is now underway to remove the last holdouts, but the date of our planned reveal will need to be pushed forward."
+ preftl_operation.1005.name:0 "Karsilama Vagonu"
+ preftl_operation.1005.desc:1 "[infiltrated_country_species.GetAdj] siyasi liderligi uzerinde tam hakimiyet elde ettikten sonra, sizma hucrelerimiz resmi bir ilk temas biriminin gelisinin yolunu acti.\n\nGezegen baskentinde duzenlenen comert bir torende, diplomatik elcimiz [infiltrated_country_planet.GetName] tarihinde her dunya lideri tarafindan imzalanan bir dilekceyi nezaketle kabul etti. Belge, [infiltrated_country_planet.GetPlanetHabitat]'nin derhal [root.GetName]'ye eklenmesini talep ediyor. Sevincli vatandaslar artik sokaklari dolduruyor ve uzayli hayirseverlerine tezahurat yapiyor."
+ preftl_operation.1006.name:1 "Sicak Karsilama"
+ preftl_operation.1006.desc:1 "[infiltrated_country_species.GetAdj] siyasi liderligi uzerinde bir yer edindikten sonra, sizma hucrelerimiz resmi bir ilk temas biriminin gelisinin yolunu acti. Gezegenin baskentindeki mutevazi bir torenle diplomatik elcimiz, [infiltrated_country_planet.GetName] dunya liderleri tarafindan imzalanan bir dilekceyi alcakgonullulukle kabul etti. Belgede [infiltrated_country_planet.GetPlanetHabitat]'nin [root.GetName]'ye eklenmesine iliskin planlar yer aliyor. Pek cok vatandas yeni uzayli hayirseverlerini memnuniyetle karsiliyor."
+ preftl_operation.1007.name:1 "Soguk Karsilama"
+ preftl_operation.1007.desc:1 "[infiltrated_country_species.GetAdj] siyasi liderligine sizdiktan sonra, ajanlarimiz resmi bir ilk temas biriminin gelmesi icin zemin hazirladi. Diplomatik elcimizin gelisini kutlamak icin herhangi bir toren yapilmayacaktir. Ancak [infiltrated_country_planet.GetName] dunya liderleriyle anlasmaya vardik. Onlarin [infiltrated_country_planet.GetPlanetHabitat]'leri [root.GetName]'ye eklenecek."
+ preftl_operation.1005.tt:0 "§Y[infiltrated_country_planet.GetName]§! ve nufusu §Y[root.GetName]§!'ye katiliyor."
+ preftl_operation.1008.name:0 "[From.GetName] Ariza"
+ preftl_operation.1008.desc:0 "[infiltrated_country_species.GetAdj] siyasi liderligine sizmamiz, inandirildigimiz kadar eksiksiz degildi. Baslangicta buyuk uluslarina sizmayi basaramadiktan sonra, kucuk bir guc icinde darbe girisiminde bulunduk. Ancak orada bile insanlar bizi istemedi.\n\nHayatta kalan tum ajanlarimizi [infiltrated_country_planet.GetName]'den cikardik. Bolge sakinlerinin onumuzdeki yillarda tetikte olacagindan emin olabilirsiniz."
+ preftl_operation.failed_annaxation.tt:0 "§R5 yil boyunca herhangi bir yeni §H[From.GetName]§! gorevi baslatamayacagiz.§!"
+ attempted_infiltration:0 "Sizma girisimi"
+
+# Operation Indoctrinate Society
+ preftl_operation.1015.name:1 "[target.GetName]'i Sallamaya Hazir" # pre-FTL country name
+ preftl_operation.1015.desc:1 "[target.capital_scope.GetName]'nin [owner.GetPreFTLLower] sakinlerini etkilemeye yonelik calismalarimiz doruga ulasti. Operatorlerimiz artik kendi kulturel degerlerimizi [target.GetSpeciesAdj] toplumuna tasimaya hazir."
+
+ preftl_operation.1016.name:1 "Kalabaliklari Zorlamak"
+ preftl_operation.1016.intro:0 "§H[from.target.GetAdj]§! uzerindeki etkimizin ne kadar kalici olabilecegini yalnizca zaman gosterecek, ancak ilk tahminler umut verici gorunuyor. [from.target.GetSpeciesNamePlural] savunuculari fikirlerimizi sanki kendilerininmis gibi hevesle benimsediler." # used for both pre- and post-industrial societies
+ preftl_operation.1016.intro.good:0 "§H[from.target.GetName]§!'deki calismalarimiz muhtesem bir sekilde ilerledi. Kulturel memleri ve toplumsal gelenekleri dikkatli bir sekilde manipule ederek, o kadar derin bir kulturel degisimi tesvik ettik ki, bunun kendiliginden ortaya ciktigina neredeyse inanilabilir." # used for both pre- and post-industrial societies
+ preftl_operation.1016.intro.poor:0 "§H[from.target.GetName]§!'deki calismalarimizin zorluklari vardi ama basardik. Cabalarimiz ilk basta umdugumuz kadar cok sayida yerli savunucuyu cekmese de, bazi olumlu sonuclar elde ettik." # used for both pre- and post-industrial societies
+
+ preftl_operation.1016.autho:0 "Operatorlerimiz [root.GetAdj] §Yotoriterlik§!'nin ilkel modellerini kurarak sanli oncullerimizin derslerini ustalikla kullandilar. Secilmis birkac etkili yerel halka bu topluluklari yonetme yetkisi verildi; bunlarin bazilari zenginlesecek, digerleri ise olmayacak. Bunlarin hepsi, uygun sosyal duzeni goz onunde bulundurduklari icin [from.target.GetSpeciesNamePlural] icin ilgi cekici dersler olacaktir." # pre-industrial societies only
+ preftl_operation.1016.egali:0 "Operatorlerimiz cok uzaklara seyahat ederek yerel topluluklari esitlik ve adalet gibi konularda bulusturdu. Her ne kadar [from.target.GetSpeciesAdj] siyasi anlayis henuz baslangic ​​asamasinda olsa da, bazilarina kendi halklari arasinda daha fazla tartisma yapilmasi icin kampanya yapma konusunda ilham verdik. [from.GetName] Operasyonu artik sona erdiginden, §Yesitlikcilige§! giden yolu bulma isini bu gibi yerel savunuculara birakiyoruz." # pre-industrial societies only
+ preftl_operation.1016.mater:0 "Hepsi egitici munazara sanatinda son derece yetenekli olan secilmis ajan grubumuz, [from.target.capital_scope.GetPlanetHabitat] genelindeki topluluk gruplarini aydinlatmak icin calisti. Her dersi [from.target.GetSpeciesAdj] kulturunun sayisiz bicimine uyarlayan cabalari, salonlar, sanat eserleri ve egitim kurumlari seklinde meyvelerini verdi. Bu §Ymaterialist§! araclari artik [from.target.GetSpeciesNamePlural]'e miras birakildi." # pre-industrial societies only
+ preftl_operation.1016.milit:0 "Onur ve yigitlik bircok [from.target.GetSpeciesAdj] kulturde gurur kaynagi olmustur. Parali askerler, isyancilar ve askeri amaclara hizmet eden kisiler gibi davranan ajanlarimiz, toren silahlari, gosterisli savas tatbikatlari ve dikkatlice planlanmis bir dizi catismayla yerel halkin gozlerini kamastirmayi basardi. Artik hepsi daha §Ymilitarist§! [from.target.GetName] icin ilham kaynagi olarak hizmet ediyor." # used for both pre- and post-industrial societies
+ preftl_operation.1016.pacif:0 "Hepsi yuksek vasifli arabuluculardan olusan secilmis operator grubumuz, cesitli topluluklarla bir araya geldi ve bircok [from.target.GetSpeciesAdj] sosyal hastaligin cozumu olarak [root.GetAdj] §Ypacifism§!'nin degerini gosterdi. En azindan bu komunler icin siddet artik ilk tepkileri degil." # used for both pre- and post-industrial societies
+ preftl_operation.1016.phile:0 "Operatorlerimiz hikayeler, sanat ve topluluk etkinlikleri yoluyla meraki tesvik eden ve diger kulturlere daha fazla deger veren butunsel bir yaklasim benimsedi. [from.GetName] Operasyonu artik sona erdiginden, operatorlerimiz bu tartismalari canli tutma ve [from.target.GetName]'u cesitlilik iceren bir galaksideki hayata daha iyi hazirlama isini yerel §Yzenofillere§! birakti." # used for both pre- and post-industrial societies
+ preftl_operation.1016.phobe:0 "Durtuler ilerledikce korku ve guvensizlik kolayca tesvik edilir ancak yonetilmesi zordur. Operatorlerimiz, uzayli etkisinin tehlikeleri hakkinda keskin dersler verdikleri kadar, konusmalarinin ve kulturel calismalarinin kendini korumanin olumlu yonlerini sergilemesini saglamaya da dikkat ettiler. Dersleri artik §Yyabanci dusmani§! cikarlari icin [from.target.GetSpeciesAdj] sampiyonlari tarafindan ustleniliyor." # pre-industrial societies only
+ preftl_operation.1016.spiri:0 "Iki yonlu yaklasimimiz, bir grup karizmatik ajani cesitli yerli inanclara dayanan tarikatlarin ve mezheplerin basina yerlestirirken, bir digeri ise filizlenen bu hareketleri siyasi mudahale ve alaylardan korumaya calisti. Bu aydinlanmis [from.target.GetSpeciesAdj] topluluklari artik kendi kulturlerine ozgu bir §Yspiritualizm§! bicimini benimsemislerdir. Ilahi olana dogru kendi yollarinda yururler." # used for both pre- and post-industrial societies
+
+ preftl_operation.1016.autho.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.autho$"
+ preftl_operation.1016.egali.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.egali$"
+ preftl_operation.1016.mater.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.mater$"
+ preftl_operation.1016.milit.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.milit$"
+ preftl_operation.1016.pacif.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.pacif$"
+ preftl_operation.1016.phile.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.phile$"
+ preftl_operation.1016.phobe.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.phobe$"
+ preftl_operation.1016.spiri.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1016.spiri$"
+ preftl_operation.1017.autho.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1016.autho$"
+ preftl_operation.1017.egali.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1016.egali$"
+ preftl_operation.1017.mater.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1016.mater$"
+ preftl_operation.1017.milit.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1016.milit$"
+ preftl_operation.1017.pacif.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1016.pacif$"
+ preftl_operation.1017.phile.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1016.phile$"
+ preftl_operation.1017.phobe.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1016.phobe$"
+ preftl_operation.1017.spiri.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1016.spiri$"
+ preftl_operation.1018.autho.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.autho$"
+ preftl_operation.1018.egali.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.egali$"
+ preftl_operation.1018.mater.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.mater$"
+ preftl_operation.1018.milit.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.milit$"
+ preftl_operation.1018.pacif.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.pacif$"
+ preftl_operation.1018.phile.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.phile$"
+ preftl_operation.1018.phobe.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.phobe$"
+ preftl_operation.1018.spiri.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1016.spiri$"
+
+ preftl_operation.1019.name:0 "Kitleleri Etkilemek"
+ preftl_operation.1019.autho:0 "Operatorlerimiz, [from.target.capital_scope.GetName] uzerinde [root.GetAdj] §Yotoriterlik§!'nin minyatur modellerini olusturarak, sanli oncullerimizin bize aktardigi dersleri kullandilar. Pek cok [from.target.GetSpeciesNamePlural] dikkatlice tasarlanmis hiyerarsiler halinde duzenlenerek bazi kurumlar yeniden modellendi. Bu topluluklarin hepsi kalici olmayacak, ancak basarisizliklari degerli dersler olarak hizmet edecek ve genel olarak sosyal duzenlerini guclendirecek." # post-industrial societies only
+ preftl_operation.1019.egali:0 "Operatorlerimiz cok uzaklara seyahat ederek yerel topluluklar ve kurumlari esitlik ve adalet gibi konularda bulusturdu. [from.target.GetSpeciesAdj] siyaset bilimleri zaten oldukca olgun, ancak daha kapsayici tartismalar ve §Yesitlikci§! politikalari icin halihazirda baski yapan cok sayida kampanyayi harekete gecirdik." # post-industrial societies only
+ preftl_operation.1019.mater:0 "Hepsi egitimsel tartisma sanatinda oldukca yetenekli olan secilmis ajan grubumuz, [from.target.capital_scope.GetPlanetHabitat] genelindeki topluluk gruplarini ve egitim kurumlarini aydinlatmak icin calisti. Onlarin cabalari arastirma merkezlerinin, egitim fonlarinin ve hatta yeni bir sanat hareketinin kurulmasina yol acti. Bu §Ymateryalizm§! araclari artik [from.target.GetSpeciesNamePlural]'e miras birakildi." # post-industrial societies only
+ preftl_operation.1019.phobe:0 "Korku ve guvensizlik kolayca tesvik edilir ancak ozellikle kitle iletisim araclarina erisimi olan bir toplumda yonlendirilmeleri zordur. Operatorlerimiz, uzayli etkisinin tehlikeleri hakkinda sivri dersler vermelerinin yani sira, kendini korumanin olumlu yonlerini sergileyen §Yyabanci dusmani§! konusmalari ve kulturel hareketleri de yerlestirerek hassas bir dokunus kullandi. Onlarin dersleri artik yerli [from.target.GetSpeciesAdj] sampiyonlari ve siyasi gruplar tarafindan ustleniliyor." # post-industrial societies only
+
+ preftl_operation.1019.autho.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1019.autho$"
+ preftl_operation.1019.egali.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1019.egali$"
+ preftl_operation.1019.mater.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1019.mater$"
+ preftl_operation.1019.milit.desc:0 "$preftl_operation.1016.milit.desc$"
+ preftl_operation.1019.pacif.desc:0 "$preftl_operation.1016.pacif.desc$"
+ preftl_operation.1019.phile.desc:0 "$preftl_operation.1016.phile.desc$"
+ preftl_operation.1019.phobe.desc:0 "$preftl_operation.1016.intro$\n\n$preftl_operation.1019.phobe$"
+ preftl_operation.1019.spiri.desc:0 "$preftl_operation.1016.spiri.desc$"
+ preftl_operation.1020.autho.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1019.autho$"
+ preftl_operation.1020.egali.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1019.egali$"
+ preftl_operation.1020.mater.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1019.mater$"
+ preftl_operation.1020.milit.desc:0 "$preftl_operation.1017.milit.desc$"
+ preftl_operation.1020.pacif.desc:0 "$preftl_operation.1017.pacif.desc$"
+ preftl_operation.1020.phile.desc:0 "$preftl_operation.1017.phile.desc$"
+ preftl_operation.1020.phobe.desc:0 "$preftl_operation.1016.intro.good$\n\n$preftl_operation.1019.phobe$"
+ preftl_operation.1020.spiri.desc:0 "$preftl_operation.1017.spiri.desc$"
+ preftl_operation.1021.autho.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1019.autho$"
+ preftl_operation.1021.egali.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1019.egali$"
+ preftl_operation.1021.mater.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1019.mater$"
+ preftl_operation.1021.milit.desc:0 "$preftl_operation.1018.milit.desc$"
+ preftl_operation.1021.pacif.desc:0 "$preftl_operation.1018.pacif.desc$"
+ preftl_operation.1021.phile.desc:0 "$preftl_operation.1018.phile.desc$"
+ preftl_operation.1021.phobe.desc:0 "$preftl_operation.1016.intro.poor$\n\n$preftl_operation.1019.phobe$"
+ preftl_operation.1021.spiri.desc:0 "$preftl_operation.1018.spiri.desc$"
+
+ espionage_pre_ftl_indoctrination:0 "Toplumsal Degisim"
+ espionage_pre_ftl_indoctrination_desc:0 "Bu toplumun bazi kesimleri yakin zamanda siyasi bakis acilarini degistirerek onemli yeni bir ahlak anlayisini benimsedi."
+ espionage_pre_ftl_indoctrination_authoritarian:0 "$espionage_pre_ftl_indoctrination$"
+ espionage_pre_ftl_indoctrination_authoritarian_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
+ espionage_pre_ftl_indoctrination_egalitarian:0 "$espionage_pre_ftl_indoctrination$"
+ espionage_pre_ftl_indoctrination_egalitarian_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
+ espionage_pre_ftl_indoctrination_materialist:0 "$espionage_pre_ftl_indoctrination$"
+ espionage_pre_ftl_indoctrination_materialist_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
+ espionage_pre_ftl_indoctrination_militarist:0 "$espionage_pre_ftl_indoctrination$"
+ espionage_pre_ftl_indoctrination_militarist_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
+ espionage_pre_ftl_indoctrination_pacifist:0 "$espionage_pre_ftl_indoctrination$"
+ espionage_pre_ftl_indoctrination_pacifist_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
+ espionage_pre_ftl_indoctrination_spiritualist:0 "$espionage_pre_ftl_indoctrination$"
+ espionage_pre_ftl_indoctrination_spiritualist_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
+ espionage_pre_ftl_indoctrination_xenophile:0 "$espionage_pre_ftl_indoctrination$"
+ espionage_pre_ftl_indoctrination_xenophile_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
+ espionage_pre_ftl_indoctrination_xenophobe:0 "$espionage_pre_ftl_indoctrination$"
+ espionage_pre_ftl_indoctrination_xenophobe_desc:0 "$espionage_pre_ftl_indoctrination_desc$"
+
+# Operation Increase Awareness
+ preftl_operation.1025.name:1 "[this.GetName]: Ortaya Cikmaya Hazir" # Operation name, i.e. 'Increase Awareness'
+ preftl_operation.1025.desc:1 "[target.capital_scope.GetName] hazirliklarimiz artik tamamlandi; ajanlarimiz [target.GetName]'yi galaktik sahneye bir adim daha ileri tasimaya hazirlaniyor."
+ preftl_operation.1026.name:0 "Disarida Hayat Var mi?"
+ preftl_operation.1026.desc.intro:0 "Operatorlerimizin eylemleri sayesinde [this.GetSpeciesNamePlural] gece gokyuzune yenilenmis bir ilgiyle bakiyor."
+ preftl_operation.1026.desc.low:1 "Yaydigimiz hikayelerden ilham alan [this.GetSpeciesNamePlural] bakislarini gokyuzune ceviriyor. Kendilerine, evrende diger yildizlarin isiginda yikanan baska duyarli yasamin olup olmadigini sormaya basladilar."
+ preftl_operation.1026.desc.medium:1 "$preftl_operation.1026.desc.intro$ Cok az kisinin inandigi, gokyuzundeki gizemli isiklar ve yildizlarin otesindeki dunyalardan gelen ziyaretciler hakkinda hikayeler fisildiyorlar... Bir parca dogruluk iceren hikayeler."
+ preftl_operation.1026.desc.high:1 "$preftl_operation.1026.desc.intro$ Su anda onlerinde duran gercekleri goz onunde bulunduran bircok kisi, evrende yalniz olmadiklarina inaniyor. Kanitin ellerinde olduguna ve onu bulmanin sadece zaman meselesi olduguna inaniyorlar."
+ preftl_operation.1026.desc.full:1 "Cabalarimiz sayesinde [this.capital_scope.GetName] sakinleri artik evrende yalniz olmadiklarini suphesiz biliyorlar. Yasam tarzlarinda asiri bir sok riski olmadan onlarla iletisime gecilmeye hazirlar."
+
+ # Good and Great Outcomes
+ preftl_operation.1027.name:0 "Disarida Hayat Var"
+ preftl_operation.1027.desc.intro:0 "Operatorlerimizin yetenekli calismalari sayesinde [this.GetSpeciesNamePlural] doyumsuz bir hayranlikla gokyuzune bakiyor."
+ preftl_operation.1027.desc.low:0 "$preftl_operation.1027.desc.intro$\n\nOperatorlerimizin yaydigi hikayelerden ilham alan ve keyif alan [this.GetSpeciesNamePlural], bakislarini gokyuzune ceviriyor. Evrende baska duyarli yasamin varligina dair acikca spekulasyon yapiyorlar."
+ preftl_operation.1027.desc.medium:0 "$preftl_operation.1027.desc.intro$\n\nGokyuzundeki gizemli isiklarin ve yildizlarin otesindeki dunyalardan gelen ziyaretcilerin hikayelerini heyecanla paylasiyorlar. Bircogu hakli olarak hikayelerin gercek olduguna inaniyor."
+ preftl_operation.1027.desc.high:0 "$preftl_operation.1027.desc.intro$\n\n Artik pek cok kisi evrende yalniz olmadiklarindan emin. Kanitin ulasilabilir oldugunu biliyorlar ve onu bulmanin da an meselesi oldugunu biliyorlar."
+ preftl_operation.1027.desc.full:0 "$preftl_operation.1027.desc.intro$\n\nCasus Agi calisanlarimizin cesur cabalari, [this.capital_scope.GetName] sakinlerinin evrende yalniz olmadiklarini anlamalarina yardimci oldu. Artik yildizlararasi kultur soku riski olmadan onlarla iletisime gecmeye hazirlar ve istekliler."
+
+ # Poor Outcome
+ preftl_operation.1028.name:0 "Disarida Hicbir Sey Yok"
+ preftl_operation.1028.desc.intro:0 "Operatorlerimizin eylemleri [this.GetSpeciesNamePlural]'nin gece gokyuzunden korkmasina neden oldu."
+ preftl_operation.1028.desc.low:0 "$preftl_operation.1028.desc.intro$\n\nCalisanlarimizin yaydigi hikayelerden korkan [this.GetSpeciesNamePlural] buyuk bir korkuyla yukariya bakiyor. Evrende karanlikta gizlenen baska duyarli yasamin olup olmadigini kendilerine sormaya basladilar."
+ preftl_operation.1028.desc.medium:0 "$preftl_operation.1028.desc.intro$\n\nGokyuzundeki gizemli isiklarin ve yildizlarin otesindeki dunyalardan gelen istilacilarin sessiz tonlardaki urkutucu hikayelerini paylasiyorlar."
+ preftl_operation.1028.desc.high:0 "$preftl_operation.1028.desc.intro$\n\nArtik pek cok kisi evrende yalniz olmadiklarindan endise ediyor. Gercegin orada bir yerde olduguna inaniyorlar ama onu bulmakla pek ilgilenmiyorlar."
+ preftl_operation.1028.desc.full:0 "$preftl_operation.1028.desc.intro$\n\nCasus Agi calisanlarimizin cabalari, [this.capital_scope.GetName] sakinlerinin evrende yalniz olmadiklarini anlamalarina yol acti. Artik asiri sok riski olmadan onlarla temasa gecilebilir."
+
+ preftl_operation.1035.name:0 "$preftl_operation.1026.name$"
+ preftl_operation.1035.desc:0 "$role_spymaster$ [spynetwork.leader.GetName] aracimiz, [target.capital_scope.GetName] uzerindeki yildizlararasi yasamin varligini ortbas etmeye yonelik operasyonumuzu ozetledi."
+
+# Operation Spread Disinformation
+ # Standard conclusion
+ preftl_operation.1036.name:0 "[from.target.GetName]'da Dezenformasyon Yayildi"
+ preftl_operation.1036.desc.intro:0 "Operatorlerimizin §H[this.capital_scope.GetName]§! uzerindeki cabalari, su ana kadar bulunan uzayli yasamina dair kanitlar konusunda suphe uyandirdi."
+ preftl_operation.1036.desc.none:0 "$preftl_operation.1036.desc.intro$ Yildizlararasi ziyaretcilerin varligina dair hikayeler, paranoyak bir azinligin hayalleri olarak gormezden geliniyor."
+ preftl_operation.1036.desc.low:0 "$preftl_operation.1036.desc.intro$ [this.GetSpeciesNamePlural] hala uzaylilarin varligi hakkinda fisildiyor, ancak cok az kisi bu tur hikayelere gercekten inaniyor."
+ preftl_operation.1036.desc.medium:0 "$preftl_operation.1036.desc.intro$ Iktidardaki bazi kisiler bizim varligimizdan suphelense de bu sir kamuoyuna gizli kaliyor."
+ # Great conclusion
+ preftl_operation.1037.name:0 "[from.target.GetName]'da Dezenformasyon Basarisi"
+ preftl_operation.1037.desc.intro:0 "§H[this.capital_scope.GetName]§!'deki yetenekli operatorlerimiz, uzay yolculugu yapan uygarliklarin kanitlari hakkindaki spekulasyonlari ortadan kaldirdi."
+ preftl_operation.1037.desc.none:0 "$preftl_operation.1037.desc.intro$ Uzayli hikayelerini paylasmak artik hayalperest bir yabanci olarak dislanmanin hizli bir yoludur."
+ preftl_operation.1037.desc.low:0 "$preftl_operation.1037.desc.intro$ Cok az [this.GetSpeciesNamePlural] baska gezegenlerde yasam olasiligini bile dusunuyor."
+ preftl_operation.1037.desc.medium:0 "$preftl_operation.1037.desc.intro$ Iktidar konumundaki bazi kisiler bizim varligimizdan suphe duysa da, sacma gorulebilecek kavramlar hakkinda kamuya acik konusmamak gerektigini biliyorlar."
+ # Good conclusion
+ preftl_operation.1038.name:0 "[from.target.GetName]'da Dezenformasyon Yayildi"
+ preftl_operation.1038.desc.intro:0 "§H[this.capital_scope.GetName]§!'deki operatorlerimiz, uzay yolculugu yapan uygarliklarin kanitlari hakkindaki spekulasyonlari onemli olcude azaltti."
+ preftl_operation.1038.desc.none:0 "$preftl_operation.1038.desc.intro$ Uzayli hikayelerini paylasmak artik kacinilmasi gereken bir tuhaflik olarak goruluyor."
+ preftl_operation.1038.desc.low:0 "$preftl_operation.1038.desc.intro$ Cok az [this.GetSpeciesNamePlural] uzayli yasami olasiligini dikkate aliyor."
+ preftl_operation.1038.desc.medium:0 "$preftl_operation.1038.desc.intro$ Iktidardaki bazi kisiler bizim varligimizdan suphelense de, bu tur seyler hakkinda kamuya acik konusmalari pek olasi degildir."
+ # Poor conclusion
+ preftl_operation.1039.name:1 "[from.target.GetName] ile ilgili Dezenformasyon Hayal kirikligi"
+ preftl_operation.1039.desc.intro:0 "§H[this.capital_scope.GetName]§! uzerindeki operatorlerimiz, uzayli yasaminin varligina iliskin supheleri yayma konusunda kotu bir is cikardilar."
+ preftl_operation.1039.desc.none:0 "$preftl_operation.1036.desc.intro$ Yildizlararasi ziyaretcilerin varligiyla ilgili hikayelerin popularitesi hizla artiyor."
+ preftl_operation.1039.desc.low:0 "$preftl_operation.1036.desc.intro$ [this.GetSpeciesNamePlural] hala uzaylilarin varligindan acikca bahsediyor ve cogu kisi bu tur hikayelerin gercek olduguna inaniyor."
+ preftl_operation.1039.desc.medium:0 "$preftl_operation.1036.desc.intro$ Guclu konumdakiler yildizlardan gelen ziyaretciler hakkinda acikca konusuyorlar. Var oldugumuzdan neredeyse eminler."
+
+ preftl_operation.1041.name:0 "$preftl_operation.1005.name$"
+ preftl_operation.1041.desc:0 "Operatorlerimiz §H[root.target.GetName]§!'nin teknoloji seviyesini artirma cabalarimizin planlandigi gibi ilerledigini bildirdi."
+
+ preftl_operation.1045.name:0 "[from.GetName]: Hazir" # Operation name, i.e. Plant Advanced Knowledge
+ preftl_operation.1045.desc:0 "Operatorlerimiz [from.target.GetSpeciesAdj] toplumuna cesitli kucuk teknolojik gelismelerin tohumunu atarak ellerinden geleni yaptilar. Noktalari birlestirmek ve bu kucuk adimlari daha buyuk bir adima donusturmek artik yerel halkin elinde. Hic olmadiklari kadar hazirlar."
+
+ preftl_operation.1046.name:0 "[from.target.GetName]: Devasa Bir Atilim"
+ preftl_operation.1046.desc:0 "Basari! [from.target.GetSpeciesAdj] toplumuna ektigimiz teknoloji ve bilgi gelisti ve medeniyetlerini iceriden buyuk olcude ilerletti. Bunun ne gibi uzun vadeli etkileri olabilecegini yalnizca zaman gosterecek, ancak simdilik operatorlerimiz [from.target.capital_scope.GetName]'de buyuk miktarda iyi niyet ve refah rapor ediyor."
+
+ preftl_operation.1047.name:0 "[from.target.GetName]: Buyuk Bir Atilim"
+ preftl_operation.1047.desc:0 "Operatorlerimiz [from.target.capital_scope.GetName] ile ilgili iyi sonuclar bildiriyor! [from.target.GetSpeciesAdj] toplumuna ektigimiz teknoloji ve bilgi meyvesini verdi ve uygarliklarini galaktik katilima yaklastirdi. Bunun ne gibi uzun vadeli etkileri olabilecegini yalnizca zaman gosterecek, ancak simdilik operatorlerimiz [from.owner.GetPreFTLLower] dunyasinda refahin arttigini bildiriyor."
+
+ preftl_operation.1048.name:0 "[from.target.GetName]: Saglam Ilerleme"
+ preftl_operation.1048.desc:0 "Operatorlerimiz [from.target.capital_scope.GetName] sakinlerini aydinlatma cabalarimizda basarili bir sonuc elde edildigini bildirdi. [from.target.GetSpeciesAdj] toplumuna tanittigimiz teknoloji ve bilgi kok saldi ve uygarliklarini yildizlara ulasmaya biraz daha yaklastirdi."
+
+ preftl_operation.1049.name:0 "[from.target.GetName]: Bir Gerileme"
+ preftl_operation.1049.desc:0 "[from.target.capital_scope.GetName] sakinlerini kismen aydinlatmayi basardik. Bazi aksakliklara ragmen yine de bazi temel teknolojik ilerlemeleri tesvik ettik ve [from.target.GetSpeciesAdj] toplumunun eninde sonunda geliseceginden eminiz. Ancak uygarliklari yildizlara baslangicta umdugumuz kadar hizli veya sorunsuz bir sekilde ulasamayabilir."
+
+ preftl_operation.1060.name:0 "[from.GetName]: Dahil Edilen Dugumler" # Operation name, i.e. 'Infiltrate Government'
+ preftl_operation.1060.desc.okay:0 "Yavas yavas [target.capital_scope.GetName] uzerindeki yerel [target.GetSpeciesNamePlural]'den birden fazla onemli dugum merkezini ozumsedik. Amac, biz onlarin dunyasini sorunsuz bir sekilde ilhak edene kadar, yerel kovanin gunluk faaliyetlerinde bize daha bagimli olmasini saglamaktir. Sizma hucreleri artik [target.capital_scope.GetPlanetHabitat] uzerindeki cabalarimizi pekistiriyor. Harekete gecme zamani geldi."
+ preftl_operation.1060.desc.good:0 "[target.capital_scope.GetName]'ye sizmamiz neredeyse mutlaktir, cunku [root.target.capital_scope.GetPlanetHabitat]'nin her yerindeki her yonun dugumlerini asimile ettik. Dunyanin bircok gunluk faaliyetini ustlendik. Yakinda bunlari tamamen entegre etmeye hazir olacagiz."
+ preftl_operation.1060.desc.poor:0 "[target.capital_scope.GetName] yuzeyindeki cok sayida dugum merkezinin kontrolumuz altinda olmasina ragmen ilerleme yavas oldu. Ana kitasal kovani tamamen asimile etme girisimi felaketle ve tum yerel calisanlarimizin sinir disi edilmesiyle sonuclandi.\n\nSadece coklu acil durum cabalarimiz sayesinde geri donusum dronlarinin kalintilari kurtarmasini ve gezegendeki calismalarimizi aciga cikarmasini engelledik."
+ preftl_operation.1065.name:0 "Biz Biriz"
+ preftl_operation.1065.desc:0 "[infiltrated_country_species.GetAdj]'nin zihinleri uzerinde tam bir hakimiyet elde ettikten sonra hizla hicbir insansiz hava aracinin kalmadigindan emin olduk.\n\n[infiltrated_country_species.GetName] bilinci gitmedi, yalnizca emildi. Zihnimiz artik uzayin daha uzaklarina ulasacak. Bir olarak."
+ preftl_operation.1066.name:0 "Kontrollu Kontrol"
+ preftl_operation.1066.desc:0 "[infiltrated_country_species.GetAdj] zihni uzerinde kritik bir etki kazandiktan sonra, dugum merkezlerimiz dogrudan kontrolu ustlenmemiz icin hazirlandi. Sadece kucuk bir sapma sorunuyla birlikte artik [infiltrated_country_planet.GetPlanetHabitat]'yi [root.GetName]'ye tamamen ekledik."
+ preftl_operation.1067.name:0 "Isteksiz Elde Tutma"
+ preftl_operation.1067.desc:0 "[infiltrated_country_species.GetAdj] kovan zihnine sizdiktan sonra, asimile edilmis dugum merkezlerimiz [infiltrated_country_planet.GetPlanetHabitat]'nin geri kalanini kapsamaya hazirdi. Kontrolu ele aldigimizda, kucuk bir kita bizim etkimize direndi ve zihnimize kapilmak yerine varligini sona erdirmeyi secti. Onlarin [infiltrated_country_planet.GetPlanetHabitat]'leri [root.GetName]'ye eklenecek."
+ preftl_operation.1068.name:0 "[From.GetName] Ariza"
+ preftl_operation.1068.desc:0 "[infiltrated_country_species.GetAdj] kovan zihni etkimizi kesfetti. Tam asimile edilmis dugum merkezlerimizi harekete gecirmeye hazir oldugumuz sirada, kendimizi kovanlarinin geri kalanindan kopmus halde bulduk. Gorevlerimizi hizla dagittiktan sonra, [from.GetName] Operasyonunun basarisizlikla sonuclandigini ilan etmeliyiz. [infiltrated_country_species.GetClass] nufusu artik herhangi bir dis mudahaleye karsi yuksek alarm durumunda."
+
+### Random event chains
+
+# Sorcery!
+ preftl_operation.3000.name:0 "Buyuculuk!"
+ preftl_operation.3000.desc:0 "[from.target.GetSpeciesNamePlural]'yi [from.target.capital_scope.GetName] uzerinde etkilemeye yonelik girisimlerimiz yaygin supheyle karsilaniyor. Yerel halkin cogu, ajanlarimizin buyulu yaratiklar ya da kotu ruhlar olduguna inanarak onlardan uzak durmak icin buyuk adimlar atiyor. Dusmanca gosteriler cok muhtemel gorunuyor."
+ preftl_operation.3000.a:0 "Ona yaslan."
+ preftl_operation.3000.b:0 "Dikkatli olun. Baska bir bolgeye tasiyin."
+ preftl_operation.3000.c:0 "Inanclarina meydan okuyun!"
+
+ preftl_operation.3001.name:0 "Buyuculuk: Inkar edilemez"
+ preftl_operation.3001.desc:0 "Operatorlerimiz dunya disi itibarlarindan faydalandilar ve evet, yerel halktan ustun olduklarini kanitladilar. Sonuc olarak, [from.target.GetSpeciesNamePlural] teknolojilerimizi benimsemeye ikna oldu - ancak artik bizim gibi 'paranormal' yaratiklarin varligindan daha fazla haberdarlar."
+
+ preftl_operation.3002.name:0 "Buyuculuk: ikna edildi"
+ preftl_operation.3002.desc:0 "Operatorlerimiz, kati gercekleri ve mantigi kullanarak [from.target.GetSpeciesAdj] toplumunun yeni, batil inanc yapisina meydan okumakta basarili oldu. Sonuc olarak, yerel halk sadece planlarimizi benimsemekle kalmiyor, ayni zamanda cevrelerindeki dunyaya daha objektif bir bakis acisiyla yaklasmaya basliyor."
+
+ preftl_operation.3003.name:0 "Buyuculuk: Infaz"
+ preftl_operation.3003.desc:0 "[from.target.capital_scope.GetName]'da ofkeli bir kalabaligin ajanlarimizdan birini yakalayip oldurmesiyle ilgili trajedi. Yerel liderler ve bolge sakinleri, paranormal buyu kullanan ve kotu niyetli kisilerin saldirisi olarak gordukleri bu olaya ofkeliler. [from.target.GetName]'yi yeni bir caga hazirlama gorevi daha da zorlasti."
+
+# Pariah
+ preftl_operation.3010.name:1 "Parya"
+ preftl_operation.3010.desc:1 "Operatorlerimizin sosyal olarak uyum saglayabilecek kadar [from.target.GetSpeciesAdj] kulturunu yeterince iyi bildigimizi saniyorduk, ancak bircogu mucadele ediyor. Yerel halk, temsilcilerimizi sosyal etkinliklerden ve hatta bazi gunluk kulturel faaliyetlerden dislayarak onlardan uzak duruyor gibi gorunuyor.\n\nBirakin [from.GetName] Operasyonunun hedeflerini gerceklestirmeyi, bizi de dahil etmeye ikna etmek bile zorlasiyor. Tehlikedeki hassas sosyal denge goz onune alindiginda, bir sonraki hamlemizi dikkatle dusunmeliyiz."
+ preftl_operation.3010.a:1 "Belki de servete karsilik veriyorlar?"
+ preftl_operation.3010.b:1 "Daha eksantrik bir yaklasim deneyin."
+ preftl_operation.3010.c:1 "Kulturlerini incelemeye daha fazla zaman ayirin."
+
+ preftl_operation.3011.name:0 "Artik Parya Degil"
+ preftl_operation.3011.desc:0 "[from.target.capital_scope.GetName] halki bize tapiyor! Yani: Calisanlarimiz artik uyum saglamakta zorluk cekmiyor, bunun yerine gittikleri her yerde sicak bir sekilde karsilaniyorlar. Gorunuse gore [from.target.GetSpeciesAdj] kulturunun ince ama hayati bir celiskisini fark edememisiz. Toplumlari acikca tekduzeligi tesvik etse de, gosterisli uyumsuzluk eylemlerine gizlice hayranlik duyuyorlar.\n\nArtik operatorlerimiz trend belirleyici statuye yukseltildigine gore, [from.GetName] Operasyonunun her zamankinden daha sorunsuz calistigini bildirmekten mutluluk duyuyoruz."
+
+ preftl_operation.3012.name:0 "Dislanmislar"
+ preftl_operation.3012.desc:0 "[from.target.GetSpeciesAdj] kulturunun ince nuanslari bizden kacmaya devam ediyor ve daha da kotusu: bazi ajanlarimiz son zamanlardaki ihlalleri nedeniyle simdi surgune gonderildi. [from.target.GetSpeciesNamePlural]'nin ilk basta dusundugumuzden daha muhafazakar ve supheci insanlar oldugu ortaya cikti.\n\nBu sosyal yanlis adimlar [from.GetName] Operasyonu'ndaki ilerlememizi geciktirdi, ancak en azindan gelecekte ne yapmamamiz gerektigini ogrendik. Yeni kimlikler ve egitim protokolleri halihazirda hazirlaniyor; ajanlarimiz ayni hataya iki kez yakalanmayacak."
+ operation_pariahs:0 "Paryalar"
+ operation_pariahs_desc:0 "Operatorlerimizin cogu, bazi kulturel normlari ihlal ettikten sonra yerel toplumdan dislandi. Kalan kaynaklarimiz baski altinda."
+
+## Distracted Agent
+ preftl_operation.3020.name:0 "Yan izlemeli"
+ preftl_operation.3020.desc:0 "[from.target.capital_scope.GetName] uzerinde calisan kilit operatorlerimizden biri... yerel medeniyete asik oldu ve kendilerine verilen gorevlerin cogunu reddediyor. Bunun yerine, asiri derecede bagimsiz olan bu ajan, bagimsiz bir yabanci bilimi arastirmasi ustlendi ve bunun resmi bir gorevlendirme haline getirilmesi icin cok sayida talepte bulundu.\n\nBu eylemler [from.GetName] Operasyonunu gecikme riskiyle karsi karsiya biraksa da, asi ajanin calismasinin bizim icin oldukca faydali oldugunu kabul etmeliyiz. Bu cabayi reddetmek ilerlememizi yavaslatacaktir."
+ preftl_operation.3020.a:0 "Disiplin korunmalidir."
+ preftl_operation.3020.b:0 "Boyle bir girisim takdir edilmeli!"
+ operation_no_more_distractions:0 "Artik Dikkatinizi Dagitacak Sey Yok"
+ operation_no_more_distractions_desc:0 "Artik asi ve dikkati dagilmis bir ajanin bize bahsettigi ksenolojik icgorulerden yararlanmiyoruz."
+ observation_distraction_insights:0 "Bagimsiz Gizli Calisma"
+ observation_distraction_insights_desc:0 "Eski bir casus, bu kulture iliskin calismamiza bazi benzersiz gizli bilgiler kazandirdi."
+
+## Mimicry
+ preftl_operation.3030.name:0 "taklit"
+ preftl_operation.3030.desc:0 "[from.target.capital_scope.GetName] uzerindeki calismamiz alisilmadik bir komplikasyonla karsilasti: [from.target.GetSpeciesAdj] kovani davranislarimizi yansitiyor. Ilk basta yerel dronlarin eksantrik hale geldigini dusunduk, ancak bu yeni aliskanliklarin cogunun dogasi geregi suphe goturmez bir sekilde [from.owner.GetSpeciesAdj].\n\nBu sadece [from.GetName] Operasyonu'nun dikkatlice planlanmis kapsami disinda kovani etkiledigimizi gostermekle kalmiyor, ayni zamanda ortama uyum saglamadaki basarisizliklarimiz da artik bize yansiyor. Henuz kovanin operasyonumuzdan haberdar olduguna dair bir isaret yok ama bu sadece zaman meselesi olabilir."
+ preftl_operation.3030.a:0 "Yani daha mi... telkin edilebilir gorunuyorlar?"
+ preftl_operation.3030.b:0 "Daha dikkatli olmaliyiz."
+ preftl_operation.3030.b.tt:0 "Ajanlarimizin icgudulerini ve davranislarini kontrol altinda tutmak icin daha fazla kaynak ayirin."
+ preftl_operation.3030.c:0 "Biz bunu gerceklestirmeye kararliyiz."
+ preftl_operation.3030.d:0 "Geri cekil ve iptal et."
+ spynetwork_hive_mimicry:0 "Onerilen Mimik"
+ spynetwork_hive_mimicry_desc:0 "Bu kovan davranislarimizi taklit etmeye basladi ve dronlari operatorlerimizle icgudusel bir iliski kurdu."
+ espionage_hive_mimicry:0 "Taklit Yoluyla Maruz Kalma"
+ espionage_hive_mimicry_desc:0 "Bu kovanin kendisine yabanci olan davranislari taklit etme aliskanligi vardir. Bunun dis etkileri daha kolay tespit etmesine yardimci olma riski vardir."
+
+## Academic Shenanigans (note only some of these strings refer to the intended event ID, preftl_operation.3040)
+ preftl_operation.1100.name:0 "Akademik Takipler"
+ preftl_operation.1100.desc:1 "Ustun bilgimizle donanmis olan [from.target.capital_scope.GetName]'daki ajanlarimiz yerel universitelere sizarak kendilerini cigir acan teorileriyle taninan parlak dusunurler olarak kanitladilar. Ancak artan basarilari yerel akademisyenler tarafindan supheyle karsilandi: cogu, onlari dolandiricilikla suclayarak onlarla etkilesime gecmeyi reddediyor.\n\nSonu gelmeyen akademik cekismeler, temsilcilerimizin yeni fikirleri yaymasini zorlastiriyor. $role_spymaster$'umuz daha fazla talimat istiyor."
+ preftl_operation.1100.a:0 "Rekabeti ortadan kaldirin."
+ preftl_operation.1100.b:1 "Bu akademisyenlere radikal bir seyle rusvet verin: finansman."
+ preftl_operation.1100.c:0 "Birakin tartissinlar. Bu ilginc olabilir."
+
+ preftl_operation.1101.name:0 "Kazalar Olur..."
+ preftl_operation.3041.desc:0 "$preftl_operation.3042.desc$\n\nNe yazik ki, entrikalarimiz incelikten yoksundu ve ajanlarimizin uzerine buyuk bir suphe getirdi. Cogu [from.target.GetSpeciesAdj] akademisinden men edildi, bos yerleri hemen daha muhafazakar dusunurler tarafindan dolduruldu."
+ preftl_operation.3042.desc:0 "Operatorlerimizin teorilerine karsi cikan akademisyenlerin cogu, gorunuste ilgisiz ve zaman zaman oldukca siddetli olan bir dizi "kaza" sonrasinda son haftalarda gorevlerinden ayrilmak zorunda kaldi." # note this forms the first paragraph for preftl_operation.3041
+ preftl_operation.3042.a:0 "Mukemmel. Iste acilisimiz."
+
+ preftl_operation.1103.name:0 "Finansman Arastirmasi"
+ preftl_operation.3043.desc:0 "[from.target.capital_scope.GetName] konusunda muhalif akademisyenlere rusvet verme girisimimiz hemen fark edildi ve rapor edildi. Yerel adaletin hizli oldugu kanitlandi: bazi calisanlarimiz akademiden men edildi. Bos yerleri simdiden daha muhafazakar [from.target.GetSpeciesAdj] dusunurleri tarafindan dolduruldu."
+ operation_academic_bribery_caught:0 "Rusvetten Hukumlu"
+ operation_academic_bribery_caught_desc:0 "Bu Casusluk Operasyonundaki ilerleme, ajanlarimizin rusvet sucundan yakalanip mahkum edilmesinin ardindan yavasladi."
+ preftl_operation.3044.desc:0 "Isimsiz bir patronun comertligi sayesinde, yerel akademisyenler arastirmalari icin finansman saglamayi basardilar: kucuk rekabetlere cok az zaman birakan beklenmedik bir nimet.\n\nBu yeni kesfedilen refah, beraberinde yeni akademik pozisyonlari getirdi ve hizla daha fazla calisanimiz tarafindan dolduruldu. [from.target.GetSpeciesAdj] akademisi uzerindeki tutusumuz sikilasiyor ve fikirlerimizi yaymamiz biraz daha kolaylasiyor."
+ operation_academic_bribery:0 "Basarili Rusvet"
+ operation_academic_bribery_desc:0 "Bu Casusluk Operasyonundaki ilerleme, ajanlarimizin akademik rakiplerini arastirmalarina fon saglayarak susturduktan sonra daha sorunsuz ilerliyor."
+
+ preftl_operation.1105.name:0 "Bitmeyen Tartisma"
+ preftl_operation.3045.desc:0 "[from.target.capital_scope.GetName] uzerindeki bitmek bilmeyen akademik cekismelerin bir firsattan ziyade bir engel oldugu kanitlandi. Operatorlerimiz [from.target.capital_scope.GetPlanetHabitat]'nin ana kultur kurumlarinin hicbirinde yer edinmeyi basaramadi. Belki de tanitmaya calistigimiz fikirler su anda cok tartismaliydi."
+ preftl_operation.3046.desc:0 "Ideal bir firsat onumuze cikti! [from.target.GetName]'daki ajanlarimiz yerel dusunurlerle tartisirken kendilerini en siddetli rakiplerinden bazilari tarafindan son derece prestijli bir sahneye itilmis halde buldular. Sonuc olarak, fikirlerimiz artik [from.target.capital_scope.GetName].\n\n adresindeki en saygin akademik kurumlarin temsilcilerinin onune sunuldu. Bu organlar yalnizca fikirlerimizi anlamakla kalmadi, ayni zamanda onlari gelistirmeye ve oldukca beklenmedik bir seye donusturmeye basladi: kaotik fikir alisverisi yoluyla mumkun olan yeni icgoruler."
+
+## Spymaster Exposed / Blackmail
+ preftl_operation.3050.name:0 "[from.spynetwork.leader.GetName] Acikta"
+ preftl_operation.3050.desc:0 "Buyuk bir ihlal meydana geldi! $role_spymaster$ [from.spynetwork.leader.GetName], [from.target.capital_scope.GetName] yuzeyine yapilan gizli bir ziyaret sirasinda ele gecirildi. Bazi ayrintilar simdilik belirsizligini koruyor ancak [from.spynetwork.leader.GetHeShe], olay yerinden hemen kacan yerli [from.target.GetSpeciesName] ile kisa ve dogrudan temasa gecti. Ajanlarimiz bu tanigi yakalamak icin harekete gecti, ancak cabalari su ana kadar basarisiz oldu.\n\nOperasyon [from.GetName] simdilik devam ediyor, ancak bu ihlal kontrol altina alinincaya kadar ozel onlemleri etkinlestirdik."
+ preftl_operation.3050.a:0 "Guzel. Bizi haberdar edin."
+ preftl_operation.3050.a.gestalt:0 "Izlemeye devam edin."
+ preftl_operation.3050.b:0 "Bu [from.target.GetSpeciesName]'yi yakalayin ve ortadan kaldirin."
+ preftl_operation.3050.c:0 "Cirkin! Iptal etmeliyiz."
+ preftl_operation.3050.d:0 "[global_event_country.GetGalCommunityOrGalImperium]'a haber vermeliyiz."
+ spynetwork_extra_containment:0 "Olaganustu Muhafaza Protokolu"
+ spynetwork_extra_containment_desc:0 "Bu Casus Agi icindeki faaliyetler, yakin zamanda meydana gelen ciddi bir gizlilik ihlalinin ardindan kilit altina alindi."
+
+ preftl_operation.3051.name:0 "Tanik elendi"
+ preftl_operation.3051.desc:0 "Operatorlerimiz hedeflerinin basariyla ortadan kaldirildigini bildiriyor: [from.target.GetName]'daki son ihlalimizin tek tanigi. Bu kisi buyuk bir [from.target.GetSpeciesAdj] yerlesim yerinin eteklerindeki uzak bir eve kadar takip edildi. Tanik asiri bir sok halinde gibi gorunuyordu ve diger [from.target.GetSpeciesNamePlural] ile temasa gectiklerine dair hicbir isaret yok. Bu konunun kontrol altina alindigina inaniyoruz."
+
+ preftl_operation.3055.name:0 "santaj"
+ preftl_operation.3055.desc:0 "[from.target.GetName]'deki son ihlalimize tanik olan [from.target.GetSpeciesName] sadece hâlâ kacak degil, ayni zamanda bize kaba bir ultimatom da verdi. Tanik, [from.target.GetSpeciesAdj] islerine mudahalemiz nedeniyle $role_spymaster$'mizi - ve buna bagli olarak [from.owner.GetName]'u ifsa etmekle tehdit ediyor.\n\nBu kustah kisi, daha fazla aciga cikma korkusu olmadan onlara karsi hareket edemeyecegimiz yogun nufuslu bolgelerde kalarak bizi uzakta tutuyor. Bunun yerine sadece onlarin taleplerini karsilamayi isteyebiliriz."
+ preftl_operation.3055.a:0 "Kabul edilemez. Iptal edin ve geri cekilin."
+ preftl_operation.3055.b:0 "Pazarlik yapmayacagiz. Tanigi ortadan kaldirin."
+ preftl_operation.3055.c:0 "Cok yuksek bir bedel ama odeyecegiz."
+ preftl_operation.3055.c.tt:1 "Operatorler bu kisiyi her zaman izleyecek ve tam bir gizlilik saglayacak sekilde gorevlendirilecek.\n§RBu bizim§! §Y$MOD_SPY_NETWORK_DAILY_VALUE_ADD$§! olumsuz etkileyecektir."
+ spynetwork_blackmailed:0 "Santaj yapildi"
+ spynetwork_blackmailed_desc:0 "Bu Casus Aginin kapasitesi, yerel bir kisi tarafindan gasp edilmeye maruz kaldigimizdan beri biraz azaldi. Operatorler bu kisiyi her zaman izlemek uzere gorevlendirildi."
+
+## Stricken
+ preftl_operation.3060.name:0 "Kapilmis"
+ preftl_operation.3060.desc:1 "[from.target.capital_scope.GetName]'daki kilit operatorlerimizden ikisi, bircok [from.target.GetSpeciesNamePlural]'nin de hayatina mal olan beklenmedik bir dogal afet sirasinda ciddi sekilde yaralandi. Yerel sakinler yardimlarina kostu; soz konusu operatorlere su anda temel bakim veriliyor.\n\n[from.target.GetSpeciesNamePlural] henuz operatorlerimizi sorgulayamadi, ancak onlarin yaralanmalari - ciddi olmasina ragmen - cevredeki pek cok yerlinin vurulmasiyla karsilastirildiginda hicbir sey degil. [from.GetName] Operasyonunun cok daha buyuk bir incelemeye tabi tutulmasi cok uzun suremez - ozellikle de iki kilit ajanimiz hazir degilken."
+ preftl_operation.3060.hive.desc:0 "[from.target.capital_scope.GetName]'daki kilit operatorlerimizden ikisi, birkac [from.target.GetSpeciesAdj] dronunu da yok eden beklenmedik bir dogal afet sirasinda ciddi sekilde yaralandi. Yardimcilar yardim saglamak icin kostular ve yarali calisanlarimizi ilkel bir bakim nodulune goturduler.\n\nSimdilik, [from.target.GetSpeciesAdj] kovani daha ciddi yaralanmalariyla ilgilenmekle mesgul. Ancak, [from.GetName] Operasyonunun daha fazla incelemeye alinmasi cok uzun surmeyecek - ozellikle de iki onemli ajanimiz hazir degilken. Buyuk bir maruz kalma riskiyle karsi karsiyayiz."
+ preftl_operation.3060.a:0 "Ajanlarimizi derhal geri getirin."
+ preftl_operation.3060.a.tt:0 "Basarili olmamiz ihtimaline gore, §YOperasyon [from.GetName]§! planlandigi gibi devam edecek. Potansiyel olarak korkunc sonuclara yol acabilecek kucuk bir basarisizlik sansi vardir."
+ preftl_operation.3060.b:0 "Onlarin gizlenecegine guvenmeliyiz."
+ preftl_operation.3060.c:1 "Bu tur bir aciga cikma riskine giremeyiz! Iptal et."
+ preftl_operation.3060.d:0 "Kendimizi ortaya cikarmanin zamani geldi."
+ preftl_operation.3060.d.negative.tt:0 "Operatorlerimizi tamamen [from.target.GetSpeciesAdj] tibbi bakima emanet edin. Bunun §Rnegatif§! §YOperasyonu [from.GetName].§! uzerinde etkisi olacaktir."
+ preftl_operation.3060.d.positive.tt:0 "Operatorlerimizi tamamen [from.target.GetSpeciesAdj] tibbi bakima emanet edin. Bunun §Gpozitif§! §YOperasyon [from.GetName].§! uzerinde etkisi olacaktir."
+ operation_stricken_operatives:0 "Sikintili Operatorler"
+ operation_stricken_operatives_desc:0 "Bazi onemli personelimizde yaralanmalar meydana geldi ve bu da onemli gecikmelere yol acti."
+
+ preftl_operation.3061.success.desc:1 "$role_spymaster$ [from.spynetwork.leader.GetName], yarali calisanlarimizin [from.target.capital_scope.GetName] tarihinde bir bakim tesisinden basariyla cikarildigini bildiriyor. [from.target.GetSpeciesNamePlural] soz konusu oldugunda, bu 'hayatta kalanlar' gizli, olumcul yaralanmalara yenik dustu. Kalintilarinin kopyalari halihazirda imha ediliyor."
+ preftl_operation.3061.failure.desc:1 "$role_spymaster$ [from.spynetwork.leader.GetName] acilen, magdur calisanlarimizi [from.target.capital_scope.GetName] yuzeyinden cikarma konusundaki basarisizligi bildirdi. Birkac [from.target.GetSpeciesAdj], bir kacirma girisimi olarak algiladiklari seye tanik oldu ve buyuk bir onyargiyla mudahale etti. Yalnizca yarali calisanlarimizin etrafindaki guvenligi sikilastirmakla kalmadilar, ayni zamanda kurtarma ekibimizin uyelerini de tutukladilar!\n\n[from.target.GetSpeciesName] su anda yuksek alarm durumunda. En azindan bir dereceye kadar [from.GetName] Operasyonu aciga cikti."
+ preftl_operation.3061.a:0 "[global_event_country.GetGalCommunityOrGalImperium]'a bilgi verin."
+
+ preftl_operation.3062.success.desc:0 "Kapagimiz bozulmadan kaliyor. Her ne kadar ajanlarimizin olumcul yaralanmadan mucizevi bir sekilde kurtulmasi bazi supheleri uyandirsa da, [from.target.GetSpeciesNamePlural] sansin kendilerinden yana olduguna karar vermis gibi gorunuyor.\n\nAjanlarimizin goreve donmesi biraz zaman alacak, ancak simdi sorgulanmis durumdalar. [from.GetName] Operasyonu onceki programina donebilir."
+ preftl_operation.3062.failure.desc.intro:1 "$role_spymaster$ [from.spynetwork.leader.GetName], [from.target.GetName]'de korumayi surduremedigimizi acilen bildirir. Kapsamli egitime ve saglayabilecegimiz en iyi gizli teknolojiye erisime ragmen, ajanlarimizin [from.target.GetSpeciesNamePlural] olmadigi ortaya cikti."
+ preftl_operation.3062.failure.unaware.desc:0 "$preftl_operation.3062.failure.desc.intro$\n\nBu keskin farkindaligin operatorlerimiz icin olumcul oldugu kanitlandi: [from.target.GetSpeciesAdj] bakicilar onlarin gercek dogasini kesfedip panige kapildiginda ilkel bir ameliyat geciriyorlardi."
+ preftl_operation.3062.failure.aware.desc:0 "$preftl_operation.3062.failure.desc.intro$\n\nNeyse ki yerel halk panige kapilmadi ve calisanlarimiz simdilik zarar gormedi. Ancak onlari ve eylemlerini basariyla reddetme sansimiz son derece zayif. Gorunuse gore artik onumuzde olan sonuclarla ugrasmamiz gerekiyor."
+
+## Mixed Signals
+ preftl_operation.3100.name:0 "Karisik Sinyaller"
+ preftl_operation.3100.desc:0 "[from.target.capital_scope.GetName]'daki buyuk bir koloninin dronlari bugun beklenmedik bir sekilde savas icin harekete gecirildi. Ajanlarimiz yerel vasifsiz dronlar gibi gorunmeye calisirken yanlislikla yanlis feromonu uyguladilar ve bu da izdihama yol acti. [from.target.GetSpeciesAdj] kovani onceden hazirlanmis feromonlarimiza karsi alisilmadik derecede duyarli gorunuyor. Yerel koloniler arasinda daha fazla patlayici etkilesim duzenlersek ogrenecek cok sey olabilir.\n\nAcik olan su ki, varligimiz [from.GetName] Operasyonunu tehlikeye atiyor. Bundan sonra gonderecegimiz sinyal ne olursa olsun, dogru sinyal olmali."
+ preftl_operation.3100.a:0 "Kontrollu feromon salinimlarina tepkilerini inceleyin."
+ preftl_operation.3100.b:0 "Feromonlara dikkat edin."
+ preftl_operation.3100.b.tt:0 "Temsilcilerimizin daha fazla olay riskine girmeden gorevi yerine getirebilmesi icin daha fazla kaynak atayin."
+ spynetwork_hive_no_pheromones:0 "Feromon yok"
+ spynetwork_hive_no_pheromones_desc:0 "Bu kovanin son zamanlarda yapay feromonlara maruz kalmasi nedeniyle gelecekteki operasyonlarda bunlarin kullanimini sinirlamaya karar verdik."
+
+## Technological Contamination
+ preftl_operation.3105.name:0 "Teknolojik Kirlilik"
+ preftl_operation.3105.desc:0 "[from.target.capital_scope.GetName] uzerindeki bir drone, [from.target.species.GetHandNamePlural]'yi olcum cihazlarimizdan birine yerlestirmeyi basardi. Zaten cihazimizi parcalara ayirmaya basladi; Anlayisin yerel kovana yayilmasi sadece an meselesi.\n\nDogal gelisimlerine mudahale etmekten kacinmak istiyorsak hizli hareket etmeliyiz."
+ preftl_operation.3105.a:0 "Birakin dronlar artiklarimizi toplasin."
+ preftl_operation.3105.a.tt:0 "§Y[from.target.GetName]§!: §G+%20§! Teknolojik Ilerleme."
+ preftl_operation.3105.b:0 "Peki ya onu acarsak?"
+ preftl_operation.3105.b.tt:0 "§Y[from.target.GetName]§! bir sonraki teknolojik caga ilerleyecek."
+ preftl_operation.3105.c:1 "Tum yerel sizma ekipmanlarini uzaktan patlatin."

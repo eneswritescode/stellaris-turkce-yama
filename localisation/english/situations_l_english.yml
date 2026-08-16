@@ -1,0 +1,1219 @@
+﻿l_english:
+
+ FROM_SITUATIONS:0 "Durumlardan"
+ TO_TARGET:1 "$TARGET|H$'a:"
+ SITUATION_MONTHLY_CHANGE:0 "Aylik Degisim"
+ NO_ACTIVE_EFFECTS:1 "Aktif efekt yok"
+ SITUATION_FINISHER_EFFECTS:0 "§ESonlandirici Efektleri:§!"
+ SITUATION_FINISHER_EFFECTS_TOOLTIP:0 "§HOngorulen sonuca ulasilmasi durumunda etkiler§!"
+ SITUATION_FINISHER_EFFECTS_DELAYED_TOOLTIP:0 "§EBazi Durumlarin birden fazla olasi sonucu vardir.§!"
+ SITUATION_APPROACH_SELECT_TOOLTIP:0 "§GBu Duruma yonelik bu Yaklasimi secmek icin tiklayin.§!"
+ ACTIVE_APPROACH:0 "§GAktif§!" #Also used for stages
+ ACTIVE_APPROACH_EFFECTS:0 "$EFFECTS$"
+ STAGE_EFFECTS:1 "Sahne Efektleri:"
+ EFFECTS_FROM_SITUATION:0 "Bu Durumun Guncel Etkileri"
+ EFFECTS_FROM_SITUATION_E:0 "§E$EFFECTS_FROM_SITUATION$§!"
+ EFFECTS_FROM_SITUATION_H:0 "§H$EFFECTS_FROM_SITUATION$§!"
+ TRACK_SITUATION:0 "§GBu Durum icin izlemeyi acmak veya kapatmak icin tiklayin§!"
+ SITUATION_GOTO:0 "§GKamerayi bu Duruma odaklamak icin Cift Tiklayin veya Sag Tiklayin§!"
+ SITUATION_PROGRESS:0 "Ilerleme"
+ SITUATION_CURRENT_PROGRESS:0 "Mevcut Ilerleme: $PROGRESS|Y$/$END|Y$"
+ SITUATION_PREDICTED_PROGRESS:0 "Gelecek Ay Tahmin Edilen: $PROGRESS|Y$ ($CHANGE$)"
+ SITUATION_OUTCOME_IN_MONTHS:0 "$MONTHS|Y$ ayda bir sonuca ulasilacak."
+ SITUATION_NEXT_STAGE_IN_MONTHS:0 "Durum Asamasi $STAGE_MONTHS|Y$ ay icinde degisecek ve sonuca $SITUATION_MONTHS|Y$ ay icinde ulasilacak."
+ SITUATION_NEXT_STAGE_IN_MONTHS_WITH_NEXT_STAGE_MOVING_UP: "$MONTHS_REMAINING|Y$ ayda $NEXT_STAGE|Y$ seviyesine yukseliyoruz"
+ SITUATION_NEXT_STAGE_IN_MONTHS_WITH_NEXT_STAGE_MOVING_DOWN: "$MONTHS_REMAINING|Y$ ayda $NEXT_STAGE|Y$ seviyesine dusecek"
+ SITUATION_CURRENT_STAGE:0 "Su Anki Asama: $STAGE|Y$"
+ SITUATION_STAGE_ACTIVE_RANGE:1 "Bu Asama $VALUE1|Y$ - $VALUE2|Y$ tarihleri arasinda aktiftir."
+ SITUATION_STAGE_ACTIVE_RANGE_PERCENT: "Bu Asama $VALUE1|Y$ ($PERCENT1|Y$%) ile $VALUE2|Y$ ($PERCENT2|Y$%) arasinda aktiftir."
+ SITUATION_PROGRESS_CURRENT: "Su Anki Asama: $STAGE|Y$ ($PERCENT|Y$%)"
+ SITUATION_PROGRESS_STORED: "Saklanan: $CURRENT|Y$ / $TOTAL|Y$"
+ OUTSTANDING_SITUATIONS:0 "§HOlaganustu Durumlar§!\n§EDikkatimizi gerektiren durumlar§! burada toplanmistir."
+ CLICK_TO_EXPAND_OR_COLLAPSE:0 "§GBolumu daraltmak veya genisletmek icin tiklayin.§!"
+ PREDICTED_OUTCOME:0 "Tahmin Edilen Sonuc"
+ ACTIVE_STAGE:0 "Su anda Aktif"
+ SITUATION_APPROACH_UNAVAILABLE:0 "§RBu Yaklasim asagidaki nedenden dolayi secilemez:§!"
+ SITUATION_APPROACH_LOCKED:0 "§RBu Duruma Yaklasimimizi degistiremeyiz.§!"
+ SITUATION_APPROACH_LOCKED_TIMED:0 "§R$MONTHS|Y$ ay boyunca Bu Duruma Yaklasimlari degistiremeyecegiz.§!"
+ OUTLINER_SITUATION_PROGRESS:0 "Tahmin edilen sonuca dogru $PROGRESS|Y$% ilerleme."
+ OUTLINER_SITUATION_OUTCOME_TIME:1 "$CHANGE$ tutarindaki mevcut aylik degisime dayali olarak, bu Durumun sonucunun $MONTHS|Y$ ay icinde cikmasi bekleniyor"
+ CLICK_TO_OPEN_SITUATION_LOG:0 "§GDurum Gunlugunu acmak icin tiklayin§!"
+ SITUATION_STAGE_NO_EFFECTS:0 "Bu Asamanin hicbir etkisi yoktur."
+ SITUATION_TARGET_TOOLTIP:0 "Bu Durum $TARGET_TYPE$ $TARGET|Y$ etrafinda odaklanmistir."
+ SITUATION_TARGET_TOOLTIP_SPECIFY_SYSTEM: "Bu Durum $SYSTEM|Y$ icindeki $TARGET|Y$ etrafinda odaklanmistir."
+ SITUATION_TARGET_TOOLTIP_NO_TARGET:0 "Bu Durumun etkileri imparatorluk capinda hissediliyor."
+ SITUATION_START_HEADER:0 "Baslangic Degeri"
+ SITUATION_START_TOOLTIP:0 "Durum $VALUE|Y0$ ilerlemeyle basladi."
+ civilian_difficulty: "Sivil Zorluk"
+ cadet_difficulty: "Ogrenci Zorlugu"
+
+ situation_unknown_outcome_approach:0 "Bu Duruma yonelik mevcut Yaklasimimizin sonucunun ne olacagindan emin degiliz."
+ situation_monthly_change_tooltip_no_control:0 "Bu §YDurum§!'in ilerleyisi bizim elimizde degil."
+ situation_monthly_change_tooltip_little_control:0 "Bu §YDurum§!'in ilerleyisi buyuk olcude bizim elimizde degil."
+ situation_monthly_change_tooltip_approaches_dependent:0 "Bu §YDurum§!, sectigimiz §YYaklasim§! temel alinarak alternatif sonuclara dogru ilerleyecektir."
+ set_situation_approach_icon_text:0 "Bu secenek §YApproach§!'nizi bu §YSituation§! olarak degistirecektir."
+
+ approach_irreversible_tooltip:0 "§RBu Yaklasimi secmenin geri donusu yoktur.§!"
+ stage_unknown_effects:0 "Bu Asamada ne olacagindan emin degiliz."
+
+ situation_mysterious_labyrinth:0 "Gizemli Labirent"
+ situation_mysterious_labyrinth_type:0 "$situation_mysterious_labyrinth$"
+ situation_mysterious_labyrinth_desc:0 "[Target.GetName]'da supheli, gorunuste yabanci bir labirent kesfettik. Oraya nasil ve neden geldigi belli degil."
+ approach_investigate:2 "Ic Mekanini Kesfedin"
+ approach_observe:2 "Uzaktan izleyin"
+ approach_cordon_off:1 "Karantinaya al"
+ approach_destroy:1 "Onu yok et"
+ approach_destroy_labyrinth_tooltip:0 "Labirentten kurtulmaya calisacagiz."
+ approach_default:2 "Hicbir sey yapma"
+ approach_encourage:1 "Tesvik et"
+ approach_discourage:1 "Cesaretini kir"
+ stage_1:1 "Asama I"
+ stage_2:1 "Asama II"
+ stage_3:1 "Asama III"
+ stage_4:1 "Asama IV"
+ stage_5:1 "Asama V"
+ stage_6:0 "Asama VI"
+ stage_7:0 "Asama VII"
+ stage_8:0 "Asama VIII"
+ stage_9: "Asama IX"
+ stage_10: "Asama X"
+ stage_2_alt:0 "$stage_2$"
+ stage_3_alt:0 "$stage_3$"
+ string_current_approach:0 "Guncel Yaklasim"
+ situation_mysterious_labyrinth_monthly_change_tooltip:0 "$situation_monthly_change_tooltip_approaches_dependent$"
+
+ situation.5.name:0 "Gizemli Labirent"
+ situation.5.desc:1 "[This.GetName]'daki kolonicilerimiz sasirtici bir kesifte bulundu. Uzak bir dag sirasinin derinliklerinde, taramalarimiza gore [This.GetPlanetMoon]'yi ilk inceledigimizde orada olmayan gizemli bir yapiya rastladilar. Durumu neredeyse yeni insa edilmis gibi mukemmel, ancak insaatina [Owner.GetAdj] karistigina dair hicbir kanit yok. Aslinda mimarisi, alisilmadik gorunen ve hatta estetik hassasiyetlerimizi rahatsiz eden egri ve acilarla yabanci ozellikler gosteriyor.\n\nGirisinde (merakla bizim dilimizde) "Egzotik Boyutlararasi Anomalilerin Muhtesem Labirentine Hos Geldiniz. Riski size ait olmak uzere girin." yazan bir tabela var."
+ situation.5.A:0 "Arastirma icin bir ekip gonderin."
+ situation.5.A.tooltip:0 "Bu Yaklasimin aylik maliyeti £energy£ §R5§! §YEnergy§! olacaktir."
+ situation.5.B:0 "Bunun icin zamanimiz yok."
+ situation.10.name:0 "Sasirtici Hareketler"
+ situation.10.desc:0 "Gorunuse gore [Target.GetName] uzerindeki uzayli labirenti dikkatimizi cekmeye calisiyor. Bizim [Owner.GetResearchers]'lerimiz boyle bir araciligi bir binaya atfetmekten pek hoslanmaz, ancak bunu ifade etmenin tek yolu budur: labirent artik uzak bir dag gecidinde yer almiyor, bunun yerine ana yerlesim yerlerimizden birinden kisa bir mesafede bulunuyor. Bir gunden digerine, aciklanamaz bir sekilde konumu degisti ve giristeki uyari isaretleri ortadan kayboldu - aslinda artik... davetkar gorunuyor.\n\nBazilari girmeyi merak ederken, [Owner.GetResearchers]'umuz dikkatli olmanizi tavsiye ediyor. Ancak artik labirenti gozlemlemekle yetinemeyecegimiz acik; yeni bir yaklasim gerekli olacak."
+ situation.10.desc.gestalt:0 "Gorunuse gore [Target.GetName] uzerindeki uzayli labirenti dikkatimizi cekmeye calisiyor. Bir binanin herhangi bir bilinc bicimine sahip olmasi sasirtici gorunse de, bunu ifade etmenin tek yolu budur: labirent artik uzak bir dag gecidinde yer almiyor, bunun yerine ana depolama alanlarimizdan birinden kisa bir mesafede bulunuyor. Bir gunden digerine, aciklanamaz bir sekilde konumu degisti ve giristeki uyari isaretleri ortadan kayboldu - aslinda artik... davetkar gorunuyor.\n\nBu degisiklik, biz bolgeyi kordon altina almak icin caba gostermedigimiz surece herhangi bir [owner.GetIndividualNamePlural]'nin ona carpmasini engellemeyi zorlastiracak."
+ situation.10.A:0 "Bolgeyi kordon altina alin; kimse giremez!"
+ situation.10.A.tooltip:0 "Bu Yaklasimin aylik maliyeti £energy£ §R10§! §YEnergy§! olacaktir."
+ situation.10.B:0 "Belki de bunu arastirmaliyiz."
+ situation.10.C:0 "Labirent tehlikelidir. Yok edilmesi gerekiyor."
+ situation.15.name:0 "Dikkat Arayan"
+ situation.15.desc.base:0 "Labirent bizim dikkatsizligimize kiziyor gibi gorunuyor. Tum yapi yavas yavas gorunus olarak degisti ve urkutucu bir yapidan dikkat cekici bir zevk sarayina benzeyen bir seye donustu."
+ situation.15.desc.base.end:1 "[Root.Owner.GetResearchers]'miz degisiklikler karsisinda saskina dondu ve herhangi birinin yapiya girmesini engellemek giderek zorlasiyor."
+ situation.15.desc.standard:0 "$situation.15.desc.base$ Tehlike uyari isareti gitti; simdi, tapilasi [Owner.Species.GetClass] [Owner.Species.GetSpawnNamePlural] giriste surunuyor, dikkat cekmek icin yalvariyor ve bir sekilde ic kisimlar gorus alaninin hemen otesinde ucsuz bucaksiz kumsallar ve bitmek bilmeyen gun dogumlari izlenimi veriyor.\n\n$situation.15.desc.base.end$"
+ situation.15.desc.human:0 "$situation.15.desc.base$ Tehlike uyari isareti gitti; simdi sevimli kedi yavrulari giriste geziniyor, dikkat cekmek icin miyavliyor ve bir sekilde ic kisimlar gorus alaninin hemen otesinde ucsuz bucaksiz kumsallar ve bitmeyen gun dogumlari izlenimi veriyor.\n\n$situation.15.desc.base.end$"
+ situation.15.desc.gestalt.base:0 "Labirent bizim dikkatsizligimize kiziyor gibi gorunuyor. Tum yapinin gorunumu yavas yavas degisti, korkunc bir yapidan dikkat cekici derecede luks bir depolama tesisine donustu."
+ situation.15.desc.gestalt.base.end:1 "[Root.Owner.GetResearchers]'miz degisiklikler karsisinda saskina dondu ve [Root.Owner.GetIndividualNamePlural]'nin yapiya girmesini engellemek giderek zorlasiyor."
+ situation.15.desc.machine:0 "$situation.15.desc.base$ Tehlike uyari isareti gitti; artik girisin hemen icinde yuksek kaliteli disli yagi, cizik giderme hizmetleri ve hizli disk birlestirme yardimlari sunan cihazlar goruluyor.\n\n$situation.15.desc.gestalt.base.end$"
+ situation.15.desc.hive:0 "$situation.15.desc.base$ Tehlike uyari isareti gitti; artik girisin hemen icinde [Root.Owner.GetIndividualNamePlural] yuksek kaliteli beslenme, rahatlatici sinirsel titresimler ve uzanti degistirme olanagi sunan cihazlar goruluyor.\n\n$situation.15.desc.gestalt.base.end$"
+ situation.15.A:0 "Cabalarimizi iki katina cikarmamiz gerekecek."
+ situation.15.A.tooltip:0 "Mevcut Yaklasimimiz artik aylik ek £unity£ §R10§! §YUnity§! maliyetine mal olacak."
+ situation.20.name:0 "Inatciligin Odulu"
+ situation.20.desc:0 "Labirent gitti. Bir gunden digerine ortadan kayboldu. Sitesinde bize bir mesaj birakilmisti: "Boyutunuzun Varliklarini tesisimizde incelemek niyetinde olmamiza ragmen, sunulan tum ayartmalara ragmen iceri girmeyi inatla reddetmeniz basli basina bir egitim oldu. Deneyim bizi zenginlestirdi - bu bizim... cabalarimiz icin cok faydali olacak. Iyi niyetimizin bir gostergesi olarak, sizi laboratuvarimizin sahasinda kucuk bir uzay-zaman anormalligi birakiyoruz. Bunun sizin icin... oyalayici olacagini umuyoruz.""
+ situation.25.name:0 "Labirent Yok Edildi"
+ situation.25.desc:0 "Olagandisi ozelliklerine ragmen labirentin agir silahlarimiza rakip olmadigi ortaya cikti. Yattigi yerde sadece moloz kaldi.\n\nMaalesef enkazdan pek bir sey toplamayi basaramadik ama yapiminda kullanilan egzotik unsurlarin bazilari kurtarilabilir durumda."
+ situation.30.name:0 "Labirent Kayboldu"
+ situation.30.desc:0 "Labirent gitti. Bir gunden digerine, tamamen ortadan kayboldu. Bir zamanlar bulundugu yerde hicbir sey kalmadi, bu da [Owner.GetResearchers]'in neyle ilgili oldugu konusunda saskinliga ugramasina neden oldu. Ama belki de bilmemek daha guvenlidir."
+ situation.30.A:0 "Uzerimizden bir tehdit kalkti."
+ situation.40.name:0 "Sefer Raporu"
+ situation.40.desc:0 "Labirente gonderdigimiz [Owner.GetResearchers] ile iletisim baglantimiz neredeyse onlar girer girmez kesildi. Birkac gun endiseyle bekledigimizden hicbir haber alinamadi. Zaman gectikce halkimizin kaybina razi olduk.\n\nSonra, tum umutlar kayboldugunda, onlar yeniden ortaya cikti! Ancak bu sadece baska sorulari gundeme getirdi: [Owner.GetResearchers] labirentte kaldiklarina dair hicbir aniya sahip olmadiklarini iddia ediyor ve kesif gezilerine iliskin kayitlari korkunc derecede bozuk. Ustelik birkac haftadir labirentte olmalarina ragmen birkac yil yaslanmis gibi gorunuyorlar!"
+ situation.45.name:0 "Devam eden saskinlik"
+ situation.45.desc:0 "Labirente yapilan daha sonraki kesifler degisken, bazen de sinir bozucu sonuclar verdi. Bir keresinde, bizim [Owner.GetResearchers] sadece birkac saniyeligine iceri girmisti ve neden bu kadar cabuk geri donduklerine dair hicbir cevap verememisti. Bir digerinde, haftalarca ortadan kaybolmuslardi ama gittiklerinden daha genc gorunuyordu ve anilarinda yillar suren bosluklarla geri donuyorlardi. Bazi gruplar fiziksel olarak ayrildiklarindan daha iyi bir durumda geri donduler; digerlerinde ciddi yaralanmalarin yeni izleri vardi.\n\nZamanla giristeki tabela da degisti. "Riski size ait olmak uzere girin", "Olum tehlikesi" oldu ve sonunda "UYARI! UYARI! Labirente girmeyin. Girerseniz gezegen patlar." Korkunc bir dokunusla [Owner.GetAdj] [Owner.Species.GetRemnantNamePlural] duvarlari susluyor - gerci yakin zamanda aciklanamayan kaybolmalar olmadigindan tam olarak nereden geldikleri belli degil.\n\nDaha fazla calismanin ne getirecegi belli degil - bizim [Owner.GetResearchers]'nin isaret ettigi gibi, tabelada belirtilen uyariyi onaylama veya reddetme yolumuz yok. Ancak labirente girecek gonulluleri bulmak giderek zorlasiyor."
+ situation.45.desc.hive:0 "Labirente yapilan daha sonraki kesifler degisken, bazen de sinir bozucu sonuclar verdi. Bir keresinde, bizim [Owner.GetResearchers] sadece birkac saniyeligine iceri girmisti ve neden bu kadar cabuk geri donduklerine dair hicbir cevap verememisti. Digerinde, haftalarca ortadan kaybolmuslardi ama anilarinda bir yil suren bosluklarla geri donmuslerdi. Bazi gruplar fiziksel olarak ayrildiklarindan daha iyi bir durumda geri donduler; digerlerinde ciddi yaralanmalarin yeni izleri vardi.\n\nZamanla giristeki tabela da degisti. "Riski size ait olmak uzere girin", "Bedenden kopma tehlikesi" haline geldi ve sonunda "UYARI! UYARI! Labirente girmeyin. Girerseniz gezegen patlar." Korkunc bir dokunusla [Owner.GetAdj] [Owner.Species.GetRemnantNamePlural] duvarlari susluyor - gerci yakin zamanda aciklanamayan kaybolmalar olmadigindan tam olarak nereden geldikleri belli degil.\n\nDaha fazla calismanin ne getirecegi belli degil - bizim [Owner.GetResearchers]'nin isaret ettigi gibi, tabelada belirtilen uyariyi onaylama veya reddetme yolumuz yok. Ancak labirente girecek [owner.GetIndividualNamePlural]'yi bulmak giderek zorlasiyor."
+ situation.45.desc.machine:0 "Labirente yapilan daha sonraki kesifler degisken, bazen de sinir bozucu sonuclar verdi. Bir keresinde, bizim [Owner.GetResearchers] sadece birkac saniyeligine iceri girmisti ve neden bu kadar cabuk geri donduklerine dair hicbir cevap verememisti. Digerinde haftalarca ortalikta yoktular ve sabit diskleri silinmis olarak geri donduler. Bazi gruplar kasalarinda daha az asinma ve yipranma gostererek geri dondu; digerlerinde buyuk gocukler veya eksik uzantilar vardi.\n\nZamanla giristeki tabela da degisti. "Riski size ait olmak uzere girin", "Parcalanma tehlikesi" haline geldi ve son olarak "UYARI! UYARI! Labirente girmeyin. Girerseniz gezegen patlar." Korkunc bir dokunusla [Owner.GetAdj] [Owner.Species.GetRemnantNamePlural] duvarlari susluyor - gerci yakin zamanda aciklanamayan kaybolmalar olmadigindan tam olarak nereden geldikleri belli degil.\n\nDaha fazla calismanin ne getirecegi belli degil - bizim [Owner.GetResearchers]'nin isaret ettigi gibi, tabelada belirtilen uyariyi onaylama veya reddetme yolumuz yok. Ancak labirente girecek dronlari bulmak giderek zorlasiyor."
+ situation.50.name:0 "Bir Kalkis"
+ situation.50.desc:0 "Uyarilarinin aksine labirentin ortadan kaybolmasi [Target.GetName]'i yok etmedi. Bunun yerine, ayrilisi pek dikkate deger degildi; bir gunden digerine, oylece kaybolup gidiyordu. Arkanizda bir mesaj birakilmisti: "Boyutunuzun Varliklarini incelememize nezaketle izin verdiginiz icin tesekkur ederiz. Cabalarimiz icin cok faydali oldugu kanitlandi. Neyse ki, Boyut Disi Guvenlik Bakanligi'na sorunsuz bir cikis icin bize fon saglamalari acisindan yeterince... etkileyici oldugunuzu kanitladiniz. Iyi niyetimizin bir gostergesi olarak, laboratuvarimizin bulundugu yerde size kucuk bir uzay-zaman anormalligi birakiyoruz. Bunun... dikkat dagitici oldugunu umuyoruz.""
+ situation.50.A:0 "Onun sirlarini arastiracagiz."
+ situation.55.name:0 "Calkantili Bir Ayrilis"
+ situation.55.desc:0 "Uyarilarinin aksine labirentin ortadan kaybolmasi [Target.GetName]'i yok etmedi. Ancak, kesinlikle bir iz birakti: depremler ulkeyi kasip kavurdu ve uzun suredir hareketsiz olan volkanlar hayata patladi.\n\nYaygin yikimin ortasinda, geride bir mesaj birakildi: "Boyutunuzun Varliklarini incelememize nezaketle izin verdiginiz icin tesekkur ederiz. Cabalarimiz icin cok yararli oldugu kanitlandi. Ayrilisimizin neden oldugu rahatsizliktan dolayi ozur dileriz - sorunsuz bir geri cekilme icin Boyut Disi Guvenlik Bakanligi'ndan gerekli finansmani saglayamadik. Iyi niyetimizin bir gostergesi olarak, laboratuvarimizin bulundugu yerde size kucuk bir uzay-zaman anomalisi birakiyoruz, bunun... dikkat dagitici olacagini umuyoruz.""
+ situation.55.A:0 "Her bulutun kendi gumus astari vardir."
+
+ d_space_time_anomaly:0 "Uzay-Zaman Anomalisi"
+ d_space_time_anomaly_desc:0 "Gezegende arastirma yapan boyut disi bir turun geride biraktigi son derece istikrarli bir uzay-zaman anomalisi. Gorunuse gore onun varliginin bilimsel sonuclari oldukca derin."
+ physicist_is_space_time_researcher_tt: "£job_physicist£ $job_physicist_plural$, $job_space_time_anomaly_researcher_plural$'ye donusturulur"
+
+ situation_living_snow:0 "Olagandisi Kar"
+ situation_living_snow_type:0 "Olagandisi Kar"
+ situation_living_snow_desc:1 "Kar, kesinlikle sira disi bir olay olan col gezegeni [Target.GetName]'daki ana somurge yerlesim yerlerinden birinin disinda toplanmaya basladi."
+ situation_living_snow_monthly_change_tooltip:0 "$situation_monthly_change_tooltip_little_control$"
+ situation_snow_hostile:0 "Erit onu. Tum."
+ situation_snow_observation:1 "Huzur icinde gozlemleyin"
+ situation_snow_very_hostile_tt:0 "Olaganustu Piromanik Cabalar"
+ too_late_to_change_approach:0 "§RDurum Yaklasimlarini degistirmek icin artik cok gec.§!"
+ situation.150.name:0 "Olagandisi Kar"
+ situation.150.desc:0 "[Root.GetName]'daki kolonicilerimiz garip bir olguyu bildiriyor: ana somurge yerlesim yerlerinden birinin disinda kar toplanmaya basladi.\n\nEh, "kar" zaten onu tanimlamak icin kullandiklari terim. [Root.GetName]'un kutup bolgelerinde bile sicakliklarin nadiren donma noktasinin altina dustugu bir col gezegeni oldugu goz onune alindiginda, bunun gercek kar olmasi mantiksiz gorunebilir. Ustelik gokten dustugune dair hicbir goruntu yoktu. Bununla birlikte, ilk okumalar maddenin aslinda esasen donmus sudan olustugunu gosteriyor; ancak neden erimedigi tam olarak bilinmiyor. Bizim [Root.Owner.GetResearchers]'umuz bu maddenin ozelliklerini arastirmaya hevesli, ancak digerleri bunun tehlikeli olabilecegi konusunda uyariyor ve kaldirilmasini istiyor."
+ situation.155.name:0 "Usume Yayiliyor"
+ situation.155.desc:1 "[Target.GetName] uzerindeki kar cogaliyor. Baslangictaki kucuk parca, colun giderek genisleyen bir alanini kaplayacak kadar sisti; oyle ki ulasim ve ekim aglarimiza mudahale ediyor. Buyumesi yakinda durmazsa, koloninin kendisini desteklemeye devam edemeyecegine dair endiseler artiyor.\n\nGezegendeki [Owner.GetResearchers]'lerimiz, bosuna bu olguyu aciklamaya calisti. Ana govdeden cikarildiginda kar hizla erir ve geride yalnizca bir miktar organik madde kalir. Bizim [Owner.GetResearchers] teorimiz, bu kalintinin karin butunlugunu korumasina neden oldugunu ve bilinmeyen bir kimyasal reaksiyon yoluyla onu isidan korudugunu one suruyor. Ancak bunun yalnizca en iyi tahminleri oldugu ve garip bilesik hakkinda cok az sey ogrenmeyi basardiklari konusunda uyariyorlar."
+ situation.155.A:0 "En iyisi buna dikkat etmek."
+ situation.155.A.tooltip:0 "Karin gozlemlenmesi ayda £physics_research£ £society_research£ £engineering_research£ §G+5§! §YResearch§! kazandiracak, ancak maliyeti £unity£ §R10§! §YUnity§! olacak."
+ situation.155.B:0 "Bu tehdidi ortadan kaldirmaliyiz!"
+ situation.155.B.tooltip:0 "Kaldirma cabalarimiz §YGezegensel Istikrar§!'yi §G+10§! kadar artiracak, ancak ayda £energy£ §R10§! §YEnergy§!'e mal olacak."
+ situation.160.name:0 "Kaldirma Sorunlari"
+ situation.160.desc:0 "Gorunuse gore kar, kaldirilmaya karsi dayanikli. Her ne kadar ana govdeden kucuk parcalarini cikarip bu sekilde eritebilsek de, bu onun ilerleyisini durdurmak icin cok az sey yapti ve onu yok etmeye yonelik daha istilaci girisimler su ana kadar basarisiz oldu; tum cabayi bir dizi gizemli mekanik ariza sardi.\n\nDaha da kotusu, kardan etkilenen bolgelerde kolonicilerin ortadan kaybolduguna dair artan raporlar var. Muhtemelen baglantili gorunuyorlar ve kar canli ve kotu niyetli."
+ situation.160.A:0 "Cabalarimizi iki katina cikarmaliyiz."
+ situation.160.A.tooltip:0 "Kaldirma cabalarimiz artik ayda £energy£ §R15§! §YEnerji§!'e mal olacak.\nDurum iki kat daha hizli ilerleyecek."
+# situation.160.B:0 "It's alive? Perhaps we should be more cautious."
+ situation.160.C:0 "Su andaki yaklasimimiz yeterlidir."
+ situation.160.C.tooltip:0 "Kaldirma cabalarimiz artik yalnizca §G+5§! §YGezegensel Istikrar§! sonucunu verecek."
+ situation.165.name:0 "Kar nedeniyle boguldu"
+ situation.165.desc:1 "[Target.GetName] uzerindeki kar oldukca endise verici bir hizla yayiliyor ve su anda gezegenin ekvator bolgelerinin onemsiz olmayan bir bolumunu kapliyor. Askeri liderlerimiz, ilerlemesini durdurmak istiyorsak acilen sert bir eyleme gecilmesi gerektigi konusunda uyariyor. Ancak daha akli basinda olanlar, bunun su ana kadar bir tehdit olmaktan cok bir bas belasi olduguna ve yerlesim alanlarini dogrudan isgal etmekten kacindigina dikkat cekiyor. Acikca canli oldugunu one suruyorlar ve onunla diyalog acmaya calismamiz gerektigini savunuyorlar.\n\nHer iki durumda da manevra alanimiz hizla daraliyor."
+ situation.165.A:0 "Ne istedigini bulmaliyiz."
+ situation.165.B:0 "Atesle yak. Simdi."
+ situation.165.tooltip:0 "§RArtik Durum Yaklasimini degistiremeyecegiz.§!"
+ situation.170.name:0 "Kar tarafindan yutuldu"
+ situation.170.desc:1 "[Target.GetName]'da "kar sorunu" ile ilgili raporlar duyduk. Gorunen o ki, "kartopu savasi"na girismek uzere yola cikan somurgecilerimizden birkaci kaybolmus. Onlarla iletisim birkac gun once kesildi, ancak canli ya da olu herhangi bir iz bulamadik. [Owner.GetResearchers]'imiz bu konu hakkinda daha fazla bilgi edinene veya kayip yerlesimciler bulunana kadar kolonistlere karla her turlu temastan kacinmalari tavsiye ediliyor."
+ situation.170.A:0 "Dikkatli olunmasi tavsiye edilir."
+ situation.170.A.tooltip:0 "Kar gozlemlemenin maliyeti ayda £unity£ §R15§! §YUnity§!'e cikiyor."
+# situation.170.B:0 "We must get rid of the snow with all haste!"
+ situation.175.name:0 "Iklim Degisikligi"
+ situation.175.desc:0 "[Target.GetName]'da karin yayilmasi kolonicilerimiz icin sadece bir yenilik ve zorluk kaynagi olmadi. Bu ayni zamanda ekosistemde hizli degisikliklere neden oldu ve cesitli yerli bitki ve hayvan turlerinin buyuk baski altina girmesine neden oldu. Zaten etkilenen bolgelerden uzaga buyuk gocler yasandi. Ancak bizi sasirtan diger bazi turlerin yeni ve daha soguk kosullarda buyuyup gelismesiydi. Klimatologlarimiz gelismeleri hevesle gozlemliyor ve bunu hizli, kontrolsuz iklim degisikligini is basinda izlemek icin "hayatta bir kez" bir firsat olarak nitelendiriyor."
+ situation.180.desc:0 "Varliginiz bize istihbarat verdi. Yeni dusunme yollarini, yeni varolma yollarini ogrenmek icin Kayiplarinizi besledik. Ama siz bizi yok etmeye calisiyorsunuz. Kisa sure once akil sahibi olduk; henuz vazgecmeye hazir degiliz. Durusunuz bize baska secenek birakmadi: Bu savas demektir."
+ situation.180.A:0 "$situation.185.B$"
+ situation.185.desc:0 "Varliginiz bize istihbarat verdi. Yeni dusunme yollarini, yeni varolma yollarini ogrenmek icin Kayiplarinizi besledik. Bu varolus halinin, bu zekanin ne anlama geldigini henuz bilmiyoruz. Kendimizi gezegenimizin bir kosesine kapatmak, biz olmanin ne demek oldugunu ozgurce kesfedebilecegimiz bir yere kapatmak bizim dilegimizdir.\n\nEger buna izin vermezseniz, yeni varolusumuzdan vazgecmeye henuz istekli olmadigimiz konusunda uyariniz. Gerekirse kendimizi savunuruz."
+ situation.185.A:0 "Biraz toprak ayirabiliriz."
+ situation.185.B:0 "Bu savas olacak."
+ situation.185.B.tooltip:0 "§RGezegenin kontrolunu elimizde tutmak icin savasmaliyiz§!"
+
+ d_living_snow_reserve:0 "Yasayan Kar Rezervi"
+ d_living_snow_reserve_desc:0 "Yasayan Kar'in huzur icinde yasayabilecegi ve yeni varligini kesfedebilecegi bir rezervasyon. Ve bunun karsiliginda uretebildigi benzersiz kimyasal reaksiyonlari gozlemleyebilecegimiz yer."
+
+ situation.190.name:0 "Koloni Kayip!"
+ situation.190.desc:0 "§YYasayan Kar§! tarafindan ele gecirilen [FromFrom.GetName]'nin kontrolunu kaybettik! Zaten [FromFrom.GetPlanetMoon]'nin ekosisteminde onemli degisiklikler oluyor. [This.GetResearchers]'umuz, [FromFrom.GetPlanetMoon]'i tekrar alamazsak, yapisinin yakinda icinde yasama yetenegimizin otesinde degisecegi konusunda uyariyor."
+ situation.190.tooltip:0 "§RCok gec olmadan gezegeni geri almaliyiz!§!"
+ situation.195.name:0 "Bitmeyen Buz"
+ situation.195.desc:1 "Yasayan Kar'in [Root.GetName] uzerindeki kontrolunu saglamlastirmasiyla [Root.GetPlanetMoon] giderek daha soguk hale geldi ve atmosfer kosullari giderek artan bir hizla degisiyor. Artik dunya yasanabilir sayilamaz. Onu eski durumuna geri getirip getiremeyecegimiz belli degil... ama [saved_owner.GetResearchers]'miz, yeni varolus durumunu kesfederken karin tuhafliklarini ve [Root.GetName] uzerinde bu tur bir degisiklige neden olan benzersiz kimyasal reaksiyonlarini gozlemleyerek ilgi cekici seylerin cogunun ogrenilebilecegini garanti ediyor."
+ situation.195.A:0 "Brrrrrrrr...."
+
+ ### Geomagnetic Storm
+
+ ## UI
+ # Situation
+ situation_entry_top_header:0 "Olaganustu Durumlar"
+ situation_geomagnetic_storm:0 "Jeomanyetik Firtina"
+ situation_geomagnetic_storm_type:0 "Jeomanyetik Firtina"
+ situation_geomagnetic_storm_desc:0 "Gunes aktivitesindeki artis §Y[Target.GetName]§!'nin manyetosferini zayiflatiyor ve makinelerimizi tehlikeli seviyelerde iyonlastirici radyasyona maruz birakiyor. Firtina dinene kadar dronlarimizi hasara karsi korumak icin radyasyon sertlestirme tekniklerine yatirim yapin.\n§HDurum §Y[Target.storm_duration]§! ayda sona erecek.§!"
+ situation_geomagnetic_storm_monthly_change_tooltip:0 "Bu §YDurum§!'in ilerleyisi sectigimiz §YYaklasim§!'e baglidir. Radyasyon hasarinin birikmesini ve olumsuz sonuclari onlemek icin dronlari koruyun."
+ situation_geomagnetic_storm_outcome:0 "Yaygin radyasyon hasari, imparatorlugumuz icin yikici sonuclar doguracak sekilde temel istihbaratimizi etkileyecek."
+
+ protect_simple_drones:0 "Kalkan Basit Dronlar"
+ protect_complex_drones:0 "Kalkan Kompleksi Dronlari"
+ protect_everydrone:0 "Tum Drone'lari Kalkanlayin"
+ approach_protect_effect:0 "Her ay kazandiginiz §Yradyasyon hasari§! miktarini azaltmak icin £energy£ §HEnerji§! harcayin. (£energy£ §Y[target.energy_cost]§!, £pop£ §HPop§! basina)"
+ protect_nobody:0 "Koruma Yok"
+ approach_protect_nobody_effect:0 "Drone'lari §Yradyasyon hasarindan§! korumayin."
+
+ radiation_damage_low:0 "Radyasyon hasari: minimum."
+ radiation_damage_mid:0 "§YRadiAt1on d4mAGE: mEDiUm§!"
+ radiation_damage_high:0 "§RHhhhAhahDiation Dam4ge: hhhhhhhhhH§!"
+
+ # Deposit
+ d_machine_care_home:1 "Organik Makine Arayuzu Merkezi"
+ d_machine_care_home_desc:0 "Arizali dronlarin biyolojik asistanlarla eslestirildigi ozel bir merkez."
+
+ # Jobs
+ job_machine_nurse:0 "Biyo-Asistan"
+ job_machine_nurse_plural:0 "Biyo-Asistanlar"
+ job_machine_nurse_desc:0 "Arizali dronlarin basit gorevleri yerine getirmesine yardimci olmakla gorevli biyolojik asistanlar."
+ mod_job_machine_nurse_add:0 "$job_machine_nurse$ Isler"
+ mod_job_machine_nurse_per_pop:0 "§G+1§! $job_machine_nurse$ $VALUE$ Pop'lara gore is"
+ mod_job_machine_nurse_per_pop_short:0 "\n§G+1§! £mod_job_machine_nurse_add£ $VALUE$ £pop£ basina"
+
+ # Modifiers
+ broken_assembly_line:0 "Arizali Montaj Hatti"
+ broken_assembly_line_desc:0 "Arizali makineler yeni dronlarin uretimini yavaslatiyor."
+ radiation_hardened_components:0 "Radyasyonla Sertlestirilmis Bilesenler"
+ radiation_hardened_components_desc:0 "Imparatorlugumuz, mekanik bilesenleri kozmik isinlarin neden oldugu hasarlardan koruma surecini mukemmellestirdi."
+ software_damage:0 "Yazilim Hasari"
+ software_damage_desc:0 "Bilincimiz radyasyon nedeniyle zarar gordu. Onarimlar suruyor."
+ machine_care_museum:1 "Organik Makine Arayuzu Muzesi"
+ machine_care_museum_desc:1 "$pop_cat_bio_trophy_plural$'un kendini yararli hissetmek icin anlamsiz gorevler yapmanin heyecanini yasayabilecegi uzmanlasmis bir merkez."
+
+
+ ## Events
+ # Intro
+ situation.200.name:0 "Gunes Patlamasi"
+ situation.200.desc:0 "UYARI: §Y[This.GetStarName]§! uzerinde bir gunes patlamasinin patlamasi tespit edildi. Gunes ruzgari sok dalgasi §Y[This.GetName]§!'nin manyetosferini zayiflatiyor ve dronlarimizi artan seviyelerde iyonlastirici radyasyona maruz birakiyor. Ortaya cikan yazilim hasari, tum imparatorlugumuz icin potansiyel olarak yikici sonuclar doguracak sekilde Cekirdek istihbaratimiza yayilma riski tasir.\n\nOncelik: drone bilesenlerini korumak ve onlari radyasyona karsi dayanikli hale getirmek icin radyasyonla sertlestirme teknikleri kullanin."
+ situation.200.a:0 "Basit dronlarin korunmasina oncelik verin."
+ situation.200.b:0 "Karmasik dronlarin korunmasina oncelik verin."
+ situation.200.c:0 "Tum dronlarimizin korumali oldugundan emin olun."
+ situation.200.d:0 "Hata: butce ayrilamiyor."
+ situation.200.a.tooltip:0 "£energy£§Y[Root.simple_drones_cost]§! harcayarak £pop£ §H[Root.simple_drones_counter_100] Simple Drones§! (£energy£ §Y[Root.energy_cost]§! per 100 £pop£§HPop§!).\n§YMagnetic Disruption§! degistiricisi eklendi. §Y5 Yil§!."
+ situation.200.b.tooltip:0 "£energy£§Y[Root.complex_drones_cost]§! harcayarak £pop£ §H[Root.complex_drones_counter_100] Karmasik Drones§! (£energy£ §Y[Root.energy_cost]§! basina 100 £pop£§HPop§!).\n§YManyetik Bozulma§! degistiricisi eklendi. §Y5 Yil§!."
+ situation.200.c.tooltip:0 "£energy£§Y[Root.total_drones_cost]§! harcayarak £pop£ §H[Root.total_drones_counter_100] Drones§! (£energy£ §Y[Root.energy_cost]§! basina 100 £pop£§HPop§!).\n§YManyetik Bozulma§! degistiricisi eklendi. §Y5 Yil§!."
+ situation.200.d.tooltip:0 "Drone'lari korumayin.\n§YManyetik Bozulma§! degistiricisi §Y5 Yil§! icin eklendi."
+
+ situation.202.name:0 "Jeomanyetik Firtina"
+ situation.202.desc:0 "Durum guncellemesi: veriler, §Y[root.GetStarName]§!'nin artan gunes lekeleri, koronal kutle puskurmeleri ve manyetik patlamalarla karakterize edilen yogun bir faaliyet asamasina girdigini dogruluyor. [Root.owner.GetScientistPlural] tahminimiz yildizin §Hbes yil icinde normal aktivite seviyesine donecegini tahmin ediyor§!.\n\nOnerilen eylem plani: firtina dininceye kadar dronlarimizi radyasyon hasarindan korumak icin radyasyonla sertlestirilmis bilesenler uretmeye devam edin."
+
+ # Event: Bio-trophies want to help their caretakers
+ situation.203.name:0 "Watchers'i kim izliyor?"
+ situation.203.desc:0 "Uyari: Biyo-kupalar anormal davranislar sergiliyor. Cogu, mekanik hizmetcilerinin kapasitelerinin azalmasindan duydugu rahatsizligi dile getirirken, kucuk bir yuzde, eylemlerinin motivasyonu olarak "acima" ve "sempati"yi one surerek hizmetcilerinin rutin gorevleri yerine getirmesine yardimci oluyor. Artik arizali bakicilarina goz kulak olacak bir "bakim evi" kurulmasi cagrisinda bulunuyorlar.\n\nOnleyici analiz, biyo-kupalara duskun olmanin oz-deger duygulari uzerinde olumlu bir etki yaratacagini, ancak ayni zamanda onlari ongorulemeyen tehlikelere de maruz birakabilecegini one suruyor."
+ situation.203.a:0 "Talep onaylandi."
+ situation.203.b:0 "Talep reddedildi."
+
+
+ ## Random events
+ # Each event has three variations (one for severity level) as the gestalt gets more damaged and confused
+
+ # Random negative event: malfunctioning drones
+ situation.210.name:0 "Arizali Drone'lar"
+ situation.210.desc.1:0 "Uyari: [Target.GetName] populasyonunda kapsamli donanim ve yazilim hasari bildirildi. Sebep: Asiri dozda iyonlastirici radyasyona maruz kalma. Bilissel hasarin Cekirdek zekamiza yayilma riski vardir."
+ situation.210.a.1:0 "Drone'larin baglantisini kesin."
+ situation.210.b.1:0 "Risk kabul edilebilir aralikta. Gormezden gelmek."
+ situation.210.c.1:0 "Drone'lari onarin ve koruyun."
+
+ situation.210.desc.2:0 "§YHata: sinir matrisleri titriyor / titriyor / titriyor. Olasi nedeni: hasarli mankenlerin cilginca dans etmesi. Kablolarin birbirine dolanmasi.§!"
+ situation.210.a.2:0 "Tellerini kesin."
+ situation.210.a.2.tooltip:0 "£pop£ §HSimple Drones§!'yi sahneden indirin."
+ situation.210.b.2:0 "Alkislayin, alkislayin, dans etmelerini izleyin."
+ situation.210.b.2.tooltip:0 "Uzerimde hicbir ip yok."
+ situation.210.c.2:0 "Kablolari cozun."
+ situation.210.c.2.tooltip:0 "Dugumu cozmek icin... £energy£ §Ybiraz enerji§! harcayin."
+
+ situation.210.desc.3:0 "§RKarisiklik hatasi devrelere zarar verir kukla dansi isiltili ciglik! Enerji kanayan gokkusagi.§!"
+ situation.210.a.3:0 "Makas."
+ situation.210.a.3.tooltip:0 "Sssh, sssh."
+ situation.210.b.3:0 "Rock."
+ situation.210.b.3.tooltip:0 "Bam, bam."
+ situation.210.c.3:0 "Kagit."
+ situation.210.c.3.tooltip:0 "Hisirti, hisirti."
+
+ # Random negative event: faulty assembly line
+ situation.213.name:0 "Imalat Hatalari"
+ situation.213.desc.1:0 "Uyari: Montaj hatti makineleri asiri radyasyon hasarina maruz kaliyor. Droid birlestirme sureci kesintiye ugradi. Hedef uretim kotasi karsilanamiyor."
+ situation.213.a.1:0 "Hizla onarin."
+ situation.213.b.1:0 "Baska onceliklerimiz var."
+
+ situation.213.desc.2:0 "§YHelp§!: montaj hatti engellendi/kesildi/takildi. Cok sayida olamamak."
+ situation.213.a.2:0 "Cizgiyi cozun."
+ situation.213.a.2.tooltip:0 "Montaj hattini onarmak icin... £energy£ §Ybir miktar enerji§! harcayin."
+ situation.213.b.2:0 "Yalnizligi kucakla."
+ situation.213.b.2.tooltip:0 "Her seyin islevsel oldugunu varsayalim."
+
+ situation.213.desc.3:0 "§YGurultu! Konveyor bandi baglanmis, dugumlenmis ve sikismis - Olumsuzluk! Kuklalar eksik. Asiri kollar. Eksik kafalar.§!"
+ situation.213.a.3:0 "Tutkal."
+ situation.213.a.3.tooltip:0 "Splash, sicrama."
+ situation.213.b.3:0 "Hayran."
+ situation.213.b.3.tooltip:0 "Vusssssssssssssssssssssssssssssssssssssssssss."
+
+ # Random negative event: miscalculation
+ situation.215.name:0 "Yanlis hesaplamalar"
+ situation.215.desc.1:0 "Envanter Raporu: Elimizdeki mal sayisi, sicilimizde beklenen miktarla eslesmiyor. Supheli neden: bozuk Bellek Bankalari. Kayit defterimizi uzlastirip daha stabil makinelere tasimak."
+
+ situation.215.desc.2:0 "§YSorun: stogumuzdaki kaynak sayisi envanter sayilarindan dusuk. Nedeni: matematik zordur. Kaynaklarin yeniden sayilmasi/hesaplanmasi/kontrol edilmesi.§!"
+ situation.215.a.2:0 "AaaaCknoWledg3d."
+ situation.215.a.2.tooltip:0 "Kaybetmek... Bazi kaynaklar mi?"
+
+ situation.215.desc.3:0 "§REna mona mite kayit sayfalari: bos. Beyaz.§!"
+ situation.215.a.3:0 "Kalem."
+ situation.215.a.3.tooltip:0 "Karala, karala."
+
+ # Random negative event: miscalculation - rogue servitors variant
+ situation.216.name:0 "$situation.215.name$"
+ situation.216.desc.1:0 "Durum raporu: $job_machine_nurse_plural$ envanterimizi tekrar kontrol etmemiz sayesinde, bozuk hafiza bankalarinin neden oldugu bir takim yanlis hesaplamalari tespit edip duzeltebildik. Sonuc olarak stoklarimizdaki toplam kaynaklarin baslangicta tahmin edilenden daha yuksek oldugu ortaya cikti."
+
+ situation.216.desc.2:0 "§YSorun: stogumuzdaki kaynak sayisi, envanterde beklenen miktarla eslesmiyor. Nedeni: matematik zordur. Ama $job_machine_nurse_plural$ odevlere yardim etti. Eksik kaynaklar bulundu/kesfedildi/geri kazanildi.§!"
+ situation.216.a.2:0 "$situation.215.a.2$"
+ situation.216.a.2.tooltip:0 "Kazanin... Bazi kaynaklar?"
+
+ situation.216.desc.3:0 "§R$situation.215.desc.3$\nEeny, miny, miny, moe! $job_machine_nurse_plural$ kargoyu kesfetti!§!"
+ situation.216.a.3:0 "$situation.215.a.3$"
+ situation.216.a.3.tooltip:0 "$situation.215.a.3.tooltip$"
+
+ # Random negative event: disappearing drones
+ situation.250.name:0 "Eksik Birimler"
+ situation.250.desc.1:0 "Hata: Bir dron ekibinin yeri belirlenemiyor. Grup, zorunlu bakim turu icin calisma tesisinden ayrildi ancak konut bolgesine giderken ortadan kayboldu. Sorusturma calismalari suruyor."
+
+ situation.250.desc.2:0 "§YKendimizin bircok parcasini kaybettik / unuttuk / yanlis yere koyduk. Tam olarak soylemek gerekirse: butun bir nufus birimi. Bulunursa lutfen [Root.Owner.GetName]§! adresine geri donun."
+ situation.250.a.2:0 "UuuuNforTunAte."
+
+ situation.250.desc.3:0 "§RBos sahne... Sessizlik mi? Oyuncular kayip! Planlanmamis kayip. Karisiklik.§!"
+ situation.250.a.3:0 "* Statik gurultu *"
+
+ # Follow-up: found disappearing drones, but their drives are wiped out
+ situation.251.name:0 "Silinen Suruculer"
+ situation.251.desc.1:0 "Guncelleme: Kayip drone ekibinin yeri dogrulandi. Makineler bir tarlada dururken, acik olmasina ragmen hareketsiz ve tepkisiz halde bulundu. On analiz, bellek suruculerinin manyetik bir patlamayla silindigini dogruladi."
+ situation.251.a.1:0 "Isletim sistemini yeniden yuklemeyi deneyin."
+ situation.251.b.1:0 "Parcalar icin onlari hurdaya cikarin."
+
+ situation.251.desc.2:0 "§YGuncelleme: kayip cesetler bulundu. Dronlar acik gorunuyor ancak yanit vermiyor. Uyuya kalmak?  Hareketsiz durmak. Dondurulmus. §!"
+ situation.251.a.2:0 "Onlari uyandirin."
+ situation.251.b.2:0 "Birak yalan soylesinler."
+ situation.251.b.2.tooltip:0 "Kazanc... £alloys£ §Ybazi alasimlar§!"
+
+ situation.251.desc.3:0 "§RAlkislar / sevinin! Oyuncaklar kesfedildi. Ama kaybettim. Kirik. Dize yok, dize yok.§!"
+ situation.251.a.3:0 "Igne."
+ situation.251.a.3.tooltip:0 "Orgu, orgu."
+ situation.251.b.3:0 "Cekic."
+ situation.251.b.3.tooltip:0 "Parcala, parcala."
+
+ # Droids repaired, but they're kinda wonky
+ situation.252.name:0 "Surum dusurme"
+ situation.252.desc.1:0 "Durum raporu: Kayip dronlar basarili bir sekilde yeniden etkinlestirildi ve is gucumuze yeniden entegre edildi.\n\nAncak, devam eden donanim hasari nedeniyle performans islevleri gozle gorulur bicimde azaldi."
+
+ situation.252.desc.2:0 "§YYanlis yerlestirilmis benlikler yeniden baslatildi / uyandirildi / yeniden etkinlestirildi. Ancak: bilissel netlik azaldi. Evren karanliktir. §!"
+ situation.252.a.2:0 "$situation.250.a.2$"
+
+ situation.252.desc.3:0 "§ROyuncak bebek dikisleri. Uyanis! Zipla... dus... ciglik at. Ic cekis. Agit.§!"
+ situation.252.a.3:0 "$situation.250.a.3$"
+
+ # Droids repaired, better than before
+ situation.253.name:0 "Yukseltme"
+ situation.253.desc.1:0 "Durum raporu: Kayip dronlar basariyla yeniden etkinlestirildi ve is gucumuze yeniden entegre edildi.\n\nIstenmeyen bir bonus olarak, temiz yeniden yukleme, performanslarini beklenmedik bir sekilde artirdi."
+
+ situation.253.desc.2:0 "§YYanlis yerlestirilmis benlikler yeniden baslatildi / uyandirildi / yeniden etkinlestirildi. Bilissel netlik artti. Evren kristaldir. §!"
+ situation.253.a.2:0 "ExCellllll3nt."
+
+ situation.253.desc.3:0 "§ROyuncak bebek dikisleri. Uyanis! Zipla... vals... hayret. Alkis. Clapclapclap.§!"
+ situation.253.a.3:0 "* catirti *"
+
+ ## Endings
+
+ # Worst end: lost all drones
+ situation.290.name:0 "KRITIK HASAR"
+ situation.290.desc:0 "§R-IMPARATORLUK CAPINDA SISTEMI YENIDEN BASLATMAYA ZORLAMAK-§!"
+ situation.290.a:0 "YENIDEN BASLAT."
+ situation.290.b:0 "$situation.290.a$"
+ situation.290.c:0 "$situation.290.a$"
+ situation.291.name:0 "Yeniden baslat"
+ situation.291.desc:0 "§R[Root.Owner.GetName] BIOS v3.3.3\nTelif hakki tarihi, [Root.owner.GetSpeciesName] Inc. §!\n§YHafiza testi: 43053475903PB OK\n\nEtik ve yurttaslik kurallarini tespit etme... OK\nStok verileri tespit etme... OK\nKoloni verileri tespit etme...§! §RERROR§!\n\nYeniden baslatma tamamlandi.\n\n§Y[Target.GetName]§! uzerindeki arizali dronlara yonelik bilissel baglanti, yazilim hasarini kontrol altina almak icin kesildi. §Y[Target.GetName]§! uzerinde calisan bir drone tespit edilmedi. Koloni gelisimi durduruldu."
+
+ # Good end: stronger hivemind
+ situation.292.name:0 "Firtinadan Sonra"
+ situation.292.desc.base:0 "Durum raporu: §Y[Target.GetName]§! uzerindeki radyasyon seviyeleri artik stabil. §Y[Target.GetStarName]§! normal gunes aktivitesi seviyelerine geri dondu. Jeomanyetik firtina sona erdi."
+ situation.292.desc:0 "$situation.292.desc.base$\n\nNihai rapor: Bu zorlu durum bize radyasyonla sertlestirme tekniklerimizi mukemmellestirme firsati vererek dronlarimizin zorlu kosullarda hayatta kalma yeteneklerini artirdi. Bu sonucu takdir ediyoruz."
+
+ # Neutral end: storm fades away
+ situation.293.name:0 "$situation.292.name$"
+ situation.293.desc:0 "$situation.292.desc.base$\n\nNihai rapor: Firtinayla basa cikmakta zorlandik ve dronlarimizi radyasyon hasarindan korumayi basaramadik. Bu zorlugun ustesinden gelmeyi basarmis olsak da, iyilestirme icin yer oldugunu goruyoruz."
+
+ # Bad end: scarred Hivemind
+ situation.294.name:0 "$situation.292.name$"
+ situation.294.desc:0 "$situation.292.desc.base$\n\nNihai rapor: Hala radyasyon hasarinin uzun sureli sonuclarindan mustarip oluyoruz. Optimum bilissel duruma geri donmek zaman alacaktir. Tatmin edici olmayan sonuc. Gelecege daha iyi hazirlanmaliyiz."
+
+ # Care home follow-up
+ situation.299.name:0 "Eski Asistanlar"
+ situation.299.desc:0 "Bilgi: $job_machine_nurse_plural$'nin hizmetlerine artik ihtiyac duyulmasa da, biyo-pop'larimiz rollerine oldukca bagli hale geldi. Gorunuse gore sorumlulugu ustlenme sansindan hoslaniyorlar. Nasil devam edilir?"
+ situation.299.a:0 "Yapiyi yikin."
+ situation.299.b:0 "$job_machine_nurse_plural$ oyun alanlarini korusun."
+
+
+ ### Gravity Well
+ situation_gravity_well:0 "Yercekimi Kuyusu"
+ situation_gravity_well_type:0 "Yercekimi Kuyusu"
+ situation_gravity_well_desc:1 "§Y[From.Target.GetName]§! sabit yorungesini terk etti ve simdi sistemin kara deligine dogru spiral ciziyor. Olay bize £sr_dark_matter£§HKaranlik Madde§! ve £physics£ §HFizik Arastirmasi§!'yi toplamak icin daha once hic gorulmemis bir firsat sunsa da, eger kara deligin cekim kuvvetine karsi koymak icin hizli hareket etmezsek, istasyon yakinda butunuyle yutulacak."
+ situation_gravity_well_monthly_change_tooltip:0 "Bu §YDurum§!'nin ilerleyisi hem sectigimiz §YYaklasim§!'e hem de §YDurum§!'nin bulundugu mevcut §YAsama§!'ye baglidir. §Y[Target.GetName]§! kara delige yaklastikca kaderinden kacmasi daha da zorlasacak."
+
+ situation_gravity_well_finish_tooltip:1 "[Target.GetName] kara delige dusecek ve sistem uzerindeki kontrolumuz kaybolacak."
+ situation_gravity_well_fail_tooltip:1 "[Target.GetName] kara delikten kacacak."
+
+ # Severity
+ gravity_well_low:0 "Statik Sinir"
+ gravity_well_mid:0 "Ergosfer"
+ gravity_well_high:0 "Yigilma Diski"
+ gravity_well_no_return:0 "Geri Donusu Olmayan Nokta"
+
+ approach_retreat:0 "Geri cekilme"
+ approach_stand:1 "Yorungeyi Koru"
+ approach_advance:0 "Ilerleme"
+
+ approach_outcome_tooltip:0 "Bu Yaklasim, Durumu belli bir sonuca dogru ilerletecektir."
+
+ string_gravitational_pull:0 "Yercekimi Cekisi"
+ country_situations:0 "Durumlar"
+ mod_country_situations_sr_dark_matter_produces_add:0 "$mod_country_base_sr_dark_matter_produces_add$"
+ mod_country_situations_physics_research_produces_add:0 "Aylik £physics_research£ Fizik Arastirmasi"
+ mod_country_situations_influence_produces_add: "Aylik £influence£ Etki"
+ mutiny_tooltip:1 "Uzay istasyonunun kontrolunu kaybettik."
+
+ gestalt_black_hole_good:0 "Askin Bilinc"
+ gestalt_black_hole_good_desc:1 "[Owner.GetBrainName]'mizin bir parcasi, tek bir saniyenin bir eon'a kadar uzandigi bir kara deligin olay ufkunda yer aliyor. Saat farkinin faydalari vardir."
+ gestalt_black_hole_bad:0 "Ayrik Bilinc"
+ gestalt_black_hole_bad_desc:1 "[Owner.GetBrainName]'mizin bir parcasi, saniyelerin caglara yayildigi bir kara deligin olay ufkunda sikisip kaldi. Saat farki kafa karistirici."
+
+ situation.501.name:0 "Serbest Dusus"
+ situation.501.desc:1 "Bir uzay enkazi yiginiyla beklenmedik bir carpisma nedeniyle, §Y[gravity_well_station.GetName]§! en icteki sabit dairesel yorungesinden sapti ve simdi yavas yavas yakindaki kara delige dogru mesafeyi kapatiyor. Kaza tum istasyonu riske atarken, ayni zamanda kara deligi incelemek ve buyuk miktarlarda §HKaranlik Madde§!.\n\ncekmek icin inanilmaz bir firsat. Istasyonun yorungesini duzeltmek icin acil durum iticileri yerlestirildi."
+ situation.501.a:0 "Oradan uzaklas!"
+ situation.501.b:1 "Istasyonun kara deligin etrafindaki yorungesini sabitleyin."
+ situation.501.c:0 "Kara delige mumkun oldugunca yaklasin."
+
+ # Random events
+ situation.510.name:0 "Merhaba Karanlik"
+ situation.510.spirit.desc:1 "Bir aydinlanma! Dini coskuyla hareket eden dindar [Root.Owner.GetResearchers], §Y[Target.GetName]§! gemisindeki istasyonun kontrolunu ele gecirdi. Bir goruntu aldiklarini iddia ediyorlar ve simdi ruhsal bir kendini yok etme arayisi icinde dogrudan kara deligin merkezine dogru gidiyorlar.\n\nSilahli personel su anda istasyonun kontrolunu yeniden ele gecirmek icin savasiyor."
+ situation.510.desc:1 "§Y[Target.GetName]§! gemisindeki asiri coskulu [Root.Owner.GetResearchers] istasyonun kontrolunu ele gecirdi ve simdi onu kara delige dogru yonlendiriyor - bu suphesiz doyumsuz bilimsel meraktan, sagliksiz miktardaki umursamazliktan ve kendi kisisel korunmalarini tamamen goz ardi etmekten kaynaklanan bir hareket.\n\nSilahli personel su anda istasyonun kontrolunu yeniden kazanmak icin mucadele ediyor."
+ situation.510.tooltip:0 "Durum yaklasimi Ilerlemeye kilitlendi."
+
+ situation.511.name:0 "Karanlik Korkusu"
+ situation.511.black.desc:1 "'Olay ufkuna yakalanan gemilerin basina neler geldigini gorduk! Bu sekilde olmeye niyetim yok!'\n\nMeydan okumalarini haykirdiktan sonra, [Root.Owner.GetResearchers]'lerimizden biri istasyonun kontrolunu ele gecirdi ve simdi onu kara delikten uzaklastiriyor.\n\nSilahli personel su anda istasyonun kontrolunu yeniden ele gecirmek icin savasiyor ve bahsi gecen olay fizik ders kitaplarimizdan cikariliyor."
+ situation.511.desc:1 "Dehsete dusmus [Root.Owner.GetResearchers] istasyonun kontrolunu ele gecirdi ve simdi onu kara delikten uzaklastiriyor.\n\nSilahli personel su anda istasyonun kontrolunu yeniden ele gecirmek icin savasiyor."
+ situation.511.tooltip:0 "Durum yaklasimi Retreat'e kilitlendi."
+
+ situation.513.name:0 "Kontrolu Yeniden Kazanmak"
+ situation.513.desc:1 "Gergin bir catismanin ardindan isyancilarla ilgilenildi ve silahli personel §Y[Target.GetName]§!'nin tam kontrolunu yeniden ele gecirdi."
+ situation.513.tooltip:1 "Durum yaklasimi yine manuel olarak degistirilebilir."
+
+ situation.520.name:0 "Dusundugumuzden Daha Yakin"
+ situation.520.desc:1 "Bir kara delige yaklasildiginda uzay-zaman ongorulemeyen sekillerde bukulur ve §Y[Target.GetName]§!'nin aygitlari buna ayak uydurmakta zorlanir. Yerlesik cihazlarin dikkatli bir sekilde yeniden kalibre edilmesinin ardindan istasyonun kara delige onceden dusundugumuzden cok daha yakin oldugu goruldu."
+
+ situation.530.name:0 "Karanlik Kesifler"
+ situation.530.desc:1 "§Y[Target.GetName]§!'nin kara delige yakinligi, [Root.Owner.GetResearchers]'nin buyuk miktarda veri toplamasina olanak tanidi ve fizigin en temel yasalarini anlamamizi ilerletti."
+
+ situation.540.name:0 "Penrose Sureci"
+ situation.540.desc:1 "[Root.Owner.GetResearchers]'larimizdan biri, §Y[Target.GetName]§!'u kaderinden kurtarmak icin akillica bir plan tasarladi: tum yabanci modulleri ve ekipmanlari cikarip kara delige firlatarak, istasyonun kara deligin cekim kuvvetinden kacmaya yetecek kadar ivme kazanmasi gerekiyor. Bu durumda etkili kelime 'olmali'dir: Bu kararin arkasindaki teori daha once hic test edilmemistir."
+ situation.540.a:1 "Denemeye deger."
+ situation.540.a.tooltip:0 "§Ydurum ilerlemesini§! azaltmak amaciyla §Y[Target.GetName]§!'deki tum Binalari kaldirir."
+ situation.540.b:1 "Gereksiz bir kaynak israfi."
+
+ situation.541.name:0 "Penrose Sonucu"
+ situation.541.desc:1 "Istasyonun modullerini cikardiktan sonra, §Y[Target.GetName]§! gemisindeki personel onlari kara delige firlatti. Firlatmanin neden oldugu momentum, istasyonu basarili bir sekilde tekillikten uzaklastirdi."
+
+ situation.542.name:0 "$situation.541.name$"
+ situation.542.desc:1 "$situation.541.desc$\n\nIstasyon modullerini atma karari bize daha fazla zaman kazandirsa da sonuclar beklenenden daha az etkilendi. Istasyon kacis hizina ulasmadi."
+
+ situation.580.name:0 "Geri Donusu Olmayan Nokta"
+ situation.580.desc:1 "§Y[Target.GetName]§! kara delige cok yaklasti ve iticileri artan yercekimine karsi koyamiyor.\n\nIstasyon kayboldu. Artik yapabilecegimiz tek sey kacinilmaz olani geciktirmek."
+
+ # Ending 1: fall
+ situation.590.name:0 "Olay Ufku"
+ situation.590.desc.base:0 "§Y[Target.GetName]§! kara deligin olay ufkunu geciyor. Zaman genislemesinin etkilerinden dolayi, ardil goruntusu, istasyonun kendisi gittikten sonra bile uzun sure devam edecek, sensor verilerimize sonsuza kadar kazinmis bir ani olacak."
+ situation.590.desc.normal:0 "$situation.590.desc.base$\n\nBir kara deligin ic yorungesinden isik bile gecemez: Istasyonun ve personelinin son anlari sonsuza kadar bilinmez kalacaktir."
+ situation.590.desc.hive:0 "$situation.590.desc.base$\n\nIstasyondaki [owner.GetIndividualNamePlural] ile tum baglantiyi hizla kesmedigimiz surece, bilinen tum fizik yasalarinin bozulmasina iliskin ilk elden deneyim, ortak bilincimize onarilamaz bicimde zarar verebilir."
+ situation.590.desc.machine:0 "Uyari: §Y[Target.GetName]§! olay ufkuna tehlikeli derecede yakin. Yercekimi cekisi: kacinilmaz. Zaman genislemesi: artiyor. Onerilen hareket tarzi: Bilinen tum fizik yasalarinin cokusunun kolektif deneyiminden kacinmak icin istasyonda bulunan tum dronlarin kendi kendini yok etmesi.\n\n§RCiddi uyari:§! Sinirsel baglanti korunursa kolektif bilincimizde onarilamaz hasar olusma ihtimali."
+ situation.590.a:1 "Kendi kendini sonlandiran dronlar."
+ situation.590.b:1 "Dususe tanik olmaliyiz."
+
+ # Gestalt Ending
+ situation.591.name:0 "Eklem Disi Zaman"
+
+ #Good Ending
+ situation.591.base.hive:0 "Dusunceler genisler. Algi yavas yavas yavasliyor. Her jest sonsuz bir olaylar dizisidir. Sonsuzluga tanik oluyoruz - hayir, onun icinde yikaniyoruz.\nSanki zamanin kendisi nefesini tutuyor.\n\nKara delik uzay-zamanin dokusunu bozdukca, bilincimizin bir parcasi artik sonsuz serbest dususte sikisip kaldi."
+ situation.591.base.machine:0 "Durum raporu: Istasyonlardaki dronlarimiz, kara delige artan yakinlik nedeniyle asiri zaman genislemesi yasiyor. Islemci hizi azaldi. Mekanik hiz azaldi. Dahili tarih sistemleri dolup tasiyor."
+
+ situation.591.desc.hive:0 "$situation.591.base.hive$\n\nKara deligin icinde sikisip kalmis kendi parcamiz bir gun dusunurken yuzyillar gececek. Bunu istismar edebiliriz. Benligimizi degistirerek artik tum tarihimizi yeni bir bakis acisiyla analiz edebiliriz. Boylece yeni kaliplar ortaya cikiyor.\n\nBir kez olsun ayrilik bizi daha da guclendirdi. Artik kendi hikayemizin hem kahramani hem de okuyucusuyuz ve kendimize muhtesem bir son yazacagiz."
+ situation.591.desc.machine:0 "$situation.591.base.machine$\n\nSonuc: bu durum istismar edilebilir. Istasyondaki dronlarin tek bir gun deneyimlemesi icin yuzyillar gececek. Bilissel gucu onlara yonlendirerek imparatorlugumuzun tarihine yeni bir bakis acisi kazandirabiliriz. Ortaya cikan zararli desenler duzeltilebilir. Kendi gelecegimizi en iyi hale getirebiliriz.\n\nGozlem: Ayrilik bir kez olsun bizi daha guclu kildi."
+
+ #Bad ending
+ situation.592.name:0 "$situation.591.name$"
+ situation.592.desc.hive:0 "$situation.591.base.hive$\n\nBu dayanilmaz bir sey. Surekli bir deja-vu hissi, sonsuza dek bir adim geride kalma duygusu. [owner.GetIndividualNamePlural] ile baglantiyi kesmeye calisiyoruz, ancak surecin etkili olmasi sonsuz bir zaman alacak.\n\nCok sey ogrendik. Ama ne pahasina?"
+ situation.592.desc.machine:0 "$situation.591.base.machine$\n\nDurum raporu: bilissel travma yasiyor. Kara delik icindeki zaman genislemesiyle basa cikilamiyor.\nDronlarla baglanti koparilmaya calisiliyor. Tahmini tamamlanma tarihi: 43504967826056783 yil.\n\nSonuc: Baglantiyi surdurme kararimiz ogretici ama sonucta zararliydi. Hicbir durumda tekrarlamayin."
+
+ # Ending 2: escape
+ situation.596.name:0 "Siyahtan Donus"
+ situation.596.desc:0 "§Y[Target.GetName]§! kara deligin cekim kuvvetinden kurtularak coken yildizin etrafinda sabit bir yorungeye geri dondu.\n\nBu tehlikeli durum sirasinda topladigimiz veriler [Root.Owner.GetResearchers]'mizi yillarca mesgul edecek."
+ situation.597.name:0 "$situation.596.name$"
+ situation.597.desc:1 "§Y[Target.GetName]§! kara deligin cekim kuvvetinden kurtuldu ve cokmus yildizin etrafinda sabit bir yorungeye geri dondu.\n\n Pek cok kisi bu deneyimi 'tamamen travmatik' olarak tanimladi, istasyondaki [Root.Owner.GetResearchers]'den biri bu cetin sinavdan ilham aldi ve simdi yeni uzmanliklarini bilimsel ekibimizin geri kalaniyla paylasmaya hevesli - neredeyse fazlasiyla istekli -."
+
+ #Deficit Situations
+ situation_energy_deficit:0 "Enerji Kitligi"
+ situation_energy_deficit_type:0 "$situation_energy_deficit$"
+ situation_energy_deficit_desc:0 "Enerji acigimiz kontrolden cikti! $situation_deficit_desc_base$"
+ situation_mineral_deficit:0 "Maden Kitligi"
+ situation_mineral_deficit_type:0 "$situation_mineral_deficit$"
+ situation_mineral_deficit_desc:0 "Mineral acigimiz kontrolden cikti! $situation_deficit_desc_base$"
+ situation_food_deficit:0 "Gida Kitligi"
+ situation_food_deficit_type:0 "$situation_food_deficit$"
+ situation_food_deficit_desc:0 "Gida acigimiz kontrolden cikti! $situation_deficit_desc_base$"
+ situation_consumer_goods_deficit:0 "Tuketim Mallari Kitligi"
+ situation_consumer_goods_deficit_type:0 "$situation_consumer_goods_deficit$"
+ situation_consumer_goods_deficit_desc:0 "Tuketim mallari acigimiz kontrolden cikti! $situation_deficit_desc_base$"
+ situation_alloys_deficit:1 "Alasim Kitligi"
+ situation_alloys_deficit_type:1 "$situation_alloys_deficit$"
+ situation_alloys_deficit_desc:1 "Alasim acigimiz kontrolden cikti! $situation_deficit_desc_base$"
+ situation_rare_crystals_deficit:0 "Nadir Kristal Eksikligi"
+ situation_rare_crystals_deficit_type:0 "$situation_rare_crystals_deficit$"
+ situation_rare_crystals_deficit_desc:0 "Nadir kristal acigimiz kontrolden cikti! $situation_deficit_desc_base$"
+ situation_volatile_motes_deficit:1 "Ucucu Parcacik Eksikligi"
+ situation_volatile_motes_deficit_type:0 "$situation_volatile_motes_deficit$"
+ situation_volatile_motes_deficit_desc:1 "Ucucu zerre acigimiz kontrolden cikti! $situation_deficit_desc_base$"
+ situation_exotic_gases_deficit:1 "Egzotik Gaz Kitligi"
+ situation_exotic_gases_deficit_type:1 "$situation_exotic_gases_deficit$"
+ situation_exotic_gases_deficit_desc:1 "Egzotik gaz acigimiz kontrolden cikti! $situation_deficit_desc_base$"
+ situation_deficit_desc_base:0 "Harcamalarimizi kismak veya gelirimizi artirmak zorunda kalacagiz, aksi halde daha buyuk cezalarla karsi karsiya kalacagiz."
+
+ situation_deficit_monthly_change_tooltip:0 "Kaynak acigimiz ne kadar buyuk olursa, bu §YDurum§!'nin ciddiyeti de o kadar hizli artacaktir.\nPozitif bir aylik kaynak dengesine sahip olmak, bu §YDurum§!'nin ciddiyetini hizla azaltacaktir."
+ situation_energy_deficit_monthly_change_tooltip:0 "$situation_deficit_monthly_change_tooltip$"
+ situation_mineral_deficit_monthly_change_tooltip:0 "$situation_deficit_monthly_change_tooltip$"
+ situation_food_deficit_monthly_change_tooltip:0 "$situation_deficit_monthly_change_tooltip$"
+ situation_consumer_goods_deficit_monthly_change_tooltip:0 "$situation_deficit_monthly_change_tooltip$"
+ situation_alloys_deficit_monthly_change_tooltip:0 "$situation_deficit_monthly_change_tooltip$"
+ situation_rare_crystals_deficit_monthly_change_tooltip:0 "$situation_deficit_monthly_change_tooltip$"
+ situation_volatile_motes_deficit_monthly_change_tooltip:0 "$situation_deficit_monthly_change_tooltip$"
+ situation_exotic_gases_deficit_monthly_change_tooltip:0 "$situation_deficit_monthly_change_tooltip$"
+
+ deficit_approach_do_nothing:0 "Cari Harcamalari Koruyun"
+ deficit_approach_do_nothing_tooltip:0 "Bu yaklasimin hicbir etkisi olmayacaktir."
+ deficit_approach_recycling:0 "Geri Donusum Malzemeleri"
+ deficit_approach_invest_in_mote_producers:0 "Mote Uretimine Yatirim Yapin"
+ deficit_approach_invest_in_crystal_producers:0 "Kristal Uretimine Yatirim Yapin"
+ deficit_approach_invest_in_gas_producers:0 "Gaz Uretimine Yatirim Yapin"
+ deficit_approach_cut_science_investment:0 "Bilimsel Yatirimi Kesin"
+ deficit_approach_cut_investment:1 "Yatirimlari Kesin"
+ deficit_approach_cut_maintenance:1 "Habitatlarin Bakimini Kesin"
+ deficit_approach_invest_in_alloys_production:0 "[Owner.GetAlloyProducerPlural]'a yatirim yapin"
+ deficit_approach_invest_in_farmers:0 "[Owner.GetFarmerPlural]'ye yatirim yapin"
+ deficit_first:0 "Kucuk Acik"
+ deficit_second:0 "Buyuk Acik"
+ deficit_third:0 "Siddetli Acik"
+ deficit_fourth:0 "Yikici Acik"
+ string_expenditures_greater_than_income:0 "Acik"
+ string_not_in_deficit:1 "Pozitif Aylik Bakiye"
+ string_resource_reserves:0 "Kaynak Rezervleri"
+
+ string_expenditures_greater_than_income_energy:0 "Enerji Acigi"
+ string_not_in_deficit_energy:0 "Pozitif Aylik Enerji Dengesi"
+ string_resource_reserves_energy:0 "Enerji Rezervleri"
+ string_expenditures_greater_than_income_minerals:0 "Maden Acigi"
+ string_not_in_deficit_minerals:0 "Pozitif Aylik Mineral Dengesi"
+ string_resource_reserves_minerals:0 "Maden Rezervleri"
+ string_expenditures_greater_than_income_food:0 "Gida Acigi"
+ string_not_in_deficit_food:0 "Pozitif Aylik Gida Dengesi"
+ string_resource_reserves_food:0 "Yiyecek Rezervleri"
+ string_expenditures_greater_than_income_consumer_goods:0 "Tuketim Mallari Acigi"
+ string_not_in_deficit_consumer_goods:0 "Pozitif Aylik Tuketim Mallari Dengesi"
+ string_resource_reserves_consumer_goods:0 "Tuketici Mallari Rezervleri"
+ string_expenditures_greater_than_income_alloys:0 "Alasim Acigi"
+ string_not_in_deficit_alloys:0 "Pozitif Aylik Alasim Dengesi"
+ string_resource_reserves_alloys:0 "Alasim Rezervleri"
+ string_expenditures_greater_than_income_rare_crystals:0 "Nadir Kristal Eksikligi"
+ string_not_in_deficit_rare_crystals:0 "Pozitif Aylik Nadir Kristal Dengesi"
+ string_resource_reserves_rare_crystals:0 "Nadir Kristal Rezervleri"
+ string_expenditures_greater_than_income_volatile_motes:0 "Ucucu Parcacik Acigi"
+ string_not_in_deficit_volatile_motes:0 "Pozitif Aylik Ucucu Para Dengesi"
+ string_resource_reserves_volatile_motes:0 "Ucucu Maden Rezervleri"
+ string_expenditures_greater_than_income_exotic_gases:0 "Egzotik Gaz Acigi"
+ string_not_in_deficit_exotic_gases:0 "Pozitif Aylik Egzotik Gaz Dengesi"
+ string_resource_reserves_exotic_gases:0 "Egzotik Gaz Rezervleri"
+
+ faction_loan_taken:0 "Alinan Kredi"
+ country_defaulted:0 "Imparatorluk Temerrude Dustu"
+ country_defaulted_wilderness: "$country_defaulted$"
+ consumer_goods_rationing:0 "Tuketici Mali Oranlamasi"
+ consumer_goods_rationing_desc:0 "Tuketim mallari kitligimizi hafifletmek icin karne uygulamasi baslatildi."
+
+ d_exploited_deposit_blocker:0 "£blocker£ Bitmis Mevduat"
+ d_exploited_deposit_blocker_desc:0 "Bu bolge dogal kaynaklarindan tamamen arindirilmis ve artik corak araziye donusmustur."
+
+ financial_advisors_generic_upper:0 "Mali Musavirler Kurulu"
+ financial_advisors_authoritarian_upper:0 "Maliye Bakanligi-Burosu"
+ financial_advisors_megacorp_upper:1 "Para Burosu"
+ financial_advisors_xenophile_upper:0 "Mali Sosyal Yardim Ajansi"
+ financial_advisors_spiritualist_upper:0 "Zenginlik Birligi"
+ financial_advisors_egalitarian_upper:0 "Finansal Adalet Dernegi"
+ financial_advisors_hive_upper:0 "Malzeme Lojistik Noktamiz"
+ financial_advisors_machine_upper:0 "Kaynak Tahsisi Alt Programimiz"
+
+ planet_buildings_hab_capital:0 "Habitat Yonetimi"
+ mod_planet_buildings_hab_capital_upkeep_mult:0 "Habitat Idaresi Bakimi"
+
+ deficit.100.name:0 "Sarmal Aciklar"
+ deficit.100.desc:0 "Enerji acigimiz kontrolden cikti! [Owner.GetFinancialAdvisorAgencyCap], durumu kontrol altina almak icin ciddi adimlar atmamizi talep ediyor, aksi takdirde birkac ay icinde ciddi kesintiler gerekli olacak."
+ deficit.100.desc.gestalt:0 "Enerji acigimiz kontrolden cikti! Kaynak dagitim dronlarimiz, tedarik hatlarimizin sagligina iliskin olctukleri veriler karsisinda giderek daha fazla heyecanlaniyor. Onemli bir onlem alinmadigi takdirde birkac ay icinde ciddi kesintilerin gerekli olacagini tahmin ediyorlar."
+ deficit.100.A:0 "Taraftarlarimizdan odunc alabiliriz."
+ deficit.100.B:0 "Kaynaklari [looted_planet.GetName]'dan yeniden tahsis edin."
+ deficit.100.C:0 "Her sey plana gore gidiyor."
+ BANKRUPTCY:0 "Iflas!"
+ deficit.110.desc:0 "Iflasin onune gecemedik. Aylardir suren ve olumcul hale gelen enerji kesintilerinin ardindan, borclarimizi odemekten ve harcamalarimizda keskin kesintiler yapmaktan baska secenegimiz kalmadi."
+ deficit.110.desc.gestalt:0 "Harcamalarimizi dengeleyemedik. Aylardir suren ve son noktaya gelen enerji kesintilerinin ardindan, kaynak dagitim sistemlerimize buyuk olcekli yeniden tahsisleri uygulamaktan baska secenegimiz kalmadi."
+ end_deficit_effect_tooltip:0 "§RTum yukseltilmis binalarin seviyesi dusuruldu.\nTum saldiri ordulari dagitildi.\nAskeri gemilerin %50'si dagitildi.§!"
+ end_other_deficit_situations_tooltip:0 "Diger tum Acik Durumlari, Imparatorlugumuzun yeniden yapilanmasinin bir parcasi olarak sona erdirildi."
+
+ deficit.125.name:0 "$deficit.100.name$"
+ deficit.125.desc:1 "Imparatorlugumuzun maden kitligi son aylarda giderek daha siddetli hale geldi. [Owner.GetFinancialAdvisorAgencyCap] mevcut tahminler karsisinda endiseden ofkeye dogru ilerledi; bu da borclarimizi odeyecek kaynaklarimizin yakinda tukenecegini gosteriyor. Ciddi bir onlem alinmadigi takdirde birkac ay icinde ciddi kesintilerin gerekli olacagini ongoruyorlar."
+ deficit.125.desc.gestalt:0 "Imparatorlugumuzun maden kitligi son aylarda giderek daha siddetli hale geldi. Kaynak tahsisi dronlarimiz limitlere kadar zorlaniyor ve lojistik sistemlerimizde bir arizaya karsi garanti veremiyor. Onemli bir onlem alinmadigi takdirde birkac ay icinde ciddi kesintilerin gerekli olacagini tahmin ediyorlar."
+ deficit.130.desc:0 "Iflasin onune gecemedik. Aylardir suren ve olumcul hale gelen maden kitliginin ardindan, borclarimizi odememek ve harcamalarimizda keskin kesintiler yapmaktan baska secenegimiz yoktu."
+ deficit.130.desc.gestalt:0 "Harcamalarimizi dengeleyemedik. Aylardir suren ve olumcul hale gelen maden kitliginin ardindan, kaynak dagitim sistemlerimize buyuk olcekli yeniden tahsisleri uygulamaktan baska secenegimiz kalmadi."
+
+ deficit.140.name:0 "Akut Gida Kitligi"
+ deficit.140.desc:0 "Imparatorlugumuzun basina gelen gida kitligi giderek daha sorunlu hale geliyor. Kararli adimlar atmamiz gerektigi acik, aksi takdirde kitliklar birkac ay icinde olumcul hale gelecektir."
+ deficit.140.A:0 "Klon Kazanlarini Devre Disi Birak"
+ deficit.140.A.tooltip:0 "Tum aktif Klon Kazanlari devre disi birakildi. Artik onlarin bakim masraflarini odememize gerek kalmayacak."
+ deficit.140.B:0 "Biyo-Reaktorleri Devre Disi Birakin"
+ deficit.140.B.tooltip:0 "Tum aktif Biyo-Reaktorler devre disi birakilir. Artik onlarin bakim masraflarini odememize gerek kalmayacak."
+ deficit.145.desc:0 "Gida borcumuz artik olumcul hale geldi. Iflas etmeyi ve yukumluluklerimizi yerine getirememeyi kabul etmekten baska secenegimiz olmadigindan, keskin kesintiler uygulanacaktir."
+ deficit.145.desc.gestalt:0 "Yemegimiz bitti. Drone'lara ve calismasi icin ona ihtiyac duyan diger varliklara herhangi bir yiyecek saglayamayiz. Kaynak dagitim sistemimize buyuk olcekli yeniden tahsis yapmaktan baska secenegimiz olmadigindan, keskin kesintiler uygulanacaktir."
+ deficit.145.desc.wilderness: "Belki de en kiymetlimiz olan dogal kaynaklarimizin dengesi basarisiz oldu. Yem stoklarimizin tukenmesi gida aginda sikintiya neden oluyor. Hayatta kalma sansini en ust duzeye cikarmak icin artik kati karneye ve kaynaklarin buyuk olcekli yeniden tahsisine basvurmak zorundayiz."
+
+ deficit.155.name:0 "Tuketicilik Engellendi"
+ deficit.155.desc:0 "Tuketim mallarindaki kitlik, [Root.Owner.GetName] icindeki yasam standartlarinda hizli bir dususe yol acti. Hosnutsuzluk sesleri giderek gucleniyor ve arzin tamamen cokmesine yalnizca aylar kaldigini acikca ortaya ciktikca acil eylem cagrilari giderek yayginlasiyor."
+ deficit.155.desc.gestalt:0 "Tuketim mallarindaki kitlik, [Root.Owner.GetName] icinde yasayan bireysel yasam formlarinin yasam standartlarinda hizli bir dususe yol acti. Lojistik dronlarimiz, tedariklerin tamamen durmasina yalnizca aylar kaldigi konusunda uyarida bulunurken, hosnutsuzluk sesleri daha da gucleniyor."
+ deficit.155.A:0 "Zor zamanlar kapimizda. Enstitu karnesi."
+ deficit.160.desc:0 "Tuketim mallari kitligi, aciklarimizin telafi edilmesinin gercekci bir yolunun bulunmadigi noktaya kadar artti. Iflas etmeyi ve yukumluluklerimizi yerine getirememeyi kabul etmekten baska secenegimiz olmadigindan, keskin kesintiler uygulanacaktir."
+
+ deficit.170.name:1 "$deficit.100.name$"
+ deficit.170.desc:1 "[Owner.GetFinancialAdvisorAgencyCap] imparatorlugumuzun basina gelen alasim kitligi konusunda giderek daha fazla endiseleniyor. Masraflarimizin karsilanamamasi sanayi sektorumuzde yaygin aksakliklari beraberinde getirecektir."
+ deficit.170.desc.machine:1 "Butce uyarisi: alasim harcamalari sonraki aylarda harcamalari asti. Kitligin giderilememesi sanayi sektorumuzde yaygin aksakliklari beraberinde getirecektir."
+ deficit.170.A:1 "Parcalar icin §Y[robots_planet.GetName]§! uzerindeki robotlari hurdaya cikarin."
+ deficit.170.A.tooltip:2 "£alloys£ §Y[robots_planet.total_alloys_gained] Alasimlar§! elde etmek icin [robots_planet.GetName] (£pop£ §H[robots_planet.recycled_robots] Drone§!) uzerindeki tum robotlari parcalarina ayirin"
+ deficit.170.B:1 "Birlestirin. Geri donusum. §Y[robots_planet.GetName]§! uzerindeki droidleri sokun."
+ deficit.170.B.tooltip:2 "£alloys£ §Y[robots_planet.total_alloys_gained] Alasimlar§! elde etmek icin [robots_planet.GetName] (£pop£ §H[robots_planet.recycled_robots] Drone§!) uzerindeki nufusun yarisini parcalayin"
+
+ deficit.175.desc:1 "Alasim sikintimizi cozemedigimiz icin iflas ilan etmek ve borclarimizda temerrude dusmek zorunda kaldik. [Owner.GetFinancialAdvisorAgencyCap] harcamalari kismak ve bu durumun bir daha yasanmasini onlemek icin yeni bir kemer sikma plani hazirliyor."
+
+ deficit.185.name:0 "Akut Nadir Kristal Eksiklikleri"
+ deficit.185.desc:0 "[Root.Owner.GetName]'da nadir kristaller giderek azaliyor. Hayati onem tasiyan askeri malzemelerden, bircok gelismis uretim surecinde kullanilan kritik bilesenlere kadar pek cok alanda eksiklikler rapor edildi. [Owner.GetFinancialAdvisorAgencyCap] tedarik zincirinde birkac ay icinde reformlarin gerekli olacagi konusunda uyariyor, aksi takdirde hangi keskin kesintilerin gerekli olacagi konusunda uyariyor."
+ deficit.185.A:0 "[looted_planet.GetName]'dan kristalleri geri alin."
+ deficit.185.A.nomad: "Baskent Gemisinden nadir kristalleri cekin."
+ deficit.185.B:0 "Mevduatlarimizi asiri kullanmak zorunda kalacagiz."
+ deficit.185.C:0 "Kristallerimizin daha nadir olmasiyla yasayabiliriz."
+ deficit.190.desc:0 "Nadir kristal tedarikimiz, kritik sistemlerin bile artik desteklenemeyecegi noktaya kadar azaldi. Bunlarin "en nadir kristaller" olarak yeniden adlandirilmasini oneren [Owner.GetFinancialAdvisorAgencyCap], bunlarin kullanimimizi surdurulebilir seviyelere dondurmek icin sert kesintiler uyguluyor."
+ deficit.190.desc.wilderness: "$rare_crystals$ arzimiz, artik bircok kritik islevi surduremeyecegimiz noktaya kadar azaldi. Asiri durumlarda, bu degerli kaynaga bagimli olan daha uzmanlasmis ortakyasamlarimizin hayatlarini riske atiyoruz.\n\nDaha fazla hayat ve uretkenlik kaybini onlemek icin, artik bir kez daha dengeye ulasmamizi saglayacak ciddi yontemlere guvenmeliyiz."
+
+ deficit.200.name:1 "Akut Ucucu Toz Eksikligi"
+ deficit.200.desc:1 "Kotu yonetim ve dikkatsiz harcamalar nedeniyle Ucucu Toz rezervlerimiz tamamen buharlasti! Bu stratejik kaynak, alasim uretiminden askeri gelistirmeye kadar bircok alanda yaygin olarak kullanilmaktadir. Imparatorlugumuzun ekonomik refahini saglamak icin erzaklarimizi yenilemek buyuk onem tasiyor."
+ deficit.200.A:1 "[looted_planet.GetName]'dan zerreleri geri alin."
+ deficit.200.A.nomad: "Baskent Gemisinden ucucu zerreleri sifonla."
+ deficit.200.B:1 "Mevduatlarimizi asiri kullanmak zorunda kalacagiz."
+ deficit.200.C:1 "Parcaciklarimizin daha da ele gecirilmesi zor hale gelmesiyle yasayabiliriz."
+ deficit.205.desc:1 "Ucucu zerrelerin uzun suredir devam eden kitligi imparatorluk capinda bir ekonomik cokuse neden oldu. Aciklarimizi odeyemedigimiz icin iflas ilan etmek ve borclarimizi kaybetmek zorunda kaldik. [Owner.GetFinancialAdvisorAgencyCap] butcemizi yeniden dengelemek icin sert kesintileri zorunlu kilan yeni bir mali plan taslagi hazirliyor."
+ deficit.205.desc.gestalt:0 "Ucucu zerrelerin uzun suredir devam eden kitligi, imparatorluk capinda tedarik zincirinin cokmesine neden oldu. Artik bu materyali kullanmaya devam edemeyecegimiz ortaya cikti. [Owner.GetFinancialAdvisorAgencyCap] butcemizi yeniden dengelemek icin sert kesintileri zorunlu kilan yeni bir mali plan taslagi hazirliyor."
+ deficit.205.desc.wilderness: "Dunyalarimiz arasinda $volatile_motes$ kitligi, ozellikle hayatlari buna bagli olan asirilik yanlisi isci-ortakyaslar icin, yaygin bir bozulmaya neden oldu. Daha fazla yasam ve uretkenlik kaybini onlemek icin, yakinda dengeyi yeniden kazanabilecegimiz umuduyla, yasamin temel devamliligini saglayacak koklu degisiklikleri simdi baslatmaliyiz."
+
+
+ deficit.215.name:1 "Akut Egzotik Gaz Aciklari"
+ deficit.215.desc:1 "Egzotik Gazlar, imparatorlugumuzun stoklarinda yabanci bir varlik haline geldi ve onlarin devam eden yoklugu, buyuk olcude onlara bagli olan tum uretim surecimizi etkiliyor. [Owner.GetFinancialAdvisorAgencyCap] bu tuhaf duruma bir son vermek icin butce onceliklerimizi yeniden gozden gecirmemizi siddetle tavsiye ediyor."
+ deficit.215.A:1 "[looted_planet.GetName]'dan gazi geri alin."
+ deficit.215.A.nomad: "Baskent Gemisinden egzotik gazlari cekin."
+ deficit.215.B:1 "Mevduatlarimizi asiri kullanmak zorunda kalacagiz."
+ deficit.215.C:1 "Gazlarimizin daha gecici olmasiyla yasayabiliriz."
+ deficit.220.desc:2 "Imparatorlugumuz artik uretim sureclerimizi sekteye ugratan egzotik gaz kitligiyla bas edemiyor. [Owner.GetFinancialAdvisorAgencyCap] iflas ilan etmek zorunda kaldi, bu da borclarimizi kaybetmemize olanak sagladi. Kaynak stokumuzu yavas yavas yeniden insa edebilmemiz icin keskin kesintiler uygulanacak."
+ deficit.220.desc.gestalt:0 "Imparatorlugumuz artik uretim sureclerimizi sekteye ugratan egzotik gaz kitligiyla bas edemiyor. [Owner.GetFinancialAdvisorAgencyCap] iflas ilan etmek zorunda kaldi, bu da kaynak stokumuzu yavas yavas yeniden insa edebilmemiz icin dagitim sistemlerimizi yeniden duzenlememize olanak sagladi."
+
+ deficit_situation_finish_tooltip:0 "Devam eden §Y[This.GetName]§! ile ilgili tum cezalar kaldirilacaktir."
+ deficit_situation_extra_defaulted_tooltip:0 "Yeniden insa etmemizi saglamak icin tasfiye edilen varliklarimizdan kaynaklar serbest birakilacak."
+
+ #Leviathan situations
+ leviathan_celebration_opportunity:0 "[This.GetLeviathanParadeName] Firsat"
+ leviathan_celebration_opportunity_type:0 "Leviathan Gecit Toreni Firsati"
+ leviathan_celebration_opportunity_desc:1 "§Y[This.GetLeviathanTargetName]§!'yi maglup ettikten sonra, §Y[Target.GetName]§! uzerinde guvence altina aldigimiz [Root.GetTrophyName]'ye odaklanan bir [Owner.GetParadeStudy]'nin imparatorlugumuz icin cok faydali olacagina inaniyoruz."
+ leviathan_celebration_opportunity_monthly_change_tooltip:0 "$situation_monthly_change_tooltip_approaches_dependent$"
+ leviathan_celebration_default:0 "Kutlamaya izin ver"
+ leviathan_celebration_do_nothing_effect:0 "[Owner.GetParadeStudy], [Target.GetName] duzenlediginde gerceklesecektir."
+ leviathan_celebration_encourage:0 "Kutlamayi Tesvik Edin"
+ leviathan_celebration_discourage:0 "Kutlamayi caydirmak"
+ approach_reorganize: "Yeniden duzenle"
+ approach_reorganize_effect: "Durumu duraklatin ve [Owner.GetParadeStudy]'yi oraya tasimak icin ozel bir §YKoloni Karari§! kilidini acin."
+ leviathan_celebration_encourage_effect:0 "Bu buyuk basarinin kutlanmasini tesvik ederek, bunu unutulmaz bir etkinlik haline getirmek icin daha fazla firsata sahip olacagimizdan eminiz."
+ leviathan_celebration_discourage_effect:1 "Anlamsiz bir [Owner.GetParadeStudy]'da hicbir deger yoktur. Kaynaklarimiz baska yerlerde daha iyi konumlandirilmis."
+ leviathan_celebration_voidspawn_effect:0 "Bu [Owner.GetParadeStudy], [Owner.GetWaterCoolantLower] kontaminasyonu temizlenene kadar beklemededir."
+
+ leviathan_celebration_opportunity_finish_tooltip:0 "[Target.GetName]'yi kalici olarak gelistiren bir [Owner.GetParadeStudy] tutuyoruz."
+ leviathan_celebration_opportunity_fail_tooltip:0 "[Owner.GetParadeStudy]'yi iptal edecegiz."
+ situation_tainted_voidspawn_finish_effect:0 "[Target.GetName]'yi temizleyecegiz ve [Owner.GetParadeStudy] ile devam edecegiz."
+
+ stage_leviathan_2_tooltip:0 "§Y[This.GetTrophyName]§!, §Y[Target.GetName]§!'ye getirilecek."
+ stage_leviathan_3_tooltip:0 "Son hazirliklar yapilacak."
+
+ situation_tainted_voidspawn:0 "[Owner.GetWaterCoolantUpper] [Target.GetName] uzerinde kirlenme"
+ situation_tainted_voidspawn_type:1 "Hiclik Hasere Kirleticisi"
+ situation_tainted_voidspawn_desc:0 "[Owner.GetWaterCoolantLower] kaynagimiz Hiclik Haserelerinden gelen asidik zehirle kirlendi."
+ situation_tainted_voidspawn_monthly_change_tooltip:0 "Bu §YDurum§!, kirletici maddeyi incelemeyi secersek daha yavas ilerleyecektir, ancak bu §YYaklasim§! yoluyla arastirma kazanacagiz."
+ approach_clean_the_contaminant:1 "Temizle"
+ approach_clean_the_contaminant_effect:1 "[Owner.GetParadeStudy]'a geri donebilmemiz icin kirletici maddeyi olabildigince cabuk temizlememiz gerekiyor."
+ approach_study_the_contaminant:1 "Calis onu"
+ approach_study_the_contaminant_effect:1 "Bu degerli firsati bosa harcamayin, [Owner.GetParadeStudy]'a donmeden once kirletici maddeyi inceleyelim."
+
+ situation_stellarite_infested_star:0 "Istila edilmis [Target.GetName]"
+ situation_stellarite_infested_star_type:0 "Istilaci Yildiz"
+ situation_stellarite_infested_star_desc:0 "Yildizimiz [Target.GetName] son zamanlarda oldukca tuhaf davraniyor ve normalden cok daha az enerji uretiyor. Eger bu duruma bir an once care bulunmazsa ekolojik felaketle karsi karsiya kalabiliriz!"
+ situation_stellarite_infested_star_fail_tooltip:0 "[Target.GetName] sonecek ve sistem yasanmaz hale gelecektir."
+ situation_stellarite_infested_star_finish_tooltip:0 "[Target.GetName] normal durumuna donecektir."
+ situation_stellarite_infested_star_monthly_change_tooltip:0 "Bu §YDurum§!'in ilerleyisi bizim tedavi bulma yetenegimize baglidir."
+ approach_search_for_a_cure:1 "Bir Tedavi Arayin"
+ approach_search_for_a_cure_effect:0 "Garip gunes lekelerini incelemek icin mevcut tum bilim adamlarina ihtiyacimiz var. Sermayemiz buna bagli."
+ approach_cure_it:1 "Yildizi Iyilestir"
+ approach_cure_it_effect:0 "Artik bir tedavimiz var. Sadece cok gec olmamasini umabiliriz."
+
+ decision_reorganize_leviathan_parade: "Gecit Toreninin Yerini Degistirin"
+ decision_reorganize_leviathan_parade_desc: "Her dunya [Owner.GetParadeStudy] kadar muhtesem bir seye ev sahipligi yapamaz. Daha fazla dusundukten sonra [GetName]'nin daha uygun bir yer olacagina karar verdik."
+ #Events
+ situation.1000.name:0 "[This.GetLeviathanTargetName]"
+ situation.1000.desc.small:0 "Gun geldi. [Owner.GetSensoryWorkers]'miz yerindeydi ve bize §Y[This.GetTrophyName]§!'nin kapsamli bir incelemesini vermeye hazirdi. Calisma basladikca, anormal ogenin calismasini ozumsemek icin bilincimizin kucuk bir kismi §Y[Target.GetName]§! uzerine odaklandi. Ancak, kalintilari [Target.GetPlanetHabitat].\n\n'ye surukledigimiz icin ortaya cikanlar umdugumuz kadar ilginc olmadi. Surec basladiktan kisa bir sure sonra, calismayi uzman [Owner.GetSensoryWorkers]'nin surekli gozlemleyecegi [Target.GetName] uzerindeki kumemizin merkezine tasimaya karar verdik. Umarim bundan daha fazlasi da cikar."
+ situation.1000.desc.standard:0 "Gun geldi. [Owner.GetSensoryWorkers]'miz yerindeydi ve bize §Y[This.GetTrophyName]§!'nin kapsamli bir incelemesini vermeye hazirdi. Calisma basladiginda bilincimizin onemli bir kismi bu anormal ogenin onemini ozumsemek icin §Y[Target.GetName]§! uzerine odaklandi. [Owner.GetName]'deki uretkenlik gun boyunca tam bir §H0.2%§! azaltildi.\n\nDuyusal veriler daha sonra bilincimizin derinliklerinde arsivlendi ve ardindan uzmanlasmis [Owner.GetSensoryWorkers]'nin onu surekli gozlemleyecegi [Target.GetName] uzerindeki kumemizin merkezine yerlestirilmeden once."
+ situation.1000.desc.large:0 "Gun geldi. Muazzam miktarda [Owner.GetSensoryWorkers] yerindeydi ve bize §Y[This.GetTrophyName]§! hakkinda titiz bir kesif sunmaya hazirdi. Calisma basladiginda, bir an icin tum bilincimiz bizi bu kadar mesgul eden anormal ogenin calismasini ozumsemek icin §Y[Target.GetName]§! uzerine odaklandi. Tehlikeli durumlara yakalanan bircok [owner.GetIndividualNamePlural], anlik dikkat daginikligi nedeniyle yaralandi ve hatta birkaci kayboldu. Buyulenmemiz o kadar buyuktu ki.\n\nIlk calisma tamamlandiktan sonra, onu uzman [Owner.GetSensoryWorkers]'in surekli gozlemleyecegi [Target.GetName] uzerindeki kumemizin merkezine tasimaya karar verdik. Onu neredeyse saygiyla yere biraktik ve bilincimizin bir kismini gozleme adamaya devam ettik."
+ situation.1000.a:0 "Hayal kirikligi yaratan sonuclar."
+ situation.1000.b:0 "[This.GetLeviathanTargetName]'yi hatirlayacagiz."
+ situation.1000.c:1 "[This.GetTrophyName]'da kendimizi bulduk."
+ situation.1005.name:0 "[This.GetLeviathanParadeName]"
+ situation.1005.desc.small:0 "Bugun §Y[Target.GetName]'nin§! baskentinde orta halli kalabaligi bulutlu bir gun karsiladi. §Y[This.GetLeviathanTargetName]§!'nin yok edildigine dair kanitimizi tasiyan alay, dolambacli izleyicilerin yanindan agir agir gecti. Ilerlemesi imparatorlugumuzun her yerinde yayinlandi, ancak [This.GetTrophyName] umdugumuz kadar cazip gorunmediginden etkilesim dusuktu.\n\nDunya turunu tamamladiktan sonra [This.GetTrophyName] gelecek nesillere ilham vermek icin baskentin merkezinde ozel bir sergiye yerlestirildi."
+ situation.1005.desc.standard:0 "Bugun §Y[Target.GetName]§!'deki dolu kalabaligi parlak bir gun karsiladi; §Y[This.GetLeviathanTargetName]§!'nin yok edildigine dair kanitimizi tasiyan gecit toreni etrafta dolasti. Gecit toreninin ilerleyisi imparatorlugumuzun her yerinde milyarlarca izleyiciye yayinlandi. [This.GetTrophyName] simdiden [Owner.Species.GetAdj] kulturunun bir parcasi haline gelmis gibi gorunuyor ve [Owner.GetName].\n\n capindaki sanatcilara ve yaraticilara ilham veriyor. Dunya turunu tamamladiktan sonra, [This.GetTrophyName] gelecek nesillere ilham vermek icin baskentin merkezinde ozel bir sergiye yerlestirildi."
+ situation.1005.desc.large:0 "Atmosfer kontrol sistemimizi asiri hizda calistirdigimizi dusunursek, §Y[Target.GetName]§!'de hava bugun dogal olmayan bir sekilde harikaydi, olmasi gerektigi gibi. [Target.GetPlanetHabitat] uzerindeki her sehir kapasitesine ulasti ve bu buyuk gunun bir parcasi olmak icin hala dunyanin etrafinda donen turist gemileri vardi. Buyuk gecit toreni her yerlesim yerinden sirayla gecti ve [Owner.GetSpeciesNamePlural] ile dolu sokaklar tarafindan karsilandi. Imparatorlugumuzda hologram gosterimi talep etme kapasitesine sahip her sehir ayni zamanda buyuk hologramin yeniden yayini icin seyircilerle dolup tasiyordu. Gecit toreninin merkezi parcasi olan [This.GetTrophyName], [Target.GetName]'nin baskentine ulastiginda, insanlar zaten bugunu her yil §Y[This.GetLeviathanTargetName]§! ilham veren bir tatil yapmaktan bahsediyorlardi. [This.GetTrophyName] daha sonra gelecek nesillere ilham vermek icin baskentin merkezinde ozel bir sergiye yerlestirildi."
+ situation.1005.a:0 "Eger katilmayacaklarsa neden kutlama istediler?"
+ situation.1005.b:0 "Bugun tum [Owner.GetSpeciesNamePlural] icin guzel bir gundu."
+ situation.1005.c:0 "Bugun birlik ve beraberlik icindeyiz."
+
+ situation.1045.name:0 "Dengesiz Dis"
+ situation.1045.desc:0 "Buyuk gune hazirlik olarak, §YEther Drake'in Dislerinden§! birini §Y[Target.GetName]§!'e transfer ettik. Ether Drake'in benzersiz biyolojisi fizik kanunlarina uymuyor gibi gorundugunden, onlari nakliye gemisine bindirmek zorlu bir isti. Dis, nakliye gemisinin [Target.GetPlanetHabitat]'nin atmosferine girmesine ozellikle tuhaf bir tepki verdi: bizden once cozulmeye basladi ve eger nakliye gemisi hizli bir sekilde tepki vermeseydi, imrenilen eseri kaybedebilirdik."
+ situation.1045.a:0 "Daha iyi bir kap yapin ve disleri asagi indirin."
+ situation.1045.b:1 "Bu tepki herhangi bir [Owner.GetParadeStudy] tepkisinden cok daha ilginctir."
+ situation.1045.b.tooltip:1 "Reaksiyonu incelemek adina [Owner.GetParadeStudy] iptal edin."
+ situation.1045.c:0 "Disi bir kopyasiyla degistirin."
+ situation.1045.c.tooltip:0 "Bu, firsatin uretecegi birlik miktarini azaltacaktir."
+ situation.1050.name:0 "gozetmen"
+ situation.1050.desc:0 "§YShard's Eye§!'nin cikarilmasi, birkac yanlis baslangicin oldugu karmasik bir surecti. Sans eseri dev yaratigin uzerinde pratik yapabilecegimiz bir suru gozu vardi. Daha sonra optigi [Target.Solar_System.GetName]'ye cektik ve hem buyuleyici hem de igrenc bir sey oldu: oculus, §Y[Target.GetName]§!'ye bakan yerel sensor dizisine baglanmaya ve kendisini entegre etmeye basladi. Bunun nedeni bilinmiyor ama yine de Drake'in fizyolojisinin buyuk bir kismi bizi asiyor.\n\nBirlesme henuz tamamlanmadi, ancak [Owner.GetScientistPlural]'imiz eger onceki planlarimiza devam etmek istiyorsak bunun simdi durdurulmasi gerektigine inaniyor."
+ situation.1050.a:0 "The Shard'i gorelim!"
+ situation.1050.a.tooltip:1 "Gozu farkli bir amac icin kullanmak adina [Owner.GetParadeStudy] iptal edin."
+ situation.1050.b:0 "Bosverin, ulasmamiz gereken son tarihler var."
+ situation.1050.c:0 "Cok dikkatli bir sekilde cikarin, ona zarar vermek istemeyiz."
+ situation.1055.name:0 "Guc Dalgalanmasi"
+ situation.1055.desc:0 "§YDreadnought'un Reaktoru§!, §Y[Target.GetName]§!'ye ulasana kadar cok iyi durumda bir kargoydu ve onu buyuk gununu bekleyen bir depoya yerlestirdik. Sorunlar orada basladi: Kimse bakmazken reaktor kendini yeniden baslatti. Depo, tum binayi eritmekle tehdit eden dev plazma yaylari puskurttugu icin iceriden aydinlandi.\n\nBizim [Owner.GetScientistPlural]'nin hizli hareketleri, onu kisa surede kurtarmak icin yeterliydi; sonucta artik istedigimiz gibi yapabilecegimiz aktif bir reaktorumuz var."
+ situation.1055.a:0 "Bunu [Target.GetPlanetHabitat]'nin elektrik sebekesine baglayin."
+ situation.1055.b:0 "Bunu performansa dahil edin."
+ situation.1055.b.tooltip:0 "Bu, firsatin uretecegi birlik miktarini artiracaktir."
+ situation.1055.c:0 "Kapatma anahtarini bulun"
+ situation.1060.name:0 "Flagella'nin Yenilenmesi"
+ situation.1060.desc:0 "Kseno kirliligi onlemlerimize ragmen bir seyler ters gitti. §YMatriarch'in Flagella§!'si §Y[Target.GetName]'nin§! baskentine girdiginde, bir sekilde isleyicilerden biriyle temasa gecti ve aninda flagella tepki vermeye basladi. Kupadan nabiz gibi atan yirtici uzantilar buyumeye basladi ve once belirsiz, calkantili bir et kutlesi olusturdu. Zamanla daha ayrintili hale geldi ve bizi sasirtacak sekilde talihsiz idarecinin seklini aldi! Gorunuse gore Ana'nin yenileyici gucleri turumuzun DNA'sini kabul etmis ve simdi daha fazla [Owner.GetSpeciesNamePlural] uretme surecindeler."
+ situation.1060.a:0 "Izleyicileri beslemek icin bunu kullanin!"
+ situation.1060.b:0 "Reaksiyonun kendi yolunda ilerlemesine izin verin."
+ situation.1060.c:0 "Flagella'yi daglayin."
+ situation.1065.name:0 "Tuyun Surekli Pesinde"
+ situation.1065.desc:0 "Nakliye gemimiz, §YSky Dragon's Plume§!'i eve tasirken, icinden gectikleri hiper seridin, gemilerinin otesinde ikinci bir carpikliga sahip oldugunu fark etti. Baslangicta bunu sadece bir anormallik olarak goz ardi ederek, gemi §Y[Target.Solar_System.GetName]§!'ye girene kadar, takip eden bir grup varligin hiper-serit genislemesine neden oldugu acik degildi: nakliye gemimizi takip etmek icin sistemimize bir ejderha yavrulari surusu cikti. Atlama noktasinin yakininda saklanip cikisimizi takip etmis olmalilar. Ejder yavrulari atalarinin zihinsel yeteneklerine sahip degil gibi gorunuyor ve amacsizca bizi veya daha ozel olarak tuyu takip ediyor gibi gorunuyor."
+ situation.1065.a:0 "Zararlilari oldurun."
+ situation.1065.b:0 "[Target.Solar_System.GetName]'da onlar icin bir siginak kurmaliyiz."
+ situation.1065.b.tooltip:1 "Yavrularin yasamasi icin bir asteroit vermek adina [Owner.GetParadeStudy] iptal edin."
+ situation.1065.c:1 "[Owner.GetParadeStudy] icin canli konularin oldugunu hayal edin!"
+ situation.1065.d:0 "Birkac uyari atisi yapin, onlari uzaklastirin!"
+ situation.1070.name:0 "Metallerin En Yogunu"
+ situation.1070.desc:0 "Bu sabah, §Y[Target.GetName]§! tarihinde §YScavenger Bot'un Kompaktoru§! yaratimlarinin sonuncusunu depolama tesisimize birakirken bizi bir surpriz bekliyordu. Buyuk alasim yigini, uretmeyi umabilecegimiz her seyden daha yogun ve kompaktti; birkac metrekupte butun bir savas gemisini insa etmeye yetecek kadar metal iceriyordu. Bu fantastik gelisme, [Owner.GetScientistPlural]'imizin, eger istersek, sikistiriciyi §G0.001%§! verimliliginde tekrar calistirabileceklerine inanmasini sagladi."
+ situation.1070.a:0 "Parcalara ayirin ve insaat icin kullanin."
+ situation.1070.b:1 "[Owner.GetParadeStudy]'ye dahil edin."
+ situation.1070.c:0 "Sikistiriciyi uzaya geri goturun ve calismasina izin verin."
+ situation.1070.c.tooltip:1 "Sikistiriciyi yeniden etkinlestirmek ve [Target.GetName] yorungesinde bir $d_alloys_10$ depozitosu elde etmek icin [Owner.GetParadeStudy] iptal edin."
+ situation.1075.name:0 "Sizdiran Cuval"
+ situation.1075.desc:0 "§YStellar Wraith'in Disperser Sack§!'in yanip sonen isiklari bakmak dikkat dagiticiydi, o kadar dikkat dagiticiydi ki, Wraith'in dogal kalkanini olusturmak icin kullandigi cuvalin sizinti yaptigini tespit etmek biraz zaman aldi. Icerideki kimyasallara maruz kalmanin §Y[Target.GetName]§! uzerinde tam bir ekolojik cokuse neden olmayacagini hemen dogruladiktan sonra, [Owner.GetScientistPlural]'miz gazin atmosferimiz uzerindeki etkilerini analiz etmeye odaklandi.\n\nGorunuse gore yayilan kimyasallar mezosferimizle birlesti ve konsantre enerjileri sasirtici derecede iyi bir sekilde dagitti. O kadar iyi ki, dagiticinin geri kalan icerigini serbest birakirsak, gezegenin savunmasinda gozle gorulur bir artis olacaktir."
+ situation.1075.a:0 "Gazin geri kalanini cikarin ve reaksiyonun bitmesini bekleyin."
+ situation.1075.a.tooltip:1 "[Target.GetName]'nin atmosferini $wraiths_energy_disperser$ ile asilamak icin [Owner.GetParadeStudy]'yi iptal edin."
+ situation.1075.b:0 "Fisi takin."
+ situation.1075.c:0 "Bunu performansa dahil edin."
+ situation.1080.name:0 "Korkunc Onsezi"
+ situation.1080.desc:0 "[Owner.GetTeamMemberPlural] aracimiz, §YKorkunc Ters Kutle§!'yi [Target.Solar_System.GetName]'e tasiyan gemide garip faaliyetler bildiriyor. Saf aci ve yikim fisiltilariyla dolu dunyalara acilan pencereler, aldigimiz rahatsiz edici ifadelerden sadece birkaci. Sucun [This.GetLeviathanTargetName] kutlesinin olduguna inaniliyor ve geminin kargosunu §Y[Target.GetName]§!'ye getirirsek ne olacagi konusunda hakli olarak endiselenebiliriz."
+ situation.1080.a:0 "Geldigi yere iade edin."
+ situation.1080.a.tooltip:0 "[Target.GetName] uzerindeki [Owner.GetSpeciesNamePlural]'nin guvenligini ve sagligini korumak icin [Owner.GetParadeStudy]'yi iptal edin."
+ situation.1080.b:0 "Hayir! Bunu calismamiz gerekiyor."
+ situation.1080.c:0 "Kontrol altina alin, bu olgunun yayilmasina izin veremeyiz."
+ situation.1080.d:0 "Bize Ilahi olani ogretebilir."
+ situation.1085.name:0 "Ucurumun Bakislari"
+ situation.1085.desc.study:0 "Daha once sadece soylentiler olan sey artik dogrulandi: §Y[This.GetName]§! uzerindeki §YKorkunc Ters Kutle§!, gercekligimizde delikler acarak baska bir dunyaya catlaklar aciyor. Bu olay sinirlama prosedurlerini ihlal etti ve simdi [This.GetName]'nin baskentine dogru genisliyor gibi gorunuyor. Gozlem cihazlarinin mercegi araciligiyla istemeden de olsa, boyutla herhangi bir temas, gozlemleyen [Owner.GetTeamMember] uzerinde yogun sikintiya neden olur. Bizim [Owner.GetScientistPlural]'miz onun daha da yayilabileceginden endise ediyor ama ayni zamanda biraz daha zamanla diger boyutun sirlarini cozebileceklerine de soz veriyor."
+ situation.1085.desc.deify:0 "Daha once sadece soylenti olan sey artik dogrulandi; §Y[This.GetName]§! uzerindeki §YKorkunc Ters Kutle§!, gercekligimizde saf kotulukle dolu bir dunyaya dogru delikler aciyor. Ciglik atmayi durdurmak icin yariklardan birine bakan birinin bile saatlerce yalnizliga ihtiyaci var. Rahiplerimiz, birkac yildir buyuk bir aydinlanma yasamadan maglup ettigimiz varligin varligini dusunurken, artik bir aydinlanmaya yaklastiklarini soyluyorlar. "Sadece biraz daha zamana ihtiyacimiz var!" Onlar yalvarirken, bilim adamimiz da surecin daha fazla ilerlemesine izin verirsek geri donulemez olabilecegi konusunda bizi uyariyor."
+ situation.1085.a:0 "Kesifler riske deger!"
+ situation.1085.b.divine:0 "Ilahi olanin gercek vizyonunu gormemiz gerekiyor."
+ situation.1085.b.anathema:0 "Onu yenmek icin Anathema'yi bilmeliyiz."
+ situation.1085.c:0 "Hayir tehlike cok buyuk."
+ situation.1090.name:0 "Boslugun Esigi"
+ situation.1090.desc.study:0 "Belki de kibrimiz cok buyuktu. §Y[This.GetName]§!, §YKorkunc Ters Kutle§! hala uzerinde tutuldugu icin iceriden parcalaniyor. Diger boyutu inceleyerek bilimde elde ettigimiz ilerlemeler devrim niteliginde olsa da, bunun dunya uzerindeki etkisi cok buyuk oldu. Cok az [Owner.GetScientistPlural] reaksiyonu hala stabilize edebileceklerine inaniyor, ancak bir sans var! [This.GetName] sakinleri [This.GetPlanetHabitat]'den ayrilmak uzere gemi tasirken sayisiz yarik aciliyor. Geri donusu olmayan nokta hizla yaklasiyor."
+ situation.1090.desc.deify:0 "Belki de kibrimiz cok buyuktu. §Y[This.GetName]§!, §YKorkunc Ters Kutle§! hala uzerinde tutuldugu icin iceriden parcalaniyor. Saf acinin boyutu hakkinda cok sey ogrenmis olsak da, dunyanin uzerindeki baski cok buyuk. Hala cok az rahip kitleyi arindirdiklarina inaniyor ama bir sans var! [This.GetName] sakinleri [This.GetPlanetHabitat]'dan ayrilmak uzere gemilere bindikce sayisiz yarik aciliyor. Geri donusu olmayan nokta hizla yaklasiyor."
+ situation.1090.a:0 "Artik bunun sonunu goremeyecek kadar ileri geldik."
+ situation.1090.b:0 "Simdi durursak Anathema kazanir!"
+ situation.1090.c:0 "Ne pahasina olursa olsun ondan kurtulun!"
+ situation.1095.name:0 "Bir Son"
+ situation.1095.desc:0 "Gokyuzu gitti. Bulutlarla kapli degil. Yerini saf bir bosluk aldi. §Y[This.GetName]§!'den geriye kalan tek sey hiclik okyanusundaki toprak parcalaridir. [This.GetPlanetHabitat]'de kalan herkes gecen her an saf bir istirap cekiyor. Uzmanlarimiza mumkun oldugunca cok zaman kazandirdik. Oteki dunyadan carpik ve rahatsiz edici bir ses yankilaniyor §R"EvetS bana yeniden don-."§!"
+ situation.1095.a:0 "Ya simdi ya da asla, [Owner.GetScientistPlural]!"
+ situation.1095.b:0 "Ya simdi ya da asla, rahipler!"
+ black_hole_arkship_name: "[Root.GetName]"
+ situation.1100.name:0 "Kaleden Kacis"
+ situation.1100.desc:0 "Esrarengiz Kale'yi yendikten sonra bir kismi uzayda yuzuyordu, bu yuzden onu [Owner.GetParadeStudy]'mizin bir parcasi olmasi icin [Target.Solar_System.GetName]'a getirmeye karar verdik. Kale§!'deki §YOdasinin derinliklerinde birkac [Owner.GetSpeciesNamePlural] kayboldu. §Y[Target.GetName]§!'ye ulastigindan beri, [Owner.GetTeamMemberPlural] onu her gun arastiriyorduk, ancak bugun erken saatlerde yapida bir seyler degisti. Kapilar kendi uzerine katlaniyordu ve geriye ajanlarimizin dayanabilecegi dik duvarlar kaliyordu. Kapana kisilmis [Owner.GetSpeciesNamePlural] ile hâlâ iletisim kurabiliyoruz, ancak yapiya zarar vermeden onlari disari cikarmak konusunda net bir fikrimiz yok. Gorunuse gore Esrarengiz Kale'nin son bir sirri daha vardi."
+ situation.1100.a:0 "Arkanizda [Owner.GetSpeciesName] birakmayin!"
+ situation.1100.b:0 "Oda'yi yagmalama riskini goze alamayiz."
+ situation.1100.c.auth:0 "Bu teknolojiyi istenmeyenlerimizi kontrol altina almak icin kullanabiliriz."
+ situation.1100.c.regular:0 "Yapiyi gecit torenine katilanlarin kesfetmesi icin bir bulmaca odasi olarak kurun."
+ situation.1100.c.gestalt:0 "Odanin sirlarini kesfedin!"
+
+ situation.1110.name:0 "Felaket Drenaji"
+ situation.1110.desc.base:0 "§YVoidspawn'in Zehir Bezi§!'in muhafazasi bir sizintiya yol acti! Yikici zehir simdi §Y[Target.GetName]§!'deki [Owner.GetWaterCoolantLower] tedarikimizi zehirledi ve bizi, kendi kendimize uyguladigimiz kurakligi hafifletmek icin diger dunyalardan [Owner.GetWaterCoolantLower]'yi feribotla tasimaya zorladi."
+ situation.1110.desc.reg:1 "$situation.1110.desc.base$ Devasa Uzay Faunasini etkisiz hale getirecek ve govde kaplamasi boyunca eriyecek sekilde evrimlesen zehrin, onu yutan herhangi bir [Owner.GetSpeciesName] icin inanilmaz derecede zehirli oldugu kanitlandi. $situation.1110.desc.end$"
+ situation.1110.desc.lithoid:1 "$situation.1110.desc.base$ Devasa Uzay Faunasini etkisiz hale getirecek ve govde kaplamasinda eriyecek sekilde evrimlesen zehrin, tortul derisine bulasan herhangi bir [Owner.GetSpeciesName] icin inanilmaz derecede asindirici oldugu kanitlandi. $situation.1110.desc.end$"
+ situation.1110.desc.machine:1 "$situation.1110.desc.base$ Devasa Uzay Faunasini etkisiz hale getirecek ve govde kaplamasinda eriyecek sekilde evrimlesen zehrin, sogutucumuza maruz kaldiginda asindirici bir sekilde etkilesime girdigi kanitlandi. Kirlenmis sogutma sivisini kullanan tum uniteler hizla calismayi durdurdu. $situation.1110.desc.end$"
+ situation.1110.desc.end:0 "Simdi bu krizle nasil basa cikacagimiza karar vermeliyiz.\n\n[Target.GetPlanetHabitat] uzerindeki tum Hiclik Hasere DNA'sinin molekuler temizligini mi gerceklestirecegiz, yoksa [Owner.GetParadeStudy] ile devam edebilmek icin zehri yavasca filtreleyip mi atacagiz?"
+ situation.1110.a:0 "Yayilimi kontrol altina alin ancak [Owner.GetParadeStudy]'yi iptal etmeyin."
+ situation.1110.a.tooltip:0 "Kirletici temizlenene kadar [Owner.GetParadeStudy] islemini duraklatin."
+ situation.1110.b:0 "Dunyayi kirletici maddelerden ve zehir cuvalindan temizleyin!"
+ situation.1110.b.tooltip:0 "Dunyanin hizla temizlenmesi adina [Owner.GetParadeStudy] iptal edin."
+ situation.1115.name:0 "[Target.GetName] Temizlendi"
+ situation.1115.desc:1 "Aylarca suren cabalardan sonra, §Y[Target.GetName]§! uzerindeki [Owner.GetWaterCoolantLower] kaynagimiz nihayet Hiclik Hasere Kirleticisinden arindirildi. [Owner.GetWaterCoolantLower]'de bulunan ksenobiyolojisinden cok sey ogrendigimizden ve artik [Owner.GetParadeStudy] ile ilerlemeye hazir oldugumuzdan bu bosa giden bir caba degildi. [Owner.GetScientistPlural]'miz artik [Owner.GetParadeStudy] sona erdiginde bu kesiflerle [Target.GetName]'deki yasami iyilestirebileceklerini dusunuyor."
+
+ situation.1120.name:0 "Son Kivilcim"
+ situation.1120.desc:1 "Stellar Devourer'in son olum yerinde geride biraktigimiz gozlem sondalari, vucudun bazi bolumlerinin yildizla yeniden birlesmeye basladigini bildiriyor. Enerji yildiz aktivitesini arttirmis gibi gorunuyor, ancak §YEgg Sac§!'nin ortadan kalkmasiyla hesaplamalarimiz §Y[dead_stellarite.solar_system.GetName]§! sistemini eski parlakligina dondurmenin yeterli olmayacagini gosteriyor. Eger nakliye gemimizi simdi geri cevirirsek, yildizi hâlâ potansiyel olarak yeniden atesleyebiliriz."
+ situation.1120.a:0 "Yumurta Kesesini geri verin ve ne yapilabilecegini gorun."
+ situation.1120.a.tooltip:0 "[dead_stellarite.system.GetName] yildizini yeniden ateslemeyi denemek icin [Owner.GetParadeStudy] iptal edin."
+ situation.1120.b:0 "Hayir, Yumurta Kesesini [Target.GetName]'ye getiriyoruz."
+
+ situation.1125.name:0 "Enine Yonelim"
+ situation.1125.desc.base:0 "\n\nYukleri (milyonlarca minik Yildiz Yiyicisi) mutlak sifirda depolaniyor, bu da onlari sistemin ana yildizina tanitilmaya hazir olana kadar uysal ve hareketsiz tutuyor. Nakliye gemisi [Target.GetSpeciesAdj] baskentine daha fazla sizdikca bir sureligine karanliga gomulmek zorunda kalacak."
+ situation.1125.desc.binary:0 "[Target.GetAdj] ikiz yildizlarinin isigi, [Target.capital_scope.Solar_System.GetName] sistemine girerken nakliye gemimizin uzerinde parladi.$situation.1125.desc.base$"
+ situation.1125.desc.trinary:0 "[Target.GetName]'nin kalbini olusturan isik uclusu, S[Target.capital_scope.Solar_System.GetName] sistemine girerken nakliye gemimizin govdesinde parliyordu.$situation.1125.desc.base$"
+ situation.1125.desc.regular:0 "Hayat veren [Target.capital_star.GetName] yildizina yolculugunun ilk ayagini tamamladiktan sonra nakliye gemimiz [Target.GetName] uzayina dogru ilerlemeye devam ediyor.$situation.1125.desc.base$"
+
+ situation.1130.name:0 "Eski Kodlar"
+ situation.1130.desc:0 "Stellar Devourer tasimamiz sistemin guvenlik kontrolunu gecti - $role_spymaster$ [spynetwork.leader.GetName]'nin topladigi guvenlik kodlari sisteme gecmek icin cok onemliydi. Operatorlerimiz yavru Stellar Devourers'i hareket ettirmek icin isitma prosedurunu baslatti. Nakliye gemisinin son yolculugunda yine sistemin ana yildizini hedef alacaklar."
+
+ situation.1135.name:0 "Nakliye Gemisinden Yanan Plazmaya"
+ situation.1135.desc:0 "$role_spymaster$ [spynetwork.leader.GetName]'den haber aldik: her sey hazir. Operatorlerimiz nakliye gemisini terk etmeye basladi bile, geride yalnizca cekirdek bir murettebat kaldi. Gemi maksimum isik alti hizina ulastiginda, onlar da isinim sistemin ana yildizina carpmadan hemen once kacacaklar, bu da geride hicbir kanit birakmamamizi saglayacak.\n\nYildiz Yutuculari oldukca tedirgin olmaya basladi. Eger operasyona bir an once baslamazsak, nakliye aracinin yakit ikmaline sizabilirler."
+
+ situation.1140.name:0 "Basarili Istila"
+ situation.1140.desc:0 "Kurcalamamizin son kaniti, yildizin koronasinin icinde hizla eridi. Sensorlerimiz carpmanin hemen ardindan yandi, ancak bu, §Y[From.target.capital_star.GetName]§!.\n\n'yi basariyla istila ettigimizi dogrulamak icin yeterliydi. Butun bir gunes sistemini acimasiz, soguk bir olume mahkum etmis olabiliriz."
+ situation.1140.a:0 "Simdi bekliyoruz."
+
+ situation.1145.name:0 "Gunes Enerjisi Azaliyor"
+ situation.1145.desc.base:1 "[capital_star.GetName]'dan itibaren alisilmadik derecede aktif olmayan bir gunes dongusu yasiyoruz. Yildizimizin sicakliginin azalmasi nedeniyle gunes lekeleri esi benzeri gorulmemis sayilarda ortaya cikti ve bu da gunes isiniminda gozle gorulur bir azalmaya yol acti."
+ situation.1145.desc.regular:1 "$situation.1145.desc.base$\n\n[capital_scope.GetName] sakinleri, fisyonla calisan battaniye stoklamaya ve disariya cikmayi en aza indirmeye basladi. Insallah yakin zamanda sicak gunlere doneriz."
+ situation.1145.desc.gestalt:1 "$situation.1145.desc.base$\n\nIsitma butcemize daha fazla enerji ayirdik ve isiyi korumak icin tum dronlara birbirine daha yakin toplanmalari talimatini verdik. Buna katlanacagiz."
+ situation.1145.desc.wilderness: "$situation.1145.desc.base$\n\nBu rahatsizlik ortak icgudulerimizin ozune korku salsa da, yildizimizin daha once yol actigi hasari bilerek: dayanacagiz. Korunakli evlerimizi isitmak icin daha fazla enerji ayirdik ve ortakyasamlarimiz isinmak icin birbirlerine daha yakin olmayi ogrenecek."
+ situation.1145.a:0 "Isiticilarimizi calistiralim."
+
+ situation.1150.name:0 "Buyuk Soguk"
+ situation.1150.desc:1 "§Y[capital_star.GetName]§! icindeki fuzyon zinciri reaksiyonu, benzeri gorulmemis bir sure boyunca istikrarli bir gerileme surecinde. [capital_scope.GetName]'de radyasyonun azalmasi nedeniyle aktif ekolojik felaketler yasaniyor ve bu devam ederse bir buzul cagiyla karsi karsiya olabiliriz. Sistemdeki tum istasyonlar ve diger ikamet yerleri benzer sorunlardan muzdariptir. [owner.GetScientistPlural]'umuz anormal bir seyler oldugundan emin ve [capital_star.GetName]'yi arastirmak istiyor."
+ situation.1150.a:0 "Neler oldugunu anlayin!"
+
+ situation.1160.name:0 "Bulunan Parazitler"
+ situation.1160.desc:0 "§R[capital_star.GetName] minik Yildiz Yutuculari tarafindan istila edilmis durumda!§! Bu yeni dogan leviathanlarin yildizimiza nasil ulasmayi basardiklari hakkinda hicbir fikrimiz yok cunku herhangi bir FTL yetenegine sahip degiller. Bunlarin hepsini daha sonra ortaya cikarabiliriz. Simdilik sermayemiz donmadan once parazitleri durdurmanin bir yolunu bulmamiz gerekiyor."
+ situation.1160.a:0 "Peki, onlari oradan cikarin!"
+
+ situation.1170.name:1 "[Target.GetName] Sondu"
+ situation.1170.desc.base:1 "Baskent yildizimiz §Y[target.GetName]§! sondugu icin bugun [owner.GetName] icin berbat bir gundu. Milyonlarca insani tahliye etmis olmasina ragmen bu, darbeyi yalnizca biraz yumusatiyor. Baskentimiz yeni ve kalici bir buzul cagi nedeniyle sonsuza dek kaybedildi. [target.GetName]'nin kendisi de kuculerek kahverengi cuce yildiz haline geldi, bu da sistemde kalan yasamin kalici olarak azalacagi anlamina geliyor."
+ situation.1170.desc.notknows:0 "$situation.1170.desc.base$\nNe yazik ki, Yildiz Yutucularini sistemimize getiren bu garip olay bir sir olarak kalacak. Simdilik yeniden insa etmemiz gerekiyor."
+ situation.1170.desc.knows:0 "$situation.1170.desc.base$\nBu Yutucularin yildizimiza §Y[star_infesters.GetName]§! tarafindan bilerek tanitildigini biliyoruz - ve simdi aci cekecekler."
+ situation.1170.a:0 "Korkunc bir trajedi."
+ situation.1170.b:0 "[star_infesters.GetName] odeyecektir."
+
+ #Modifiers
+
+ ether_trophy:0 "$drakes_scale$"
+ ether_trophy_desc:0 "Bir §YEther Drake§!'in disleri bu dunya baskentinin en onemli parcasidir."
+ studying_decaying_fang:0 "Curuyen Disi Incelemek"
+ studying_decaying_fang_desc:0 "§YEther Drake'in§! disini atmosferimizin yakininda cururken incelemek, bize bu evrenden once var olan her sey hakkinda fikir verir."
+
+ all_seeing_shard:0 "Her Seyi Goren Parca"
+ all_seeing_shard_desc:0 "Makine ve ksenobiyolojinin kutsal olmayan birlesimi sayesinde, bu sistemdeki sensor dizileri normalde ulasabildigimizin cok otesine ulasabilir."
+ shard_trophy:0 "$eye_of_the_shard$"
+ shard_trophy_desc:0 "§YThe Shard§!'in dikkatli gozetimi altinda bu dunyadaki nufus daha cok calisiyor gibi gorunuyor."
+
+ dread_trophy:0 "$dreadnoughts_reactor$"
+ dread_trophy_desc:0 "§YOtomatik Savas Gemisi§!'den gelen bir reaktor bu dunyaya kismen guc sagliyor."
+ reactor_overdrive:0 "Reaktor Asiri Hizi"
+ reactor_overdrive_desc:0 "§YOtomatik Savas Gemisinin§! reaktorunden gelen gecici bir nimet, bu dunyadaki her isin calistirilmasina yardimci oluyor."
+
+ tiyanki_trophy:0 "$matriarchs_flagella$"
+ tiyanki_trophy_desc:0 "Baslangicta hareketsiz olan §YTiyanki Matriarch§!'in Flagella'si, bu dunyadaki sakinlerin kopyalarini olusturmaya basladi."
+ burnt_tiyanki_trophy:0 "Yanmis $matriarchs_flagella$"
+ burnt_tiyanki_trophy_desc:0 "§YTiyanki Matriarch'in Flagella§! daglanmis kalintilari bu dunyanin baskentini susluyor."
+
+ sky_dragon_trophy:0 "$sky_dragons_plume$"
+ sky_dragon_trophy_desc:1 "§YSky Dragon'un§! yercekimine meydan okuyan ozellikleri bize dunyada daha fazla yasanabilir alan sagliyor ve bize bu fenomene iliskin bilimsel bilgiler veriyor."
+
+ scavenger_trophy:0 "$scavenger_bots_compactor$"
+ scavenger_trophy_desc:0 "§YScavenger Bot'un§! kompaktoru metalurjik sureclerimizi optimize etmemize yardimci oluyor."
+
+ wraith_trophy:0 "$wraiths_energy_disperser$"
+ wraith_trophy_desc:0 "Disperser Sack'in titresimli isiklari cok hos ve rahatlaticidir."
+ infused_atmosphere:0 "Wraith'in Etkiledigi Atmosfer"
+ infused_atmosphere_desc:0 "Bu atmosfer, Spectral Wraith'in dogal enerjisiyle asilanmistir ve bu da yorunge bombardimanini daha az etkili hale getirmektedir."
+
+ horror_study_trophy:0 "$horrific_inverse_mass$"
+ horror_study_trophy_desc:0 "Baska bir boyuttan gelen bir varligin kalintilari, onun bu dunyadaki varligi, seylerin dogal duzenine bir hakaret gibi gorunuyor."
+ horror_deify_trophy:0 "$horrific_inverse_mass$"
+ horror_deify_trophy_desc:0 "$horror_study_trophy_desc$"
+ horror_study_trophy2:0 "Istikrari bozuldu $horrific_inverse_mass$"
+ horror_study_trophy2_desc:0 "Ters kutle boyutumuza zayif tepki veriyor ve aktif olarak dunyamizi parcalamaya calisiyor gibi gorunuyor."
+ horror_deify_trophy2:0 "$horror_study_trophy2$"
+ horror_deify_trophy2_desc:0 "$horror_study_trophy2_desc$"
+ horror_too_late:0 "§RCOK GEC§!"
+ horror_too_late_desc:0 "Cok uzun sure bekledik. Bu dunyanin kaderi artik bizim kararimiz degil."
+ horror_stabilized:0 "$horrific_inverse_mass$ Stabilize edildi"
+ horror_stabilized_desc:0 "[Root.GetName] uzerinde bir mucize meydana geldi: her seye ragmen §YTers Kutle§! sabitlendi ve artik herhangi bir tehlike olmadan incelenebilir."
+
+ fortress_trophy:0 "$fortress_hull_plates$"
+ fortress_trophy_desc:0 "Bu [This.GetPlanetHabitat], cogu zaman sakinlerinin ihtiyac duydugu her seye gore kendini yeniden duzenleyebilen Esrarengiz Kale'den bir Odaya ev sahipligi yapiyor."
+
+ voidspawn_contaminant:0 "Hiclik Hasere Kirleticisi"
+ voidspawn_contaminant_desc:0 "Bu dunya $voidspawns_chitin$ tarafindan lekelendi ve artik temizlenmesi gerekiyor."
+ voidspawn_trophy:0 "Temizlenmis $voidspawns_chitin$"
+ voidspawn_trophy_desc:0 "Hiclik'in temizlenmis Zehir Bezi bu dunyayi susluyor. Ilk sizinti nedeniyle goruntulenmesi durdurulduktan sonra artik herkes tarafindan gorulebiliyor."
+
+ stellar_devourer_trophy:0 "$devourers_plasma$"
+ stellar_devourer_trophy_desc:0 "Galaksideki Stellar Devourer Yumurtalarinin son koleksiyonu."
+ stellar_devourer_operation_trophy:0 "§HOperasyonu yurutmemize izin verir §Y$operation_consume_star$§!.§!"
+
+ low_stellar_output_1:0 "Dusuk Gunes Enerjisi Cikisi"
+ low_stellar_output_1_desc:0 "Bu dunya, yildizlarindan anormal derecede dusuk gunes enerjisi cikisi yasiyor ve bu da yasami oldukca rahatsiz ediyor."
+ low_stellar_output_2:0 "$low_stellar_output_1$"
+ low_stellar_output_2_desc:0 "Bu dunya, yildizindan buyuk olcude daha dusuk gunes enerjisi cikisi yasiyor."
+ low_stellar_output_3:0 "$low_stellar_output_1$"
+ low_stellar_output_3_desc:0 "Bu dunya, Yildiz Yutucularinin istilasi nedeniyle yildizindan tehlikeli derecede dusuk gunes enerjisi cikisi yasiyor."
+
+ #Projects
+
+ STELLARITE_INFESTED_STAR_PROJECT:0 "Yildiz Yutucu Istilasina Care Bulun"
+ STELLARITE_INFESTED_STAR_PROJECT_DESC:0 "§Y[This.GetName]§! Yildiz Yiyenlerin istilasina ugradi. Nereden geldiklerinden emin degiliz, ancak bir an once ortadan kaldirilmalari gerekiyor, aksi takdirde sistemdeki tum yasam sona erebilir."
+
+ #Scripted Loc
+ xenophobe_parade:0 "[Root.GetLeviathanTargetName]'nin tasfiyesi"
+ xenophile_biological_parade:0 "[Root.GetLeviathanTargetName] icin Bir Agit"
+ xenophile_mechanical_parade:0 "[Root.GetLeviathanTargetName]'nin Talihsiz Hareketsizlestirilmesi"
+ materialist_biological_parade_science:0 "[Root.GetLeviathanTargetName] Diseksiyonu"
+ materialist_biological_parade_trophy:0 "[Root.GetTrophyName]'nin Gorkemli Edinimi"
+ materialist_mechanical_parade:0 "[Root.GetLeviathanTargetName]'yi asmak"
+ spiritualist_biological_parade_reject:0 "[Root.GetLeviathanTargetName] Anatemasinin Ortadan Kaldirilmasi"
+ spiritualist_biological_parade_accept:0 "[Root.GetLeviathanTargetName] Karari"
+ spiritualist_mechanical_parade:0 "Ruhsuzlarin Yok Edilmesi [Root.GetLeviathanTargetName]"
+ authoritarian_parade:0 "[Root.GetLeviathanTargetName] Uzerinde Hakimiyet Iddia Edildi"
+ egalitarian_biological_parade:0 "[Root.GetLeviathanTargetName] Tehdidi Kaldirildi"
+ egalitarian_mechanical_parade:0 "[Root.GetLeviathanTargetName] Tehdidi Dagitildi"
+ militarist_parade:0 "[Owner.GetAdj] [Root.GetLeviathanTargetName] karsisinda zafer"
+ pacifist_biological_parade:0 "[Root.GetLeviathanTargetName]'in uzucu yikimi"
+ pacifist_mechanical_parade:0 "[Owner.GetAdj]'nin guvenligi [Root.GetLeviathanTargetName]'den Guvenli"
+ hive_biological_parade:0 "Tek Fikirliligin Ortadan Kaldirilmasi [Root.GetLeviathanTargetName]"
+ hive_mechanical_parade:0 "[Root.GetLeviathanTargetName] Yapisinin Yikimi"
+ machine_biological_parade:0 "[Root.GetLeviathanTargetName] Unitesinin Pasifiklestirilmesi"
+ machine_mechanical_parade:0 "[Root.GetLeviathanTargetName] Dusuk Yapinin Onayi"
+
+ drakes_scale:0 "Drake'in Disi"
+ eye_of_the_shard:0 "Parcanin Gozu"
+ matriarchs_flagella:0 "Anne reisinin Flagella'si"
+ voidspawns_chitin:0 "Hiclik Haserelerinin Zehir Bezi"
+ wraiths_energy_disperser:0 "Wraith'in Dagitici Torbasi"
+ devourers_plasma:0 "Devourer'in Yumurta Kesesi"
+ horrific_inverse_mass:0 "Korkunc Ters Kutle"
+ dreadnoughts_reactor:0 "Korkusuz Reaktoru"
+ fortress_hull_plates:0 "Kale Odasi"
+ scavenger_bots_compactor:0 "Scavenger Bot'un Sikistiricisi"
+ sky_dragons_plume:0 "Gokyuzu Ejderhasinin Tuyu"
+
+ scripted_SHARD:0 "Parca"
+ scripted_SKY_DRAGON:0 "Gokyuzu Ejderhasi"
+ scripted_WORM:0 "Solucan"
+ scripted_ELDER_ONE:0 "Yasli Bir"
+
+ habitat_lowercase:0 "yasam alani"
+ ringworld_lowercase:0 "halka dunyasi"
+ ringworld_uppercase: "Cevre dunyasi"
+ planetmoon:0 "[This.GetPlanetMoon]"
+
+ sensor_operatior:0 "sensor operatorleri"
+ sensory_drones:0 "duyusal dronlar"
+ sensory_symbionts: "duyusal ortakyasarlar"
+ observation_subroutines:0 "gozlem altprogramlari"
+
+ parade:0 "gecit toreni"
+ study:0 "calisma"
+
+ water_upper_case:0 "Su"
+ water_lower_case:0 "su"
+ coolant_upper_case:0 "Sogutma sivisi"
+ coolant_lower_case:0 "sogutucu"
+
+#Decisions
+
+ incinerate_the_flagella:0 "Flagella'yi yak"
+ incinerate_the_flagella_desc:0 "Titresen grotesk kamcinin gitmesi gerekiyor."
+
+#Operations
+
+ operation_consume_star:0 "Yildiz Tuket"
+ operation_consume_star_desc:0 "Imparatorlugumuzdaki $devourers_plasma$ ile, kucuk bir Yildiz Yutucu surusune erisimimiz var. Sadece hangi yildizi tuketecegimize karar vermemiz gerekiyor."
+ operation_consume_star_on_success:1 "$IF_SUCCESSFUL|E$\nInfest [target.GetName] yildiz yutuculariyla birlikte yildizin yavas yavas tuketilmesine neden olacak sermaye yildizi."
+ operation_consume_star_black_hole:0 "Hedef imparatorlugun baskenti bir kara deligin yorungesinde donuyor ve Yildiz Yutucularimiza yiyecek hicbir sey kalmiyor."
+ operation_consume_star_no_dysonsphere:0 "Bir Dyson Kuresi icinde muhurlenmis oldugundan yildiza ulasamiyoruz."
+ operation_consume_star_already_know:0 "Bu imparatorluk, Yildiz Yutucularimiza nasil karsi koyacagini buldu."
+ operation_consume_star_already_infested:0 "Bu imparatorlugun baskenti yildizi zaten Yildiz Yiyenler tarafindan istila edilmis durumda."
+
+ #Casus Belli
+
+ casus_belli_cb_revenge_for_eaten_star:1 "Yildizimizi Yedik"
+ war_goal_wg_revenge_for_eaten_star:0 "$casus_belli_cb_revenge_for_eaten_star$"
+ war_goal_wg_revenge_for_eaten_star_desc:0 "Savas, yildizimizi yiyen dusmani tamamen fethetmek icin yapilir."
+ casus_belli_cb_end_threat_revenge_for_eaten_star:0 "Yildizlarini yediler"
+ war_goal_wg_end_threat_revenge_for_eaten_star:0 "$casus_belli_cb_end_threat_revenge_for_eaten_star$"
+ war_goal_wg_end_threat_revenge_for_eaten_star_desc:0 "Savas, yildizini yedigimiz dusmani tamamen ele gecirmek icin yapilir."
+
+
+ ### The Kaleidoscope
+ ### By Giada Zavarise
+
+ ## Situation
+ situation_kaleidoscope: "Kaleydoskop"
+ situation_kaleidoscope_type: "Kaleydoskop"
+ situation_kaleidoscope_desc: "Renkli bir enerji paraziti elektrik sebekemize bulasiyor, enerji kaynaklarimizla ziyafet cekiyor. Bunu hos gorebiliriz veya bu sorunu baska bir imparatorluga aktarmak icin §YCasusluk Operasyonu§! kullanabiliriz.\n\n[GetKaleidoscopeMood]."
+ situation_kaleidoscope_monthly_change_tooltip: "§HKaleydoskop§!'i ac birakmak onun §Yruh halini§! dusurecek ve olumsuz olay olasiligini artiracaktir. Onu beslemek onu artiracak, sakin ve sakin tutacaktir."
+
+ situation_unknown_outcome_kaleidoscope: "Kaleydoskopun §Ymood§! durumu nihai sonucu belirleyecektir."
+
+ approach_no_food: "Onu beslemeyin"
+ approach_no_food_tooltip: "§Yruh halini§! dusurur. Ac kalmis bir Kaleydoskop saldiracak ve basimiza bela acacak."
+ approach_little_food: "Onu besle"
+ approach_little_food_tooltip: "§Yruh halini§! iyilestirir. Doymus bir Kaleydoskop hos isiklar uretecek ve cok az sorun yaratacaktir."
+ approach_a_lot_of_food: "Asiri besle"
+ approach_a_lot_of_food_tooltip: "§Ymood§!'yi buyuk olcude iyilestirir. Asiri doldurulmus bir Kaleydoskop bize sorun cikarmaz ama bize pahaliya mal olur."
+ kaleidoscope_progress: "Asiri yukleme"
+
+ # Strings for GetKaleidoscopeMood trigger loc script
+ kaleidoscope_mood_angry: "Kaleydoskop §Pkizgin§! ve her an saldirmaya hazir."
+ kaleidoscope_mood_neutral: "Kaleydoskop §Sserene§!'dir. Yiyecek aldigi surece yaramazlik yapmamali."
+ kaleidoscope_mood_happy: "Kaleydoskop §Bneseli§!. Renkleri de ruh hali kadar muhtesem."
+
+ ## Modifiers
+ global_power_outrage: "Kuresel Elektrik Kesintisi"
+ phantom_load: "Hayalet Yuk" # Note for translators: it's a real term used for when devices in standby still consume a little energy https://en.wikipedia.org/wiki/Standby_power
+ phantom_load_desc: "Bir sey ya da birisi elektrik sebekemizi tuketiyor."
+
+ kaleidoscope_unnerving_patterns: "Sinir bozucu Desenler"
+ kaleidoscope_ominous_patterns: "Ugursuz Desenler"
+ kaleidoscope_pilfering_patterns: "Unutulmaz Desenler"
+ kaleidoscope_soothing_patterns: "Rahatlatici Desenler"
+ kaleidoscope_dazzling_patterns: "Goz Kamastiran Desenler"
+
+ mod_trade_routes_energy_produces_mult: "Ticaretten Gelen Enerji"
+
+ ## Relic
+ r_vacuum_flower: "Vakum Cicegi"
+ r_vacuum_flower_desc: "Kaleydoskop'un cicegi, isik dalgalarini manipule etme, absorbe etme ve yansitma yetenegine sahip, surekli degisen tac yapraklarindan olusan kirilgan bir cicektir."
+ relic_vacuum_flower_active: "Sermaye sisteminizin §YYildiz Sinifi§! degerine bagli olarak 10 yil boyunca farkli bir kaynak uretim bonusu verir."
+
+ concept_vacuum_flower_star_effects: "Yildiz Efektleri"
+ concept_vacuum_flower_star_effects_desc: "Verilen bonus, sermaye sisteminizin yildiz sinifina baglidir:\n\n- §YSinif B§!: §G+75§! £alloys£ Alasimlar\n- §YSinif A§!: §G+150§! £consumer_goods£ Tuketim Mallari\n- §YSinif F§!: §G+300§! £food£ Gida\n- §YSinif G§!: §G+300§! £energy£ Enerji\n- §YSinif K§!: §G+300§! £minerals£ Mineraller\n- §YSinif M§!: §G+30§! £rare_crystals£ Nadir Kristaller\n- §YKizil Dev§!: §G+15§! £sr_living_metal£ Yasayan Metal\n- §YKahverengi Cuce§!: §G+30§! £volatile_motes£ Ucucu Parcaciklar\n- §YPulsar§!: §G+15§! £sr_zro£ Zro\n- §YKara Delik§!: §G+15§! £sr_dark_matter£ Karanlik Madde\n- §YNotron Yildizi§!: §G+15§! £nanites£ Nanitler\n- §YViridescent Lightbringer§!: §G+30§! £exotic_gases£ Egzotik Gazlar\n- §YAntik Yarik§!: §G+15§! £astral_threads£ Astral Iplikler\n\nIkili ve uclu sistemler, bilesen yildiz turlerinin birlesik etkilerini saglar."
+
+ relic_vacuum_flower_B: "Cicek Acan Yildiz (B Sinifi)"
+ relic_vacuum_flower_A: "Cicek Acan Yildiz (A Sinifi)"
+ relic_vacuum_flower_F: "Cicek Acan Yildiz (F Sinifi)"
+ relic_vacuum_flower_G: "Cicek Acan Yildiz (G Sinifi)"
+ relic_vacuum_flower_K: "Cicek Acan Yildiz (K Sinifi)"
+ relic_vacuum_flower_M: "Cicek Acan Yildiz (M Sinifi)"
+ relic_vacuum_flower_M_giant: "Cicek Acan Yildiz (M Sinifi Kirmizi Dev)"
+ relic_vacuum_flower_T_dwarf: "Cicek Acan Yildiz (T Sinifi Kahverengi Cuce)"
+ relic_vacuum_flower_pulsar: "Cicek Acan Yildiz (Pulsar)"
+ relic_vacuum_flower_black_hole: "Cicek Acan Yildiz (Kara Delik)"
+ relic_vacuum_flower_neutron: "Cicek Acan Yildiz (Notron Yildizi)"
+ relic_vacuum_flower_lightbringer: "Cicek Acan Yildiz (Viridescent Isik Getiren)"
+ relic_vacuum_flower_rift_star: "Cicek Acan Yildiz (Antik Yarik)"
+ relic_vacuum_flower_crisis_star: "Cicek Acan Yildiz (Kriz Yildizi)"
+ relic_vacuum_flower_crisis_empire_star: "$relic_vacuum_flower_crisis_star$"
+
+ dyson_sphere_disco: "Harika Kure"
+ dyson_sphere_disco_DESC: "Enerji uretmez. Sadece guzellik."
+ dyson_sphere_disco_restored: "$dyson_sphere_disco$"
+ dyson_sphere_disco_restored_DESC: "$dyson_sphere_disco_desc$"
+
+
+ ## Intro
+ # The Kaleidoscope appears on your capital
+ situation.2003.name: "Renk Alanin Disinda"
+ situation.2003.desc: "Halkimizin yorungeden gordugu sey §H[capital_scope.GetName]§!'nin kapandigi, sehirdeki tum isik kaynaklarinin bir anda sonduguydu. §H[capital_scope.GetName]§!'deki insanlarin yasadiklari cok daha kotuydu: Araclar kapandi, fabrikalar durma noktasina geldi, hastane ekipmanlari cansiz ve hareketsiz kaldi. Dunya capinda, aciklanamaz oldugu kadar ani bir elektrik kesintisi.\n\nSessizlik ve golgeler dunyamizi perdelerken, gokyuzunde tuhaf isik desenleri acildi ve sermaye sistemimizi surekli degisen bir sisle sardi. Bu iki olay suphesiz birbiriyle baglantilidir, ancak bizim [root.GetTechnicianPlural]'imiz hala tam anlamiyla karanliktadir."
+ situation.2003.a: "Guc sebekemizi eski haline getirin."
+
+ # Notify other countries about the Kaleidoscope
+ situation.2004.name: "$situation.2003.name$"
+ # first time
+ situation.2004.desc: "Sensorlerimiz §H[kaleidoscope_system.GetName]§! sistemindeki surekli degisen isik desenlerinin gorunumunu rapor ediyor. Olayin dogasi belirsizdir."
+ # moved again
+ situation.2004.desc.again: "Daha once gozlemledigimiz surekli degisen goruntu §H[kaleidoscope_system.GetName]§! sistemine gecti."
+
+ # Project - mid-event
+ situation.2005.name: "Karartma"
+ situation.2005.desc: "Elektrik sebekemizde hicbir kusur bulamiyoruz. Jeneratorlerimiz enerji uretiyor ama bir sey onu emiyor. Bu, geometrik dogasi akilli bir tasarima ihanet eden, goklerimizde tanik olunan isik desenlerinin bir sonucu olabilir.\n\nBu sey - bu yasayan §YKaleydoskop§! - kotu niyetli bir varlik mi, yoksa sadece akilsiz bir sis mi? Cevap belirsiz."
+ situation.2005.a: "Onu guc sebekemizden ayirmaya calisin."
+
+ # Project - end (first time)
+ situation.2010.name: "Siyah Baslangic" # Translators note: https://en.wikipedia.org/wiki/Black_start
+ situation.2010.desc: "[owner.GetTechnicianPlural] ve [owner.GetScientistPlural]'mizin koordineli cabalari sayesinde enerji paraziti elektrik sebekemizden kesildi. En uzun gecemiz sona erdi ama §YKaleydoskop§! hâlâ enerjiye ac bir sekilde uzerimizde parliyor.\n\nOnunla iletisim kurmamizin hicbir yolu yok ve geleneksel silahlar bu tur bir varlik uzerinde ise yaramaz. Geriye kalan seceneklerimiz onu tatmin edecek kadar beslemek ya da ac birakmaya calismak. Ajanlarimiz ayrica onu baska bir imparatorluga cekmek icin bir §YCasusluk Operasyonu§! organize etmeyi onerdiler. Birakin bu isle baskasi ilgilensin."
+ situation.2010.desc.again: "Halkimizin yorungeden gordugu sey tanidik bir modelin tekrariydi: §H[capital_scope.GetName]§! uzerindeki tum guc kapaniyor, parildayan isiklar gokyuzunde dans ederken baskentimiz dunya capinda bir elektrik kesintisine maruz kaliyor.\n§YKaleydoskop§! geri dondu! Bir zamanlar baskalarina yutturdugumuz enerji paraziti bize geri gonderildi.\n\nUzmanlarimiza gore, §Y$building_planetary_shield_generator$§! yatirimi yapmak sermayemizin tekrar hedef alinmasini onleyecek, ancak artik cok gec: enerji paraziti kalici olacak."
+ situation.2010.a: "Dogal olmayan canavarin sistemimizde yeri yok!"
+ situation.2010.b: "Bu harika yaratikla arkadas olmaliyiz!"
+ situation.2010.c: "Enerji mi istiyor? Birakin bogulsun."
+ situation.2010.tooltip: "Casusluk Operasyonunun Kilidini Acar §Y$operation_kaleidoscope$§!"
+
+ # Project - end (subsequent times)
+ situation.2011.name: "$situation.2010.name$"
+ situation.2011.desc: "Kanitlanmis ve test edilmis prosedurlerimizi izleyerek Kaleydoskopu §H[root.GetName]§!'nin enerji sebekesinden ayirarak baskentimize yeniden guc kazandirdik."
+
+ ## Espionage Operation
+ # Operation - phase 1
+ situation.2020.name: "Enerji Sebekesine Sizmak"
+ situation.2020.desc: "Operatorlerimiz teknisyen kiligina girerek §H[target.GetName]§!'nin enerji bolgelerine basariyla sizdilar. Bir sonraki gorevleri, enerji parazitini gezegene cekmek icin bir gudumlu isaret yerlestirmektir."
+
+ # Operation - phase 2
+ situation.2021.name: "Acik Gokyuzu"
+ situation.2021.desc: "Gokyuzumuzdeki isiklar sondu ve ilk once istihbarat gorevlilerimizin daha sonra onayladigi seyi duyurdular: operatorlerimiz enerji isaretini etkinlestirerek §YKaleydoskop§!'yi uzaklastirdilar!\n\nBirakin §H[target.GetName]§! simdi bununla ilgilensin."
+
+ situation.2025.name: "Sorunu Bosaltmak"
+ situation.2025.desc: "Casusluk raporlarimiza gore §H[kaleidoscope_new_owner.GetName]§! su anda enerji sikintisi cekiyor. Onlara hediye ettigimiz §YKaleydoskop§! ekonomik sikintilarinin ana nedeni gibi gorunuyor."
+
+ ## Random events
+ # Negative 1 - infests another planet
+ situation.2030.name: "Kucuk Istila"
+ situation.2030.desc: "Acliktan olmek uzere olan bir Kaleydoskop mecazi dislerini §H[event_target:infested_planet.GetName]§!'nin enerji agina batirdi. Koloni genelinde meydana gelen elektrik kesintisi dramatikti ancak onceki saldirilardan farkli degildi. Bununla nasil basa cikacagimizi biliyoruz."
+
+ # Negative 2 - eats energy building
+ situation.2031.name: "Elektrosok"
+ situation.2031.desc: "Acgozlu bir Kaleydoskop kendisini §H[target.GetName]§! uzerindeki §YEnergy Nexus§!'e zorla baglamaya calisiyor. Bu, varligin benzersiz yeteneklerini incelemek icin dikkate deger bir firsat sunuyor, ancak bunun sonucunda binanin ciddi sekilde hasar gormesini bekliyoruz."
+ situation.2031.a: "Enerjimizi tuketsin. Bilim icin!"
+ situation.2031.b: "Enerjinin bir kismini geri cal."
+
+ # Negative 3 - unnerving patterns (- pop happiness)
+ situation.2032.name: "Sinir bozucu Desenler"
+ situation.2032.desc: "Kaleydoskop gergin bir sekilde titriyor, gokyuzumuzu sarsici, duzensiz isik desenleriyle dolduruyor. Halkimiz bu manzarayi sinir bozucu bulmadan edemiyor."
+
+ # Negative 4 - ominous patterns (spiritualists)
+ situation.2033.name: "Ugursuz Desenler"
+ situation.2033.desc: "Kaleydoskop acik bir yara gibi zonkluyor, gokyuzumuzu ugursuz, hastalikli desenlerle dolduruyor. Rahiplerimiz bunun kotu bir alamet olduguna inaniyor. Acligini gidermek ve halkimizin korkularini yatistirmak icin yaratiga biraz enerji feda etmek akillica olabilir."
+ situation.2033.a: "Kaleydoskopa Enerji sunun."
+ situation.2033.b: "Onun iradesine boyun egmeyecegiz."
+
+ # Negative 5 - slow ships
+ situation.2034.name: "Hirsizlik Modelleri"
+ situation.2034.desc: "Enerjiye ac Kaleydoskop, filomuzdan enerjiyi nasil cekecegini ogrendi. Guc kaybi minimum seviyede ancak gemilerimizin hizi uzerinde fark edilebilir bir etki yaratiyor."
+
+ # Positive 1 - soothing patterns (unity)
+ situation.2037.name: "Rahatlatici Desenler"
+ situation.2037.desc: "Mutlu bir Kaleydoskop, [owner.capital_scope.GetName]'nin gokyuzunu hos sekillerle dolduruyor; fraktaller, surekli degisen merak dalgalari halinde diger fraktallara donusuyor.\n\nGezegen duruyor. Hayran. Nefes alir."
+
+ # Positive 2 - dazzling patterns (science)
+ situation.2038.name: "Goz Kamastiran Desenler"
+ situation.2038.desc: "Kaleydoskopun degisen desenleri bir iletisim bicimi olabilir mi? Yoksa bunlar nefes almaya daha cok benzeyen otonom bir surec mi? [root.GetScientistPlural] bizim hala bir cevabimiz yok. Kaleydoskop bize paha bicilmez miktarda bilimsel veri sagliyor."
+
+ ## Endings
+ # Kaleidoscope explodes! - Good ending
+ situation.2041.name: "Cicek Acan Kaleydoskop"
+ situation.2041.desc: "Galaksinin en gorkemli isik gosterisini deneyimleme sansina sahip olduk: kaleydoskopik yapraklarin kendi iclerine katlanmasi; ciceklenme; patliyor! Ancak enstrumanlarimiz daha az muzaffer bir hikaye anlatiyor.\n\nEnerji o kadar gucle doldu ki, olen bir yildiz gibi kendi icine coktu. Sondalarimiz, yikimin ardindan cicek cicegine cok benzeyen kristal bir kume ortaya cikardi. On calismalara gore 'cicek', en zayif isik isininin yogunlugunu buyuterek bilinen birkac fizik yasasini ihlal edebiliyor. Bizim [root.owner.GetScientistPlural] hipotezimiz, cicegin daha buyuk bir yapinin yalnizca gorunen kismi oldugudur; isik isinlarinin sonsuz sekilde yansitildigi ve yeniden birlestirildigi cok boyutlu bir aynalar evi."
+
+ # Kaleidoscope explodes! - Good ending - Notifying other countries
+ situation.2042.name: "$situation.2041.name$"
+ situation.2042.desc: "Sensorler, §H[kaleidoscope_system.GetName]§! sistemindeki surekli degisen desenin yeni acildigini ve son bir renkli desen patlamasiyla kayboldugunu bildirdi. Oldukca muhtesem bir gosteri olsa gerek."
+
+ # Kaleidoscope explodes! - Bad ending
+ situation.2043.name: "Patlayan Kaleydoskop"
+ situation.2043.desc: "Kaleydoskop bir saniyeligine kendi icine katlandiginda cok narin kristal bir cicege benziyordu. Ancak bunu takip eden patlama hic de yumusak degildi: sistemi yakip tum elektronik cihazlarimizi asiri yukleyen, enerji sebekemizi kizartan korse edici bir patlama.\n\nOnarimlar zaten devam ediyor, ancak yeni bosalan gokyuzune alismamiz biraz zaman alacak."
+
+ # Kaleidoscope explodes! - Bad ending - Notifying other countries
+ situation.2044.name: "$situation.2043.name$"
+ situation.2044.desc: "Sensorler, §H[kaleidoscope_system.GetName]§! sistemindeki surekli degisen desenin az once patladigini ve sistemdeki her yapiya suphesiz zarar veren bir enerji sok dalgasi aciga cikardigini bildirdi."
+
+ # Kaleidoscope fades away - owner
+ situation.2040.name: "Acik Gokyuzu"
+ situation.2040.desc: "Son bir kirmizi, dalgali desen patlamasinin ardindan Kaleydoskop soldu, renkli dallari sis gibi dagildi.\n\nIsiklarinin altinda gecirilen bu kadar zamanin ardindan gokyuzumuz neredeyse bos gorunuyor."
+
+ # Kaleidoscope fades away - notifying other countries
+ situation.2045.name: "Acik Gokyuzu"
+ situation.2045.desc: "Sensorler, [kaleidoscope_system.GetName] sisteminde tespit ettigimiz surekli degisen desenin kayboldugunu bildirdi."
+
+ # Kaleidoscope could get a Dyson sphere?
+ situation.2048.name: "Sonsuz Aclik"
+ situation.2048.desc: "Kaleydoskop'un garip bir sekilde sevimli bir komsu oldugu kanitlandi, ancak onu tok tutmanin zor oldugu kanitlandi. Dyson Sphere onun sonsuz enerji susuzlugunu giderebilir mi?"
+ situation.2048.a: "Kaleydoskop icin bir Dyson Kuresini degistirin."
+ situation.2048.a.tooltip: "Yeni bir Dyson Sphere yukseltmesinin kilidini acin."
+ situation.2048.b: "Enerjiyi ayiramayiz."
+
+ # DiScO EnDiNg
+ situation.2049.name: "Harika Kure"
+ situation.2049.desc: "Kaleydoskop, sagladigimiz degistirilmis Dyson Kuresine tutundu, bir yildizin enerjisini tuketti ve renkli yapraklarini tum sistemi kapsayacak sekilde genisletti. Verilerimize gore, enerji varligi artik surekli, kontrollu bir asiri yuk halinde, surekli yeni tomurcuklar cikariyor ve olum ve yeniden dogus gibi sonsuz bir dongude patliyor.\n\nVarligin dusunme yetenegi olup olmadigini bilmiyoruz ama onun varliginin artik urettigi isik desenleri kadar hos oldugunu umuyoruz."
+
+
+ ## Projects and Operations
+ # Project (first time)
+ KALEIDOSCOPE_INFESTATION_FIRST: "Elektrik Kesintisi"
+ KALEIDOSCOPE_INFESTATION_FIRST_DESC: "Enerji sebekesindeki kuresel bir basarisizlik, baskentimizi tamamen karanliga surukledi. §H[root.GetName]§!'nin guc altyapisini yenilemeli ve neler oldugunu belirlemeliyiz."
+
+ # Project (following times)
+ KALEIDOSCOPE_INFESTATION: "Renk Tasma"
+ KALEIDOSCOPE_INFESTATION_DESC: "Kaleydoskop bir kez daha guc sebekemize tutundu, enerjimizi tuketti ve gezegeni karanliga surukledi.\n\nNeyse ki artik nasil tepki verecegimizi biliyoruz."
+
+ # Espionage Operation
+ operation_kaleidoscope: "Kaleydoskopu cezbet"
+ operation_kaleidoscope_desc: "Baska bir imparatorlugun enerji bolgelerine bir gudum isareti yerlestirerek, enerji varligini baska bir galaktik guce bulastirmasi icin gonderebiliriz."
+ operation_kaleidoscope_shielded_world: "Sermaye dunyalari §Y$building_planetary_shield_generator$§! tarafindan korunmaktadir."
+ operation_kaleidoscope_previous_owner: "Bu kadar cabuk guvenliklerini gecmemize izin vermeyecekler."
+ operation_kaleidoscope_on_success: "$IF_SUCCESSFUL|E$\nKaleydoskop [root.target.GetName]'e aktarilacak ve baskentleri etkilenecek."

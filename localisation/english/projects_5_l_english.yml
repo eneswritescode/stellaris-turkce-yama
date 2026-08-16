@@ -1,0 +1,16 @@
+﻿l_english:
+
+ LIMBO_2_PROJECT:0 "Araf: Ikinci Bir Sans"
+ LIMBO_2_PROJECT_DESC:0 "Soyu tukenmis antik uzayli turlerine, sinir taramalarini robotik bedenlere yukleyerek ikinci bir yasam sansi verebiliriz."
+
+ GHOST_SHIP_PROJECT:0 "'Hayalet Gemi'yi inceleyin"
+ GHOST_SHIP_PROJECT_DESC: "Terk edilmis bir bilim gemisi, $NAME_Hillos$ sisteminin yuzyillarca suren devriyesinde yakalanir. Bu yalniz yolculugun kalbinde ne yatiyor?"
+
+ GHOST_SHIP_PROJECT_02: "Cevap $NAME_Hillos_ship$'nin Bebegi"
+ GHOST_SHIP_PROJECT_02_DESC: "$NAME_Hillos$ sisteminde tespit edilen psiyonik gevezelik, 'hayalet gemi' $NAME_Hillos_ship$'de sikisip kalan yapay bilince ait gibi gorunuyor."
+
+ ANCIENT_MANUFACTORIUM_PROJECT:0 "Dokumhaneyi Guclendirin"
+ ANCIENT_MANUFACTORIUM_PROJECT_DESC:0 "Simdi, yaptigimiz tum hazirliklardan sonra, tum bu makineleri calisir duruma getirmenin, tesisi gezegensel enerji sebekesine baglamamizin zamani geldi!"
+
+ STRATOVENTS_PROJECT: "Stratosferik Menfezler Projesi"
+ STRATOVENTS_PROJECT_DESC: "§Y[planet.GetName]§! uzerindeki benzersiz stratosferik menfez olusumlarini ve bunlarin Uzay Faunasi acisindan onemini inceleyin."

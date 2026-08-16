@@ -1,0 +1,309 @@
+﻿l_english:
+
+ ### LEADER CLASSES
+ ADMIRAL_TEXTICON:0 "£admiral£"
+ COMMANDER_TEXTICON: "£commander£"
+ SCIENTIST_TEXTICON:0 "£scientist£"
+ GENERAL_TEXTICON:0 "£general£"
+ OFFICIAL_TEXTICON: "£official£"
+ GOVERNOR_TEXTICON:0 "£official£"
+ NOCLASS_TEXTICON:0 "£noclass£"
+
+ ### Veteran Classes
+ veteran_class:0 "Kidemli Sinifi"
+ general_subclass:2 "£general£ §v$veteran_class$§!"
+ commander_subclass: "£commander£ §v$veteran_class$§!"
+ governor_subclass:2 "£official£ §v$veteran_class$§!"
+ official_subclass: "£official£ §v$veteran_class$§!"
+ scientist_subclass:2 "£scientist£ §v$veteran_class$§!"
+ councilor_subclass_base:0 "[Root.GetClass]"
+
+ councilor_subclass_commander: "$commander_subclass$ (£council£)"
+ councilor_subclass_general:0 "$general_subclass$ (£council£)"
+ councilor_subclass_governor:0 "$governor_subclass$ (£council£)"
+ councilor_subclass_official: "$official_subclass$ (£council£)"
+ councilor_subclass_scientist:0 "$scientist_subclass$ (£council£)"
+ councilor_subclass:2 "[Root.GetClassTexticon] §v$veteran_class$§! (£council£)"
+
+ admiral_subclass_tt: "§GKidemli Sinifi filolara komuta etmeye odaklandi§!"
+ general_subclass_tt: "§GKidemli Sinifi ordulara komuta etmeye odaklandi§!"
+ delegate_subclass_tt: "§GVeteran Class, Federasyonlardaki temsilimize ve [GetGalCommunityOrGalImperium]§!'ye odaklandi"
+ explorer_subclass_tt:0 "§GKidemli Sinifi kesif ve arastirmaya odaklandi§!"
+ scholar_subclass_tt: "§GKidemli Sinifi anormallikleri arastirmaya ve sahalari kazmaya odaklandi§!"
+ governor_subclass_tt: "§GKidemli Sinifi Vali Ozelliklerine odaklandi§!"
+ councilor_subclass_tt:0 "§GKidemli Sinifi Konsey Uyesi Ozelliklerine odaklandi§!"
+
+ ## Commander
+ subclass_commander_admiral: "Amiral"
+ subclass_commander_admiral_desc: "Kararli bir Amiralin metanetli varligi, dusmanla catismaya giren murettebatin sinirlerini sertlestirir."
+ subclass_commander_admiral_hive: "$subclass_commander_admiral$"
+ subclass_commander_admiral_hive_desc: "Ozel bir Amiralin varligi, dusmanla catisirken filonun bir arada kalmasini saglar."
+ subclass_commander_admiral_machine: "$subclass_commander_admiral$"
+ subclass_commander_admiral_machine_desc: "Ozel bir Amiral biriminin varligi, dusmanla catisirken filonun senkronize kalmasini saglar."
+ commander_admiral_subclass: "§GKidemli Sinifi filolara ve deniz savaslarina odaklandi§!"
+
+ subclass_commander_general: "Genel"
+ subclass_commander_general_desc: "Bir Generalin varligi, gezegen istilalarinin daha iyi koordinasyonuna olanak tanir."
+ subclass_commander_general_hive: "$subclass_commander_general$"
+ subclass_commander_general_hive_desc: "$subclass_commander_general_desc$"
+ subclass_commander_general_machine: "$subclass_commander_general$"
+ subclass_commander_general_machine_desc: "$subclass_commander_general_desc$"
+ commander_general_subclass: "§GKidemli Sinifi yildiz uslerine saldirmaya, gezegen bombardimanina ve gezegen istilasina odaklandi§!"
+
+ subclass_commander_governor: "Komiser"
+ subclass_commander_governor_desc: "Komiserler, gucu kullanarak duzeni saglama, gezegenleri ve sektorleri askeri titizlikle ve guclu bir vizyonla yonetme konusunda uzmanlasmistir."
+ subclass_commander_governor_hive: "$subclass_commander_governor$"
+ subclass_commander_governor_hive_desc: "$subclass_commander_governor_desc$"
+ subclass_commander_governor_machine: "$subclass_commander_governor$"
+ subclass_commander_governor_machine_desc: "$subclass_commander_governor_desc$"
+
+ subclass_commander_councilor:0 "Stratejist"
+ subclass_commander_councilor_desc:0 "Stratejistler buyuk resme odaklanirlar. Muharebeyi onden yonetmek yerine ordudaki uyumu korumayi ve galaksiyi kapsayan savas planlari cizmeyi tercih ediyorlar."
+ subclass_commander_councilor_hive:0 "$subclass_commander_councilor$"
+ subclass_commander_councilor_hive_desc:0 "$subclass_commander_councilor_desc$"
+ subclass_commander_councilor_machine:0 "$subclass_commander_councilor$"
+ subclass_commander_councilor_machine_desc:0 "$subclass_commander_councilor_desc$"
+
+ ## Official
+ subclass_official_delegate: "Delege"
+ subclass_official_delegate_desc: "Imparatorlugumuzun kamuya acik yuzu olarak Delegeler, Federasyonlardaki ve Galaktik Topluluktaki cikarlarimizi temsil eder."
+ subclass_official_delegate_hive: "Delege"
+ subclass_official_delegate_hive_desc: "$subclass_official_delegate_desc$"
+ subclass_official_delegate_machine: "Delege"
+ subclass_official_delegate_machine_desc: "$subclass_official_delegate_desc$"
+
+ subclass_official_diplomacy_councilor: "Buyukelci"
+ subclass_official_diplomacy_councilor_desc: "Elciler diger imparatorluklarla iliskilerimizi hem aciktan hem de daha incelikli bir sekilde surduruyorlar. Diplomasi sanati ve casusluk sanatinin her ikisi de kendi etki alanina girer."
+ subclass_official_diplomacy_councilor_hive: "$subclass_official_diplomacy_councilor$"
+ subclass_official_diplomacy_councilor_hive_desc: "$subclass_official_diplomacy_councilor_desc$"
+ subclass_official_diplomacy_councilor_machine: "$subclass_official_diplomacy_councilor$"
+ subclass_official_diplomacy_councilor_machine_desc: "$subclass_official_diplomacy_councilor_desc$"
+
+ subclass_official_governor:0 "Sanayici"
+ subclass_official_governor_desc:1 "Uretim kotalarini koruma veya malzeme tedariki konusundaki bilgi ve beceriler bu lidere dogal olarak gelir."
+ subclass_official_governor_hive:0 "Uretim Gozetimi"
+ subclass_official_governor_hive_desc:2 "Bu [owner.GetIndividualName], uretim surecinde baskalarina rehberlik etmek icin secici olarak yetistirildi."
+ subclass_official_governor_machine:0 "Verimlilik Dongusu"
+ subclass_official_governor_machine_desc:1 "Bu unite verimsiz uretim modellerini izole edecek ve silebilecek donanima sahiptir."
+
+ subclass_official_economy_councilor:0 "Danisman"
+ subclass_official_economy_councilor_desc:1 "Imparatorlugumuzun butcesi, ekonomi teorisinde uzmanlasmis bir liderler sinifi olan Danismanlarimizin elindedir."
+ subclass_official_economy_councilor_hive:0 "$subclass_official_economy_councilor$"
+ subclass_official_economy_councilor_hive_desc:1 "$subclass_official_economy_councilor_desc$"
+ subclass_official_economy_councilor_machine:0 "$subclass_official_economy_councilor$"
+ subclass_official_economy_councilor_machine_desc:1 "$subclass_official_economy_councilor_desc$"
+
+ ## Scientist
+ subclass_scientist_explorer:0 "Kasif"
+ subclass_scientist_explorer_desc:1 "Bilinmeyen dunyalari kesfetmek, yeni turleri kataloglamak ve yeni uygarliklarla tanismak: Bu lider, bu tur ideallerin vucut bulmus halidir."
+ subclass_scientist_explorer_hive:0 "Kasif"
+ subclass_scientist_explorer_hive_desc:1 "Bilinmeyen dunyalari kesfetmek, yeni turleri kataloglamak ve yeni uygarliklarla karsilasmak: bu cesur [owner.GetIndividualName]'nin yol gosterici durtusu."
+ subclass_scientist_explorer_machine:0 "Kasif"
+ subclass_scientist_explorer_machine_desc:1 "Bilinmeyen dunyalari kesfetmek, yeni turleri kataloglamak ve yeni uygarliklarla karsilasmak: Bu cesur birimin yol gosterici programlamasi."
+
+ subclass_scientist_scholar: "Akademik"
+ subclass_scientist_scholar_desc: "Galaksi gizemlerle doludur ve Alimler bunlari cozmek icin vardir. Bu maceraci arastirmacilar kazi alanlari, uzaysal anomaliler ve diger gizemlerin arastirilmasinda uzmandirlar."
+ subclass_scientist_scholar_hive: "$subclass_scientist_scholar$"
+ subclass_scientist_scholar_hive_desc: "$subclass_scientist_scholar_desc$"
+ subclass_scientist_scholar_machine: "$subclass_scientist_scholar$"
+ subclass_scientist_scholar_machine_desc: "$subclass_scientist_scholar_desc$"
+
+ subclass_scientist_governor:0 "Analist"
+ subclass_scientist_governor_desc:0 "Bilimin on saflarinda yer almak, deneyler yapmak ve imparatorlugu daha iyi hale getirmek icin yeni teknolojiler arastirmak her kararli Analistin temel kaygisidir."
+ subclass_scientist_governor_hive:0 "Analist"
+ subclass_scientist_governor_hive_desc:2 "Bilimde on saflarda yer almak, deneyler yapmak ve [owner.GetGestaltEntityName]'yi iyilestirmek icin yeni teknolojiler arastirmak bir [owner.GetIndividualName] analistinin temel kaygilaridir."
+ subclass_scientist_governor_machine:0 "Analist"
+ subclass_scientist_governor_machine_desc:1 "Bilimde on siralarda yer almak, deneyler yapmak ve verimliligi artirmak icin yeni teknolojiler arastirmak, kararli herhangi bir analist biriminin temel kaygilaridir."
+
+ subclass_scientist_councilor: "Istatistikci"
+ subclass_scientist_councilor_desc: "Istatistikciler arastirma ekiplerinin ve projelerin yonetiminin arkasindaki itici guctur. Yeni teknolojilere odaklanan bu bireyler, durmaksizin bilginin pesinde kosarlar."
+ subclass_scientist_councilor_hive: "Istatistikci"
+ subclass_scientist_councilor_hive_desc: "Istatistikciler arastirma ekiplerinin ve projelerin yonetiminin arkasindaki ana itici guctur. Acimasizca bilginin pesinde kosarlar."
+ subclass_scientist_councilor_machine: "Istatistikci"
+ subclass_scientist_councilor_machine_desc: "$subclass_scientist_councilor_hive_desc$"
+
+
+ ### TRAITS
+
+ leader_trait_ignore_leader_cap_tt: "Lider Kapasitesine dahil degildir"
+
+ leader_trait_scout:0 "izci"
+ leader_trait_scout_desc:2 "Bu lider bir kesif uzmanidir ve en tehlikeli varliklari bile atlatabilecek teknik beceriye sahiptir."
+ leader_trait_scout_hive:0 "izci"
+ leader_trait_scout_hive_desc:1 "Bu [owner.GetIndividualName] kesif icin uzmanlasmistir ve uzun menzilli yildiz gemisi sensorlerinden en iyi sekilde yararlanmamizi saglar."
+ leader_trait_scout_machine:0 "izci"
+ leader_trait_scout_machine_desc:1 "Bu birim kesif icin uzmanlasmistir ve uzun menzilli yildiz gemisi sensorlerinden en iyi sekilde yararlanmamizi saglar."
+
+ leader_trait_restore_point:1 "Kacis Kapsulu"
+ leader_trait_restore_point_desc:1 "Bu acikca ihtiyatli lider, [Root.GetHisHer] gemisini, gemiye bir kacis modulunden komuta edecek sekilde degistirdi ve [Root.GetHimHer]'nin ilk tehlike isaretinde gemiyi terk etmesine izin verdi."
+ leader_trait_restore_point_effect: "Filo yok edildiginde lider asla olmez."
+
+ leader_trait_academia_recruiter:1 "Akademik Isveren"
+ leader_trait_academia_recruiter_desc:1 "Akademik kurumlarimizdaki personel alimi gorevlileri, askerlik hizmetinin erdemlerini en iyi ve en parlak zihinlerimize ovuyorlar. Savas alaninda kazanilan pratik deneyim sinifta ogretilemez ve muhendislik ve teknolojide ilerlemelere yol acmalidir."
+ leader_trait_academia_recruiter_effect:1 "Arastirmaci Islerinden Deniz Kapasitesi: §G+1§!"
+
+ leader_trait_selfcare_expert: "Vat'ta Yetistirilen Klon"
+ leader_trait_selfcare_expert_desc: "Ayni becerilere, kisilige ve tavirlara sahip, ficida yetistirilen bir klon, olumden sonra bu liderin yerini alacak."
+ leader_trait_selfcare_expert_machine: "Yedek Kopya"
+ leader_trait_selfcare_expert_machine_desc: "[Root.GetHeShe] calismayi biraktiktan sonra ayni becerilere, kisilige ve tavirlara sahip bir robotik kopya bu liderin yerini alacak."
+ leader_trait_selfcare_expert_hive: "[owner.GetIndividualNameCap] Klon"
+ leader_trait_selfcare_expert_hive_desc: "Ayni becerilere, kisilige ve tavirlara sahip, ficida yetismis bir [owner.GetIndividualName], olumden sonra bu liderin yerini alacak."
+ leader_trait_selfcare_expert_effect: "Olum uzerine: Liderin ayni becerilere, seviyeye ve mevcut yasin yarisina sahip bir kopyasini olusturun."
+
+ leader_trait_midas_touch:0 "Canli Hikaye Anlatici"
+ leader_trait_midas_touch_desc:1 "Cogu zaman dunya disindan olan bu lider, gercekten sasirtici, cok uzak yerlere taniklik etti. [Root.GetHisHer] istismarlari halka ilham vererek nadir kaynaklar ve anormal olaylar hakkinda degerli bilgiler saglar."
+ leader_trait_midas_touch_effect:4 "Herhangi bir Anomaliyi Arastirmak Hakkinda:\n$tt$Tum $scientist_plural_with_icon$ §G+300§! deneyim kazanir"
+
+ leader_trait_speed_chaser: "Hiz Takipcisi"
+ leader_trait_speed_chaser_desc: "Parlak yan, genc ol ve baskalarinin takip edecegi parlak bir iz birak."
+
+ leader_trait_destructive: "Yikici"
+ leader_trait_destructive_desc: "Bu lider, uzay aracinin ve makinelerin bakimini ihmal ediyor, bu da onlari calisir durumda tutmak icin sik sik onarim yapilmasina ve surekli bakim yapilmasina yol aciyor."
+
+ leader_trait_collective_wisdom:1 "Detay Odakli"
+ leader_trait_collective_wisdom_desc:2 "Yavas calisan ama inanilmaz miktarda arastirma ureten titiz bir akademisyen."
+ leader_trait_collective_wisdom_effect:2 "Arkeolojik Alanlari Kazi Sirasinda §G+$@trait_collective_wisdom_soc_amt|0$§! $mod_leader_scientists_society_research_produces_add$ Verilir"
+ leader_trait_collective_wisdom_ancrel_effect:1 "Arkeolojik Alanlari Kazi Sirasinda §G+$@trait_collective_wisdom_soc_amt|0$§! $mod_leader_scientists_society_research_produces_add$ ve §G+$@trait_collective_wisdom_ma_amt|0$§! £minor_artifacts£ $MINOR_ARTIFACTS$ Verilir"
+ leader_trait_collective_wisdom_2:0 "$leader_trait_collective_wisdom$ II"
+ leader_trait_collective_wisdom_2_desc:0 "$leader_trait_collective_wisdom_desc$"
+ leader_trait_collective_wisdom_2_effect:1 "+20 £society£ §Y$society_research$§! bir alani kazarken."
+
+ leader_trait_observant: "gozlemci"
+ leader_trait_observant_desc:2 "Kendi kendine uretilen guclu tarayicilar, bu liderin daha uzagi gormesine ve ilerideki yolculugu planlamasina olanak taniyor."
+ leader_trait_observant_hive: "gozlemci"
+ leader_trait_observant_hive_desc:2 "$leader_trait_observant_desc$"
+ leader_trait_observant_machine:0 "Derin Tarama"
+ leader_trait_observant_machine_desc:2 "$leader_trait_observant_desc$"
+
+ leader_trait_observant_2_hive:0 "$leader_trait_observant_hive$ II"
+ leader_trait_observant_2_hive_desc:0 "$leader_trait_observant_hive_desc$"
+ leader_trait_observant_2_machine:0 "$leader_trait_observant_machine$ II"
+ leader_trait_observant_2_machine_desc:0 "$leader_trait_observant_machine_desc$"
+
+ leader_trait_resolution_category_focus_favor_intro: "Bu Kategoride gecen bir Cozumu Desteklediginizde:\n$tt$"
+ leader_trait_resolution_category_focus_favor_outro: "Teklif Eden Imparatorluk ile 1 §YFavor§! kazanma sansi:"
+ leader_trait_resolution_category_focus_1_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$ §G+$@resolution_focus_amt_1|0$%§!"
+ leader_trait_resolution_category_focus_2_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$ §G+$@resolution_focus_amt_2|0$%§!"
+ leader_trait_resolution_category_focus_3_favor_tt: "$leader_trait_resolution_category_focus_favor_intro$$leader_trait_resolution_category_focus_favor_outro$ §G+$@resolution_focus_amt_3|0$%§!"
+
+ leader_trait_resolution_category_commerce_focus: "Odak Noktasi: Galaktik Ticaret"
+ leader_trait_resolution_category_commerce_focus_desc: "Bu delege Galaktik Ticaret ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_industry_focus: "Odak noktasi: Endustriyel Kalkinma"
+ leader_trait_resolution_category_industry_focus_desc: "Bu delege Endustriyel Kalkinma ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_politics_traditions_focus: "Odak Noktasi: Siyaset Gelenekleri"
+ leader_trait_resolution_category_politics_traditions_focus_desc: "Bu delege, Siyaset Gelenekleriyle ilgili tum konularla ozel olarak ilgilenmektedir."
+ leader_trait_resolution_category_politics_traditions_focus_tt: "$GALCOM_EFFECTS_TXT$$TABBED_NEW_LINE$- §YSiyaset Gelenekleri§! Kararlarina Iliskin Oylama Gucu:"
+ leader_trait_resolution_category_politics_traditions_focus_1_tt: "$leader_trait_resolution_category_politics_traditions_focus_tt$ §G+5%§!\n$leader_trait_resolution_category_focus_1_favor_tt$"
+ leader_trait_resolution_category_politics_traditions_focus_2_tt: "$leader_trait_resolution_category_politics_traditions_focus_tt$ §G+15%§!\n$leader_trait_resolution_category_focus_2_favor_tt$"
+ leader_trait_resolution_category_politics_traditions_focus_3_tt: "$leader_trait_resolution_category_politics_traditions_focus_tt$ §G+%25§!\n$leader_trait_resolution_category_focus_3_favor_tt$"
+
+ leader_trait_resolution_category_greatergood_focus: "Odak: Cogunlugun Iyiligi"
+ leader_trait_resolution_category_greatergood_focus_desc: "Bu delege, Buyuk Iyilik ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_galacticreforms_focus: "Odak noktasi: Galaktik Reformlar"
+ leader_trait_resolution_category_galacticreforms_focus_desc: "Bu delege Galaktik Reformlarla ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_ecology_focus: "Odak noktasi: Ekolojik Koruma"
+ leader_trait_resolution_category_ecology_focus_desc: "Bu delege Ekolojik Koruma ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_galacticstudies_focus: "Odak: Zincirsiz Bilgi"
+ leader_trait_resolution_category_galacticstudies_focus_desc: "Bu delege, Zincirsiz Bilgi ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_divinity_focus: "Odak noktasi: Yasamin Ilahiyati"
+ leader_trait_resolution_category_divinity_focus_desc: "Bu delege, Yasamin Kutsalligi ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_mutualdefense_focus: "Odak: Karsilikli Savunma"
+ leader_trait_resolution_category_mutualdefense_focus_desc: "Bu delege, Karsilikli Savunma ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_rulesofwar_focus: "Odak noktasi: Savas Kurallari"
+ leader_trait_resolution_category_rulesofwar_focus_desc: "Bu delege Savas Kurallari ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_defenseprivatization_focus: "Odak noktasi: Savunma Ozellestirmesi"
+ leader_trait_resolution_category_defenseprivatization_focus_desc: "Bu delege, Savunma Ozellestirmesi ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_intergalacticdirective_focus: "Odak noktasi: Galaksilerarasi Yonergeler"
+ leader_trait_resolution_category_intergalacticdirective_focus_desc: "Bu delege Galaksilerarasi Direktiflerle ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_bureaucraticsurveillance_focus: "Odak Noktasi: Burokratik Gozetim"
+ leader_trait_resolution_category_bureaucraticsurveillance_focus_desc: "Bu delege Burokratik Gozetim ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_pre_ftl_stances_focus: "Odak: FTL Oncesi Durus"
+ leader_trait_resolution_category_pre_ftl_stances_focus_desc: "Bu delege, FTL Oncesi Durus ile ilgili tum konularla ozel olarak ilgilenmektedir."
+
+ leader_trait_resolution_category_sanctions_focus: "Odak noktasi: Yaptirimlar"
+ leader_trait_resolution_category_sanctions_focus_desc:  "Bu delege Galaktik Yaptirimlarla ilgili tum konularla ozel olarak ilgilenmektedir."
+ leader_trait_resolution_category_sanctions_focus_tt: "$GALCOM_EFFECTS_TXT$$TABBED_NEW_LINE$- §YGalaktik Yaptirimlar§! Kararlarina Iliskin Oylama Gucu:"
+ leader_trait_resolution_category_sanctions_focus_1_tt: "$leader_trait_resolution_category_sanctions_focus_tt$ §G+%100§!\n$leader_trait_resolution_category_focus_1_favor_tt$"
+ leader_trait_resolution_category_sanctions_focus_2_tt: "$leader_trait_resolution_category_sanctions_focus_tt$ §G+%200§!\n$leader_trait_resolution_category_focus_2_favor_tt$"
+ leader_trait_resolution_category_sanctions_focus_3_tt: "$leader_trait_resolution_category_sanctions_focus_tt$ §G+%500§!\n$leader_trait_resolution_category_focus_3_favor_tt$"
+
+ leader_trait_supporting_voter: "Karsilikli Destek"
+ leader_trait_supporting_voter_desc: "Bu lider her zaman baskalarini basarilarindan dolayi tebrik etmeye heveslidir."
+ leader_trait_supporting_voter_tt: "£diplo_weight£ §Y[GetGalCommunityOrGalImperium]§! §EEffects§!:$TABBED_NEW_LINE$- Kabul edilen bir Karar icin destek, teklif eden imparatorluga 1 §YFavor§! ve 5 §YTrust§! hakki verir"
+
+ MESSAGE_SUPPORTING_VOTER: "Kazanilan Iyilik"
+ MESSAGE_FAVOR_SUPPORTING_VOTER_DESC: "$LEADER$ becerisi sayesinde $WHO|Y$ ile Begeni ve 5 Guven kazanmayi basardik."
+ MESSAGE_FAVOR_DELEGATE_FOCUS_DESC: "$LEADER$ becerisi sayesinde $WHO|Y$ ile bir Begeni kazanmayi basardik."
+
+ leader_trait_diplo_weight: "Yercekimi"
+ leader_trait_diplo_weight_desc: "Bu liderin davranislarinda saygi uyandiran bir seyler var. Bu delege konustugunda herkes dinlemeyi birakir."
+
+ leader_trait_federal_negotiator: "Dostluk"
+ leader_trait_federal_negotiator_desc: "Bu lider, Federasyonlarin birlestirici gucune yurekten inaniyor. [Root.GetHisHer] adanmislik hepimiz icin bir ilham kaynagidir."
+
+ leader_trait_federal_greeter: "Karsilayan"
+ leader_trait_federal_greeter_desc: "Bu delege yeni Federasyon uyelerini hemen selamliyor ve onlara kendilerini grubun bir parcasi gibi hissettirmeyi biliyor."
+
+ leader_trait_federal_sweet_talker: "Bariscil"
+ leader_trait_federal_sweet_talker_desc: "Inanclarimiz farkli olabilir ama ayni hedefi, ayni Federasyonu, ayni hayalleri paylasiyoruz. Catisma bizi yalnizca zayiflatir."
+
+ leader_trait_federal_joint_navy: "Ortak Tatbikat"
+ leader_trait_federal_joint_navy_desc: "Birlik guctur. Bazen bu guc icimizdedir. Bazen bu sadece daha buyuk bir filoya sahip olmak anlamina gelir."
+
+ leader_trait_ambassador_ear_to_the_ground: "Her seyi bilen"
+ leader_trait_ambassador_ear_to_the_ground_desc: "Bu liderin her yerde gozleri var. Arti [root.species.GetEarNamePlural]. Ve diger cesitli duyu organlari."
+ leader_trait_ambassador_ear_to_the_ground_machine: "$leader_trait_ambassador_ear_to_the_ground$"
+ leader_trait_ambassador_ear_to_the_ground_machine_desc: "Bu liderin her yerde kameralari var. Ustelik mikrofonlar. Ve diger cesitli duyusal cihazlar."
+
+ leader_trait_ambassador_whisper_networks: "Bosbogaz"
+ leader_trait_ambassador_whisper_networks_desc: "Dedikoduya merakliymis gibi davranan bu yetkili, yuksek mevkilerdeki gevsek agizli liderlerle temas kurma konusunda ustadir."
+
+ leader_trait_ambassador_bully: "Kindar"
+ leader_trait_ambassador_bully_desc: "Kin guclu bir motivasyon kaynagi olabilir. Bu lider, aci sikayetleri eylem cagrilarina donusturme sanatinda ustalasti."
+
+ leader_trait_ambassador_favor_maker: "Firsatci"
+ leader_trait_ambassador_favor_maker_desc: "Bu sinsi buyukelci, algilanan her hafifligi santaj malzemesine donusturmekte hizlidir."
+ leader_trait_ambassador_favor_maker_effect: "$EMPIRE_EFFECTS_TXT$$TABBED_NEW_LINE$- Elciler §YIliskileri Iyilestirme§! her ay §G0,25%§! alma sansina sahiptir §YFavor§!"
+ leader_trait_ambassador_favor_maker_2_effect: "$EMPIRE_EFFECTS_TXT$$TABBED_NEW_LINE$- Elciler §YIliskileri Iyilestirme§! her ay §G0,50%§! alma sansina sahiptir §YFavor§!"
+ leader_trait_ambassador_favor_maker_3_effect: "$EMPIRE_EFFECTS_TXT$$TABBED_NEW_LINE$- Elcilerin §YIliskileri Iyilestirme§! her ay bir §YFavor§! elde etme sansi §G1%§! var"
+
+ leader_trait_ambassador_pact_keeper: "Buyucu"
+ leader_trait_ambassador_pact_keeper_desc: "Zarif tavirlar, bu liderin diplomatik anlasmalar muzakere ederken uygun kosullar kazanmasina yardimci olur."
+
+ leader_trait_ambassador_commercial_pact_focus: "girisimci"
+ leader_trait_ambassador_commercial_pact_focus_desc: "Piyasa bir savas alani degil: bir partidir. Birlikte calisarak hepimiz kâr elde edebiliriz."
+
+ leader_trait_ambassador_research_pact_focus: "Arastirma Degisimi"
+ leader_trait_ambassador_research_pact_focus_desc: "Bilgiyi paylasmak. Bakis acilarini paylasmak. Arastirma paylasimi. Gelecegi birlikte insa ediyoruz."
+
+ leader_trait_ambassador_extra_envoys: "Cevre"
+ leader_trait_ambassador_extra_envoys_desc: "Bu lider, [root.GetHerselfHimself]'yi ozel egitimli asistanlarla cevrelemeyi seviyor."
+
+ leader_trait_explorer_cloaking_focus: "Gizli Arastirma"
+ leader_trait_explorer_cloaking_focus_desc: "Bazi kesiflerin gizli tutulmasi en iyisidir."
+ leader_trait_explorer_cloaking_focus_3_tt: "Maksimum $SHIP_SHIELD_REDUCTION_CLOAKING$: §Y50%§!"
+
+ leader_trait_academic_minor_artifacts_expert: "Antikaci"
+ leader_trait_academic_minor_artifacts_expert_desc: "Diger akademisyenlerin cop gordugu yerde, bu bilim adami hazine goruyor. Bu titiz lider, her bir hurdayi incelemeden asla bir arkeolojik alani terk etmez."
+ leader_trait_academic_minor_artifacts_expert_tt_intro:  "Bir Arkeoloji Alani kazisi sirasinda $r_minor_artifacts$ Yatagi bulma sansi:"
+ leader_trait_academic_minor_artifacts_expert_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$ §G+$@minor_artifacts_expert_amt_1|0$%§!"
+ leader_trait_academic_minor_artifacts_expert_2_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$ §G+$@minor_artifacts_expert_amt_2|0$%§!"
+ leader_trait_academic_minor_artifacts_expert_3_tt: "$leader_trait_academic_minor_artifacts_expert_tt_intro$ §G+$@minor_artifacts_expert_amt_3|0$%§!"
+
+ leader_trait_academic_dig_site_expert: "Ekskavator"
+ leader_trait_academic_dig_site_expert_desc: "Bu lider fiziksel emege yabanci degil ve saha calismasini ozellikle eglenceli buluyor."
+
+ leader_trait_academic_astral_rift_expert: "Yarik Gezgini"
+ leader_trait_academic_astral_rift_expert_desc: "Rift cagiriyor. Alim cagriya cevap verir."

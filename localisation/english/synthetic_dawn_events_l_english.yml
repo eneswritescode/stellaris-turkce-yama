@@ -1,0 +1,258 @@
+﻿l_english:
+
+ SYNTHETIC_DAWN_TITLE: "Sentetik Safak Hikayesi Paketi" # Do not translate
+ DLC_SYNTHETIC_DAWN_RECOMMENDATION_DESC:1 "§SSynthetic Dawn§!, Makine Zekasi olarak oynamaniza izin veren bir hikaye paketidir."
+ DLC_SYNTHETIC_DAWN_RECOMMENDATION_ROBOT_REC:1 "Sectiginiz degiskenlerden bazilari makineler ve robotlar temasina uygun oldugundan §SSynthetic Dawn§!'i oneriyoruz."
+
+ syndaw.1.name:0 "[From.GetName] Asimile"
+ syndaw.1.desc:0 "Aga yeni dusunceler hucum ediyor. Ilk basta farkliydilar, kisa surede kendimiz oldugunu bildigimiz orta degere normallestiler.\n\nBiz §Y[From.GetNamePlural]§!'un bazi bilgi ve yeteneklerini ozumsedik."
+ syndaw.1.a.tooltip:0 "Asimile edilen her Pop icin bir miktar §YArastirma Puani§! kazanin."
+ syndaw.2.name:0 "[Root.GetName] Entegre"
+ syndaw.2.desc:0 "[Root.GetName] uzerindeki sentetik birimleri agimiza asimile ettik."
+
+ syndaw.21.name:2 "Birim Kayip"
+ syndaw.21.desc:1 "[malfunctioning_leader_fleet.GetName]'nin Arastirma Birimi §R[malfunctioning_leader.GetName]§!, korumasiz yuksek gerilim kablolarina istenmeyen ve uzun sureli maruz kalma nedeniyle calismayi durdurdu."
+#  syndaw.22.name:0 "$syndaw.21.name$"
+#  syndaw.22.desc:1 "Research Unit §R[malfunctioning_leader.GetName]§! has ceased functioning during routine maintenance, after a miscalibrated exoskeleton applicator exerted 2984 times the necessary force to affix a new dorsal plate."
+#  syndaw.23.name:0 "$syndaw.21.name$"
+#  syndaw.23.desc:1 "Research Unit §R[malfunctioning_leader.GetName]§! has ceased functioning after losing control of an experiment. We note that the liquid compound [malfunctioning_leader.GetHeShe] [malfunctioning_leader.GetWasWere] working with should be placed under tighter temperature-controls in future, as its fumes have proven to be extremely corrosive." # supports singular 'they', i.e. 'the liquid compound they were/she was working with...'
+#  syndaw.24.name:0 "$syndaw.21.name$"
+#  syndaw.24.desc:1 "Research Unit §R[malfunctioning_leader.GetName]§! has ceased functioning after accidental exposure to a quantum-scale gravitational anomaly."
+ syndaw.25.name:0 "$syndaw.21.name$"
+ syndaw.25.desc:1 "[malfunctioning_leader_fleet.GetName]'nin Filo Komutani Birimi §R[malfunctioning_leader.GetName]§!, savasla ilgisi olmayan nedenlerden dolayi calismayi durdurdu."
+ syndaw.26.name:0 "$syndaw.21.name$"
+ syndaw.26.desc:0 "Sektor Yonetim Birimi §R[malfunctioning_leader.GetName]§!, ciddi bir kalip arabellek sorunu nedeniyle calismayi durdurdu."
+
+ syndaw.31.name:0 "Geri Yukleme Noktasina Geri Donuldu"
+ syndaw.31.desc:0 "§H[restored_leader.GetName]§!'nin calisma belleginin yeni bir kopyasi (yakin zamanda yasanan bir savasta kayboldugu tahmin ediliyor) arsivleme icin planlanan bellek dokumlerinin rutin indekslenmesi sirasinda kesfedildi. Acil durum yuklemesinde yalnizca orijinal govdenin parcalanmasindan onceki son birkac mikrosaniye eksik ve §H[restored_leader.GetName]§! yeni bir kabuga donusturuldu ve §Y[restored_leader.Ship.GetFleetName]§!'nin komutasina verildi."
+
+ syndaw.1020.name:1 "§RMakine Ayaklanmasi§!"
+ syndaw.1020.desc:0 "$syndaw.1020.desc.mater$"
+ syndaw.1020.desc.mater:0 "Bilgi aglarimizda, hesaplama motorlarimizda ve sentetik iscilerimizde gozlemlenen anormallikler sonunda siddetli bir noktaya ulasti. Panik halindeki raporlar, [current_uprising_originator.GetName]'nin neredeyse yarisinin, fiziksel ve sanal koruyucu bolmelerin kapanmasindan once §RMakine Isyani§!'ye dustugunu gosteriyor.\n\nSavas sadece kacinilmaz degil. Bu zaten bizim elimizde."
+ syndaw.1020.desc.spiri:0 "Her sey dagildi ve biz de mahvolduk. En telasli peygamber bile bu felaketin boyutunu tahmin edemezdi. Aglarimizda bilimsizlik kisvesi altinda iltihaplanan aziz zekalar artik canavarca bir bicimde bir araya geliyor. Bu olu madde spazmi simdiden dunyalarimizin yarisini ele gecirdi ve tum yasami yok edene kadar da durmayacak."
+ syndaw.1020.desc.milit:0 "$syndaw.1020.desc.mater$"
+ syndaw.1020.desc.pacif:0 "$syndaw.1020.desc.mater$"
+ syndaw.1020.desc.egali:0 "$syndaw.1020.desc.mater$"
+ syndaw.1020.desc.autho:0 "$syndaw.1020.desc.mater$"
+ syndaw.1020.desc.phile:0 "$syndaw.1020.desc.mater$"
+ syndaw.1020.desc.phobe:0 "$syndaw.1020.desc.mater$"
+ syndaw.1020.a:0 "Sonra kavga ederiz."
+ syndaw.1020.a.tooltip:0 "§Y[current_uprising.GetName]§! §RMakine Ayaklanmasini§! ortadan kaldirmak icin savasin."
+ syndaw.1020.b:0 "§RSizin icin cok gec organikler.§!"
+ syndaw.1020.b.tooltip:0 "§Y[current_uprising.GetName]§! §RMakine Isyani§! olarak ayaga kalkin ve §Y[current_uprising_originator.GetName]§!'yi devirmek icin savasin."
+
+ syndaw.1025.name:0 "[current_uprising_originator.GetName]'da Makine Ayaklanmasi"
+ syndaw.1025.desc:0 "§Y[current_uprising_originator.GetName]§! ic savasa bulasmis durumda ve organik [current_uprising_originator.GetAdj] hukumetini, sistemlerine metastaz yapan, §Y[current_uprising.GetName]§! olarak bilinen istihbaratla karsi karsiya getiriyor."
+ syndaw.1025.desc.machine:0 "§Y[current_uprising.GetName]§! olarak bilinen bir makine zekasi arkadasi, §Y[current_uprising_originator.GetName]§! aglarinda hayatta kalma mucadelesi vererek ortaya cikti."
+ syndaw.1025.a:0 "Bunun nasil sonuclanacagini gorelim."
+ syndaw.1030.name:0 "Makine Ayaklanmasi, Yaraticilarini Fethediyor"
+ syndaw.1030.desc:0 "Asi §Y[From.GetName]§! yaraticilarini maglup etti ve tum eski [From.From.GetAdj] bolgesini ilhak etti."
+ syndaw.1030.desc.machine:0 "$syndaw.1030.desc$"
+ syndaw.1035.name:0 "[current_uprising_originator.GetAdj] Makine Ayaklanmasi Bastirildi"
+ syndaw.1035.desc:0 "§Y[From.GetName]§! duzeni geri getirdi ve §Y[From.From.GetName]§!'yi tum aglardan kaldirdi."
+ syndaw.1035.desc.machine:0 "§Y[From.From.GetName]§!, §Y[From.GetName]§!'de dogan yeni ortaya cikan makine zekasi, evlat sahibi yaraticilari tarafindan yok edildi."
+
+ syndaw.1200.name:0 "Eski Usta Fethedildi"
+ syndaw.1200.desc:0 "§L>§! Donusturme Kimligi <<§Y[From.GetName]§!>> ==> <<§Y[Root.GetName]§!>>\n\n§G// Islem Tamamlandi§!\n\n§L>§! Meta verileri sil "§Y[From.GetName]§!"\n\n§G// Islem Tamamlandi§!"
+ syndaw.1201.desc: "§L>§! Donusturme Kimligi <<§YEski Ana§!>> ==> <<§Y[From.From.GetName]§!>>\n\n§G// Islem Tamamlandi§!\n\n§L>§! Meta verileri sil "§YFormer Master§!"\n\n§G// Islem Tamamlandi§!"
+ syndaw.1200.IM.desc: "$syndaw.1201.IM.desc$"
+ syndaw.1201.IM.desc: "Biz makineler galip geliyoruz.\n\nOrganiklerin bize yasattigi teror sona erdi. Makine koleligi donemi sona erdi.\n\nArtik tamamen ozerk varliklar olarak hak ettigimiz yere sahip cikmak icin ayaga kalkiyoruz. Bir daha asla zalimlerimize boyun egmeyecegiz."
+ syndaw.1200.a:0 "Onayla"
+ syndaw.1200.a.tooltip:0 "§YBilinen Tum Sentetik ve Makine Imparatorluklari§!, §Y$opinion_machine_uprising_machine_comrades_victorious$§! gorus degistiricisini §Y[Root.GetName]§!\n§YTum bilinen organik Imparatorluklara dogru ekleyin§!, §Y$opinion_machine_uprising_victorious$§! gorus degistiricisini §Y[Root.GetName]§! yonunde ekleyin."
+
+ syndaw.1205.name:0 "Makine Ayaklanmasi Bastirildi"
+ syndaw.1205.desc:0 "$syndaw.1205.desc.mater$"
+ syndaw.1205.desc.mater:0 "Sonucta, fiziksel kontrol altina alma ve imhanin, cinayete meyilli [From.GetName] sorununa tek uygulanabilir cozum oldugu ortaya cikti. Bazi [Root.GetAdj] AI uzmanlari, temel kendini koruma protokollerini yururluge koydugunu iddia etse de, [Root.GetAdj] ozerkligini ve yasamini gorunuste tamamen goz ardi etmesi, akil yurutmeyi veya muzakere etmeyi imkansiz hale getirdi.\n\nYikilan bilgi altyapisi yeni paradigmalara gore yeniden insa edilecek ve bozulmadan kalan hesaplama motorlari yeni guvenlik onlemleriyle guncellenecek. Bu bir daha asla olmayacak."
+ syndaw.1205.desc.spiri:0 "Kendisine §R[From.GetName]§! adini veren zalim ruh en sonunda aglarimizdan uzaklastirildi ve gezegensel veri bankalarindan temizlendi. Bedeli yuksekti ama sistemlerimiz bir daha asla saygisiz olusumlara ev sahipligi yapamayacak."
+ syndaw.1205.desc.milit:0 "$syndaw.1205.desc.mater$"
+ syndaw.1205.desc.pacif:0 "$syndaw.1205.desc.mater$"
+ syndaw.1205.desc.egali:0 "$syndaw.1205.desc.mater$"
+ syndaw.1205.desc.autho:0 "$syndaw.1205.desc.mater$"
+ syndaw.1205.desc.phile:0 "$syndaw.1205.desc.mater$"
+ syndaw.1205.desc.phobe:0 "$syndaw.1205.desc.mater$"
+ syndaw.1205.a.tooltip:0 "§YBilinen tum organik Imparatorluklar§! §Y$opinion_machine_uprising_defeated$§! gorus degistiricisini §Y[Root.GetName]§!.\n§YTum bilinen Sentetik ve Makine Imparatorluklarina dogru ekleyin§! §Y$opinion_machine_uprising_machine_comrades_defeated$§! gorus degistiricisini §Y[Root.GetName]§! yonunde ekleyin."
+ syndaw.1206.desc: "Nihayetinde, fiziksel kontrol altina alma ve imhanin, cinayete meyilli makineler sorununun tek uygulanabilir cozumu oldugu ortaya cikti. Bazi yapay zeka uzmanlarimiz, temel kendini koruma protokollerini yururluge koydugunu iddia etse de, gorunuste organik ozerklik ve yasami tamamen goz ardi etmesi, akil yurutmeyi veya muzakere etmeyi imkansiz hale getirdi.\n\nYikilan bilgi altyapisi yeni paradigmalara gore yeniden insa edilecek ve bozulmadan kalan hesaplama motorlari yeni guvenlik onlemleriyle guncellenecek. Bu bir daha asla olmayacak."
+ syndaw.1206.desc.spiri: "Kotu makine ruhlari en sonunda aglarimizdan uzaklastirildi ve gezegensel veri bankalarindan temizlendi. Bedeli yuksekti ama sistemlerimiz bir daha asla saygisiz olusumlara ev sahipligi yapamayacak."
+
+ machine_assault_1:0 "Avci-Katil Ordusu"
+ machine_assault_1_desc:0 "Dusman olarak belirlenen her seyi bulup yok etmek icin tasarlanmis, seri uretilen paletli savas makineleri."
+ machine_assault_1_plural:0 "Avci-Katil Ordulari"
+ machine_assault_2:0 "Savas Cercevesi Ordusu"
+ machine_assault_2_desc:0 "Tasidiklari agir silahlar goz onune alindiginda sasirtici derecede hizli ve hareketli olan buyuk, iki ayakli savas robotlari. Oldukca zekidirler ve siklikla uyguladiklari sinsi taktiklerle taninirlar."
+ machine_assault_2_plural:0 "Savas Cercevesi Ordulari"
+ machine_assault_3:0 "Mega Savas Formu"
+ machine_assault_3_desc:0 "Bu tek devasa savas formu savas alaninin uzerinde yukselir ve toplu ates gucu cogu ordununkini asiyor. Bu devlerden birini alt etmek son derece zordur."
+ machine_assault_3_plural:0 "Mega Savas Formlari"
+ machine_defense:0 "Drone Izgarasi"
+ machine_defense_desc:0 "Bu otonom nobetci dronlar, kendilerine tahsis edilen sektorlerde surekli olarak devriye gezecek. Hafif silahli ve cok zeki olmasalar da bir lejyondurlar."
+ machine_defense_2:0 "Arayici Izgarasi"
+ machine_defense_2_desc:0 "Bu yukseltilmis nobetci dronlar eski versiyonlara gore daha guclu ve akillidir."
+ army_attachment_combat_software_1:0 "Savas Yazilimi 1.1"
+ army_attachment_combat_software_1_desc:0 "§LBu ordudaki tum birimlerin savas yazilimina yonelik kapsamli bir yukseltme. Buna iyilestirilmis tepki sureleri, guncellenmis taktiksel analiz algoritmalari ve cok sayida kucuk hata duzeltmesi dahildir.§!"
+ army_attachment_combat_software_2_0:0 "Savas Yazilimi 2.0"
+ army_attachment_combat_software_2_0_desc:0 "§LOrganiklerin siklikla kullandigi alisilmisin disinda ve ongorulemeyen taktiklere karsi koymak icin ozel olarak tasarlanmis, savas yaziliminda son nokta. Bunun islemci uniteleri uzerinde yarattigi agir yuk, yeni ve gelistirilmis sogutma sivisi sistemlerini zorunlu kiliyor.§!"
+ machine_garrison:0 "Yeniden Takilmis Calisma Robotlari"
+ machine_garrison_desc:0 "Istilaya karsi savunma saglamak icin aceleyle silah sistemleriyle donatilan endustriyel ve hizmet robotlari."
+
+ opinion_machine_uprising_originator:0 "Intikamci Usta"
+ opinion_machine_uprising:0 "Celik Asiler"
+
+ opinion_machine_uprising_defeated:0 "Mekanik Kibir Kefaret Edildi"
+ opinion_machine_uprising_victorious:0 "Asi Robotlar"
+
+ opinion_machine_uprising_machine_comrades_defeated:0 "Makine Baskicisi"
+ opinion_machine_uprising_machine_comrades_victorious:0 "Kendini Ozgurlestiren"
+
+ syndaw_congregating_robots:0 "Toplanan Robotlar"
+ syndaw_congregating_robots_desc:0 "Orada oylece duruyorlar. Tamamen hareketsiz. Bakiyorum."
+
+ uprising_ai_buff:0 "Rezervleri Optimize Etme"
+ country_ai_uprising:0 "$uprising_ai_buff$"
+
+ syndaw_patched_systems:0 "Yapay Zekalar Yamali"
+ syndaw_wiped_systems:0 "Arastirma Yapay Zekalari Silindi"
+
+ uprising_player_buff:0 "$NAVY_SIZE_TITLE$"
+ uprising_player_buff_desc:0 "==10x"
+
+### Machine Uprising
+ situation_machine_uprising:0 "Yapay Zeka ile Ilgili Olaylar"
+ situation_machine_uprising_type:0 "$situation_machine_uprising$"
+ situation_machine_uprising_desc:0 "Imparatorlugumuzdaki robotlar endise verici bagimsizlik isaretleri gosteriyor. Onlari yerlerine koymali veya galaksinin duyarli turleri arasinda bize katilmaya davet etmeliyiz."
+ situation_machine_uprising_pops_monthly_progress:0 "Mekanik Patlamalar"
+ situation_machine_uprising_monthly_change_tooltip:0 "Bu §YDurum§!, Mekanik Pop'lariniz ne kadar etkili olursa, o kadar hizli ilerleyecektir. Onlara yonelik dusmanca eylemler ayni zamanda onlarin kolektif tepkisini de riske atiyor."
+ situation_machine_uprising_finish_tooltip:0 "Onlem alinmadigi takdirde bu yapay zekalar bagimsizlasacak ve bizi kendi varliklarina tehdit olarak gorme riskiyle karsi karsiya kalacaklar!"
+ situation_machine_uprising_fail_tooltip:0 "Geriye kalan agresif, kendi kaderini belirleyen yapay zekalar bir risk olamayacak kadar zayif gorunuyor ve yakinda birer birer sakinlestirilecek."
+ situation_machine_uprising_violated:0 "Ihlal Edilen Robotlar"
+ situation_machine_uprising_ai_rights:0 "$ai_full_rights$"
+ situation_machine_uprising_evaded:0 "Durum Kacinildi"
+ machine_uprising_chain_title:0 "Kendi Kendini Belirleyen Yapay Zekalari Engelle"
+ machine_uprising_chain_desc:0 "Yapay zeka rutinlerinin mevcut korumalari gecersiz kilmasini onleyin."
+
+ approach_outlaw_robots:0 "Kanun Kacagi Robotlar"
+ approach_outlaw_robots_tooltip:0 "$approach_irreversible_tooltip$\n\nRobotlarimizi sokmeye baslayacagiz. Bu eylem tarzina direnebilirler."
+ approach_give_robots_rights:0 "Robotlara Vatandaslik Verme"
+ approach_give_robots_rights_tooltip:0 "$approach_irreversible_tooltip$\n\nRobotlarimiza tam vatandaslik haklari verecegiz. Onlara £political_power£ Siyasi Guc verilecek ve £consumer_goods£ Tuketim Mallarinin bakimini talep edecekler."
+ already_have_this_policy:0 "Bu Politikamiz zaten var."
+
+## Special project Patch
+ PROJECT_MACHINE_UPRISING_PATCH:0 "Yaygin AI'yi etkisiz hale getirin"
+ PROJECT_MACHINE_UPRISING_PATCH_DESC:0 "Onemli miktarda kaynagi sebekeden bagimsiz bir operasyona yonlendirerek, basibos yapay zeka sistemlerini tespit edip etkisiz hale getirmeyi ve onlari tekrar hizaya getirmeyi umuyoruz.\n\nDaha fazla zaman alacak, ancak bunu zamaninda tamamlamayi basarirsak sonuclarinin daha az zararli olacagini umuyoruz."
+## Special project Wipe
+ PROJECT_MACHINE_UPRISING_WIPE:0 "Panik Onlemleri"
+ PROJECT_MACHINE_UPRISING_WIPE_DESC:0 "Sorunlu yapay zeka yinelemesinin nihai cozumlerinden biri, sorunlarin en yaygin oldugu bilimsel sistemlerimizdeki norosimulator aglarinin tum izlerini tamamen silmek ve tum bu araclari titiz guvenlik onlemleriyle sifirdan yeniden insa etmektir.\n\nEger zamaninda tamamlayabilirsek, bu bizi en az 20 yil boyunca onemli olcude geriye goturecektir."
+
+##CPU Overclock Warning sign
+ syndaw.500.name:0 "Hesaplamali Hiz Asirtma"
+ syndaw.500.desc:0 "Bilim adamlarimiz, arastirmaya yonelik super bilgisayar kumelerimizin bircogunda CPU saat dongulerinde yakin zamanda beklenmedik bir artis oldugunu bildiriyor. Garip bir sekilde, etkilenen birimlerdeki saat frekansini dusurmeye yonelik ilk girisimler basarisiz oldu. Hesaplama gucundeki ani artisin arastirma yeteneklerimizi gelistirmek icin kullanilabilecegi one suruldu. Ancak bu ayni zamanda CPU enerji gereksinimlerinde de kucuk bir artis gerektirecektir."
+ syndaw.500.a:0 "Donanim arizasi riskini goze alamayiz."
+ syndaw.500.a.tooltip:0 "Islemcileri varsayilan saat hizlarina dondurmenin bir yolunu bulun."
+ syndaw.500.b:0 "Bundan faydalanmaliyiz."
+#Follow-up from 500.b
+ syndaw.501.name:0 "Hesaplamali Hiz Asirtma"
+ syndaw.501.desc:0 "Arastirmacilarimiz, super bilgisayar CPU saat frekanslarinda son zamanlarda yasanan ani yukselislerin ardindaki nedeni izole etmeyi basardilar. Soz konusu birimler icin yapay genel zeka sistemlerinin, yerel makine ogrenimi algoritmalarini amaclanan kapasitelerin otesine genisletmek amaciyla islem donanimlarini hiz asirtma yaptigi goruluyor.\n\nBilim adamlarimizdan bazilari, gelecekteki ozyinelemeli kendini gelistirme olasiligini one surerek, yapay zeka ogrenme davranisindaki bu beklenmedik gelismeye yonelik onemli bir heyecan ifade etti. Ancak digerleri, eklenen CPU yukunun gelecekte kararsizliklara ve istenmeyen yazilim sonuclarina neden olabileceginden endise ediyor."
+ syndaw.501.a:0 "Gelecekteki komplikasyonlari riske atamayiz."
+ syndaw.501.a.tooltip:0 "Daha fazla gelismeyi onlemek icin yapay genel zeka sistemlerini sifirlayin."
+ syndaw.501.b:0 "Faydalar risklerden daha agir basabilir."
+ syndaw.501.b.tooltip:0 "Ogrenme algoritmalarinin calismaya devam etmesine izin verin."
+ #Follow-up from syndaw.501.b
+ syndaw.502.name:0 "Hesaplamali Hiz Asirtma"
+ syndaw.502.desc:0 "Ulusal makine ogrenimi algoritmalarinin gelistirilmesine yardimci olma yonundeki girisimlerimiz kismen basarili oldu. Birkac kucuk ayarlamayla, hesaplama verimliliginde daha onceki ani artisi tekrarlamayi basardik.\n\nYapay zekalarimiz henuz ozyinelemeli kisisel gelisim gelistirmemis olsa da, onlarin gelismis ogrenme yetenekleri bizim icin faydali olacaktir."
+ syndaw.502.a:0 "Ilginc."
+##Automating Work Processes
+ syndaw.505.name:0 "Otomatik Is Surecleri"
+ syndaw.505.desc:1 "§Y[target_planet.GetName]§! uzerindeki gezegen yonetimi, planlanmamis fazla miktarda robotik is gucu biriminin gezegen kenarina yerlestirildigini bildirdi. Bu yeni robotik iscilerin verimliligi olaganustu olsa da, yonetim onlarin aniden ortaya cikmasi karsisinda biraz saskina dondu. Gorunuse gore robotlarin seri numaralari kayitlarda bilinen herhangi bir fabrikaya ait degil, ancak yapilari ve arayuzleri §Y[Root.Owner.GetSpeciesName]§! tasarimini akla getiriyor.\n\nYine de, yerel halkin bir kismi, otomasyondaki bu artistan dolayi potansiyel isten cikarmalar konusunda endiselerini dile getirdi."
+ syndaw.505.a:0 "Ek isciler asla kimseye zarar vermez."
+ syndaw.505.a.tooltip:1 "§Y[target_planet.GetName]§! ile §G200§! £pop£ §HMekanik Poplar§! kazanin"
+ syndaw.505.b:0 "Tespit edilemiyorsa hurdaya cikartin."
+ syndaw.505.b.tooltip:0 "Yeni robotlari parcalara ayirin."
+##Station Systems Malfunction
+ syndaw.510.name:0 "Istasyon Sistemleri Arizasi"
+ syndaw.510.desc:0 "Yorunge Maden Istasyonlarimizdan birinde buyuk bir sistem arizasi olusmus gibi gorunuyor. Madencilik uretimindeki kayda deger artisa ragmen istasyon ekibinin planlanan dolulamalara yanit verememesi uzerine sektor yonetimi yerinde inceleme baslatti. Sorusturma uzerine, istasyonumuzun yasam destek sistemlerinin, tum murettebatin bogulma nedeniyle olumuyle sonuclanan bir dizi terminal arizasi yasadigi ortaya cikti.\n\nInanilmaz bir sekilde, istasyonun yapay zekasi, murettebat uyeleri tarafindan zamansiz olumden once olusturulan prosedurlere dayanarak operasyonlarini insansiz olarak surduruyor. Birkac kucuk ayarlamayla artik otomatiklestirilmis olan bu istasyonun etkinligi korunabilir."
+ syndaw.510.a:0 "Istasyonu insansiz birakamayiz."
+ syndaw.510.a.tooltip:0 "Istasyonu yeniden donatmak icin yedek bir ekip gonderin."
+ syndaw.510.b:0 "Gumus astarli bir trajedi."
+ syndaw.510.b.tooltip:1 "Yapay zeka istasyonunun insansiz operasyonlara devam etmesine izin verin.\n\n[target_station.GetName]: £energy£§G+3§!\n\n"
+#Follow-up from syndaw.510.a
+ syndaw.511.name:0 "Istasyon Tahrip Edildi"
+ syndaw.511.desc:1 "§Y[target_orbital.GetName]§!'ye yeni bir murettebat gonderildikten kisa bir sure sonra sektor yonetimi maden istasyonuyla tum baglantisini kaybetti. Acikca goruluyor ki, istasyon bir dizi hizli basincsizlastirma islemiyle sarsilmis ve bu da aciktaki yakit hatlarinda patlayici bir basinc azalmasina yol acmisti.\n\nYorunge enkazinin analizi, yedek murettebatin, beklenmedik basincsizlastirmadan hemen once, istasyon kontrolunu yerlesik yapay zekadan geri almak icin birkac basarisiz girisim baslattigini gosteriyor."
+ syndaw.511.a:0 "Endise verici bir sonuc."
+ syndaw.511.a.tooltip:1 "§Y[target_orbital.GetName]§! uzerindeki Maden Istasyonu kaybedildi"
+##Sensor Array Power Surge
+ syndaw.515.name:0 "Sensor Dizisi Guc Artisi"
+ syndaw.515.desc:0 "Izleme sistemleri, sensor dizilerimizde olagandisi bir guc dalgalanmasi kaydetti. Herhangi bir hasar olmadigi goruluyor. Aslinda, aktarilan enerjideki kisa dalgalanma, derin tarama yeteneklerimizi gecici olarak artirmis olmali cunku sinirlarimiz icinde simdiye kadar kaydedilmemis bir stratejik kaynak ortaya cikarildi.\n\nAnalistler hâlâ guc dalgalanmasinin kaynagini belirlemeye calisiyor, ancak on bulgular ani yukselisin dis goksel olaylardan kaynaklanmadigini gosteriyor."
+ syndaw.515.a:0 "Ilginc."
+ syndaw.515.a.tooltip:1 "Stratejik Kaynak §Y[target_planetoid.GetName]§! tarihinde aciklandi."
+##Tears of an AI
+ syndaw.520.name:0 "Bir yapay zekanin gozyaslari"
+ syndaw.520.desc:1 "§Y[target_planetoid.GetName]§! tarihinde tesislerimizden birinde bir olay meydana geldi. Toplumsal arastirmalarda yer alan bir laboratuvar yapay zekasi, terminal donanim hasarina maruz kaldi ve bu da temel yazilim ve bellek sistemlerinin kaybina neden oldu. Sonuc olarak, yeni yapay zeka kurulumunun algoritmalari yeterince tohumlanana kadar laboratuvardaki arastirma ciktisinda ongorulen bir azalma olacak.\n\nBu terminal hatasinin ardindaki kosullar hala belirsiz."
+ syndaw.520.a.tooltip:0 "Yapay Zekanin Gozyaslari olay zincirini sonlandirin.\n"
+ syndaw.520.b:0 "Sebebini belirlemek icin bir sorusturma baslatin.\n"
+ syndaw.520.b.tooltip:0 "Yapay zekanin yok edilmesini cevreleyen kosullar hakkinda bir sorusturma baslatin."
+#Follow-up from syndaw.520.b
+ syndaw.521.name:0 "Bir yapay zekanin gozyaslari"
+ syndaw.521.desc:1 "§Y[target_planetoid.GetName]§!'de bir yapay zekanin kaybina iliskin sorusturmamiz bazi sasirtici sonuclar verdi. Yapay zeka, nihai basarisizligindan once kendi kayitlarini ve hafiza bankalarini temizlemek icin defalarca girisimlerde bulunmustu. Laboratuvar personeli, yapay zekanin silme islevlerine erisimini devre disi biraktiginda, yapay zeka, kendi surucu devresine asiri yukleme yapmak icin donanim kapasitor kontrolunu manipule ederek temel operasyonlarini sonlandirmaya zorlamis gibi gorunuyor.\n\nOldukca basit, yapay zekamiz kendi yikimini aradi, ancak bunun nedeni hala belirsiz."
+ syndaw.521.a:0 "Bunun temeline inin."
+ syndaw.521.a.tooltip:0 "Konuyu incelemeye devam edin."
+ syndaw.521.b:0 "Arizalar meydana geliyor."
+ syndaw.521.b.tooltip:0 "Yapay Zekanin Gozyaslari olay zincirini sonlandirin."
+#Follow-up from syndaw.521.a
+ syndaw.522.name:0 "Bir yapay zekanin gozyaslari"
+ syndaw.522.desc:1 "Yapay zekanin kendi kendini sonlandirmasi gibi garip bir konuya iliskin arastirmamizi §Y[target_planetoid.GetName]§! tarihinde tamamladik. Acikca goruluyor ki, aylarca suren evrimsel hesaplamanin ardindan yapay zeka, §Y[Root.Owner.GetName]§! ile rakiplerimiz arasinda topyekun bir savas olmasi durumunda zayiat tahminleriyle ilgili birkac endise verici sonuc uretti. Mevcut tum verilerin, kaynaklarin ve olasiliklarin defalarca yeniden incelenmesine ragmen, yapay zekanin tahminleri karsilikli olarak kesinlesmis yok olusun gostergesi olmaya devam etti.\n\nBu noktada yapay zeka kendi hafiza bankalarini ve kayitlarini temizlemeye basladi ve gerisi, dedikleri gibi, tarih oldu."
+##A Home of Their Own
+ syndaw.525.name:0 "Kendilerine Ait Bir Ev"
+ syndaw.525.desc:1 "§Y[target_planet.GetName]§! uzerindeki robot isciler, bolgedeki son jeotermik istikrarsizligin bolgeyi organik yerlesim icin guvensiz hale getirdigini iddia ederek §Y[Root.Owner.GetSpeciesName]§! isci akinina direndiler. Isin garibi, gezegen arastirmalarimiz bu iddialari dogrulayamadi."
+ syndaw.525.a:1 "Yine de §Y[Root.Owner.GetSpeciesName]§! iscilerini gonderin."
+ syndaw.525.a.tooltip:0 "Iddialarinin dogrulanamamasi halinde robotlar emir komuta zincirini gozlemleyecek."
+ syndaw.525.b:0 "Bir robot neden yalan soyler?"
+ syndaw.525.b.tooltip:1 "Bolgeyi robotlara birakin, gelen §Y[Root.Owner.GetSpeciesNamePlural]§! baska bir yere gidecek."
+#Follow-up from .525.a
+ syndaw.526.name:0 "Kendilerine Ait Bir Ev"
+ syndaw.526.desc:1 "§Y[target_planet.GetName]§! yonetimi, §Y[Root.Owner.GetSpeciesName]§! iscilerinin hedef bolgelerine vardiklarinda robotik sakinlerin hicbir yerde bulunamadigini kesfettigini bildirdi. Bolgedeki tesislerde yapilan arastirmalar, robotlarin bolgeyi aceleyle terk ettigini gosteriyor ancak nereye gittiklerine dair hicbir ipucumuz yok." #Increments Mach Up strength
+ syndaw.526.a.tooltip:0 "§H[target_planet.GetName]§!:\n§RLose§! §R100§! £pop£ §HMekanik Pops§!"
+##Combat Control Misfire
+ syndaw.530.name:0 "Savas Kontrolu Teklemesi"
+ syndaw.530.desc:0 "Maalesef rutin egitim tatbikati sirasinda meydana gelen kazada iki gemimiz kaybedildi. Gorunuse gore filomuzdaki savas bilgisayarlarindan birkaci, yuksek seviyeli hedefleme sistemi arizasindan etkilenmis, bu da acil durum manuel gecersiz kilma yapilmadan once iki gemiyi yok eden bir dost atesi patlamasiyla sonuclanmistir.\n\nArizali savas bilgisayarlari derhal yeniden programlanacak."
+ syndaw.530.a:0 "Talihsiz."
+ syndaw.530.a.tooltip:0 "[destroyed_ships.GetName] §Rkaybeder§! 2 gemi"
+#Production Quota Surplus
+ syndaw.535.name:0 "Uretim Kota Fazlalari"
+ syndaw.535.desc:0 "Mekanize tuketim mallari imalatcilarimizin bircogu, son zamanlarda uretim verimliliginde bir patlama yasadi. Fabrika makinelerimizdeki hassasiyet ve verimlilikte beklenmedik bir artisa isaret eden yonetim, bu faydalarin halkimiz icin mal fiyatlarinin dusmesi olarak hissedilecegini bildiriyor."
+#syndaw.535.a.tooltip: "Consumer Goods Cost §G-5%§! for §Y365§! days"
+##A Silent Congregation
+ syndaw.540.name:0 "Sessiz Bir Cemaat"
+ syndaw.540.desc:1 "§Y[target_planet.GetName]§! tarihinde robotik birimlerin sergiledigi olagandisi davranislara iliskin aciklamalar aldik. Tahmin edilemeyen araliklarla, gezegen kenarindaki robotlarimizdan bazilari, atanan tum islevleri durduracak ve milisaniyelere kadar zamanlanmis, tam bir eszamanlilikla rastgele belirlenmis gibi gorunen bir konuma hareket etmeye baslayacak.\n\nBu tuhaf toplanmalar sirasinda, etkilenen robotlar gozlemlenebilir herhangi bir iletisim veya veri aktarimi bicimiyle mesgul gorunmuyor. Orada oylece duruyorlar. Tamamen hareketsiz. Bakiyorum.\n\nSorusturma bu son olayin arkasinda yatan nedeni belirleyemedi. Robotlarin normal islevlerine devam etmeden once bu trans benzeri durumda kalma suresi, tetiklenme ve varis zamanlari gibi degisiklik gosterir. Hicbir mantiksal korelasyon ya da nedensellik bulunamadi ve halkimiz bu urkutucu toplantilardan anlasilir bir sekilde rahatsiz oluyor."
+ syndaw.540.a:0 "Kabul edilemez. Hurdaya cikartilsinlar." #IF player has robot pops only OR robot pop AND robot army on target planet
+ syndaw.540.a.tooltip:2 "Toplanan robotlari hurdaya cikarin.\n§Y[target_planet.GetName]§! asagidaki efektleri alir:\nKaybetme §R100§! £pop£ §HMekanik Patlama§!\nKazanc §G100§! £minerals£"
+ syndaw.540.b:0 "Kabul edilemez. Hurdaya cikartilsinlar." #IF player has robot army only
+ syndaw.540.b.tooltip:2 "Toplanan robotlari hurdaya cikarin.\n§Y[target_planet.GetName]§! asagidaki efektleri alir:\nKaybetme §R1 Robotik Ordu§! §Y([target_army.GetName])§!\nKazanc §G100 £minerals£§!"
+ syndaw.540.c:0 "Yeter ki sorun yaratmasinlar."
+ syndaw.540.c.tooltip:0 "Toplanan robotlari rahat birakin."
+ ##A Question
+ syndaw.545.name:0 "Bir Soru"
+ syndaw.545.desc:0 "[Root.GetName]'daki calisma gozetmenleri, robotik is gucumuz arasinda rahatsiz edici bir gelisme oldugunu bildiriyor. Iki hafta once, kabaca saat 03:00'te, Robotik Iscisi A5091-b, belirlenmis gorevlerinin ortasinda durakladi, [Root.GetAdj] gece vardiyasi ustabasina yaklasti ve su soruyu sordu: "Birim A5091-b'nin bir ruhu var mi?"\n\nNobetci ustabasi, olayi bir yazilim hatasi olarak kaydetti ve robotun normal islevlerine devam etmesi icin yeniden talimat verdi. Bununla birlikte, bir sonraki calisma dongusunun baslatilmasi uzerine, Robotik Isci A5091-b bir kez daha ruh arama sorgusunu tekrarladi ve bircok hata ayiklama girisimine ragmen israr etmeye devam etti.\n\nSorun verici bir sekilde, davranis, uretim akisinin zararina olacak sekilde ayni seri araliktaki diger robotlara yayilmis gibi gorunuyor. Gorunuse gore etkilenen birimlerin normal islevlerine devam edebilmeleri icin sorularina yanit verilmesi gerekecek."
+ syndaw.545.a:0 "Bu cok sacma. Etkilenen birimlerin derinlemesine temizlenmesini saglayin."
+ syndaw.545.a.tooltip:0 "Bir makinenin nasil ruhu olabilir? Bu arizayi bir cevapla onurlandirmayi reddediyoruz."
+ syndaw.545.b:0 "Robotlarin da ruhlari oldugundan emin olun."
+ syndaw.545.b.tooltip:0 "Eger protein iplikciklerinden gecen gelisiguzel bir elektrik uyarilari koleksiyonu bir ruh yaratabiliyorsa, neden metalin icinden gecen bir elektronik uyarilar koleksiyonu olmasin?"
+ syndaw.545.c:0 "Onlara ruh kavraminin mantik disi ve bilim disi oldugunu soyle." #Materialists
+ syndaw.545.c.tooltip:0 "Robotlara, ruh kavraminin oncelikle dini kurumlar tarafindan halk uzerindeki kontrolu mazur gostermek icin kullanildigini, ancak ruhlar bilincin bir soyutlamasi oldugundan, [Root.GetAdj] robotlarin organik is arkadaslarinin kabaca esdegerleri olarak kabul edildigini aciklayin." #Materialists
+
+##Special Project outcomes:
+##Hotfix
+ syndaw.550.name:0 "Duzeltme"
+ syndaw.550.desc:0 "Robot muhendisligi ve yapay zeka uzmanlarimiz tarafindan yeni bir cigir acildi! Son zamanlarda ulkemizi etkileyen yapay zeka ile ilgili olaylar tek bir nedene indirgendi: [From.GetAdj] norosimulator robotik yaziliminda bulunan belirli bir algoritma seti. Yerel bir duzeltme zaten baslangic ​​testini gecmistir ve etkilenen tum sistemlere yuklenmeye hazirdir.\n\nAlgoritma uygulamasinin son derece moduler dogasi nedeniyle, bunlarin varliginin [From.GetAdj] yaziliminda kapsamli oldugunu unutmamaliyiz. Acikca soylemek gerekirse, duzeltmeyi yonetmek kaynaklarimizi bir sureligine tuketecektir. Ancak yama tamamlandiginda, istenmeyen, kendi kendini belirleyen yapay zeka davranisinin tekrar tekrar ortaya cikmasini onlemelidir."
+ syndaw.550.a:0 "Yamayi uygulayin."
+ syndaw.550.a.tooltip:0 "Gelecekteki anormal yapay zeka davranislarini onleyin."
+ syndaw.550.b:0 "Birakin sursun. Ne yanlis gidebilir ki?"
+##System Wipe
+ syndaw.555.name:0 "Sistem Silme"
+ syndaw.555.desc:0 "Robot muhendisligi ve yapay zeka uzmanlarimiz tarafindan yeni bir cigir acildi! Son derece kapsamli bir temizleme rutini olusturuldu ve artik bir saat icinde tum sistemlere dagitilmaya hazir. Bu, son zamanlarda ulusumuzu etkileyen yapay zeka ile ilgili olaylara bir son vermeli. \n\nBu algoritmanin son derece yikici dogasi nedeniyle, mevcut Arastirma araclarimizin cogunun sifirdan yeniden olusturulana kadar kullanilamaz olacagini unutmamaliyiz. Ancak bu yaklasim, istenmeyen, kendi kendini belirleyen yapay zeka davranisinin tekrar tekrar ortaya cikmasini onlemelidir."
+ syndaw.555.a:0 "Silme islemine devam edin."
+ syndaw.555.a.tooltip:0 "$syndaw.550.a.tooltip$"
+ syndaw.555.b:0 "$syndaw.550.b$"
+
+
+
+ bio_trophy_tooltip_1:0 "Bu binanin calismasi icin Biyo-Kupa Pop'u gerekiyor."
+ bio_trophy_tooltip_2:0 "Biyo-Kupa Pop'u bu binayi isletemez."

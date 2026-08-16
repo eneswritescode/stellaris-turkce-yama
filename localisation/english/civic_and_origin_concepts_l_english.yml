@@ -1,0 +1,681 @@
+﻿l_english:
+
+### CONCEPTS
+#
+# Above each concept definition are instructions on usage, including an icon where one exists.
+#   Note that between the icon and the term there's a non-breaking space. When you copy the usage example, it will keep the non-breaking space.
+#   This is important to not get a line break between the icon and the concept.
+# Use a concept link with icon the first time a new concept is mentioned, then use §H without an icon for repeated uses.
+# Use §H with an icon the first time a concept is used withing its own description.
+# Use §H without an icon if the concept is used more than once.
+
+# Shorthand with §I highlighting
+ i_energy: "£energy£ §I$energy$§!"
+ i_minerals: "£minerals£ §I$minerals$§!"
+ i_food: "£food£ §I$food$§!"
+ i_alloys: "£alloys£ §I$alloys$§!"
+ i_consumer_goods: "£consumer_goods£ §I$consumer_goods$§!"
+ i_unity: "£unity£ §I$unity$§!"
+ i_influence: "£influence£ §I$influence$§!"
+ i_research: "£physics£ £society£ £engineering£ §IArastirma Noktalari§!"
+ i_physics: "£physics£ §I$physics_research$§!"
+ i_society: "£society£ §I$society_research$§!"
+ i_engineering: "£engineering£ §I$engineering_research$§!"
+ i_amenities: "£amenities£ §IOlanaklar§!"
+ i_trade_value: "$r_trade$"
+ i_loyalty: "£loyalty£ §IAylik Baglilik§!"
+ i_rare_crystals: "£rare_crystals£ §I$rare_crystals$§!"
+ i_volatile_motes: "£volatile_motes£ §I$volatile_motes$§!"
+ i_exotic_gases: "£exotic_gases£ §I$exotic_gases$§!"
+ i_living_metal: "£sr_living_metal£ §I$sr_living_metal$§!"
+ i_dark_matter: "£sr_dark_matter£ §I$sr_dark_matter$§!"
+ i_zro: "£sr_zro£ §I$sr_zro$§!"
+ i_nanites: "£nanites£ §I$nanites$§!"
+ i_minor_artifacts: "£minor_artifacts£ §IKucuk Artefaktlar§!"
+ i_strategic: "£rare_crystals£ £exotic_gases£ £volatile_motes£ §IStratejik Kaynak§!"
+ i_strategic_plural: "£rare_crystals£ £exotic_gases£ £volatile_motes£ §IStratejik Kaynaklar§!"
+ i_stability: "£mod_planet_stability_add£ §I$PLANET_STABILITY_TITLE$§!"
+ i_crime: "£crime£ §I$PLANET_CRIME_TITLE$§!"
+ i_naval_capacity: "£mod_country_naval_cap_add£ §IDeniz Kapasitesi§!"
+ i_defense_armies: "£defense_army£ §ISavunma Ordulari§!"
+ i_unlocks_building: "§IBinanin Kilidini Acar:§!"
+ i_unlocks_feature: "§IOzelligin Kilidini Acar:§!"
+ i_unlocks_orbital: "§IYorungenin kilidini acar:§!"
+ i_leader_exp_gain: "£mod_leader_species_exp_gain£ §I$MOD_LEADER_SPECIES_EXP_GAIN$§!"
+
+### Civic and Origin Concepts
+
+# Prosperous Unification
+ concept_planetary_unification: "$tech_planetary_unification$"
+ concept_planetary_unification_desc: "- Arastirma Tamamlandiginda: 12 Aylik ['concept_unity', £unity£ Unity] Uretim\n- Aylik Birlik: §G+5%§!.\n- $i_unlocks_feature$ Ek ['concept_edicts'] (Kampanyalar).\n\n§L$tech_planetary_unification_desc$§! verir"
+
+ concept_prosp_uni: "$prosp_uni_mod$"
+ concept_prosp_uni_desc: "- $MOD_POP_HAPPINESS$: §G+15%§!\n- $MOD_PLANET_AMENITIES_MULT$: §G+25%§!\n- $mod_planet_jobs_produces_mult$: §G+10%§!\n- Suresi §I20§! tarihinde dolacak Yillar.\n\n§L$prosp_uni_mod_desc$§!"
+
+# Mechanist
+ concept_robots: "$feature_robots$"
+ concept_robots_desc: "$feature_robots_desc$"
+
+ concept_robot_assembly_plant: "$building_robot_assembly_plant$"
+ concept_robot_assembly_plant_desc: "- [roboticist.GetIcon] ['concept_roboticist', [roboticist.GetName]] Isler: §G+100§!\n\n§L$building_robot_assembly_plant_desc$§!"
+
+ concept_powered_exoskeletons: "$tech_powered_exoskeletons$"
+ concept_powered_exoskeletons_desc: "- $MOD_ARMY_DAMAGE_MULT$: §G+5%§!\n- Isci Is Verimliligi: §G+5%§!\n\n§L$tech_powered_exoskeletons_desc$§!"
+
+ concept_robotic_workers: "$tech_robotic_workers$"
+ concept_robotic_workers_desc: "- $i_unlocks_building$ $building_robot_assembly_plant$\n- $i_unlocks_feature$ $feature_robots$\n\n§L$tech_robotic_workers_desc$§!"
+
+ concept_robomodding: "$tech_robomodding$"
+ concept_robomodding_desc: "- $MOD_POP_ENVIRONMENT_TOLERANCE$: §G+5%§!\n- $i_unlocks_feature$ $feature_modify_robots$\n\n§L$tech_robomodding_desc$§!"
+
+ concept_adaptive_frames: "$trait_auto_mod_robotic$"
+
+# Syncretic Evolution
+ concept_syncretic_proles: "$trait_syncretic_proles$"
+ concept_syncretic_proles_desc: "- $MOD_POP_HAPPINESS$: §G+10%§!\n- $worker_and_simple_drone_cat_bonus_workforce_mult$: §G+10%§!\n- §YLeaders§!\n- olusturulamiyor- §Y$pop_cat_ruler$§! veya §Y$pop_cat_specialist$§! icinde kullanilamaz Isler\n\n§L$trait_syncretic_proles_desc$§!"
+
+# Life-Seeded
+ concept_pc_gaia: "$pc_gaia$"
+ concept_pc_gaia_desc: "- Temel Yasanabilirlik: §Y100%§!\n- $mod_planet_jobs_produces_mult$: §G+10%§!\n- $MOD_BIOLOGICAL_POP_HAPPINESS$: §G+10%§!\n- $MOD_LITHOID_POP_HAPPINESS$: §G+10%§!\n- $MOD_PLANET_RESETTLEMENT_UNEMPLOYED_DESTINATION_MULT$: §G+50%§!\n\n§L$pc_gaia_desc$§!"
+
+ concept_gaia_preference: "$trait_pc_gaia_preference$"
+ concept_gaia_preference_desc: "- Gaia Dunya Yasanabilirligi: §G+%100§!\n\n§L$trait_pc_gaia_preference_desc$§!"
+
+# Post-Apocalyptic
+ concept_pc_nuked: "$pc_nuked$"
+ concept_pc_nuked_desc: "- Temel Yasanabilirlik: §Y0%§!\n\n§L$pc_nuked_desc$§!"
+
+ concept_survivor: "$trait_survivor$"
+ concept_survivor_desc: "- Mezar Dunyasi Yasanabilirlik: §G+%70§!\n- Lider Yasam Suresi: §G+10§! Yil\n- $MOD_POP_HOUSING_USAGE_MULT$: §G-%10§!\n$MOD_POP_AMENITIES_USAGE_MULT$: §G-15%§!\n\n§L$trait_survivor_desc$§!"
+
+ concept_robot_survivor: "$trait_robot_survivor$"
+ concept_robot_survivor_desc: "- Mezar Dunyasi Yasanabilirlik: §G+%70§!\n- Lider Yasam Suresi: §G+10§! Yil\n\n§L$trait_robot_survivor_desc$§!"
+
+# Remnants
+ concept_pc_relic: "$pc_relic$"
+ concept_pc_relic_desc: "- Temel Yasanabilirlik: §Y80%§!\n- §IKoloni Karari§! ile geri yuklenebilir, ozel £district£ §IArkoloji Bolgeleri§!\n\n§L$pc_relic_desc$§!"
+
+ concept_ruined_arcology: "$d_ruined_arcology$"
+ concept_ruined_arcology_desc: "- Temizleme Suresi:\n$tt$- £time£ 360 §IGun§!\n- Temizleme Maliyeti:\n$tt$- 750 $i_energy$\n$tt$- 250 $i_minerals$\n- $MOD_PLANET_MAX_DISTRICTS_ADD$: §R-1§!\n- Acik Takas:\n$tt$- 33% Sans 10 $i_minor_artifacts$\n$tt$- 33% Sans 30 $i_minor_artifacts$\n$tt$- 33% Sans 50 $i_minor_artifacts$\n\n§L$d_ruined_arcology_desc$§!"
+
+ concept_archaeostudies: "$tech_archaeostudies$"
+ concept_archaeostudies_desc: "- $i_unlocks_building$ $building_archaeostudies_faculty$\n\n§L$tech_archaeostudies_desc$§!"
+
+ concept_archaeostudies_faculty: "$building_archaeostudies_faculty$"
+ concept_archaeostudies_faculty_desc: "- $mod_category_archaeostudies_research_speed_mult$: §G+25%§!\n- $mod_country_resource_max_minor_artifacts_add$: §G+2000§!\n- £job_archaeoengineers£ ['concept_archaeoengineers', $job_archaeoengineers$] Isler: §G+300§!\n\n$building_archaeostudies_faculty_relic_effect$\n\n§L$building_archaeostudies_faculty_desc$§!"
+
+# Shattered Ring
+
+ concept_pc_shattered_ring: "$pc_shattered_ring_habitable$"
+ concept_pc_shattered_ring_desc: "- Temel Yasanabilirlik: §Y100%§!\n- §IKoloni Karari§! ile geri yuklenebilir, ozel £district£ §ISegment Bolgeleri§!\n\n§L$pc_shattered_ring_habitable_desc$§!"
+
+ concept_ring_preference: "$trait_pc_ringworld_habitable_preference$"
+ concept_ring_preference_desc: "- Halka Dunyasi Yasanabilirlik: §G+%100§!\n\n§L$trait_pc_ringworld_habitable_preference_desc$§!"
+
+# Void Dwellers
+
+ concept_pc_habitat: "$pc_habitat$"
+ concept_pc_habitat_desc: "- $MOD_PLANET_COLONY_DEVELOPMENT_SPEED_MULT$: §G+%200§!\n- Temel Yasanabilirlik: §Y40%§!\n\n§L$pc_habitat_desc$§!"
+
+ concept_void_dweller: "$trait_void_dweller_1$"
+ concept_void_dweller_desc: "- Yapay Olmayan Dunyalarda Pop Mutlulugu: §R-30%§!\n- $MOD_POP_BONUS_WORKFORCE_MULT$ Habitatlarda: §G+15%§!\n- $MOD_POP_BONUS_WORKFORCE_MULT$ Yapay Olmayan Dunyalarda: §R-15%§!\n\n§L$trait_void_dweller_1_desc$§!"
+
+ concept_void_dweller_2: "$trait_void_dweller_2$"
+ concept_void_dweller_2_desc: "Yapay Olmayan Dunyalarda Robot Bakimi: §R+%15§!\n- $MOD_POP_BONUS_WORKFORCE_MULT$ Habitatlarda: §G+%15§!\n- $MOD_POP_BONUS_WORKFORCE_MULT$ Yapay Olmayan Dunyalarda: §R-%15§!\n\n§L$trait_void_dweller_2_desc$§!"
+
+ concept_habitat_preference: "$trait_pc_habitat_preference$"
+ concept_habitat_preference_desc: "- $mod_pc_habitat_habitability$: §G+%80§!\n\n$trait_pc_habitat_preference_desc$"
+
+ concept_habitat_1: "$tech_habitat_1$"
+ concept_habitat_1_desc: "- §IMegayapinin kilidini acar:§! $habitat_central_complex$\n\n§L$tech_habitat_1_desc$§!"
+
+ concept_habitat_2: "$tech_habitat_2$"
+ concept_habitat_2_desc:1 "§IBinanin Kilidini Acar§!: $building_hab_major_capital$\n\n§L$tech_habitat_2_desc$§!"
+
+# Scion
+
+ concept_scion: "$preset_scion$"
+ concept_scion_desc: "$preset_scion_desc$"
+
+# Tree of Life
+
+ concept_tree_of_life: "$d_tree_of_life_home$"
+ concept_tree_of_life_desc: "- $MOD_LOGISTIC_GROWTH_MULT$: §G+15%§!\n- $mod_planet_jobs_society_research_produces_mult$: §G+10%§!\n- $MOD_PLANET_HOUSING_ADD$: §G+1000§!\n- $mod_district_farming_max_add$: §G+4§!\n- Bakim: 4 $i_food$\n\n§L$d_tree_of_life_home_desc$§!"
+
+ concept_tree_of_life_sapling: "$d_tree_of_life_colony$"
+ concept_tree_of_life_sapling_desc: "- $MOD_LOGISTIC_GROWTH_MULT$: §G+10%§!\n- $mod_planet_jobs_society_research_produces_mult$: §G+10%§!\n- $MOD_PLANET_HOUSING_ADD$: §G+500§!\n- $mod_district_farming_max_add$: §G+2§!\n- Bakim: 2 $i_food$\n\n§L$d_tree_of_life_colony_desc$§!"
+
+ concept_tree_of_life_holding: "$holding_tree_of_life_sapling$"
+ concept_tree_of_life_holding_desc: "- $MOD_MONTHLY_LOYALTY_GAIN$: §G+1§!\n- $MOD_POP_ENVIRONMENT_TOLERANCE$: §G+10%§!\n- £food£ Yiyecek [farmer.GetIcon] ['concept_farmer']: §G+1§!\n- £mod_job_ranger_add£ ['concept_overlord_arborist', $job_overlord_arborist$] Isler: §G+1§!\n\n§L$holding_tree_of_life_sapling_desc$§!"
+
+ concept_transplant_tree_of_life: "$decision_transplant_tree$"
+ concept_transplant_tree_of_life_desc: "- Bu koloniye bir §I$d_tree_of_life_colony$§! Gezegen Ozelligi ekler.\n\n§L$decision_transplant_tree_desc$§!"
+
+ concept_no_lifetree: "$no_lifetree$"
+ concept_no_lifetree_desc: "$NEW_LINE$- Koloni Altyapisi Olusturma Hizi: §R-%50§!$NEW_LINE$- Islerden Gelen Kaynaklar: §R-%25§!$NEW_LINE$- Islerden Gelen Bakim: §R+%10§!$NEW_LINE$- Kararlilik: §R-5%§!\n\n§L$no_lifetree_desc$§!"
+
+# On the Shoulders of Giants
+
+ concept_ex_gravitas: "$site_ex_gravitas$"
+ concept_ex_gravitas_desc: "§LEv sistemimizde bir dizi anormal okuma tespit edildi. Daha fazlasini ogrenmek icin bir yuzey gezisi baslatmamiz gerekiyor.§!"
+
+# Calamitous Birth
+
+ concept_lithoid_traits: "Litoid Ozellikleri"
+ concept_lithoid_traits_desc: "Litoid Ozellikler arasinda §I$trait_lithoid_gaseous_byproducts$§!, §I$trait_lithoid_scintillating$§!, §I$trait_lithoid_volatile_excretions$§! ve §I$trait_lithoid_budding$§! bulunur."
+
+ concept_lithoid_origin: "$origin_lithoid$"
+ concept_lithoid_origin_desc: "§L$origin_lithoid_desc$§!"
+
+ concept_terravore: "$civic_hive_devouring_swarm_lithoid$"
+ concept_terravore_desc: "§L$civic_hive_devouring_swarm_lithoid_desc$§!"
+
+ concept_consume_world: "$decision_lithoid_swarm_consume_world$"
+ concept_consume_world_desc: "§L$decision_lithoid_swarm_consume_world_desc$§!"
+
+
+ concept_massive_crater: "$d_lithoid_crater$"
+ concept_massive_crater_desc: "- ['concept_lithoid_traits'] etkileri: §G+50%§!\n- $MOD_PLANET_MAX_DISTRICTS_ADD$: §G+6§!\n- $mod_district_mining_max_add$: §G+6§!\n- $mod_district_farming_max_add$: §R-6§!\n- $MOD_LOGISTIC_GROWTH_MULT$: §G+25%§!\n\n§L$d_lithoid_crater_desc$§!"
+
+ concept_buried_lithoids: "$d_buried_lithoids$"
+ concept_buried_lithoids_desc: "- Temizleme Suresi: £time£ 360 §IGun§!\n- Temizleme Maliyeti: 1000 $i_minerals$\n- Takas Sirasinda: §G+100§! £pop£ §ILithoid Pops§!\n\n§L$d_buried_lithoids_desc$§!"
+
+ concept_lithoid_crater: "$lithoid_crater$"
+ concept_lithoid_crater_desc: "- Lithoid Olmayan Poplar icin Yasanabilirlik: §R-50%§!\n\n§L$lithoid_crater_desc$§!"
+
+ concept_experimental_crater: "$holding_experimental_crater$"
+ concept_experimental_crater_desc: "- Uretir: £physics£ 4 £engineering£ 8 \n- $MOD_MONTHLY_LOYALTY_GAIN$: §R-1§!\n- £mod_job_miner_add£ ['concept_miner', [miner.GetName]] Isler: §G+300§!\n- §YDikkat:§! Gelen koloni "gemileri" §Rpatlama§!\n\n§L$holding_experimental_crater_desc$§!"
+
+# Resource Consolidation
+
+ concept_pc_machine: "$pc_machine$"
+ concept_pc_machine_desc: "$pc_machine_effects$\n\n§L$pc_machine_desc$§!"
+
+ pc_machine_effects: "- Temel Yasanabilirlik: §Y0%§!\n- $mod_planet_jobs_produces_mult$: §G+%10§!\n- $MOD_POP_HOUSING_USAGE_MULT$: §G-%10§!\n- $MOD_PLANET_RESETTLEMENT_UNEMPLOYED_DESTINATION_MULT$: §G+%50§!"
+
+ concept_prototype_pc_machine: "Prototip $concept_pc_machine$"
+ concept_prototype_pc_machine_desc: "$pc_machine_effects$ $NEW_LINE$- Baslangictaki £blocker£ Engelleyiciler Bolgelerden, Konuttan ve Bolge Kapasitesinden Gelen Isleri azaltir.\n\n§L$pc_machine_desc$§!"
+
+ concept_malfunctioning_replicator_bay: "$d_resource_consolidation_1$"
+ concept_malfunctioning_replicator_bay_desc: "- Temizleme Suresi:\n$tt$- £time£ 360 §IGun§!\n- Temizleme Maliyeti:\n$tt$- 600 $i_minerals$\n- $MOD_PLANET_MAX_DISTRICTS_ADD$: §R-1§!\n\n§L$d_resource_consolidation_1_desc$§!"
+
+ concept_consolidated_resources: "$d_machine_minerals$"
+ concept_consolidated_resources_desc: "- Uretir: 25 $i_minerals$\n\n§L$d_resource_consolidation_1_desc$§!"
+
+ concept_organic_slurry: "$d_organic_slurry$"
+ concept_organic_slurry_desc: "- Uretir: 15 $i_food$\n\n§L$d_organic_slurry_desc$§!"
+
+ concept_machine_assimilator: "$civic_machine_assimilator$"
+ concept_machine_assimilator_desc: "$civic_tooltip_machine_assimilator_effects$\n\n§L$civic_machine_assimilator_desc$§!"
+
+ concept_pc_barren: "$pc_barren$"
+ concept_pc_barren_desc: "- §RYasanmaz§!\n\n§L$pc_barren_desc$§!"
+
+ concept_pc_molten: "$pc_molten$"
+ concept_pc_molten_desc: "- §RYasanmaz§!\n\n§L$pc_molten_desc$§!"
+
+# Progenitor Hive
+
+ concept_spawning_pools: "$building_spawning_pool$"
+ concept_spawning_pools_desc: "- £mod_job_spawning_drone_add£ ['concept_spawning_drone', [spawning_drone.GetName]] Isler: §G+100§!\n\n§L$building_spawning_pool_desc$§!"
+
+ concept_offspring_nests: "$building_offspring_nest$"
+ concept_offspring_nests_desc: "- £mod_job_spawning_drone_add£ ['concept_offspring_drone', $job_offspring_drone$] Isler: §G+100§!\n\n§L$building_offspring_nest_desc$§!"
+
+ concept_offspring_holding: "$holding_offspring_nest$"
+ concept_offspring_holding_desc: "- £mod_job_spawning_drone_add£ ['concept_offspring_feeder',$job_overlord_offspring_drone_feeder$] Isler: §G+100§!\n\n§L$holding_offspring_nest_desc$§!"
+
+ concept_insufficient_offspring_oversight: "Yetersiz Yavru Gozetimi"
+ concept_insufficient_offspring_oversight_desc: "- $MOD_SHIP_MILITARY_SPEED_MULT$: §R-50%§!\n- $MOD_OWNED_SHIP_EVASION_MULT$: §R-50%§!\n- $MOD_OWNED_SHIP_FIRE_RATE_MULT$: §R-50%§!\n- $MOD_OWNED_SHIP_ACCURACY_MULT$: §R-50%§!\n\n§LOlmadan Filoya liderlik eden guclerimiz duzensiz ve verimsiz.§!"
+
+ concept_devouring_swarm: "$civic_hive_devouring_swarm$"
+ concept_devouring_swarm_desc:  "§EEfektler:§!\n$civic_tooltip_devouring_swarm_effects$\n§EDegistiriciler:§!\n$devouring_swarm_modifiers$\n\n§L$civic_hive_devouring_swarm_desc$§!"
+
+ devouring_swarm_modifiers: "- $MOD_COUNTRY_STARBASE_INFLUENCE_COST_MULT$: §G-%50§!\n- $MOD_SHIP_HULL_MULT$: §G+%25§!\n- $MOD_SHIP_HULL_REGEN_ADD_PERC$: §G+%5§!\n- $MOD_SHIP_ARMOR_REGEN_ADD_PERC$: §G+%5§!\n- $MOD_ARMY_DAMAGE_MULT$: §G+40%§!\n- $mod_category_biology_research_speed_mult$: §G+%20§!\n- $MOD_STARBASE_SHIPYARD_BUILD_COST_MULT$: §G-%25§!\n- $MOD_COUNTRY_NAVAL_CAP_MULT$: §G+%33§!"
+
+
+# Subterranean
+ concept_cave_dweller: "$trait_cave_dweller$"
+ concept_robot_cave_dweller: "$trait_robot_cave_dweller$"
+ concept_cave_dweller_desc: "- $MOD_HABITABILITY_FLOOR_ADD$: §G50%§!\n- $mod_pop_miner_bonus_workforce_mult$: §G+15%§!\n- $MOD_SPECIES_EMPIRE_SIZE_MULT$: §R+10%§!\n- $MOD_BIO_LOGISTIC_GROWTH_MULT$: §R-10%§!\n\n§L$trait_cave_dweller_desc$§!"
+ concept_robot_cave_dweller_desc: "- $MOD_HABITABILITY_FLOOR_ADD$: §G50%§!\n- $mod_pop_miner_bonus_workforce_mult$: §G+15%§!\n- $MOD_SPECIES_EMPIRE_SIZE_MULT$: §R+10%§!\n- $MOD_POP_ASSEMBLY_SPEED$: §R-10%§!\n\n§L$trait_robot_cave_dweller_desc$§!"
+
+ mod_mining_district_housing_add: "$MOD_PLANET_HOUSING_ADD$ Madencilik Bolgelerinden"
+
+# Teachers of the Shroud
+
+ concept_latent_psionic: "$trait_latent_psionic$"
+ concept_latent_psionic_desc: "['concept_intelligent'] icin Is Verimliligi: §G+10%§!\n- $mod_pop_bureaucrat_bonus_workforce_mult$: §G+5%§!\n\n§L$trait_latent_psionic_desc$§!"
+
+ concept_psionic_ascension: "Psiyonik Yukselis"
+ concept_psionic_ascension_desc: "Zihnin gizli psiyonik yeteneklerinin kilidini acarak, Shroud'dan muazzam bir guc elde etmek ve ondan yararlanmak mumkundur."
+
+ concept_attunement: "Uyumlama"
+ concept_attunement_desc: "$ATTUNEMENT_TT$"
+
+ concept_shroud_beacon: "$sm_shroud_beacon$"
+ concept_shroud_beacon_desc: "$sm_shroud_beacon_desc$"
+
+ concept_shroudwalker_enclave: "$gov_shroudwalker_enclave$"
+ concept_shroudwalker_enclave_desc: "$gov_shroudwalker_enclave_desc$"
+
+ concept_psionic_theory: "$tech_psionic_theory$"
+ concept_psionic_theory_desc: "- £mod_empire_size_pops_mult£ $MOD_EMPIRE_SIZE_POPS_MULT$: §G-10%§!\n\n§L$tech_psionic_theory_desc$§!"
+
+
+# Cybernetic Creed
+
+ concept_cybernetic_ascension: "Sibernetik Yukselis"
+ concept_cybernetic_ascension_desc: "Zayif organik bedenlerimizin bize dayattigi sinirlamalar ve kisitlamalar kesinlikle kabul edilemez. Tam potansiyelimize ulasmak icin sibernetik implantlara yonelmeliyiz."
+
+ concept_integrated_cybernetics: "$tech_integrated_cybernetics$"
+ concept_integrated_cybernetics_desc: "- £mod_pop_environment_tolerance£ $MOD_POP_ENVIRONMENT_TOLERANCE$: §G+%5§!\n\n§L$tech_integrated_cybernetics_desc$§!"
+
+
+# Slingshot to the Stars
+
+ concept_slingshot_digsite: "$slingshot_digsite$"
+ concept_slingshot_digsite_desc: "§L$slingshot_digsite_desc$§!"
+
+ concept_quantum_catapult_restored_slingshot: "$quantum_catapult_restored_slingshot$"
+ concept_quantum_catapult_restored_slingshot_desc: "- Aralik: §Y450§!\n- Yayilim: §R35§!\n- $MOD_FLEET_MIA_TIME_MULT$: §G-20%§!\n- Sarma Hizi: §G-30%§!\n- Yukseltilebilir ['concept_quantum_catapult_improved_slingshot']\n\n§L$tech_quantum_catapult_desc$§!"
+
+ concept_quantum_catapult_improved_slingshot: "$quantum_catapult_improved_slingshot$"
+ concept_quantum_catapult_improved_slingshot_desc: "- Aralik: §Y750§!\n- Yayilma: §R25§!\n- $MOD_FLEET_MIA_TIME_MULT$: §G-30%§!\n- Sarma Hizi: §G-60%§!\n\n§L$tech_quantum_catapult_desc$§!"
+
+ concept_quantic_ambush: "$quantic_ambush$"
+ concept_quantic_ambush_desc: "- $MOD_SHIP_FIRE_RATE_MULT$: §G+%33§! 120 gun boyunca\n\n§LKuantum Mancinik yolculugunun anlik ve ongorulemeyen dogasi, dusmanlari en beklemedikleri anda vurmamiza olanak taniyor.§!"
+
+# Imperial Fiefdom
+
+ concept_specialist_subject: "Uzmanlik Konulari"
+ concept_specialist_subject_desc: "Uzman konular, benzersiz avantajlara sahip konu turleridir ve §IKonu XP§! kazandikca kilidi acilir. \n\n- $specialist_bulwark_summary$\n- $specialist_scholarium_summary$\n- $specialist_prospectorium_summary$"
+
+# Overtuned
+
+ concept_overtuned_traits: "$origin_overtuned$ Ozellikler"
+ concept_overtuned_traits_desc: "Asiri ayarlanmis ozellikler, liderin omrunu kisaltma pahasina normal tur ozelliklerine kiyasla daha fazla fayda saglar."
+
+ concept_gene_tailoring: "$tech_gene_tailoring$"
+ concept_gene_tailoring_desc: "- $i_unlocks_feature$ $feature_modify_traits$ \n- $i_unlocks_feature$ $feature_pop_self_modification$\n\n§L$tech_gene_tailoring_desc$§!"
+
+ concept_damn_the_consequences: "$edict_damn_the_consequences$"
+ concept_damn_the_consequences_desc: "- §IAsiri Ayarlanmis§! Ozelliklerinin olumlu etkileri: §G+100%§!\n- $mod_planet_pops_organics_upkeep_mult$: §R+100%§!\n\n§L$edict_damn_the_consequences_desc$§!"
+
+# Knights of the Toxic God
+
+ concept_order_keep: "$building_order_keep$"
+ concept_order_keep_desc: "§RBu bina kaldirilamaz veya devre disi birakilamaz!§!\n- £mod_planet_immigration_pull_add£ $MOD_PLANET_IMMIGRATION_PULL_ADD$: §G+5§!\n- £mod_planet_resettlement_unemployed_destination_mult£ $MOD_PLANET_RESETTLEMENT_UNEMPLOYED_DESTINATION_MULT$: §G+100%§!\n- £mod_job_knight_add£ ['concept_knight', [knight.GetName]] Isler: §G+200§!\n- £mod_job_squire_add£ ['concept_squire', [squire.GetName]] Isler: §G+100§!\n\n§L$building_order_keep_desc$§!"
+
+ concept_orders_demesne: "$district_orders_demesne$"
+
+ concept_orders_demesne_desc: "- £mod_planet_housing_add£ $MOD_PLANET_HOUSING_ADD$: §G+400§!\n- £mod_pop_environment_tolerance£ $MOD_POP_ENVIRONMENT_TOLERANCE$: §G+2.5%§!\n- £mod_job_squire_add£ ['concept_squire', [squire.GetName]] Isler: §G+300§!\n\n§L$district_orders_demesne_desc$§!"
+
+ concept_knight_commandery: "$holding_knight_commandery$"
+ concept_knight_commandery_desc: "£mod_country_naval_cap_add£ $MOD_COUNTRY_NAVAL_CAP_ADD$: §G+4§!\n£mod_job_knight_add£ ['concept_overlord_knight', $job_overlord_knight$] Isler: §G+100§!\n\n§L$holding_knight_commandery_desc$§!"
+
+ concept_knights_quest: "$situation_toxic_knights$"
+ concept_knights_quest_desc: "[knight.GetIcon] §I[knight.GetName]§! Isleri ve §I$concept_toxic_features$§!.\n\n§L$situation_toxic_knights_desc$§! icin guclu degistiricilerin kilidini acar"
+
+ concept_order_jobs: "Knightly Siparis Isleri"
+ concept_order_jobs_desc: "$NEW_LINE$- ['kavram_sovalye_komutani', £job_knight_commander£ $job_knight_commander$] $NEW_LINE$- ['kavram_sovalye', [knight.GetIcon] [knight.GetName]]"
+
+ concept_toxic_features: "Zehirli Gezegensel Ozellikler"
+ concept_toxic_features_desc: "$NEW_LINE$- ['kavram_havuzlari_en_zehirli'] $NEW_LINE$- ['kavram_pestilential_coraktoprak'] $NEW_LINE$- ['kavram_tanri_suruleri'] $NEW_LINE$- ['ulkenin_kavrami_blight_upon'] $NEW_LINE$- ['kavram_envenomed_denizler']"
+
+ toxic_feature_improvement: "$NEW_LINE$- §YSovalye Gorevleri§! tamamlandiginda: Bu Gezegensel Ozelligin Bonuslari"
+
+ concept_pools_most_venemous: "£blocker£ $d_toxic_god_pools_most_venemous$"
+ concept_pools_most_venemous_desc: "- Maksimum Bolgeler: §R-1§!\n\n§L$d_toxic_god_pools_most_venemous_desc$§!"
+
+ concept_pestilential_wasteland: "£blocker£ $d_toxic_god_pestilential_wasteland$"
+ concept_pestilential_wasteland_desc: "- Maksimum Bolgeler: §R-1§!$toxic_feature_improvement$\n\n§L$d_toxic_god_pestilential_wasteland_desc$§!"
+
+ concept_deitys_swarms: "£blocker£ $d_toxic_god_deitys_swarms$"
+ concept_deitys_swarms_desc: "- Maksimum Bolgeler: §R-1§!$toxic_feature_improvement$\n\n§L$d_toxic_god_deitys_swarms_desc$§!"
+
+ concept_blight_upon_the_land: "£blocker£ $d_toxic_god_blight_upon_the_land$"
+ concept_blight_upon_the_land_desc: "- Maksimum Bolgeler: §R-1§!$toxic_feature_improvement$\n\n§L$d_toxic_god_blight_upon_the_land_desc$§!"
+
+ concept_envenomed_seas: "£blocker£ $d_toxic_god_envenomed_seas$"
+ concept_envenomed_seas_desc: "- Maksimum Bolgeler: §R-1§!$toxic_feature_improvement$\n\n§L$d_toxic_god_envenomed_seas_desc$§!"
+
+# Ocean Paradise
+
+ concept_pc_ocean: "$pc_ocean$"
+ concept_pc_ocean_desc: "- Temel Yasanabilirlik: §Y0%§!\n\n§L$pc_ocean_desc$§!"
+
+ concept_ocean_paradise_mod: "$ocean_paradise$"
+ concept_ocean_paradise_mod_desc: "- $MOD_POP_HAPPINESS$: §G+%15§!\n- $MOD_LOGISTIC_GROWTH_MULT$: §G+%10§!\n- $mod_planet_jobs_produces_mult$: §G+%5§!\n\n§L$ocean_paradise_desc$§!"
+
+ concept_crystal_reef: "$d_crystal_reef$"
+ concept_crystal_reef_desc: "- $mod_building_crystal_mines_max$: §G+2§!\n\n§L$d_crystal_reef_desc$§!"
+
+ concept_pc_frozen: "Dondurulmus Dunya"
+ concept_pc_frozen_desc: "- §RYasanmaz§!\n\n§L$pc_frozen_desc$§!"
+
+# Payback
+ concept_payback_digsite: "$payback_digsite$"
+ concept_payback_digsite_desc: "§L$payback_digsite_desc$§!"
+
+ concept_basic_science_lab_1: "$tech_basic_science_lab_1$"
+ concept_basic_science_lab_1_desc: "- $i_unlocks_building$ $building_research_lab_1$\n\n§L$tech_basic_science_lab_1_desc$§!"
+
+ concept_planetary_government: "$tech_planetary_government$"
+ concept_planetary_government_desc: "- $i_unlocks_building$ $building_capital$\n- $i_unlocks_building$ $building_precinct_house$\n- $i_unlocks_building$ $building_bureaucratic_1$\n\n§L$tech_planetary_government_desc$§!"
+
+ concept_corvettes: "$tech_corvettes$"
+ concept_corvettes_desc: "- §I$UNLOCKS_SHIP_TYPE$§!: $corvette$\n\n§L$tech_corvettes_desc$§!"
+
+ concept_clinic: "$building_medical_2$"
+ concept_clinic_desc: "- £mod_job_healthcare_add£ ['concept_healthcare', [healthcare.GetName]] Isler: §G+200§!\n\n§L$building_medical_2_desc$§!"
+
+ concept_mineral_purification_plant: "$building_mineral_purification_plant$"
+ concept_mineral_purification_plant_desc: "- £job_miner£ Madencilerden Uretilen Kaynaklar: §G+%20§!\n\n§L$building_mineral_purification_plant_desc$§!"
+
+ concept_energy_grid: "$building_energy_grid$"
+ concept_energy_grid_desc: "- £job_technician£ Teknisyenlerden Uretilen Kaynaklar: §G+%20§!\n\n§L$building_energy_grid_desc$§!"
+
+ concept_bureaucratic_1: "$building_bureaucratic_1$"
+ concept_bureaucratic_1_desc: "- £mod_job_bureaucrat_add£ ['concept_burocrat', [bureaucrat.GetName]] Isler: §G+200§!\n\n§L$building_bureaucratic_1_desc$§!"
+
+ concept_commercial_zone: "$building_commercial_zone$"
+ concept_commercial_zone_desc: "- [trader.GetIcon] ['concept_trader', [trader.GetName]] Isler: §G+200§!\n\n§L$building_commercial_zone_desc$§!"
+
+ concept_payback_unified_purpose: "$payback_unified_purpose$"
+ concept_payback_unified_purpose_desc: "- $MOD_POP_HAPPINESS$: §G+15%§!\n- $MOD_PLANET_AMENITIES_MULT$: §G+25%§!\n- $mod_planet_jobs_produces_mult$: §G+10%§!\n- ['concept_unifier', $job_unifier$] Isler: §G+200§!\n- Suresi dolacak §I20§! Yillar\n\n§L$payback_unified_purpose_desc$§!"
+
+ concept_advanced_infrastructure: "Gelismis Altyapi"
+ concept_advanced_infrastructure_desc: "$NEW_LINE$- ['kavram_burokratik_1', £building£ $building_bureaucratic_1$] ve ['kavram_ticari_bolgesi', £building£ $building_commercial_zone$] yerine:$TABBED_NEW_LINE$- ['kavram_klinigi', £building£ $building_medical_2$]$TABBED_NEW_LINE$- ['kavram_mineral_aritma_fabrikasi', £building£ $building_mineral_purification_plant$]$TABBED_NEW_LINE$- ['kavram_enerji_sebekesi', £building£ $building_energy_grid$]"
+
+ concept_payback_debris_field: "$payback_debris_field$"
+ concept_payback_debris_field_desc: "- $MOD_POP_ENVIRONMENT_TOLERANCE$: §R-30%§!\n- $mod_planet_structures_cost_mult$: §R+15%§!\n- $mod_planet_structures_upkeep_mult$: §R+50%§!\n- Yikimi Baslatma: §R33%§!\n\n§L$payback_debris_field_desc$§!"
+
+ concept_payback_ship_debris: "£blocker£ $d_ship_debris_payback_blocker$"
+ concept_payback_ship_debris_desc: "- Temizleme Suresi: £time£360 §IGun§!\n- Temizleme Maliyeti: 300 $i_energy$\n- Maksimum Bolgeler: §R-1§!\n- Takas Sirasinda: $ship_debris_payback_blocker_tt$\n\n§L$d_ship_debris_payback_blocker_desc$§!"
+
+# Under One Rule
+
+ concept_leader_trait_legendary_leader: "$leader_trait_legendary_leader$"
+ concept_leader_trait_legendary_leader_desc: "$THIS_LEADER_TXT$:$TABBED_NEW_LINE$- $MOD_LEADER_LIFESPAN_ADD$: §G+60§!$TABBED_NEW_LINE$- Baslangic Lider Seviyesi: §G+3§!$TABBED_NEW_LINE$- Benzersiz §IAydinlik Baslangic Ozelliklerinin secilmesine izin verir§!\n\n$EMPIRE_EFFECTS_TXT$$TABBED_NEW_LINE$- $MOD_PLANET_STABILITY_ADD$: §G+1.5§!$TABBED_NEW_LINE$- $mod_planet_jobs_unity_produces_mult$: §G+%3§!\n\n§GLuminary'nin gucu zamanla artiyor.§!\n\n§LBirlesme Savaslari acimasiz bir olaydi. Sonunda Luminary hepimize huzur ve amac getirdi. Luminary, turumuzun basarabileceklerinin yasayan sembolu ve herkese ilham kaynagi.§!"
+
+ concept_perfected_genes: "$trait_perfected_genes$"
+ concept_perfected_genes_desc: "- $MOD_LEADER_LIFESPAN_ADD$: §G+25§!\n- $MOD_LEADER_SPECIES_EXP_GAIN$: §R-20%§!\n\n§L$trait_perfected_genes_desc$§!"
+
+##
+
+ concept_angler: "$job_angler_plural$"
+ concept_angler_desc: "$job_angler_plural$, §IFarmer§! $i_food$ ve $r_trade$.\n\n§L$job_angler_desc$§! ureten islerdir"
+
+ concept_pearl_diver: "$job_pearl_diver_plural$"
+ concept_pearl_diver_desc: "$job_pearl_diver_plural$, §IZanaatkar§! $i_food$ ve $i_minerals$'yi $i_consumer_goods$ ve $r_trade$.\n\n§L$job_pearl_diver_desc$§!'ye donusturen islerdir."
+
+ concept_hab_capital: "$building_hab_capital$"
+
+ concept_hab_capital_desc: "- £mod_planet_housing_add£ $MOD_PLANET_HOUSING_ADD$: §G+300§!\n- £amenities£ $PLANET_AMENITIES_TITLE$: §G+300§!\n- £job_politician£ $job_politician$ Isler: §G+100§!\n\n§L$building_hab_capital_desc$§!"
+
+ concept_hydroponics_farm: "$building_hydroponics_farm$"
+ concept_hydroponics_farm_desc: "- £mod_job_farmer_add£ [farmer.GetName] Isler: §G+200§!\n\n§L$building_hydroponics_farm_desc$§!"
+
+ concept_noble: "$job_noble_plural$"
+ concept_noble_desc: "£job_noble£ $job_noble_plural$, $i_consumer_goods$'yi ['kavram_birligi', £unity£ $concept_unity$], $i_amenities$ ve $i_stability$.\n\n§L$job_noble_desc$§!'ye donusturur"
+
+ concept_noble_estates: "$building_noble_estates$"
+ concept_noble_estates_desc: "£mod_planet_housing_add£ $MOD_PLANET_HOUSING_ADD$: §G+100§!\n£mod_job_noble_add£ $mod_job_noble_add$: §G+1§!\n\n§L$building_noble_estates_desc$§!"
+
+ concept_noble_vacation_homes: "$holding_noble_vacation_homes$"
+ concept_noble_vacation_homes_desc: "$holding_noble_vacation_homes_effect$\n\n§L$holding_noble_vacation_homes_desc$§!"
+
+ concept_death_priest: "$job_death_priest$"
+ concept_death_priest_desc: "$job_death_priest_plural$, §IBureaucrat§! $i_consumer_goods$'yi ['concept_unity', £unity£ $concept_unity$], ['concept_society_research', £society£$concept_society_research$] ve $i_amenities$\n\n§L$job_death_priest_desc$§!'ye donusturen islerdir"
+
+ concept_mortal_initiate: "[mortal_initiate.GetNamePlural]"
+ concept_mortal_initiate_desc: "[mortal_initiate.GetNamePlural] §IAdminstrator§! Isler ['concept_unity', £unity£ $concept_unity$], ['concept_society_research', £society£ $concept_society_research$] ve $i_amenities$\n\n§L$job_mortal_initiate_desc$§! uretir"
+
+ concept_sacrificial_temple: "$building_sacrificial_temple_1$"
+ concept_sacrificial_temple_desc: "£mod_job_death_priest_add£ $mod_job_death_priest_add$: §G+1§!\n£mod_job_mortal_initiate_add£ $mod_job_mortal_initiate_add$: §G+1§!\n£mod_ethic_attraction_mult£ $mod_pop_ethic_spiritualist_attraction_mult$: §G+5%§!\n\n§L$building_sacrificial_temple_1_desc$§!"
+
+ concept_sacrificial_shrine: "$holding_sacrificial_shrine$"
+ concept_sacrificial_shrine_desc: "£mod_job_mortal_initiate_add£ $mod_job_overlord_mortal_initiate_add$: §G+2§!\n\n§L$holding_sacrificial_shrine_desc$§!"
+
+ concept_head_researcher: "$job_head_researcher_plural$"
+ concept_head_researcher_desc: "$job_head_researcher_plural$, §IArastirmaci§! $i_consumer_goods$'yi ['kavram_birligi', £unity£ $concept_unity$], £mod_planet_amenities_add£ §H$PLANET_AMENITIES_TITLE$§! ve ['kavram_teknolojileri', £physics£ £engineering£ Arastirma Noktalarina] donusturen islerdir."
+
+# Common Ground/Hegemony
+
+ # Singular: ['concept_federation'] or §H$concept_federation$§!
+ # Plural: -
+ concept_federation: "Federasyon"
+ concept_federation_desc: "Bir §H$concept_federation$§!, uzay yolculugu yapan uygarliklarin uluslarustu bir ittifakidir.\n\nDiplomatik isleri koordine etmek icin bir £official£ ['concept_official'] atanarak, §H$concept_federation$§!'nin istikrari ve §HUyum§! artirilir, bu da §HFederation Perks§! kilidini acabilir."
+
+ concept_common_ground_federation: "$concept_federation$"
+ concept_common_ground_federation_desc: "$concept_federation_desc$\n\n Farkli Federasyon turleri vardir:\n- ['concept_default_federation']\n- ['concept_military_federation']\n- ['concept_research_federation']\n- ['concept_spiritualist_federation']\n- ['concept_trade_federation']"
+
+ concept_default_federation: "$default_federation$"
+ concept_default_federation_desc: "$default_federation_desc$"
+
+ concept_trade_federation: "$trade_federation$"
+ concept_trade_federation_desc: "$trade_federation_desc$\n\n§EGereksinimler:§!\nAsagidakilerden biri:\n- §I$auth_corporate$§! Yetkisine sahiptir\n- §I$civic_merchant_guilds$§! Civic\n- §I$civic_corporate_dominion$§! Civic sahibidir"
+
+ concept_research_federation: "$research_federation$"
+ concept_research_federation_desc: "$research_federation_desc$\n\n§EGereksinimler:§!\nAsagidakilerden biri:\n- §I$auth_machine_intelligence$§! Yetkiye Sahip\n- $civic_tooltip_materialist$\n- §I$civic_hive_natural_neural_network$§! Sivil Topluma Sahip"
+
+ concept_military_federation: "$military_federation$"
+ concept_military_federation_desc: "$military_federation_desc$\n\n§EGereksinimler:§!\nAsagidakilerden biri:\n- $civic_tooltip_militarist$\n- §I$civic_hive_strength_of_legions$§! Civic\n- Var §I$civic_machine_warbots$§! Civic"
+
+ concept_hegemony_federation: "$hegemony_federation$"
+ concept_hegemony_federation_desc: "$hegemony_federation_desc$"
+
+ concept_spiritualist_federation: "$spiritualist_federation$"
+ concept_spiritualist_federation_desc: "$spiritualist_federation_desc$\n\n§EGereksinimler:§!\n- $civic_tooltip_spiritualist$"
+
+ concept_diplomacy_traditions: "$tr_diplomacy_adopt$"
+ concept_diplomacy_traditions_desc: "- §IKilit Acma Fermani:§! $edict_diplomatic_grants$\n- §I$MOD_COUNTRY_DIPLOMACY_INFLUENCE_COST$§! §G50%§!.\n\n§L$tradition_diplomacy_desc$§! azaltildi"
+ concept_tr_diplomacy_the_federation: "$tr_diplomacy_the_federation$"
+ concept_tr_diplomacy_the_federation_desc: "- §IDiplomasinin Kilidini Acar:§! Form Federasyonu\n- §I$MOD_COUNTRY_ENVOYS_ADD$§! §G1§!.\n\n§L$tr_diplomacy_the_federation_delayed$§! artirildi"
+
+# Doomsday
+
+ concept_doomsday_modifier: "$doomsday_1$"
+ concept_doomsday_modifier_desc: "- Bu gezegen §RPATLAYACAK§! §I35 ila 45 yil icinde§!\n\nDegistiriciler zaman icinde maksimuma kadar artacaktir:\n- $mod_planet_jobs_alloys_produces_mult$: §G+%120§!\n- $mod_planet_jobs_minerals_produces_mult$: §G+%120§!\n- $mod_planet_jobs_energy_produces_mult$: §G+120%§!\n- $MOD_PLANET_EMIGRATION_PUSH_ADD$: §G100%§!\n- $MOD_PLANET_STABILITY_ADD$: §R-30§!\n- $MOD_PLANET_IMMIGRATION_PULL_MULT$: §R-50%§!\n- $MOD_POP_ENVIRONMENT_TOLERANCE$: §R-90%§!\n\n§L$doomsday_1_desc$§!"
+
+# Lost Colony
+
+ concept_colonial_spirit: "$colonial_spirit_mod$"
+ concept_colonial_spirit_desc: "- $MOD_POP_HAPPINESS$: §G+%10§!\n- $MOD_FOUNDER_SPECIES_GROWTH_MULT$: §G+%10§!\n- $MOD_PLANET_AMENITIES_MULT$: §G+%15§!\n- $mod_planet_jobs_produces_mult$: §G+%15§!\n- $MOD_POP_ENVIRONMENT_TOLERANCE$: §G+10%§!\n\n§L$colonial_spirit_mod_desc$§!"
+
+# Necrophage
+
+ concept_necrophage_elevation_chamber: "$building_necrophage_elevation_chamber$"
+ concept_necrophage_elevation_chamber_desc: "- £mod_job_necro_apprentice_add£ ['concept_necro_apprentice', [necro_apprentice.GetName]] Meslekler: §G+100-300§!$DOUBLE_NEW_LINE$§LDonusumu bekleyenler, Yukselis Odasinin rahatliginda rituelleri uygular.§!"
+
+ concept_necro_apprentice: "[necro_apprentice.GetName]"
+ concept_necro_apprentice_desc: "- [necro_apprentice.GetNamePlural] £consumer_goods£ §I$consumer_goods$§! ve £food£ §I$food$§!’yi £unity£ §I$unity$§! ve £mod_planet_amenities_add£ §I$PLANET_AMENITIES_TITLE$§! $NEW_LINE$-’ye donusturun. Her §I10§! yilda bir, [necro_apprentice.GetNamePlural] bir §IYukselme Ritueli§!.$DOUBLE_NEW_LINE$§L$job_necro_apprentice_desc$§! ile donusturulur"
+
+ concept_necrophage_trait: "$trait_necrophage$"
+ concept_necrophage_trait_desc: "- $MOD_LEADER_LIFESPAN_ADD$: §G+80§! $NEW_LINE$- $MOD_LOGISTIC_GROWTH_MULT$: §R-75%§! $NEW_LINE$- $MOD_BONUS_POP_GROWTH_MULT$: §R-%50§! $NEW_LINE$- $mod_planet_pops_organics_food_upkeep_mult$: §G-50%§! $NEW_LINE$- $mod_planet_pops_organics_minerals_upkeep_mult$: §G-50%§! $NEW_LINE$- $mod_planet_pops_organics_energy_upkeep_mult$: §G-50%§! $NEW_LINE$- Elit Is Verimliligi: §G+%5§! $NEW_LINE$- Uzman Is Verimliligi: §G+%5§! $NEW_LINE$- Isci Is Verimliligi: §R-10%§!$NEW_LINE$- $trait_necrophage_gestalt_tooltip$ $DOUBLE_NEW_LINE$§L$trait_necrophage_desc$§!"
+
+# Clone Army
+
+ concept_clone_soldier_infertile: "$trait_clone_soldier_infertile$"
+ concept_clone_soldier_infertile_desc: "- $MOD_POP_GOVERNMENT_ETHIC_ATTRACTION$: §G+%50§! $NEW_LINE$- $MOD_LEADER_LIFESPAN_ADD$: §R-40§! $NEW_LINE$- $MOD_ARMY_DAMAGE_MULT$: §G+%50§!$NEW_LINE$- $genelock_trait_tooltip$ $NEW_LINE$- $TRAIT_INFERTILE$ $NEW_LINE$- $TRAIT_IMPROVES_LEADERS$$DOUBLE_NEW_LINE$§L$trait_clone_soldier_infertile_desc$§!"
+
+ concept_cloning: "$tech_cloning$"
+ concept_cloning_desc: "- $MOD_LOGISTIC_GROWTH_MULT$ §G+10%§!$DOUBLE_NEW_LINE$§L$tech_cloning_desc$§!"
+ concept_gene_banks: "$tech_gene_banks$"
+ concept_gene_banks_desc: "- §IOrdunun Kilidini Acar:§! Klon Ordu$DOUBLE_NEW_LINE$§L$tech_gene_banks_desc$§!"
+
+ concept_clone_army_clone_vat: "$building_clone_army_clone_vat$"
+ concept_clone_army_clone_vat_desc: "- Imparatorluk Siniri: §I5§! $NEW_LINE$- $MOD_BONUS_POP_GROWTH$: §G+0-25§! $NEW_LINE$- $building_clone_army_clone_vat_effect_desc$ $DOUBLE_NEW_LINE$§L$building_clone_army_clone_vat_desc$§!"
+
+# Broken Shackles
+
+ concept_culture_shock_broken_shackles: "$culture_shock_broken_shackles$"
+ concept_culture_shock_broken_shackles_desc: "- $mod_planet_jobs_minerals_produces_mult$: §R-10%§!\n- $mod_planet_jobs_energy_produces_mult$: §R-10%§!\n- $mod_planet_jobs_engineering_research_produces_mult$: §R-20%§!\n- $mod_planet_jobs_physics_research_produces_mult$: §R-20%§!\n- $mod_planet_jobs_society_research_produces_mult$: §R-20%§!\n- §I10§! Yil icinde suresi dolacak\n\n§L$culture_shock_broken_shackles_desc$§!"
+
+ concept_free_at_last_broken_shackles: "$free_at_last_broken_shackles$"
+ concept_free_at_last_broken_shackles_desc: "- $MOD_POP_CITIZEN_HAPPINESS$: §G+%20§!\n- $MOD_POP_HOUSING_USAGE_MULT$: §G-%25§!\n- $MOD_POP_AMENITIES_USAGE_MULT$: §G-%50§!\n- $mod_planet_jobs_unity_produces_mult$: §G+%100§!\n- $mod_planet_pops_consumer_goods_upkeep_mult$: §G-50%§!\n- $mod_pop_ethic_egalitarian_attraction_mult$: §G+50%§!\n- Suresi §I20§! Yillar\n\n§L$free_at_last_broken_shackles_desc$§! icinde dolacak"
+
+ concept_crashed_slaver_ship_broken_shackles: "$d_crashed_slaver_ship$"
+ concept_crashed_slaver_ship_broken_shackles_desc: "- Maksimum ['concept_district_crashed_slaver_ship', $district_crashed_slaver_ship_plural$]: §G+6§!\n\n§L$d_crashed_slaver_ship_desc$§!"
+
+ concept_district_crashed_slaver_ship: "$district_crashed_slaver_ship$"
+ concept_district_crashed_slaver_ship_desc: "- £housing£ $MOD_PLANET_HOUSING_ADD$: §G+400§!\n- £building£ $MOD_PLANET_MAX_BUILDINGS_ADD$: §G+0.75§!\n- £mod_job_broken_shackles_scavenger_add£ ['concept_broken_shackles_scavenger', $job_broken_shackles_scavenger$] Isler: §G+100§!\n\n§L$district_crashed_slaver_ship_desc$§!"
+
+ concept_broken_shackles_buildings: "Uzay Gemisi Enkazi"
+ concept_broken_shackles_buildings_desc: "$NEW_LINE$- Ilk binalarin yerini su sekilde aldi:$TABBED_NEW_LINE$- ['concept_low_tech_capital', £building£ $concept_low_tech_capital$] $TABBED_NEW_LINE$- ['concept_low_tech_admin_hub', £building£ $concept_low_tech_admin_hub$] $TABBED_NEW_LINE$- ['concept_low_tech_research_lab', £building£ $concept_low_tech_research_lab$] $TABBED_NEW_LINE$- ['concept_low_tech_scrap_refinery', £building£ $concept_low_tech_scrap_refinery$] $TABBED_NEW_LINE$- ['concept_low_tech_power_plant', £building£ $concept_low_tech_power_plant$] $TABBED_NEW_LINE$- ['concept_low_tech_farm', £building£ $concept_low_tech_farm$]"
+
+ concept_ship_debris_broken_shackles: "$d_ship_debris_broken_shackles_blocker$"
+ concept_ship_debris_broken_shackles_desc: "- $MOD_PLANET_MAX_DISTRICTS_ADD$: §R-1§!\n- Bu engelleyici yalnizca §Y$broken_shackles_digsite$§!.\n\n§L$d_ship_debris_broken_shackles_blocker_desc$§! arastirilarak kaldirilabilir."
+
+ concept_broken_shackles_digsite: "$broken_shackles_digsite$"
+ concept_broken_shackles_digsite_desc: "§L$broken_shackles_desc$§!"
+
+ concept_low_tech_scrap_refinery: "$building_low_tech_scrap_refinery$"
+ concept_low_tech_scrap_refinery_desc: "- £mod_job_miner_add£ ['concept_low_tech_miner', $job_low_tech_miner$] Isler: §G+200§!\n- £mod_job_low_tech_laborer_add£ ['concept_low_tech_laborer', $job_low_tech_laborer$] Isler: §G+200§!\n\n§L$building_low_tech_scrap_refinery_desc$§!"
+
+ concept_low_tech_admin_hub: "$building_low_tech_admin_hub$"
+ concept_low_tech_admin_hub_desc: "- £mod_job_low_tech_bureaucrat_add£ ['concept_low_tech_bureaucrat', $job_low_tech_bureaucrat$] Isler: §G+200§!\n\n§L$building_low_tech_admin_hub_desc$§!"
+
+ concept_low_tech_power_plant: "$building_low_tech_power_plant$"
+ concept_low_tech_power_plant_desc: "- £mod_job_technician_add£ ['concept_low_tech_technician', $job_low_tech_technician$] Isler: §G+200§!\n\n§L$building_low_tech_power_plant_desc$§!"
+
+ concept_low_tech_farm: "$building_low_tech_farm$"
+ concept_low_tech_farm_desc: "- £mod_job_low_tech_farmer_add£ ['concept_low_tech_farmer', $job_low_tech_farmer$] Isler: §G+200§!\n\n§L$building_low_tech_farm_desc$§!"
+
+ concept_low_tech_capital: "$building_low_tech_capital$"
+ concept_low_tech_capital_desc: "- £housing£ $MOD_PLANET_HOUSING_ADD$: §G+4§! $NEW_LINE$- £amenities£ $PLANET_AMENITIES_TITLE$: §G+7§! $NEW_LINE$- £building£ $MOD_PLANET_MAX_BUILDINGS_ADD$: §G+1§! $NEW_LINE$- £mod_job_colonist_add£ ['concept_colonist', [colonist.GetName]] Isler: §G+200§! $NEW_LINE$- £mod_job_low_tech_warrior_add£ ['concept_low_tech_warrior', $job_low_tech_warrior$] Isler: §G+100§!\n\n§L$building_low_tech_capital_desc$§!"
+
+ concept_low_tech_research_lab: "$building_low_tech_research_lab$"
+ concept_low_tech_research_lab_desc: "- £mod_job_low_tech_researcher_add£ ['concept_low_tech_researcher', $job_low_tech_researcher$] Isler: §G+200§!\n\n§L$building_low_tech_research_lab_desc$§!"
+
+# Fruitful Partnership
+
+ concept_sm_feeder: "$sm_feeder$"
+ concept_sm_feeder_desc: "- Uretir: £food£ 5 $NEW_LINE$- Uzay Faunasini Yildizussu'nde otlamaya ceker, dagitmak icin §ITohum Kapsulleri§! toplar\n\n§L$sm_feeder_desc$§!"
+
+ concept_seed_bombing: "$bombardment_seed_bombing$"
+ concept_seed_bombing_desc: "\n- §IArmies§!\n- §IPlanets§!\n-'ya agir hasar yok §IPops§!\n- Savunmasiz gezegenleri bombalayacak\n- Gezegende engelleyiciler uretir\n\n§L$bombardment_seed_bombing$ gezegeni hiper-gubrelenmis bir haliyla kaplar tohum kabuklari buyume patlamasina neden oluyor.§!"
+
+ concept_tiyanki: "Tiyanki"
+ concept_tiyanki_desc: "§LTiyankiler, otlanacak gaz devlerini bulmak icin ust seritler boyunca seyahat edebilen bariscil Uzay Faunasidir.§!"
+
+ concept_seed_pod: "Tohum Kabugu"
+ concept_seed_pod_desc: "- Yildiz Tohumu Bahcelerinde otlayan Uzay Faunasi tarafindan kolonilestirilebilir gezegenlere yayildi \n- Yerlesik Olmayan Gezegenlerde: ['concept_seeded_planet_0_modifier' ] \n- Yerlesik Gezegenlerde: ['concept_seeded_planet_1_modifier' ]"
+
+ concept_seeded_planet_0_modifier: "$seeded_planet_0_modifier$"
+ concept_seeded_planet_0_modifier_desc: "- $seeded_planet_0_modifier_tooltip$ \n\n§L$seeded_planet_0_modifier_desc$§!"
+
+ concept_seeded_planet_1_modifier: "$seeded_planet_1_modifier$"
+ concept_seeded_planet_1_modifier_desc: "- $mod_planet_jobs_society_research_produces_mult$: §G+5%§! $NEW_LINE$- $mod_planet_jobs_food_produces_mult$: §G+%5§! $NEW_LINE$- $MOD_PLANET_IMMIGRATION_PULL_MULT$: §G+%5§! $NEW_LINE$- $seeded_planet_1_modifier_tooltip$ \n\n§L$seeded_planet_1_modifier_desc$§!"
+
+# Riftworld
+
+ # Singular: ['concept_astral_rift'] or §H$concept_astral_rift$§!
+ # Plural: ['concept_astral_rifts'] or §H$concept_astral_rifts$§!
+ concept_astral_rift: "Astral Yarik"
+ concept_astral_rifts: "Astral Yariklar"
+ concept_astral_rift_desc: "§H$concept_astral_rifts$§! zaman ve uzayda boyutlar arasinda malzeme sizdiran olaganustu yirtiklardir. £physics£ §H$tech_rift_sphere$§! teknolojisini arastirdiktan sonra murettebatli £science_ship£ ['concept_science_ships'] tarafindan kesfedilebilirler."
+
+ concept_riftworld_digsite: "$riftworld_digsite$"
+ concept_riftworld_digsite_desc: "Ana dunyamizdaki eski bir kraterin derinliklerinde anormal sismik aktivite tespit edildi. Yeralti sonari, daha once bilinmeyen ve kesfedilebilecek bir boslugu ortaya cikardi."
+
+# Spyware Directives
+
+ concept_cloaking_1: "$tech_cloaking_1$"
+ concept_cloaking_1_desc: "- §I$UNLOCKS_FEATURE$§! Aktif Kesif $NEW_LINE$- §I$UNLOCKS_COMPONENT$§! $CLOAKING_1$\n\n§L$tech_cloaking_1_desc$§!"
+
+# Cosmic Storms
+
+ concept_storm_rider: "Firtina Surucusu"
+ concept_storm_rider_desc: "Bu cesur liderler hayatlarini her seferinde kozmik bir firtinayla yasiyorlar! Cesur ve cesur, daha kisa bir omre sahipler ve Konsey Pozisyonlarina getirildiklerinde daha az etkili oluyorlar."
+
+# Primal Calling
+ concept_untamed_wilds_mod: "$untamed_wilds$"
+ concept_untamed_wilds_mod_desc: "- $MOD_PLANET_MAX_DISTRICTS_ADD$: §R$@untamed_wilds_districts|0$§!\n- $mod_planet_jobs_unity_produces_mult$: §G+15%§!\n§L$untamed_wilds_desc$§!"
+
+ concept_ethic_based_jobs: "Asistan Is Ilanlari"
+ concept_ethic_based_jobs_desc: "Bu Isler Imparatorlugun Uzay Faunasina karsi durusuna bagli olarak verilir.$TABBED_NEW_LINE$- ['concept_wrangler', £job_wrangler£ $job_wrangler$]$TABBED_NEW_LINE$- ['concept_rancher', £job_rancher£ $job_rancher$]$TABBED_NEW_LINE$- ['concept_trophy_hunter', £job_trophy_hunter£ $job_trophy_hunter$]$TABBED_NEW_LINE$- ['concept_animal_handler', £job_animal_handler£ $job_animal_handler$]$TABBED_NEW_LINE$- ['concept_beastfighter', £job_beastfighter£ $job_beastfighter$]"
+
+ concept_voidlure: "Hiclik"
+ concept_voidlure_desc: "$sm_voidlure_desc$"
+
+ concept_primal_calling_stance: "Durus"
+ concept_primal_calling_stance_desc: "Etik degerlere bagli olarak, ['concept_wrangler_stance'], ['concept_rancher_stance'], ['concept_animal_handler_stance'], ['concept_trophy_hunter_stance'] veya esdeger Gestalt Duruslarini ['concept_wild_ciousness_stance'], ['concept_symbiotic_partnership_stance'] secin veya ['concept_hunter_killers_stance']."
+
+ concept_wrangler_stance: "Kavgaci"
+ concept_wrangler_stance_desc: "- ['concept_wrangler',$job_wrangler_plural_with_icon$] ayni kalir\n- $GET_UNIQUE_EDICT$, ['edict:space_fauna_exhibition']\n - ['modifier:primal_calling_exhibit_modifier'] degistiricisini alin"
+ concept_rancher_stance: "Ciftlik sahibi"
+ concept_rancher_stance_desc: "- ['concept_wrangler',$job_wrangler_plural_with_icon$], ['concept_rancher',$job_rancher_plural_with_icon$]\n- $GET_UNIQUE_EDICT$, ['edict:beasts_burden']\n olur - ['modifier:primal_calling_exploit_modifier'] degistiricisini alin"
+ concept_animal_handler_stance: "Hayvan Bakicisi"
+ concept_animal_handler_stance_desc: "- ['concept_wrangler',$job_wrangler_plural_with_icon$], ['concept_animal_handler',$job_animal_handler_plural_with_icon$]\n- ['concept_wildlife_ranch'] olur, ['concept_wildlife_sanctuary']\n- $GET_UNIQUE_EDICT$, ['edict:creature_wellfare']\n - ['modifier:primal_calling_shelter_modifier'] olur degistirici"
+ concept_trophy_hunter_stance: "Kupa Avcisi"
+ concept_trophy_hunter_stance_desc: "- ['concept_wrangler',$job_wrangler_plural_with_icon$], ['concept_trophy_hunter',$job_trophy_hunter_plural_with_icon$]\n- olur - ['concept_wildlife_ranch'], ['concept_hunting_grounds'] olur\n- $GET_UNIQUE_EDICT$, ['edict:crack_the_whip']\n - ['modifier:primal_calling_hunt_modifier'] degistiricisini alin"
+ concept_wild_consciousness_stance: "Vahsi Bilinc"
+ concept_wild_consciousness_stance_desc: "- ['concept_drone_wrangler',$job_drone_wrangler_plural_with_icon$] ayni kalir\n- $GET_UNIQUE_EDICT$, ['edict:exotic_network']\n - ['modifier:primal_calling_assimilate_modifier'] degistiricisini alin"
+ concept_symbiotic_partnership_stance: "Simbiyotik Ortaklik"
+ concept_symbiotic_partnership_stance_desc: "- ['concept_drone_wrangler',$job_drone_wrangler_plural_with_icon$], ['concept_symbiosis_integrator',$job_symbiosis_integrator_plural_with_icon$]\n- olur - ['concept_wildlife_ranch'], ['concept_symbiosis_nexus'] olur\n- $GET_UNIQUE_EDICT$, ['edict:savunma_icguduleri']\n - Al ['modifier:primal_calling_symbiosis_modifier'] degistirici"
+ concept_hunter_killers_stance: "Avci Katilleri"
+ concept_hunter_killers_stance_desc: "- ['concept_drone_wrangler',$job_drone_wrangler_plural_with_icon$], ['concept_hunter_drone',$job_hunter_drone_plural_with_icon$]\n- olur - ['concept_wildlife_ranch'], ['concept_hunting_grounds']\n- $GET_UNIQUE_EDICT$, ['edict:biological_overdrive']\n - ['modifier:primal_calling_feed_modifier'] degistiricisini alir"
+
+ concept_wildlife_ranch: "$wildlife_ranch$"
+ concept_wildlife_ranch_desc: "['concept_wrangler',$job_wrangler_plural_with_icon$ Isler]: §G+200§!\n\nYukseltilebilir.\n\n§L$wildlife_ranch_desc$§!"
+ concept_hunting_grounds: "$hunting_grounds$"
+ concept_hunting_grounds_desc: "['concept_trophy_hunter',$job_trophy_hunter_plural_with_icon$]: §G+200§!\n\nYukseltilebilir."
+ concept_wildlife_sanctuary: "$wildlife_sanctuary$"
+ concept_wildlife_sanctuary_desc: "['concept_animal_handler',$job_animal_handler_plural_with_icon$]: §G+200§!\n\nYukseltilebilir."
+ concept_symbiosis_nexus: "$symbiosis_nexus$"
+ concept_symbiosis_nexus_desc: "['concept_symbiosis_integrator',$job_symbiosis_integrator_plural_with_icon$]: §G+200§!\n\nYukseltilebilir."
+
+# Treasure Hunters
+ concept_adventurous_spirit_trait: "$leader_trait_adventurous_spirit$"
+ concept_adventurous_spirit_trait_desc: "$leader_trait_adventurous_spirit_3_tt$\n\n§L$leader_trait_adventurous_spirit_desc$§!"
+
+# Galactic Curators
+ concept_megastructure_grand_archive: "$grand_archive$"
+ concept_megastructure_grand_archive_desc: "- Edinilen ['kavram_ornek', Orneklerin] goruntulenmesine izin verir.\n- Vivaryum Kapasitesi: §G+$@grand_archive_vivarium_capacity$§!\n\n§LBuyuk Arsiv, galaksi boyunca topladigimiz en degerli eserleri korur ve sergiler. Icinde ayni zamanda canli Uzay Faunasinin kontrol altina alinmasi ve gozlemlenmesi icin ozel bir Vivarium da ayrilmistir.§!"
+
+# Beastmasters
+
+ # Singular: ['concept_beastport'] or §H$concept_beastport$§!
+ # Plural: -
+ concept_beastport: "$sm_beastport$"
+ concept_beastport_desc: "- £genetic_material£ ['concept_dna'] kullanarak Uzay Faunasini klonlamanin yani sira $OUTLINER_CIVILIAN_FLEETS$ olusturabilir."
+
+ concept_xeno_geology_holomuseum: "$xeno_geology_holomuseum$"
+ concept_xeno_geology_holomuseum_desc: "$xeno_geology_holomuseum_desc$"
+ concept_aesthetic_wonders_holomuseum: "$aesthetic_wonders_holomuseum$"
+ concept_aesthetic_wonders_holomuseum_desc: "$aesthetic_wonders_holomuseum_desc$"
+ concept_galactic_history_holomuseum: "$galactic_history_holomuseum$"
+ concept_galactic_history_holomuseum_desc: "$galactic_history_holomuseum_desc$"
+
+# Evolutionary Predators
+ concept_genetic_ascension: "Genetik Yukselis"
+ concept_genetic_ascension_desc: "Evrimin kusurlari bizi cok uzun suredir rahatsiz ediyor. Kendimizi yeniden sekillendirmeli ve tum genetik potansiyelimizin kilidini acmaliyiz."
+
+ concept_mutation_ascension: "Mutasyon Yukselisi"
+ concept_mutation_ascension_desc: "Evrimin kusurlari bizi cok uzun suredir rahatsiz ediyor. Kendimizi yeniden sekillendirmeli ve tum genetik potansiyelimizin kilidini acmaliyiz."
+
+# Wilderness (overlapping with Environmentalist)
+ concept_natural_blocker: "Dogal Engelleyici"
+ concept_natural_blocker_desc: "£blocker£ ['concept_blockers'] asagidakilerden olusan bir Gezegensel Ozellik turudur:\n- $d_deep_sinkhole$\n- $d_quicksand_basin$\n- $d_active_volcano$\n- $d_mountain_range$\n- $d_dangerous_wildlife_blocker$\n- $d_dense_jungle$\n- $d_toxic_kelp$\n- $d_noxious_swamp$\n- $d_massive_glacier$"
+ concept_natural_blockers: "Dogal Engelleyiciler"
+ concept_natural_blockers_desc: "$concept_natural_blocker_desc$"
+ concept_purity_ascension: "Saflik Yukselisi"
+ concept_purity_ascension_desc: "$bio.20.a$"
+
+# Unplugged
+ concept_cybernetic_traits: "Sibernetik"
+ concept_cybernetic_traits_desc: "Sibernetik Ozellikler, Organik Ozelliklerin yaninda kullanilabilecek ozel avantajlar saglar."
+
+# Shroud-Forged
+ concept_shroud_rift_deposit: "$d_shroud_rift_deposit$"
+ concept_shroud_rift_deposit_desc: "$MOD_PLANET_CRIME_NO_HAPPINESS_MULT$: §R+5%§!\n- Uretir: 1 $i_zro$\n\n§L$d_shroud_rift_deposit_desc$§!"
+
+# Experimental Testing
+ concept_experimental_testing: "$situation_experimental_testing$"
+ concept_experimental_testing_desc: "Tamamlandiginda rastgele bir £physics£ £society£ £engineering£ teknoloji bilgisi verir.\n\n§L$situation_experimental_testing_desc_lore$§!"
+ concept_experimental_testing_hive_mind: "$concept_experimental_testing$"
+ concept_experimental_testing_hive_mind_desc: "$concept_experimental_testing_desc$"
+ concept_experimental_testing_corporate: "$concept_experimental_testing$"
+ concept_experimental_testing_corporate_desc: "$concept_experimental_testing_desc$"

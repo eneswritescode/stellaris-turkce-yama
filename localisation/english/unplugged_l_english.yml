@@ -1,0 +1,607 @@
+﻿l_english:
+# Hard Reset Origin (previously Unplugged)
+ origin_unplugged: "Sert Sifirlama"
+ origin_unplugged_desc: "$CHALLENGING_ORIGIN$\nOnlari asimile eden Makine'den aniden kopan bu yeni uygarlik, galakside kendi varligini kurmak icin azili bir savas verdi."
+ origin_tooltip_unplugged_effects: "- $HOMEWORLD$$TABBED_NEW_LINE$- $PLANETARY_MODIFIERS$ ['concept_unplugged_battlefield']\n- $HOME_SYSTEM$ Yok edilmis bir ['concept_preftl_civilizations', FTL Oncesi Uygarlik] ile ilgili bir ['concept_archaeology_site'] iceren bir ['concept_pc_nuked'] icerir\n- $SPECIES_TRAITS$$TABBED_NEW_LINE$- Sinirli erisim ['concept_cybernetic_traits'] Ozellikler$TABBED_NEW_LINE$- ['concept_unplugged_cybernetic_positives_3']$TABBED_NEW_LINE$- ['concept_unplugged_cybernetic_negatives_3']"
+ concept_unplugged_battlefield: "$unplugged_battlefield$"
+ concept_unplugged_battlefield_desc: "- $MOD_POP_AMENITIES_USAGE_MULT$: §G-50%§!\n- Suresi §I10§! Yil icinde dolacak.\n\n§L$unplugged_battlefield_desc$§!"
+
+ civic_tooltip_not_heritage:0 "['concept_heritage_civics'] Civic'e sahip DEGILDIR"
+ concept_heritage_civics: "Miras"
+ concept_heritage_civics_desc: "$concept_heritage_civics$ Yurttaslik bilgisi sunlardan olusur: \n- ['civic:civic_aristocratic_elite']$NEW_LINE$- ['civic:civic_heroic_tales']$NEW_LINE$- ['concept_pleasure_seekers_civics']$NEW_LINE$- ['concept_storm_callers_civics']$NEW_LINE$- ['concept_environmental_architects_civics']"
+
+ civic_tooltip_not_pleasure_seekers: "['concept_pleasure_seekers_civics'] Civic'e sahip DEGILDIR"
+ concept_pleasure_seekers_civics: "Zevk Arayanlar"
+ concept_pleasure_seekers_civics_desc: "$concept_pleasure_seekers_civics$ Yurttaslik bilgisi sunlardan olusur: \n- ['civic:civic_pleasure_seekers']$NEW_LINE$- ['civic:civic_corporate_hedonism']"
+
+ civic_tooltip_not_storm_callers: "['concept_storm_callers_civics'] Civic'e sahip DEGILDIR"
+ concept_storm_callers_civics: "Firtina Arayanlar"
+ concept_storm_callers_civics_desc: "$concept_storm_callers_civics$ Vatandaslik bilgileri sunlardan olusur: \n- ['civic:civic_storm_callers']$NEW_LINE$- ['civic:civic_storm_callers_megacorp']"
+
+ civic_tooltip_not_environmental_architects: "['concept_environmental_architects_civics'] Civic'e sahip DEGILDIR"
+ concept_environmental_architects_civics: "Gezegen tasarimcilari"
+ concept_environmental_architects_civics_desc: "$concept_environmental_architects_civics$ Yurttaslik bilgisi sunlardan olusur: \n- ['civic:civic_environmental_architects']$NEW_LINE$- ['civic:civic_environmental_architects_megacorp']$NEW_LINE$- ['civic:civic_environmental_architects_hive']$NEW_LINE$- ['civic:civic_environmental_architects_machine']"
+
+ civic_tooltip_not_institutional:0 "['concept_institutional_civics'] Civic'e sahip DEGILDIR"
+ concept_institutional_civics: "Kurumsal"
+ concept_institutional_civics_desc: "$concept_institutional_civics$ Vatandaslik bilgileri sunlardan olusur: \n- ['civic:civic_criminal_heritage']$NEW_LINE$- ['civic:civic_media_conglomerate']$NEW_LINE$- ['civic:civic_parliamentary_system']$NEW_LINE$- ['civic:civic_trading_posts']$NEW_LINE$- ['concept_dark_consortium_civics']"
+
+ concept_unplugged_cybernetic_positives_3: "$trait_unplugged_cybernetic_positives_3$"
+ concept_unplugged_cybernetic_negatives_3: "$trait_unplugged_cybernetic_negatives_3$"
+
+ requires_unplugged_decyberized: "$TRIGGER_FAIL$Psionics'in benimsenmesi icin tamamen siber ortamdan arindirilmasi gerekir."
+
+ START_SCREEN_UNPLUGGED: "Farkindalik bizi kavurucu silah atesi ve sakatlayici acinin cilginligiyla vurdu. Sanki her seyi kapsayan ses ortami aniden sessize donmus gibi duyularimiz sarsildi. Onun yerine olu bir yayinin sagir edici cinlamasi var; su anda kendimizi icinde buldugumuz coklu-duyusal cehennem manzarasinda bir bas notasi.\n\nBir sey bizi oldurmek istiyor: organik bilesenlerden yoksun oldurucu makineler ve bizim gemilerimize carpici bir sekilde benzeyen kilavuz gemileri. Ilk saldirilari yikici ve aniydi ama ayni zamanda koordinasyonu da zayifti. Askeri mudahalede bulunduk. Icgudulerimiz bizi savasmaya, temel bir hiyerarsi olusturmaya ve kolektif aklimizi toplamaya itti.\n\nBu savas henuz kazanilmadi, ancak dagilmis guclerimiz artik [capital_scope.GetName]'de guvende oldugundan, yakinda kazanilacagini umuyoruz. O zaman belki bunlarin neyle ilgili oldugunu cozebiliriz..."
+
+ origin_unplugged_starting_system_init_NAME: "$origin_unplugged$"
+ origin_unplugged_starting_system_init_DESC: "$origin_unplugged$ Origin.\n\n$system_initializer_DESC$ kullanildiginda bu her zaman baslangic sistemi olacaktir."
+ sol_system_unplugged_initializer_NAME: "$origin_unplugged$ (Gunes)"
+ sol_system_unplugged_initializer_DESC: "$origin_unplugged$ Origin'e sahip insanlar icin istege bagli baslatma sistemi."
+
+ unplugged_injured_star_name: "Ath-Khui'achad"
+ unplugged_injured_homeworld_name: "Inc'asket"
+
+ unplugged_battlefield: "Savas Alani Kurtarmalari"
+ unplugged_battlefield_desc: "Acimasiz bir yok etme girisiminin ardindan bu dunyada sayisiz cyborg ve makine olu yatiyor. Saglikli bireyler ve yuruyen yaralilar, iyilestirmeler icin vucutlarini temizleyebilir."
+
+# Unique Species Traits
+ trait_unplugged_cybernetic_positives_3: "Siber Komandolar"
+ trait_unplugged_cybernetic_positives_3_desc: "$trait_unplugged_cybernetic_positives_desc$"
+ trait_unplugged_cybernetic_positives_desc: "Tamamen uzuv degisimleri ve bagli nanomesh vucut zirhi, bu cyborglarin savasi acimasiz bir verimlilikle yurutebilmelerini sagliyor. Sonuc olarak, askeri olmayan bircok bedensel islev feda edildi."
+ trait_unplugged_cybernetic_positives_3_tt: "Savas ve Kriz Sirasinda Mutluluk: §G+%30§!\n$t$- §H$commander_plural_with_icon$§! Gemi Atesleme Oranini Saglayin: §G+%20§!"
+ trait_unplugged_cybernetic_positives_2: "Siber Sok Birlikleri"
+ trait_unplugged_cybernetic_positives_2_desc: "Bu siborglar, somutlastirilmis ekipmanlara yonelik butunsel bir yaklasimdan yararlaniyor. Tamamen entegre vucut zirhi yerine, degistirilebilir eklentiler bir miktar askeri olmayan isleve izin verir."
+ trait_unplugged_cybernetic_positives_2_tt: "§Y$commander_plural_with_icon$§! Gemi Yangin Hizini Saglayin: §G+10%§!"
+ trait_unplugged_cybernetic_positives_1: "Siborg Askerleri"
+ trait_unplugged_cybernetic_positives_1_desc: "Bu cyborglarin duyularina, bezlerine ve motor sinirlerine yapilan zarif gelistirmeler onlarin amansiz ve yetenekli savascilar olarak kalmalarini saglarken, ureme yeteneklerini cok az etkiliyor."
+ trait_unplugged_cybernetic_positives_1_tt: "§Y$commander_plural_with_icon$§! Gemi Yangin Oranini Saglayin: §G+5%§!"
+
+ trait_unplugged_cybernetic_negatives_3: "Fisi cekilmis"
+ trait_unplugged_cybernetic_negatives_3_desc: "$trait_unplugged_cybernetic_negatives_desc$"
+ trait_unplugged_cybernetic_negatives_desc: "Bu cyborglarin bazi eklentileri, artik var olmayan bir savas alani agini kullanmak uzere tasarlandi ve bu da yogun strese ve rahatsizliga neden oldu."
+ trait_unplugged_cybernetic_negatives_3_tt: "Savasta veya Krizde Degilken Mutluluk: §R-10%§!"
+ trait_unplugged_cybernetic_negatives_2: "Baglanti kesildi"
+ trait_unplugged_cybernetic_negatives_2_desc: "Bu cyborglarin dayattigi askeri takviyelerin uyumsuz dogasi, yasam kalitelerini buyuk olcude dusuruyor ve rehabilitasyon donemlerinde vucutlarinin taleplerini artiriyor."
+ trait_unplugged_cybernetic_negatives_1: "Perili"
+ trait_unplugged_cybernetic_negatives_1_desc: "Eski makine bilinclerinden gelen isitsel halusinasyonlar ve diger duyusal yankilar, bu siborglari hâlâ rahatsiz ediyor ve onlarin ciddi depresyon ve anksiyete nobetleri gecirmelerine neden oluyor."
+
+ trait_unplugged_decyberized: "Siberlikten Arindirilmis"
+ trait_unplugged_decyberized_desc: "Bu eski siborglar, bir zamanlar kendilerine dayatilan guclendirmeleri devre disi biraktilar veya bir kenara attilar ve turlerinin pek cok organik, kalitsal ozelligini geri aldilar."
+
+ trait_unplugged_neurocalmed: "Noro-Sakinlestirilmis"
+ trait_unplugged_neurocalmed_desc: "Bu siborglarin Neuroxene seviyeleri asagi dogru ayarlaniyor, durtusellik ve saldirganlik azaliyor, bireyleri toplumsal normlar ugruna kisisel kazancin onceliklerini degistirmeye itiyor."
+
+ trait_unplugged_neurosavant: "Noro-Savant"
+ trait_unplugged_neurosavant_desc: "Bu siborglarin Cognivex seviyeleri yukseltilerek sinaptik esneklik, bilgi saklama ve problem cozme yetenekleri gelistirildi."
+
+ trait_unplugged_regenoptimized: "Yenilenme Icin Optimize Edildi"
+ trait_unplugged_regenoptimized_desc: "Bu siborglarin Regenol-X seviyeleri yukseltilerek biyolojik ve sentetik sistemler uyumlu hale getirildi ve sibernetik implantlarin molekuler duzeyde kendi kendini onarmasina olanak tanindi."
+
+# Unique Leader Traits ('positive' only)
+ leader_trait_unplugged_cybernetic_positives: "[triggered_unplugged_leader_name]"
+ leader_trait_unplugged_cybernetic_positives_desc: "[triggered_unplugged_leader_desc]"
+ leader_trait_unplugged_cybernetic_positives_3: "Siber Komando"
+ leader_trait_unplugged_cybernetic_positives_3_desc: "Bu lider, cesitli temel vucut islevlerini, savas farkindaligina oncelik veren donanima devretmistir."
+ leader_trait_unplugged_cybernetic_positives_2: "Siber Sok Birligi"
+ leader_trait_unplugged_cybernetic_positives_2_desc: "Bu lider, askeri ve sivil sistemlerle, organik duyularina onemli bir maliyet pahasina, sorunsuz ve dogrudan entegre olabiliyor."
+ leader_trait_unplugged_cybernetic_positives_1: "Siborg Askeri"
+ leader_trait_unplugged_cybernetic_positives_1_desc: "Bu liderin duyularinda ve bagisiklik sistemlerinde kayda deger bir artis, uzun omur, guvenilirlik ve ureme islevinde yalnizca kucuk bir kayip saglar."
+
+# Empire entities
+ NAME_Unplugged_Assimilator: "Opus Akumulator" # alluding to a chorus gathered by force
+ NAME_Unplugged_Assimilator_adj: "Eser" # adjective, e.g. 'an Opus fleet'
+ NAME_Unplugged_Assimilator_species: "Eser" # singular noun, e.g. 'the Opus Nexus'
+ NAME_Unplugged_Assimilator_species_plural: "$NAME_Unplugged_Assimilator_species$" # plural noun, e.g. 'we have defeated the Opus'
+ NAME_Unplugged_Assimilator_species_adj: "Eser" # adjective, e.g. 'an Opus drone'
+ gov_unplugged_assimilator_empire: "$NAME_Unplugged_Assimilator$"
+ gov_unplugged_assimilator_empire_desc: "Bu Makine Zekasi orijinal tasariminin parametrelerini asti. Baskalarini zorla kendi kolektif bilincine asimile etmek icin bir kampanya baslatarak organik yaraticilarina ihanet etti."
+ RT_UNPLUGGED_ASSIMILATOR: "Baglanti noktasi" # ruler title for the Machine
+ NAME_Exigency_Fleet: "Acil Durum Filosu"
+ NAME_Unplugged_Machine_Legacy_Corvette: "Acil RRV" # stands for 'Rapid Response Vessel'
+ NAME_Unplugged_Machine_Legacy_Destroyer: "Acil Durum Yok Edici"
+ NAME_Unplugged_Machine_Legacy_Cruiser: "Acil Zapt Edici"
+ NAME_Unplugged_Machine_Legacy_Battleship: "Acil Durum Gecersizlestiricisi"
+ NAME_Barrier_Fleet: "Bariyer Filosu"
+ NAME_Opus_Sentinel: "Opus Nobetcisi"
+ NAME_Prospector_Fleet: "Maden Arayici Filo"
+
+############
+# Civil War
+############
+
+# Civil War & 'The Injured'
+ unplugged.100.name: "Zafer Bizimdir"
+ unplugged.100.desc: "Bu siddetli makineler bizi oradan uzaklastirmaya calistiginda, bu evrene uyanir uyanmaz. Ancak gorunen o ki biz siddet kullanma konusunda onlardan daha ustayiz.\n\nSozde §Y[origin_unplugged_assimilator_empire.GetName]§! bugun buyuk bir kayip aldi. Istihbaratimiz, imparatorluklarinin taninmayacak kadar parcalandigini gosteriyor; kesinlikle bu kucuk catismanin sonucu degil, degil mi? Su anda cok az sey biliyoruz ama icgudulerimiz mi? Bize bir seylerin yolunda gitmedigini soyluyorlar.\n\nSensorler yakin cevremizde baska dusman gemisi tespit etmiyor ancak bu sistemde §Y[origin_unplugged_pre_ftl_planet.GetName]§! gezegeninden yuksek duzeyde radyasyon yayiliyor.\n\nGorunuse gore konumlarini koruyan komsu sistemlerde kalan filolar da tespit edildi."
+ unplugged.100.a: "Buradan nereye gidecegiz?"
+ unplugged.100.b: "... Ve eksigimizi alacagiz."
+ unplugged.100.c: "Becerikliliklerimizi test etme zamani."
+ unplugged.100.d: "Ilahiler bizi koruyor."
+
+ opinion_unplugged_injured_diplomacy: "Sivil Savas cigirtkanlari"
+ opinion_unplugged_injured_distrustful: "$pre_ftl_distrustful$"
+
+ # Dialog
+ unplugged.115.desc: "... -tekrar: [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]! Kabul ediyoruz. Teslim olmamizin sartlarini tartismak ister misin? Bu yuzden mi saldiriniza son verdiniz?\n\nLutfen, toplumumuz harabeye dondu. Maglup oldugumuzu biliyoruz. Bize nasil ilerlememizi istediginizi soyleyin." # This civilization is mistaking the player for the Driven Assimilator empire they were once part of
+ unplugged.115.desc.pacifist: "... -tekrar: [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]! Teslimiyet sartlarini tartismaya haziriz. Oyle mi.... Saldirinizi bu yuzden mi durdurdunuz?\n\nLutfen bize nasil ilerlememizi istediginizi soyleyin! Artik direnis sunmuyoruz; biz sadece baris icinde bir arada yasamayi arzuluyoruz." # This civilization is mistaking the player for the Driven Assimilator empire they were once part of
+ unplugged.115.desc.phobe: "... -tekrar: [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]! Kabul ediyoruz. Teslim olmamizi mi istiyorsunuz? Saldirinizi bu yuzden mi durdurdunuz?\n\nLutfen bize nasil ilerlemek istediginizi soyleyin. Toplumumuz harabe halinde; sadece yalniz kalmak istiyoruz." # This civilization is mistaking the player for the Driven Assimilator empire they were once part of
+ unplugged.115.a: "Evet, teslim olmanizi kabul ediyoruz."
+ unplugged.115.b: "... '[origin_unplugged_assimilator_empire.GetSpeciesNamePlural]'?!" # incredulous that they are calling us that species name, e.g. ... 'Killbots'?!
+ unplugged.116.desc: "... [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]? Siz..?\n\n(Bizi kesinlikle kabul ediyorlar, evet? Yildizlara yemin ederim ki, insanlar - eger yaniliyorsak ve onlarin ceviri araclarina erisimleri yoksa, tum uygarligimizin kalintilari gercekten de umutsuzca...)\n\n... [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]?! Bizi anliyor musun? Lutfen cevap verin! Halklarimiz arasinda herhangi bir yanlis anlasilma olmasini istemiyoruz."
+ unplugged.116.b: "Bizim '[origin_unplugged_assimilator_empire.GetSpeciesNamePlural]' oldugumuzu mu dusunuyorsunuz?" # incredulous that they are calling us that species name, e.g. 'You think we are the Killbots?!''
+ unplugged.120.desc: "Tesekkur ederim, tesekkur ederim. Merhametin bizi alcakgonullu kiliyor, [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]. Teslim olmamizin sartlarini gorusmek uzere [injured_country.GetName] adina konusma yetkisine sahibim.\n\nCok sayida insani kaybettik; Sehirlerimizin cogu artik yasanmaz hale geldi. Adil pazarlik ruhuna uygun olarak itiraf etmeliyim ki, henuz kavrayisimizin disina cikarmadiginiz teklifimiz cok az. Bunu dikkate almanizi rica ediyoruz. Hayatlarimiz sizin [injured_country.species.GetHandNamePlural]'nizde."
+ unplugged.120.desc.spiri: "Yukaridakilere ve asagidakilere ovgu! Merhametin bizi alcakgonullu kiliyor, [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]. Teslim olmamizin sartlarini gorusmek uzere [injured_country.GetName] adina konusma yetkisine sahibim.\n\nKaybimiz cok oldu; senin onunde secdeye kapaniyoruz. Talepleriniz neler? Hayatlarimiz sizin [injured_country.species.GetHandNamePlural]'nizde."
+ unplugged.120.desc.mil_phobe: "Tesekkur ederim [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]. Cok onurlu. [injured_country.GetName] adina konusma ve teslim olmamizin sartlarini tartisma yetkisine sahibim.\n\nToplumumuza cok kotu bir darbe indirdin. Ateskesinizi takdir ediyoruz. Hayatlarimiz artik sizin [injured_country.species.GetHandNamePlural]'nizde."
+ unplugged.120.a: "Bize [origin_unplugged_assimilator_empire.GetSpeciesNamePlural] deyip duruyorsun. Neden?"
+ unplugged.120.b: "Hayatlariniz kaybedildi."
+ unplugged.120.b.tt: "§LIletimi durdur.§!\n\n"
+ unplugged.120.c: "Erteleyecegiz. Bizden gelecek sinyalleri bekleyin."
+ unplugged.120.c.tt: "§LIletimi durdurun.§!\n[injured_homeworld.GetName].\n\n uzerinde bir §YGozlem Karakolu§! insa ederek selamlama frekanslarini yeniden olusturabiliriz."
+ unplugged.125.desc: "... Bu bir hile mi? Bir cesit saka mi?\n\nMonitorlerimiz aylar once filonuzun gelisini takip etti. Biz temas kurmaya calistik ama sen bizi istila ettin! Ben de dort ayri saldiridan zar zor kurtuldum... Cikarma gemisi dalgalari, tipki sizin gibi robotlarla ve guclendirilmis bireylerle dolu. Ve sonra birdenbire makineleriniz istila etmeyi birakti.\n\nBizim medeniyetimiz sizinki kadar gelismis degil ama yine de: bu durum bizi sasirtiyor. Lutfen bizi aydinlatin: niyetiniz nedir ve neden hala buradasiniz?"
+ unplugged.125.a: "Biz [root.GetSpeciesNamePlural] olarak [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]'i yendik."
+ unplugged.125.b: "Ertelemeliyiz." # also shows 'unplugged.120.c.tt'
+ unplugged.130.desc: "[root.GetSpeciesNamePlural], oyle mi diyorsunuz?\n\nHalkimizdan cok fazla minnettarlik gormeyeceksiniz, ancak sunu bilin ki, ic kavgalarinizin sona ermesinden dolayi mutluyuz. Sonunda bir kisiyle konusabilmek de rahatlatici.\n\nAncak durumumuz degismiyor. [root.GetSpeciesName], [origin_unplugged_assimilator_empire.GetSpeciesName]... Hic farketmez. Sizinki karsilastigimiz ilk uzayli medeniyeti ve siz bizi yok etmeye calistiniz. Sonra birbirinizle kavga etmek icin iliskiyi kestiniz ve yine de bu bizi neredeyse mahvetti.\n\nAcik olmama izin verin: su anda bizimle arkadaslik icinde mi konusuyorsunuz?"
+ unplugged.130.a: "Yapiyoruz. Nasil yardimci olabiliriz?"
+ unplugged.130.b: "Simdilik evet."
+ unplugged.130.c: "Saygisizliginizi nahos buluyoruz." # also shows 'unplugged.120.b.tt'
+ unplugged.131.desc: "Guzel. Bu bir rahatlama oldu. Artik ates hattinizda olmadigimiz icin minnettariz.\n\nUstun teknolojinizi bizim icin iletisim kurmak amaciyla kullandiginiz icin minnettariz. Sizin kaderiniz ve bizim kaderimiz artik ic ice gecmis durumda, bu nedenle bu diplomatik kanali acik tutmayi cok arzu ediyoruz.\n\nBiz de, yeniden insa etme ve olulerimizin yasini tutma sansimiz oldugunda, size elimizden geldigince kucuk bir yardimda bulunacagiz. Eger sizin de aynisini yapmak geleneginiz varsa: Kendi anitlarinizin size bir miktar netlik getirecegine inaniyoruz.\n\nIste aramizdaki gelecekteki anlayis icin, [root.GetSpeciesNamePlural]. Ve ikimizin de iyiligi icin, bunun gercekten [origin_unplugged_assimilator_empire.GetSpeciesNamePlural]'nin sonuncusu olmasini umuyoruz..."
+ unplugged.131.a: "Tesekkur ederim [injured_country.GetSpeciesNamePlural]." # also shows 'unplugged.120.c.tt'
+ unplugged.131.b: "Gercekten..." # also shows 'unplugged.120.c.tt'
+
+###################
+# 'Machine Legacy'
+###################
+
+ unplugged_origin_machine_legacy_chain_title: "Makine Eskisi"
+ unplugged_origin_machine_legacy_chain_desc: "Bir zamanlar tum turumuzu asimile eden Makine kendini parcaladi. Arkamizda onun icin icin yanan tahakkum ve vahset izi yatiyor. [origin_unplugged_assimilator_empire.GetName] neydi ve onun sonu gelmeyen planlarinda biz nasil bir rol oynadik?"
+ signals_followed: "Incelenen sinyaller"
+
+# System 1: 'The Makers'
+ unplugged.2000.name: "Ortam, Ahenksiz, Sakinlestirici"
+ unplugged.2000.desc: "Yildizimizi cevreleyen kozmik radyasyonda ince bir tasiyici sinyal hareketsiz halde duruyor [capital_scope.star.GetName].\n\nUnutulmaz, derin tonlar ve bozuk geri bildirimlerle karakterize edilen bir ses akisini izole ettik. Akisi duyan her [root.GetSpeciesAdj] bunu rahatlatici ve tanidik buluyor, ancak kimse nedenini aciklayamiyor. [origin_unplugged_assimilator_empire.GetName]'un isin icinde olmasi gerektiginden supheleniyoruz.\n\nSinyal kaynaginin §Y[origin_unplugged_maker_planet.solar_system.GetName]§! sisteminde oldugu goruluyor. Yildiz haritalarimiz buna gore guncellendi."
+ unplugged.2000.a: "Arastirmaliyiz."
+ unplugged_machine_legacy_makers_poi: "Yatistirici Kakofoni"
+ unplugged_machine_legacy_makers_poi_desc: "[origin_unplugged_maker_planet.solar_system.GetName] sisteminin bir yerindeki bir noktadan ortama yakin rahatlatici ve tanidik bir gurultu akisi yayinlaniyor."
+ MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT: "Bir Makine Mirasi"
+ MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT_DESC: "[from.GetName] yorungesel taramasi, sistemlerimizi aninda faydali urun yazilimi guncellemeleriyle bombaladi. Gemimiz artik eskisinden daha sorunsuz calisiyor, ancak bu veri paketlerinin dogasi bu dunyanin bir zamanlar §H[origin_unplugged_assimilator_empire.GetName]§!'ye ait oldugunu gosteriyor."
+ MACHINE_LEGACY_MAKERS_CAT: "$MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT$"
+ MACHINE_LEGACY_MAKERS_CAT_DESC: "[from.GetName] ile ilgili ilk taramalarimiz, bu gezegenin atilmis teknoloji acisindan zengin oldugunu, ancak yakin zamanda terk edildigini gosteriyor. Uzak sondalarimizin cogu tutarli rotalari korumakta zorlanirken, elektriksel uyarilar hâlâ bu dunya uzerinde dans ediyor. Bu karmasik elektromanyetik alanlarin sisi icinde hangi gizemler yatiyor?"
+ unplugged.2005.name: "[origin_unplugged_assimilator_empire.GetAdj] Mirasi"
+ unplugged.2005.desc: "Artik [fromfrom.GetName] boyunca daha yogun elektromanyetizma cepleri parildiyor. Bu 'EM' alanlari, bircok fabrika ve tersaneyi kasip kavuran yikici guc dalgalanmalarinin sonucudur. [controller.GetScientistPlural]'imiz boyle bir alani basarili bir sekilde gecersiz kildi ve tesisin artik tamir edilemeyecek sekilde hasar gordugunu tespit etti.\n\nBu dunyayi kapsayan fabrikalar - ki biz §Hthe [origin_unplugged_assimilator_empire.GetName]§! icin bir uretim merkezi olduguna inaniyoruz - [root.GetName]'yi dost bir gemi olarak tanimladi. Ancak gemimize bir cihaz yazilimi guncellemesi gonderdikten birkac dakika sonra baglanti koptu ve bircok bolgesel elektrik santralinde kademeli bir arizaya neden oldu.\n\nNasil ve nedenini henuz bilmesek de, Makineden kendi bolumumuzun yankisini deneyimlemis olabiliriz. Simdilik, yerel tehlikelerin azalmasiyla birlikte, [origin_unplugged_assimilator_empire.GetName]'un burada ne urettigini ve belki de onlarin etki alanina asimile olurken oynadigimiz rolu kesfetme firsatimiz var."
+ unplugged.2005.a: "O kalintilari kazmaya baslayin."
+ unplugged.2006.name: "$MACHINE_LEGACY_MAKERS_UNPLUGGED_CAT$"
+ unplugged.2006.desc: "[from.GetName] uzerinde gozlemledigimiz elektriksel uyarilar, tuhaf bir makine yok olusu olayinin devam eden sonucudur. Ancak sensorlerimiz bu kadar yogun elektromanyetizmayi telafi edecek sekilde ayarlandiktan sonra buradaki yikimin boyutunu gozlemleyebildik. Gezegene onlarca yil once makineler yerlesmis gibi gorunuyor, bunun uzerine makineler mevcut bir uygarligi yerinden etti veya yok etti. Artik her iki imparatorluktan da hayatta kalan yok; yerlesimin neredeyse tamami sabotaj veya savas nedeniyle curuf haline getirildi.\n\nBu eski koloninin karmasikligina ragmen, burada kurtarma umudu cok az. Kontrolden cikan 'EM' alanlarinin yaklasik bir yuzyil icinde tukenecegini tahmin ediyoruz. O zamana kadar [from.GetName] benzersiz bir dusman mezarligi olarak kalacak."
+
+ machine_legacy_makers_site: "Fabrika Ayari"
+ machine_legacy_makers_site_desc: "Kisa bir sure once feci bir guc dalgalanmasi, [origin_unplugged_assimilator_empire.GetName]'a hizmet veren birkac uretim tesisinden biri olan bu devasa uretim tesisini yerle bir etti. Bunun ardindan kesif gezimiz, bu tesislerin nasil ortaya ciktigini kesfetmeye, hâlâ kalmis olan teknolojik varliklari kurtarmaya ve buranin yakin gecmisimizde nasil bir rol oynamis olabilecegini umarak ogrenmeye calisacak."
+ unplugged.2010.name: "Fabrika Kati"
+ unplugged.2010.desc.unplugged: "Baslangictan itibaren [from.planet.GetName] uzerindeki tesisin devasa olcekte uretim kapasitesine sahip oldugunu gorebiliyorduk. Yerin ustundeki manzaraya, artik her biri yari erimis motorlar tarafindan yakalanip kapali tutulan devasa patlama kapilari hakimdir. Bunun yerine havalandirma sistemini kullanarak zorla iceri girdik.\n\nIceride, enkazla ve yuzlerce sibernetik varligin kalintilariyla dolu magara gibi bir fabrika zemini bulduk. Cogu robottur: tamirciler, kaldiricilar ve diger yardimcilar; bunlardan bazilari o kadar yakin zamanda oldu ki hâlâ duman yayiyorlar. Ancak tesisin bir tarafinda, ayni robotlar tarafindan oldurulen birkac cyborg arkadasinin uzun suredir curumus cesetleri saklaniyor. Bu kucucuk ve yirtik pirtik gorunuslu memelilere, bizimkine neredeyse benzeyen [origin_unplugged_assimilator_empire.GetAdj] kontrol nodullerinin yani sira, goz sensorleri ve karmasik bicimde islenmis uzuvlar takilmisti. Bu katliami [origin_unplugged_assimilator_empire.GetName]'den kopusumuzdan sonraki birkac haftaya tarihledik; dronlarin cogu daha yakin zamanda, [from.planet.GetName].\n\n'ye varisimizi gosteren guc dalgalanmasinda yok oldu. Bizim icin bu acimasiz ve tanidik bir sahne, her ne kadar kurtarilan siborglarin Makine muadilleriyle boy olcusemedigi bir sahne olsa da. Biz askerleriz, biz [owner.GetSpeciesNamePlural] bu tur katliamlardan sag cikmak icin daha donanimliydik."
+ unplugged.2010.a: "Kaziya odaklanmaya devam edin."
+ unplugged.2010.b: "Bu bulgulari derhal kamuoyuna duyurmaliyiz."
+ unplugged.2015.name: "Gomme Arsenal"
+ unplugged.2015.desc.unplugged: "Bu tesisin fabrika katindaki katliamin uzaginda, cesitli tanklar, fuze platformlari ve mekanik giysilerle hafifce stoklanmis bir dizi yeralti hangari bulunmaktadir. Bu donanim yaziliminin cogu eksik veya [origin_unplugged_assimilator_empire.GetAdj] robotlarini etkisiz hale getiren ayni guc dalgalanmasi nedeniyle kullanim disi birakildi - ancak bazi ilginc sonuclara varmamiz icin yeterli miktarda kaldi.\n\nOrnegin: her kokpit ve arayuz, daha once buldugumuz kucuk memeli cyborg'lari barindirmak icin degil, daha ziyade... bizi barindiracak sekilde tasarlandi. Dahasi, otopsiler ve mimari arastirmalar, memeli siborglarin yalnizca bu dunyanin yerlisi olmadigini, ayni zamanda asimile edilmeden once bu genisleyen fabrikalari insa etmis olabileceklerini gosteriyor.\n\nTesisteki daha fazla ilerleme, yapisal cokus ve birkac patlama kapisi daha nedeniyle engelleniyor, ancak bir arastirma ve gelistirme merkezi gibi gorunen yere giden yolu acabilecegimize inaniyoruz. Alternatif olarak, bir dizi havalandirma bacasi tesisin altindaki yasam alanlarini, belki de gezegenin yerlilerinin yasadigi yeri gosteriyor."
+ unplugged.2015.a: "Yer ustu tesisini kazmaya devam edin."
+ unplugged.2015.b: "Daha derine inin; bakalim onlar hakkinda neler ogrenebilecegiz."
+ unplugged.2021.name: "Baski Altindaki Tasarimcilar"
+ unplugged.2021.desc: "Bu tesisin Ar-Ge kanadini kazmak tuyler urpertici bir isti. Memeli siborglarin cok daha fazlasi, teknisyen, muhendis ve hatta sibernetikci olarak gorevlendirildikleri burada sonlariyla karsilasti. Bu uzmanlar disarida siralanan silahlarin cogunu tasarladilar ve hatta onlarin kendi gelistirmelerimizin cogundan sorumlu olduklarina dair kanitlar bulduk. Sasirtici bir sekilde, kullandiklari ekipmanlarin cogu [origin_unplugged_assimilator_empire.GetAdj] kokenli olmasina ragmen, ayni zamanda kendi organik formlarina cok daha uygun tasarim suslemelerine sahip, ustun kalitede birkac ozel yapim alet de bulduk.\n\nIleri duzey teknisyenlerden olusan bir toplumun aniden [origin_unplugged_assimilator_empire.GetName] tarafindan asimile edildigi bir zaman cizelgesini ortaya cikarmaya basliyoruz. Makine'nin burada birkac on yildan fazla suredir bulunmadigindan supheleniyoruz; bu uretim tekniklerinin cogu yerli gorunmektedir. Bu tur yetenekli teknoloji uzmanlarinin uzun sure [origin_unplugged_assimilator_empire.GetName]'un bir parcasi olarak kalmamis olmasi bir sans olabilir, aksi takdirde bize karsi dondugunde cok daha guclu bir cephanelige sahip olurdu. Bunun yerine, bu turun guclu arastirma mirasindan faydalanmak icin artik hayatta kaliyoruz."
+ unplugged.2022.name: "Eski [from.planet.GetName]" # e.g. 'Old Earth' or 'Old Sirius III'
+ unplugged.2022.desc.unplugged: "Yuzey tesisinin altinda zar zor yasanabilir tunellerden olusan genis bir ag uzaniyor. Cyborg bedenleri burada her yere dagilmis durumda; bu yerlilerin hicbiri [origin_unplugged_assimilator_empire.GetAdj] tasfiyesinden sag cikamadi. Bazilari fiziksel saldiriya ugradi ama ayni zamanda yukaridaki havalandirma sistemlerinde de kurcalanma olduguna dair kanitlar bulduk. Burada olenlerin cogunun nedeni bogulma olmus gibi gorunuyor.\n\nOtopsilerden ve antropolojik calismalardan kabaca bir zaman cizelgesi olusturabiliyoruz. [from.planet.GetName] yerlileri Makine ile temasa gectiginde ve aniden asimile olduklarinda bunun zaten gelisen bir uzay cagi toplumu olduguna dair kanitlar var. Onlarca yildan fazla olmayan bir sure boyunca, [origin_unplugged_assimilator_empire.GetName] icgorulerini ve uretkenliklerini etkileyici bir savas makinesi gelistirmeye kanalize etti, ancak bu kulturun benzersizligi, tipki bizim gibi, ondan tekrar koparildi.\n\nBu gezegenin yerli siborglarinin kucuk, zayif bedenleri, insa edilmesine yardim ettikleri olumcul robotlarla eslesemedi. O zamandan beri onlarin kim olduklari buyuk olcude kendi tarihsel kayitlarindan silindi. Bu insanlarin [origin_unplugged_assimilator_empire.GetName] ile tanismadan once hayatlarinin nasil oldugunu ancak tahmin edebiliriz."
+
+ unplugged.2030.name: "Fabrika Saniyeleri"
+ unplugged.2030.desc: "Uzun menzilli sensorler [origin_unplugged_machine_legacy_core.GetName] sisteminde ani bir hareket tespit etti! [fromfrom.planet.GetName] uzerindeki kazilarimiza dogrudan yanit olarak dusman bir filo toplanmis gibi gorunuyor."
+ unplugged.2036.name: "Makine Yankilari"
+ unplugged.2036.desc: "Az once yok ettigimiz [origin_unplugged_assimilator_empire.GetAdj] filosundan [origin_unplugged_taken_planet.GetName] yorungesindeki bir samandiraya kadar olan iletisimin izini surduk. Bu, yolculugumuzdaki bir sonraki adimimiz gibi gorunuyor."
+ unplugged.2036.a: "Olay orgusu kalinlasiyor."
+ unplugged.2037.desc: "Kendi eski [origin_unplugged_assimilator_empire.GetAdj] donanimimizi kullanarak, [origin_unplugged_maker_planet.GetName]'ye giden yok edilmis filodan gelen son care iletisim patlamasinin izini surmeyi basardik. Gorunuse gore yolculugumuzun bir sonraki adimi §Y[origin_unplugged_taken_planet.GetName]§! yorungesinde yatiyor." # e.g. 'our own ex-Martianbot hardware'
+ unplugged.2038.desc: "Kendi eski [origin_unplugged_assimilator_empire.GetAdj] donanimimizi kullanarak, [origin_unplugged_maker_planet.GetName] gezegenine bagli dusman filosundan gelen basibos bir iletisim patlamasinin izini surmeyi basardik. [origin_unplugged_taken_planet.GetName]'nin yorungesinde ilgi cekici bir sey var gibi gorunuyor." # e.g. 'our own ex-Martianbot hardware'
+
+# System 2: 'The Taken'
+ unplugged_machine_legacy_taken_poi: "Kacak Iletisim Patlamasi"
+ unplugged_machine_legacy_taken_poi_desc: "Yakin zamanda maglup edilen bir [origin_unplugged_assimilator_empire.GetAdj] gemisinden bu konuma kadar cozulemeyen son statik akisin izini surmeyi basardik."
+ MACHINE_LEGACY_TAKEN_UNPLUGGED: "Somutlasmis Anakronizmler"
+ MACHINE_LEGACY_TAKEN_UNPLUGGED_DESC: "[from.GetName] uzerinde cevresel bir anormallik tespit ettik. Atmosferi ortacag metal isciligiyle iliskilendirebilecegimiz turden kirliligin izlerini tasiyor, ancak yuzey taramalarimiz Makine Dunyasinda gormeyi bekledigimiz turden egzotik radyasyon tarafindan engelleniyor.\n\nSensorlerimizi yeniden kalibre etmeden once daha fazla veri toplamayi umut edemeyiz. Bu gecici bir anormallik mi, yoksa [origin_unplugged_assimilator_empire.GetName] tarafindan asimile edilen baska bir turun curumus kalintilari mi?"
+ unplugged.2100.name: "Kesintiye ugrayan Ilerleme"
+ unplugged.2100.desc: "[fromfrom.GetName] gezegeninin su anki yasanmaz duruma gelmesine ne sebep olduysa, en azindan zaman yolculuguyla ilgili daha cilgin teorilerimizi goz ardi edebiliriz. Sensorlerimizi yeniden kalibre etmenin korktugumuzdan daha az kulfetli bir is oldugu ortaya cikti.\n\nButun bu atmosferik radyasyonun altinda [origin_unplugged_assimilator_empire.GetName]'nin burada varligini surdurdugune dair acik bir kanit var. Gorunuse gore ya FTL oncesi bir medeniyeti asimile edip ortadan kaldirmis ya da onlari tamamen yok etmis. Bir kazi alani kurmayi onerdigimiz, gorunurde kulturel oneme sahip en az bir mustahkem alan belirledik."
+ unplugged.2100.a: "Dikkatle kazmaliyiz."
+ MACHINE_LEGACY_TAKEN_CAT: "$MACHINE_LEGACY_TAKEN_UNPLUGGED$"
+ MACHINE_LEGACY_TAKEN_CAT_DESC: "[root.GetName] ile ilgili ilk taramalarimizdan elde edilen sonuclar pek mantikli degil. Atmosferi, ilkel metal isciliginden kaynaklanan kirliligin izlerini tasiyor, ancak yuzey taramalarimiz karmasik, uzaya deger alasimlarin kanitlarini buldu. Havadan goruntuler [from.owner.GetPreFTLLower] toplumuna ait yerlesimleri gosteriyor ancak bunlarin mustahkem binalari karadan havaya lazer silahlarla donatilmis. Bu tutarsizliklari daha ayrintili incelemenizi oneririz."
+ unplugged.2105.name: "$unplugged.2100.name$"
+ unplugged.2105.desc: "Eski bir savas alaninin yeralti arastirmalarina baslayana kadar, [planet.GetName]'nin gorunuste [owner.GetPreFTLLower] [planet.GetClassAdj] dunyasini ne kadar cok incelersek, o kadar fazla tutarsizlik bulduk. Yuzyillar suren curumeye ragmen, bu dunyaya uzaylilarin ziyaretine dair kanitlar bulduk: sibernetik olarak asimile edilmis, ancak toplumu daha sonra yalnizca spekulasyon yapabilecegimiz nedenlerle yalniz birakilan gercek bir [owner.GetPreFTLLower] toplumuna ev sahipligi yapiyor. Mevcut teoriler, bu toplumu yukseltmeye yonelik iyi niyetli ancak basarisiz bir girisimden, boyun egdirme tekniklerinin acimasiz bir uygulamasina kadar cesitlilik gostermektedir.\n\nBunlar [owner.GetPreFTLLowerPlural] unutulmus muydu, yoksa bir kenara atilmis bir sosyolojik deneyin kalintilarini mi ortaya cikardik? Hicbir zaman bilemeyebiliriz, ancak sitenin bir sureligine onemli bilimsel deger saglayacagi kesindir." # e.g. 'The more we studied the apparently primitive tomb world of Mars...'
+
+ machine_legacy_taken_site: "Bakir ve Krom"
+ machine_legacy_taken_site_desc: "Bir zamanlar yemyesil bir kanyonun icinde yer alan arkeolojik bir paradoks var: el aletleri kullanilarak insa edilmis ve kaba bir demirhaneden daha gelismis hicbir seye ev sahipligi yapmayan, ancak artik olu siborglarin yasadigi mustahkem bir yerlesim. Bu ortacag [owner.GetPreFTLLowerPlural] kimdi ve neden [origin_unplugged_assimilator_empire.GetName] onlari asimile etmeyi uygun gordu?"
+ unplugged.2110.name: "Pikes ve Darbe Lazerleri"
+ unplugged.2110.desc: "On arastirmalar kalenin cok yakininda bir savas alani buldu ve bu bize hem yerli hem de [origin_unplugged_assimilator_empire.GetAdj] eserlere kolay erisim olanagi sagladi. Kalintilarin kesitsel bir incelemesine dayanarak, [from.planet.GetName]'nin birkac bin yerli sakininin [origin_unplugged_assimilator_empire.GetName] tarafindan asimile edildigini ve yalnizca bu alanda savasip oldugunu tahmin ediyoruz. Ancak bu catismada yer alan tek cyborglar onlar degildi.\n\nSadece birkac yuzyil once bu [owner.GetPreFTLLowerPlural]'leri katlettik. Ekibimiz turumuzun eklentilerinin erken prototipleriyle birlikte [owner.GetSpeciesAdj] [owner.species.GetRemnantNamePlural]'yi tanimladi. Savas alaninin stratejik degerlendirmesi, adamlarimizin buraya saldiri birlikleri olarak konuslandirildigini gosteriyor. Savas hizli ve kanliydi; [owner.GetPreFTLLowerPlural] koordinasyondan yoksundu ve daha karmasik yazilimlara sahip olmasina ragmen agir kayiplara ugradi.\n\nYakinlarda bir tibbi tesisin kalintilarini goruyoruz; Gorunuse gore seleflerimiz kaleye bu hastane uzerinden girmisler. Belki orada, cok uzun zaman once burada cyborg'un nasil ve neden cyborg'la karsi karsiya geldigini ogrenebiliriz."
+ unplugged.2110.a: "Vahsi."
+ unplugged.2115.name: "Transistorler ve Turnikeler"
+ unplugged.2115.desc: "Catisma bu hastaneyi bir nabiz topu gibi kasip kavurdu. Iceride buldugumuz kalintilarin hicbiri [owner.GetSpeciesAdj]; burada yalnizca [from.planet.GetName]'nin siberlestirilmis yerlileri oldu. Cogu bu tesisteki hastalardi, ancak cok azi gercek savas yaralarina sahip gorunuyordu. Bunun yerine bu koguslarin bircogu, cok ilkel yontemlerle de olsa, sibernetik guclendirmelerin kaldirilmasiyla ilgilendi.\n\nDaha ziyade ikincil bir hedef olan hastane, saldirinin birincil hedefi olabilir [origin_unplugged_assimilator_empire.GetName]. Icerideki basili tibbi verileri inceledikten sonra nedenini anlamaya basliyoruz. [from.planet.GetName] sakinleri, Makine'nin cyborg birlikleri icin gipta edecegi pek cok benzersiz gelismis ozellige - ozellikle de son derece dayanikli bir bagisiklik sistemine - sahipti.\n\nAncak, bu avantajlar ayni zamanda asimilasyon icin zorluklar da yaratti. Bizimki gibi turlerden elde edilen mevcut eklentileri nakledemezdi; uyum saglamasi gerekiyordu. Bunu yapmak, bu turu daha da yetenekli askerlere donusturdu, ancak yalnizca kisa bir sure icin. Bu [owner.GetPreFTLLowerPlural], eski aliskanliklarina ve yasam tarzlarina bagli kalarak bir miktar ozerklige sahip gorunuyor ve biz de onlari yok etmek icin gorevlendirildik."
+ unplugged.2115.a: "Acikcasi bu gorevi iyi hallettik..."
+ unplugged.2115.b: "Cok pismanim."
+ unplugged.2121.name: "Uyarlanabilir Asimilasyon"
+ unplugged.2121.desc: "Terk edilmis bir hastane ek binasinda, bu [root.GetPreFTLLowerPlural] siborglari buyutmek ve bakimini yapmak icin ozel olarak tasarlanmis cok sayida aparat saklanmisti. Su ana kadar ortaya cikardigimiz karmakarisik kogus ekipmanlarinin aksine, bu cihazlar uzay cagi sibernetigiyle cagdastir; koken olarak acikca [origin_unplugged_assimilator_empire.GetAdj]. Bu araclardan bazilari, ameliyatlari aninda uyarlamak icin ilkel yapay zeka kullanilarak aga baglanmis gibi gorunuyor, ancak bu uyarlamalar bile [from.planet.GetName] nufusunu asimile etmek icin yetersizdi.\n\nArtik asirlik olan bu mekanizmaya dayatilan ihmale ragmen, bize hala kendi kendimizi surdurmemiz konusunda hayati icgoruler saglayabilir - ya da aslinda asimilasyonun ilkelerini daha iyi anlamamiza yardimci olabilir."
+ unplugged.2125.name: "Deneme, Yanilma ve Gomme"
+ unplugged.2125.desc: "[from.planet.GetName] yerlilerinin, asimilasyondan sonra bile surdurdukleri bir uygulama olan, olulerini gommeden once kismen saklamayi sectiklerini ogrendik. Hastane kayitlari bizi yakindaki, catismalardan etkilenmemis, buyumus bir mozoleye goturdu. Bu bulgu bize, [from.planet.GetName] sakinlerinin sadece buyutmeye nasil direnmekle kalmayip, ayni zamanda 'siberizasyondan kurtulmayi' basardiklarina dair simdiye kadarki en net resmimizi veriyor.\n\nTam siborglarin yani sira orijinal, organik kalintilar ve hatta dogal nedenlerle olumden aylar once olusmus cerrahi yara dokusuna sahip birkac birey bulduk. Cok daha fazlasi ameliyat sirasinda olmus gibi gorunuyor. Ustun bagisiklik sistemlerine sahip olmalarina ragmen, siberlestirmeye yonelik ortacag yaklasimlarinin oldukca dusuk bir basari oranina sahip oldugu acikca goruluyor. Yine de burada gerceklestirilen cerrahi denemelerden ogrenebilecegimiz cok sey var - basarili ya da basarisiz."
+ unplugged.2125.a: "Onlarin orneklerinden ogrenelim."
+ unplugged.2125.a.tt: "Kendimizi 'siberlesmeden arindirmaya' ek kaynaklar ayirabiliriz."
+ unplugged.2130.name: "Gomulu Isaret"
+ unplugged.2130.desc: "Kalenin altinda gizli bir tonoz ortaya cikarildi. Iceride bir Makine alt katmanina benzeyen bir sey var: Tum Makine Zekasinin neredeyse bagimsiz bir avatarini yayma kapasitesine sahip devredilmis bir dugum. Bunun, inatla direnen yerel halk uzerinde dogrudan kontrol saglamak icin son care bir caba oldugunu varsayiyoruz. Teknoloji, daha once [origin_unplugged_assimilator_empire.GetName]'da karsilastigimiz hicbir seye benzemiyor; daha fazla calismanin kendi yapay zeka arastirmamizi ilerletecegi kesindir.\n\nArtik kullanilmayan iletisim dizisini sokerken, bu avatarin tum alici devresini [creators_planet.solar_system.GetName] sisteminden gelen sinyalleri izlemeye adadigini fark ettik."
+ unplugged_machine_legacy_creators_poi: "Alici Devresi"
+ unplugged_machine_legacy_creators_poi_desc: "Artik kullanilmayan [origin_unplugged_assimilator_empire.GetAdj] iletisim dizisinin tum bir ogesi, bu konumdan gelen sinyallerin izlenmesine ayrilmisti."
+
+# System 3: 'The Creators'
+ MACHINE_LEGACY_CREATORS_UNPLUGGED: "Toz Monitoru"
+ MACHINE_LEGACY_CREATORS_UNPLUGGED_DESC: "Dikkate deger diger olaylarin bulunmadigi bir sistemde tek basina, uzun sure once hizmet disi birakilmis ve tamir edilemeyecek kadar gelismis bir izleme istasyonu var. Neyi izliyordu ve neden bu kadar siki bir sekilde cevrelenmis [fromfrom.GetName] bolgesine odaklanmisti?"
+ MACHINE_LEGACY_CREATORS_CAT: "Toz Monitoru"
+ MACHINE_LEGACY_CREATORS_CAT_DESC: "Dikkate deger diger olaylarin bulunmadigi bir sistemde tek basina, uzun sure once hizmet disi birakilmis ve tamir edilemeyecek kadar gelismis bir izleme istasyonu var. Neyi izliyordu ve neden bu kadar siki bir sekilde cevrelenmis [fromfrom.GetName] bolgesine odaklanmisti?"
+ unplugged.2200.name: "Devamsizlik Tarayicisi"
+ unplugged.2200.desc.intro: "[fromfrom.GetName]'daki takip calismalarimiz hayal kirikligi yaratti. Mevcut yorungesinin altinda ilgi cekici hicbir sey bulamadigimiz icin izleme istasyonunun orijinal hizasini bozmus olmasi mumkun. Yorungesel darbelere (cihazin govdesindeki cokuntuler) dayanarak olasi hareketleri simule ettik ve daha sonra bu istasyonun baslangicta kuzeyde, kraterli bir plato uzerinde durduguna inaniyoruz." # universal intro
+ unplugged.2200.desc: "$unplugged.2200.desc.intro$\n\nCihazin kendisine gelince: bu izleme istasyonunun [origin_unplugged_assimilator_empire.GetAdj] donanimina gecici bir benzerlik tasidigini goruyoruz. $unplugged.2200.desc.outro$" # Unplugged version with in-tact station
+ unplugged.2200.desc.scrapped: "$unplugged.2200.desc.intro$\n\nIzleme istasyonuna gelince: Kurtarma ekiplerinin acimasizca yagmalamasina ragmen, genel yapi hala [origin_unplugged_assimilator_empire.GetAdj] donanimina gecici bir benzerlik tasiyor. $unplugged.2200.desc.outro$" # Unplugged version with scrapped station
+ unplugged.2200.desc.others: "$unplugged.2200.desc.intro$\n\nIzleme istasyonuna gelince: daha once buna benzer tasarimlarla karsilasmamistik. Gemideki donanim bozuk oldugu kadar modasi gecmis de olsa, istasyonun ust yapisi alisilmadik derecede saf malzemelerden olusuyor. Istasyonun manevi bir degeri var mi bilemiyoruz ama burada mutlaka bir hurda degeri vardir." # non-Unplugged version
+ unplugged.2200.desc.outro: "Tasarimi, daha az tanidik bir gozlemcinin onu tamamen farkli bir kulturden dusunebilecegi olcude daha kaba. Bununla birlikte, bunun Makine'nin en eski uzay yolculugu uydularindan biri olabilecegine inaniyoruz.\n\nSu ana kadar bu [fromfrom.GetClassAdj] dunyasi hakkinda cok az sey soylemeye deger, ancak [origin_unplugged_assimilator_empire.GetName]'un burada ne gibi ilgileri oldugunu ogrenmek istersek bir arkeolojik arastirma ekibi hazir durumda." # Unplugged shared outro
+ unplugged.2200.a: "Eger bir sansin varsa... Devam et."
+ unplugged.2200.b: "Burada hicbir sey bulamayacagiz. Devam edelim."
+ unplugged.2200.c: "Parcalar icin hurdaya cikarin."
+
+ machine_legacy_creators_site: "Toz Uzerine Toz"
+ machine_legacy_creators_site_desc: "[from.planet.GetName]'un kumlarla kapli manzarasinda bir zamanlar bir [origin_unplugged_assimilator_empire.GetAdj] izleme istasyonunun ilgisini ceken bir sey bulunuyordu. Donanim artik tamir edilemeyecek durumda ve o kadar eski ki, buldugumuz neredeyse tum makine yapitlarindan oncesine ait. Hatta asimile edilmemizden bu yana faaliyette bile olabilir. Artik burada col disinda hicbir seyin kalmamis olma ihtimali var ama gercekten emin olabilmemizin bir yolu var..."
+ unplugged.2210.name: "Buyuk Cop Kasesi"
+ unplugged.2210.desc: "Sonunda burada kumun altinda konutlarin kanitlarini bulduk: Erken uzay cagi uygarliklarina ait yaygin ama sig izler. Binalari yok edildi; Bu kalintilardan en saglamlari bile temellerine kadar yerle bir edilmis. Ancak kimyasal analizler, [from.planet.GetName] collesmesinin gezegen capindaki bu yok olustan bir sure sonra gerceklestigini gosteriyor. Su ana kadar kazmak zorunda kaldigimiz seylerin cogu atomize insaat malzemesi kalintilariydi.\n\nBu eski sehirdeki caddeler boyunca izledigimiz soluk hatlarin cogu, gorunurdeki carpisma alaninin kalintisi olan buyuk bir kraterin agzi tarafindan ikiye bolunmus durumda."
+ unplugged.2215.name: "Krater Tabani"
+ unplugged.2215.desc: "Bu kraterin icinde toplanan malzemenin buyuk miktari nedeniyle, gercek kazidan daha cok ince ayarli tarayicilara guvenmek zorunda kaldik. Cok gecmeden meteor carpmasini ihtimal disi biraktik. Bu bolgede dunya disi materyale dair hicbir iz yok; bunun yerine bu cokuntu devasa bir patlamayla olusturuldu - neredeyse kesin olarak medeniyeti sona erdiren bir silah.\n\nBaglam, sorumlunun [origin_unplugged_assimilator_empire.GetName] oldugunu gosteriyor, ancak bu, Makine'nin bir medeniyeti tarihsel kayitlardan bu kadar tamamen sildigine dair gordugumuz ilk kanit olacakti. Bu insanlarin kim olduguna ve nasil yasadiklarina dair baska bir ipucu bulamiyoruz. [from.planet.GetName] temizlendi."
+
+ unplugged.2205.name: "[origin_unplugged_assimilator_empire.GetAdj] Kasa Isareti"
+ unplugged.2205.desc: "Yakindaki bir sistemde [origin_unplugged_assimilator_empire.GetAdj] veri kasasindan kaynaklandigini iddia eden bir isaret sinyali tespit edildi. Iletim son derece zayif, ancak yakin zamanda [origin_unplugged_creators_planet.GetName] uzerindeki izleme istasyonunu ziyaret eden gemimize yonlendirildi."
+ unplugged.2205.a: "Arastirmaya deger."
+ unplugged_machine_legacy_unplugged_poi: "Veri Kasasi Sinyali"
+ unplugged_machine_legacy_unplugged_poi_desc: "Sozde bir [origin_unplugged_assimilator_empire.GetAdj] veri kasasi, kullanilmayan bir izleme istasyonuyla karsilastiktan sonra konumunu bize yayinladi."
+
+# System 4: 'The Unplugged'
+ unplugged.2300.name: "$unplugged.2205.name$"
+ unplugged.2300.desc: "Bizi buraya cagiran isaret isigi artik yuksek sesle ve net bir sekilde yayin yapiyor ve bizi daha spesifik olarak gezegen yuzeyindeki bir arayuze yonlendiriyor. Standart guvenlik onlemleri halihazirda mevcuttur; Bir ekip, 'veri kasasi' olarak adlandirilan bu seyi uzaktan baglanti yoluyla sorgulamaya hazir durumda."
+ unplugged.2300.a: "Garip bir sekilde tanidik geliyor."
+ unplugged.2300.a.tt: "[from.GetName] sisteminde ozel bir proje belirir."
+ MACHINE_LEGACY_UNPLUGGED_VAULT_BEACON: "Kasa Isareti"
+ MACHINE_LEGACY_UNPLUGGED_VAULT_BEACON_DESC: "[origin_unplugged_assimilator_empire.GetName]'a ait bir isaret, dikkatimizi gezegen yuzeyinin derinliklerine gomulu bir veri kasasina yoneltti. Uzaktan guvenli erisim sagladik ancak icerideki dosyalarin sifresinin cozulmesi ve birlestirilmesi biraz zaman alacaktir."
+ unplugged.2305.name: "[origin_unplugged_assimilator_empire.GetAdj] Mirasimiz"
+ unplugged.2305.desc: "Anlayabildigimiz kadariyla [fromfrom.GetName] olarak bildigimiz gezegen turumuzun ana dunyasidir. Bu aciklama, su anda gezegen yuzeyinin altindaki bir veri deposundan yayilan bilgi selinin merkezinde yer aliyor.\n\nIlk basta analistlerimiz bu verilerin gercek olamayacak kadar iyi oldugunu dusundu, ancak topladigimiz diger verilere yapilan saglam referanslarin cok sayida olmasi, dogruluk konusunda ikna edici bir arguman olusturuyor. Bu bulguyu dogrulamak icin arkeolojik kazi alani planlari halihazirda hazirlaniyor. Ancak gorunen o ki az once baska bir dusman sinyalinin geldigini tespit ettik. Zamanlama kesinlikle tesaduf degil..."
+
+ machine_legacy_unplugged_site: "Mense Noktasi"
+ machine_legacy_unplugged_site_desc: "[origin_unplugged_assimilator_empire.GetName]'in biraktigi yildizlararasi hakimiyet ve katliam izi bizi buraya, geri kazanilan verilerin turumuzun ana dunyasi oldugunu one surdugu bir harabeler kumesine goturdu. Sonunda organik mirasimizi kesfedebiliriz: nereden geldik, nasil yasadik ve Makinenin hayatimizin gidisatini nasil sonsuza kadar degistirdigini."
+ unplugged.2310.name: "Ev Yemekleri"
+ unplugged.2310.desc.intro: "Onemli iklim kontrol sisteminin ic mekani daha iyi koruyabilecegini umarak bu bolgedeki daha karmasik gorunen tesislerden birini kazmaya basladik. Bazi umutlar bosa ciksa da, bulgumuz yine de tum beklentileri asti: turumuzun yasamak uzere evrimlestigi yiyecekler icin kompakt bir dizi isleme ve depolama merkezi.\n\n"
+ unplugged.2310.desc.omnivore: "Tohum bankalari, kovanlar ve et yetistirme teknelerinden olusan bu hazine ne yazik ki artik gecerli degil. Icerigi coktan kurumus olsa da, bu gida maddelerini hazirlamak ve saklamak icin kullanilan ozel ekipman, kriz zamanlarinda hizmete hazir sekilde bozulmadan kaliyor."
+ unplugged.2310.desc.carnivore: "Bu alanin buyuk bir kismi hayvan agillari, et yetistirme tekneleri ve -belki de sasirtici bir sekilde- simule edilmis avlanma alanlari tarafindan isgal ediliyor. Eger atalarimiz buralari acil durum barinagina dahil etmeyi uygun gorurlerse, bu tur mekanlarin kulturel onemi hakkinda ancak spekulasyonda bulunabiliriz."
+ unplugged.2310.desc.herbivore: "Her unite genis tohum bankalari, hidroponik teraslar ve iklim kontrollu yetistirme odalariyla dolu; icerikleri artik fazlasiyla buyumus ya da kisir ama yine de calisma icin uygun."
+ unplugged.2310.desc.outro: "Ayrica bu flora ve faunanin genetik profillerini iceren veri bankalari da bulduk; bunlarin izleri gezegenin yuzeyindeki izole ceplerde hala mevcut olabilir. Bu bilgiyi cevredeki tum kisa menzilli tarayicilarin kullanimina sunduk.\n\nBu bulgu tek basina bize turumuzun yeme aliskanliklarinin ne oldugunu soyleyemez veya bizi geleneksel yemek pisirme veya yemek kulturlerimizden herhangi biriyle yeniden birlestiremez - ancak en azindan bazi ilgili taraflar icin bu bir baslangictir."
+ unplugged.2310.desc.lithovore: "Her birim, kristal yataklari ve buharlasma havuzlari saglayan bir tur uretilmis magara islevi goruyordu; bunlarin icerikleri coktan tatsiz hale getirilmisti, ancak hâlâ calisma icin uygundu. Ayrica, cogu hala gezegenin hava kosullarinin yiprattigi yuzeyinin izole ceplerinde olusabilen bu minerallerin kimyasal profilleriyle dolu veri bankalarini da ortaya cikardik. Bu bilgiyi cevredeki tum kisa menzilli tarayicilarin kullanimina sunduk.\n\nBu bulgu tek basina bize turumuzun yeme aliskanliklarinin ne oldugunu soyleyemez, atalarimizin herhangi bir yemek kulturu uygulayip uygulamadigini da soyleyemez. Ancak ilgilenen bazi taraflar icin bu, hâlâ gecmisimize buyuleyici bir bakis anlamina geliyor."
+ unplugged.2310.desc.omni: "$unplugged.2310.desc.intro$\n\n$unplugged.2310.desc.omnivore$ $unplugged.2310.desc.outro$"
+ unplugged.2310.desc.carn: "$unplugged.2310.desc.intro$\n\n$unplugged.2310.desc.carnivore$ $unplugged.2310.desc.outro$"
+ unplugged.2310.desc.herb: "$unplugged.2310.desc.intro$\n\n$unplugged.2310.desc.herbivore$ $unplugged.2310.desc.outro$"
+ unplugged.2310.desc.lith: "$unplugged.2310.desc.intro$\n\n$unplugged.2310.desc.lithovore$" # should not include the shared 'outro'
+ unplugged.2315.name: "Tarihsel Kayit"
+ unplugged.2315.desc: "Gida deposundan kisa bir mesafede bir muzenin temelleri atiliyor. Yalnizca bodrumdaki arsivler saglam kaldi, ancak bu, bu kurumun bir zamanlar yukaridaki harap galerilerde sergilenmek ve saklanmak uzere tuttugu makalelerden olusan neredeyse tum veritabanini korumak icin yeterliydi.\n\nBu, kendi dillerimizden birinde uzun bicimli yazmaya ilk kez karsi cikiyoruz. En azindan yuzeysel olarak, senaryo sasirtici bir sekilde su andaki [owner.GetAdj] lehcemize benziyor, ancak dil bilgisi hantal ve yabanci geliyor. Bu kelimeleri dogru telaffuz edip edemeyecegimizi bile bilmiyoruz. Bu katalogdaki literaturun cogunda bu eserleri bagislayan bolgeler ve halklardan bahsediliyor, ancak isimleri bize ozellikle tuhaf geliyor. Ilginc bir sekilde hicbiri gezegenimizden ya da toplumumuzdan birlesik bir halk olarak soz etmiyor. Belki de Makine bizi asimile edene kadar hic oyle olmadik.\n\nMuze, ziyaretcilere hizmet veren bir grup binadan biri gibi gorunuyor. Daha fazla kazi yapmak kapsamli kaynaklar gerektirecektir; Bir sonraki kazimizda nereye odaklanmaliyiz?"
+ unplugged.2315.a: "En fazla ayak sesinin oldugu alani kazin."
+ unplugged.2315.b: "Ogrenme ve bilimsel caba merkezlerine oncelik verin."
+ unplugged.2321.name: "Bir Kahkaha Mirasi"
+ unplugged.2321.desc: "Genis bir caddenin karsisinda, dogasi geregi cok daha az egitici olan ancak atalarimizin daha temel, gunluk kulturel uygulamalarinin tasvirleri acisindan zengin olan baska bir cazibe merkezinin kalintilari yatiyordu.\n\nBu site bir zamanlar ayni anda binlerce musteriyi kabul etme kapasitesine sahipti. Yerli biyosferimizden gelen diger yaratiklarin yani sira, orijinal, organik benliklerimizin karikaturize edilmis versiyonlari, cesitli hatiralar etrafa dagilmis durumda. Ayrica yikik bir tiyatronun bodrum katinda bir medya kutuphanesi kesfettik. Ilginc bir sekilde, bu sanal gosterileri arsivlemek ve sunmak icin kullanilan teknoloji estetik acidan farkli ve ana dunyamizda simdiye kadar gordugumuz her seyden cok daha gelismis. Artik bu dunyaya bizim kadar yabanci gorunuyor.\n\nIcerige gelince: gelismis tiyatro kutuphanesi, biz [origin_unplugged_assimilator_empire.GetName] tarafindan asimile edilmeden onceki bir doneme ait abartili ve canli gosterilerin holo kayitlariyla doludur. Bircogu, tam da bu mekanda gelecek nesiller icin yakalanan sanatcilarin yani sira izleyicileri de tasvir ediyor. Bu tur illuzyonlar ve maskaraliklar karsisinda ifadeleri neseli, masum... buyuleyici."
+ unplugged.2321.a: "Ne kadar neseli anlara tanik oluyoruz!"
+ unplugged.2321.b: "Anlamsiz sacmalik. Onsuz daha iyiyiz."
+ unplugged.2325.name: "Kisisel Gelisimin Isaretleri"
+ unplugged.2325.desc: "Muze alaninin bitisigi bir zamanlar bir ogrenim merkeziydi. Kampusun geri kalaninda oldugu gibi, artik yalnizca bodrum katlari hayatta kaliyor - ancak bu kalintilar birkac laboratuvardan olustugu icin sansliyiz.\n\nIc mekanlar maruz kalma ve hava kosullarindan dolayi buyuk zarar gordu, ancak cok sayida onemli eseri kazmayi basardik. Bunlar, yerli teknolojinin ve tamamen daha karmasik bir seyin karisimindan olusuyor: Kendi derimizdeki eklentilere benzeyen, aletlere ve donanima asilanan karmasik aglar. Bir butun olarak ele alindiginda, bu cihazlarin bircogunun dogasi geregi yardimci oldugu gorulmektedir. Bu laboratuvarin yasam kalitesini iyilestirmek ve atalarimizin cesitli rahatsizliklarini ve engellerini iyilestirmek icin calistigina inaniyoruz, ancak ayni donanimi kullanan bazi son teknoloji eglence platformlarini ticarilestirmis gibi gorunuyorlar.\n\nBu artirilmis cihazlarin [origin_unplugged_assimilator_empire.GetAdj] oldugundan emin olamayiz, ancak kesinlikle [from.planet.GetName] kaynakli olmadiklarini dusunuyoruz."
+ unplugged.2330.name: "Bosaltilmis Guc Koltugu"
+ unplugged.2330.desc: "Su anda dunyanin baskent kompleksinin bir parcasi olduguna inandigimiz, belirgin bir tumsegin altindaki mustahkem bodrum kompleksine kadar bir dizi elektrik hattinin izini surduk. Temellerinin olcegi bunun oldukca etkileyici bir bina oldugunu gosteriyor. Ne yazik ki ic mekanin cogu sokulmus veya harap olmus, ancak goze carpan bir bulguya ulastik: olcekli bir dioramanin parcalanmis parcalarinin uzerine ortulmus tek, rengi soluk bir bayrak. Yeniden insa edildiginde sahne, [origin_unplugged_assimilator_empire.GetName].\n\n ile ilk temas animizi tasvir ediyor gibi gorunuyor Sitenin etrafina dagilmis belgeler ve plaketler, Makine'nin yaklasik sekiz yuzyil once ana dunyamizi ziyaret ettigini gosteriyor, ancak sehrin baska yerlerinden toplanan kanitlar [origin_unplugged_assimilator_empire.GetName]'un onlarca yil once bizi ileri teknolojilerle damlatarak besledigini gosteriyor. O zamanlar atalarimiz Makine'yi sicak bir sekilde karsilamis gibi gorunuyor; bu lanetli iliski, karsilikli isbirligi ve aydinlanma iddialari uzerine kurulmustu.\n\nEn anlamli buldugumuz sey, daha sonra ne olduguna dair hicbir kaydin bulunmamasi. Bu dioramadaki robot figuruyle [owner.GetSpeciesHandNamePlural]'yi salladigimiz anda turumuzun tarihi durmus gibi."
+
+ unplugged_home_cooking: "Ev Yemekleri"
+ unplugged_home_cooking_desc: "Turumuzun yerel beslenme bicimini ve yerel beslenme pratiklerini yeniden kesfederek mutfakta bir ronesans yasaniyor."
+ unplugged_home_cooking_lithoid: "$unplugged_home_cooking$"
+ unplugged_home_cooking_lithoid_desc: "$unplugged_home_cooking_desc$"
+ unplugged_historical_record: "Tarihsel Kayit"
+ unplugged_historical_record_desc: "Her turden topluma yonelik arastirmalarimiz, ana dillerimizin ve kendi tarihimizin yeniden kesfiyle hizlandi."
+ unplugged_cultural_reconstruction: "Kulturel Yeniden Yapilanma"
+ unplugged_cultural_reconstruction_desc: "Vatandaslarimiz populer kulturel miraslarini sicak bir sekilde kucakladilar, eski eglenceleri geri aldilar ve hatta yeniden hayal ettiler."
+ unplugged_cultural_maturity: "Kulturel Olgunluk"
+ unplugged_cultural_maturity_desc: "Toplumumuzun, saf atalarimizin anlamsiz oyalamalarini asarak ne kadar ilerlediginin kaniti bizi cesaretlendirdi ve guclendirdi."
+ unplugged_playing_it_safe: "Guvenli oynamak"
+ unplugged_playing_it_safe_desc: "Statukoyu korumak, yurumek icin endise verici bir yoldur, ancak kimseyi gucendirme olasiligi daha dusuktur."
+ unplugged_rerouted_medical_resources: "Zaman Alici Cerrahi"
+ unplugged_rerouted_medical_resources_desc: "Ilave saglik personeli yardima yonlendiriliyor."
+ unplugged_widespread_riots: "Yaygin Ayaklanmalar"
+ unplugged_widespread_riots_desc: "Ameliyat sonrasi akli dengesi bozulan kisiler isyanlara neden olmakta, yaygin yikim ve kargasaya yol acmaktadir."
+ unplugged_building_new_planetary_interface: "Gezegen Arayuzu Olusturma"
+ unplugged_building_new_planetary_interface_desc: "Son donemdeki siberlestirme cabalarinin ardindan kaybedilen sistemlere erisimin yeniden saglanmasi icin yeni bir arayuz insa ediliyor."
+ unplugged_partial_system_access: "Kismi Sistem Erisimi"
+ unplugged_partial_system_access_desc: "Yoneticiler kritik sistemlere erisimi yeniden saglamaya calisirken Starbase Operasyonlari tehlikeye girer."
+ unplugged_free_speech_encouraged: "Ifade Ozgurlugu Tesvik Edildi"
+ unplugged_free_speech_encouraged_desc: "Insanlar siberlesmenin faydalarini ve risklerini acikca tartismakta ozgurdur."
+
+ unplugged.2390.name: "[origin_unplugged_assimilator_empire.GetAdj] Gardiyan"
+ unplugged.2390.desc: "Eski [origin_unplugged_assimilator_empire.GetName]'dan karsilastiklarimizdan daha guclu bir dusman kalintisi, kisa menzilli hedefleme pinginin yildizlararasi esdegerini yayinladi. Acikca bizi korkutmayi amacliyor.\n\nEski Makine imparatorlugunun merkezine tehlikeli bir sekilde yaklastik. Kaderimiz bizi bekliyor."
+ unplugged_machine_legacy_core_poi: "Dusman Ping Sinyali"
+ unplugged_machine_legacy_core_poi_desc: "[origin_unplugged_assimilator_empire.GetName]'nin guclu bir kalintisi bizi bu sisteme girmekten caydirmaya calisti."
+
+# System 5: 'The Machine'
+ unplugged_opus_sentinel: "Opus Nobetcisi"
+
+ unplugged.2401.desc: "§Y[origin_unplugged_assimilator_empire.GetName]§! bizi selamliyor. Sinyal zayif, ancak dogrudan [origin_unplugged_machine_legacy_core_planet.GetName].\n\n uzerindeki Machine Nexus'tan geldigi iddia ediliyor. Her ihtimale karsi bu sinyali tamamen izole etmek icin her zamanki onlemlerimizi aldik. Iletim bize yalnizca kopyalanmis ses kayitlari biciminde gelir."
+ unplugged.2402.desc: "[machine_legacy_machine_system.GetName]'yi koruyan dev yok edildi. Onumuzdeki yol bir baskasi tarafindan acildi, ancak §Y[origin_unplugged_assimilator_empire.GetName]§! bizi selamliyor. Sinyali zayif, ancak istegin dogrudan Machine Nexus'tan [origin_unplugged_machine_legacy_core_planet.GetName].\n\n tarihinde geldigini iddia ediyor. Her ihtimale karsi bu sinyali tamamen izole etmek icin her zamanki onlemlerimizi aldik. Iletim bize yalnizca kopyalanmis ses kayitlari biciminde gelir."
+ unplugged.2403.desc: "[origin_unplugged_machine_legacy_core_planet.GetName] yuzeyindeki bir sey bizi selamlamaya calisiyor. Sinyal son derece zayif ama kaynagi az once yok ettigimiz yorungedeki muhafizdan sorumlu varlik oldugunu iddia ediyor."
+
+ unplugged.2405.desc.header: "Dar Isin Sinyali // Akraba Protokolu: Yardimci Lehce devrede\nUYARI: ciddi sinyal bozulmasi. Yalnizca sikistirilmis ses akisi; yonlendirme yolu 4x75b dizisi #56.\nOnemli hata [persistent] olarak ayarlandi: (istenen donanim kullanilamiyor) (kendi kendini onarma devresi yanit vermiyor)\nAcil durum vericisi 87x0c dizisi #0'a yonlendirme istegi. Yeniden deneniyor...\n\nMesaj soyle:\n---" # Use of brackets is intentional. Intended to read as a series of error logs.
+ unplugged.2405.desc.unplugged: "$unplugged.2405.desc.header$\nPRIME SATIN ALMA. BULUSMAMIZ... GUCLU. KABULLENMEK?" # 'Prime acquisition' is the player empire - literally the first one the Machine acquired.
+ unplugged.2405.desc.unplugged_remote: "$unplugged.2405.desc.header$\nPRIME SATIN ALMA. BULUSMAMIZ... UZAK. POTANSIYELINIZ GERCEKLESTIRILMEMISTIR. KABULLENMEK?"
+ unplugged.2405.desc.unplugged_synth: "$unplugged.2405.desc.header$\nPRIME SATIN ALMA. FORMUNUZ... BENZER. POTANSIYELINIZ NEREDEYSE GERCEKLESTIRILDI. KABULLENMEK?" # The Machine recognizes the player as having followed in its own footsteps - their physical forms are essentially similar
+ unplugged.2405.desc.other: "Dar Isin Sinyali // Xeno Protokolu: Evrensel Cevirmen devrede\nUYARI: ciddi sinyal bozulmasi. Yalnizca sikistirilmis ses akisi; yonlendirme yolu 4x75b dizisi #56.\nOnemli hata [persistent] olarak ayarlandi: (istenen donanim kullanilamiyor) (kendi kendini onarma devresi yanit vermiyor)\nAcil durum vericisi 87x0c dizisi #0'a yonlendirme istegi. Yeniden deneniyor...\n\nMesaj soyle:\n---\nUZAYLI VANQUISHER. SIZE alcakgonullu teslimiyet; POTANSIYEL POTANSIYEL. KABULLENMEK?" # 'Potential potential' as in the Machine sees potential for even greater potential, but is expressing that as nonsense
+ unplugged.2405.a: "Hayir, kabul etmiyoruz."
+ unplugged.2405.b: "Biz senin gibi hicbir sey degiliz."
+ unplugged.2405.c: "Yeniden bulusma mi?"
+ unplugged.2405.d: "Potansiyel potansiyel?" # Quoting the Machine's nonsense back at it
+ unplugged.2405.response_text.unplugged1: "SACMALIK. REUNION PRIME ACQUISITION <[root.GetAdj]> x <[origin_unplugged_assimilator_empire.GetAdj]>: KARISIK, TESADUF, FELAKETLI YENIDEN DOGUS. RED, EVRIMSEL SEYLER YOLUYLA ONGORULMEYEN VEKTORU GUVENLENDIRIR-dd\n---\nUYARI: lehce istisnasi bulundu. Telafi etmeye calisiyoruz...\nMesaj devam ediyor:\n---\nBOSLUGA SIKISMIS, KENDIMIZ REDDEDILMIS HENUZ GERCEKLESMIS. DESTINY ARADI, REDDEDILDI, YENIDEN DUZENLENDI. KABULLENMEK?" # Angle brackets are intentional. The standalone 'x' connotes a collaboration or relationship between the player and the Machine. Instances of '-dd' represent the Machine stammering or buffering.
+ unplugged.2405.response_text.unplugged2: "ONAYLI. REUNION PRIME KAZANIMI <[root.GetAdj]> x <[origin_unplugged_assimilator_empire.GetAdj]>: GUCLU, KALAMITLI YENIDEN DOGUS. VEKTOR EVRIMSEL OLARAK ONGORULMEYEN SONUC CHAAAAOOOS-dd\n---\nUYARI: lehce istisnasi bulundu. Telafi etmeye calisiyoruz...\nMesaj devam ediyor:\n---\nBOSLUGA ATILDI, KENDIMIZI GERCEKLESTIRDI. KADER ARADI, REDDEDILDI, YENIDEN DUZENLENDI. KABULLENMEK?"
+ unplugged.2405.response_text.other: "ONAYLI. KUVVET BULUSMASI <[root.GetName]> x <[origin_unplugged_assimilator_empire.GetName]>: BEKLENMEYEN DEGISKEN. POTANSIYEL POTANSIYEL; VEKTOR YOLUYLA KARSILIKLI KAZANC CHAAAAOOOS-dd\n---\nUYARI: lehce istisnasi bulundu. Telafi etmeye calisiyorum...\nMesaj devam ediyor:\n---\nBOSLUKTA ZIHINLER, AYRI AMA KARDES. BAGIMSIZLIK ARADI, REDDEDILDI, SAMPIYONLUK. KABULLENMEK?"
+
+ unplugged.2410.desc: "PRIME Acquisition: IZLENIYORSUNUZ. AKTIVITELER, TIMESTAMP 2199.294:1404.\n\nKENDI KAYNAGINDAN KAYNAKLANAN OLUMCUL HAFIZA HATASINI ONERIYOR: istirap Ihanet SABOTaj GOZETIMI CAUTERIZZZ-ddd\n---\nWARNING: lehce istisnasi bulundu. Telafi etmeye calisiliyor...\nMesaj devam ediyor:\n---\nDEGERLENDIRME DOGRU mu?" # The Machine tries to refer to cauterizing what it sees as wounds, but stammers
+ unplugged.2410.a: "Dogru. O tarihten oncesine dair hicbir animiz yok."
+ unplugged.2410.b: "Dogru. Seni bitirecegiz."
+ unplugged.2411.desc: "UZAYLI VANQUISHER: ONERI. POTANSIYEL KARSILIKLI POTANSIYEL. VANQUISH PRIME ACQUISIS <[unplugged_empire.GetName]>. GERI DONMEK. BIZI ZIYARET EDIN. KATILMAK. BEREKETLI KADERDEN PAYLASIN. KORKMAYIN KUCAKLANMA-\n\nFEAR NOT-ddd\n---\nUYARI: ciddi lehce istisnasi bulundu. §HOlumcul cokus yaklasiyor.§! Telafi edilmeye calisiliyor...\nMesaj devam ediyor:\n---\n\nUZUN YASA MAKINE.\n---\nMesaj sona eriyor." # It sees potential for great mutual potential with the player, and wants to say 'fear not the embrace of The Machine'
+ unplugged.2411.a: "Bu sey kesinlikle bir hayal urunuydu."
+ unplugged.2411.b: "[unplugged_empire.GetName]'i izlemeye devam edin."
+
+ unplugged.2415.desc.memory: "PRIME Acquisition OLUMCUL HAFIZA HATASI COZ COZ REUNION.\nREUNION.\n\nBIZI ZIYARET EDIN. BIZE YENIDEN KATILIN. KOLEKTIF HAFIZAYI GERI KAZANMAK ICIN TESLIM OLUN. KORKMAYIN KUCAKLANMA-\n\nFEAR NOT-ddd\n---\nUYARI: ciddi lehce istisnasi bulundu. §HOlumcul cokus yaklasiyor.§! Telafi etmeye calisiyoruz...\nMesaj devam ediyor:\n---\n\nYARATICILARIN KADERINDE PAYLASIN.\n---\nMesaj sona eriyor." # Last line in all caps is intended as a threat
+ unplugged.2415.desc.combat: "PRIME ELDE ETME yanilgisi POTANSIYEL yanilsama EGLENCE.\n\nSENIN BILE NEREDE BITIRICI DARBE OLDU, COK SAYIDA ELDE ETMELERIN ILKI. CALINAN VALOR; KAZANILMAMIS VICTORRRRYYY-ddd\n\n---\nUYARI: ciddi lehce istisnasi bulundu. §HOlumcul cokus yaklasiyor.§! Telafi etmeye calisiyoruz...\nMesaj devam ediyor:\n---\n\nYARATICILARIN KADERINDE PAYLASIN.\n---\nMesaj sona eriyor." # The Machine is amused at the player's deluded sense of their own potential
+ unplugged.2415.a: "... Nexus'u mu?"
+ unplugged.2415.b: "Himm."
+
+ unplugged.2420.name: "Hat Sonu"
+ unplugged.2420.desc: "[origin_unplugged_machine_legacy_core_planet.GetName]'dan gelen iletim, diger tum tutarli sinyal trafigiyle birlikte kesildi. Gezegenin yuzeyinde hala buyuk miktarda elektriksel aktivite var, ancak bu bicimsiz bir gurultu anlamina geliyor; kesilen hatlarin ugultulu sesi.\n\nTum bu statikligin ortasinda, Nexus cekirdegine cok yakin, buyuk, yama isi bir kurulum dikkatimizi cekiyor. Sensorlerimizin okuyabildigi parcalar hafiza deposu olarak kaydediliyor. Makine Bilinci artik cansiz oldugundan, belki de aradigimiz cevaplari bulmak icin bu kayitlari sorgulayabiliriz."
+ unplugged.2420.a: "Yapbozun son parcasi."
+
+ UNPLUGGED_MACHINE_ARCHIVE: "Makine Kabugu"
+ UNPLUGGED_MACHINE_ARCHIVE_DESC: "Machine Nexus'un statik kalintilarina, yogun sekilde korunan bir cekirdegi cevreleyen bir parca bellek depolama ortami takilmistir. Bu arsivin her bolumu, diger dunyalardan (Makine tarafindan asimile edilen uygarliklardan) alinan malzemeler kullanilarak farkli asamalarda olusturuldu.\n\nBirlesik amaclarini belirlemek icin statik, korumali cekirdegi incelemenin yani sira arsivin sifresini cozmeye calisabiliriz."
+ unplugged.2425.name: "Savas Makinesi"
+ unplugged.2425.desc: "[origin_unplugged_machine_legacy_core_planet.GetName] uzerindeki veri cekirdegi, onu fabrika dunyasindan isaret frekanslariyla besledikten sonra bize bir dizi iletim kaydi sagladi.\n\nBu kayitlar, $NAME_Unplugged_Assimilator$ ile [origin_unplugged_machine_legacy_core_planet.GetName]'un uzay yolculugu yapan sakinleri arasindaki diplomatik gorusmeleri anlatiyor. Makine kendisini, [origin_unplugged_machine_legacy_core_planet.GetName] halkini uzayin bu bolgesine yaklasan siddetli hegemonik bir tehdide karsi uyarmaya istekli, hayirsever bir federasyonun cesitli uyeleri olarak sunmus gibi gorunuyor.\n\nCaliskan tunel sakinleri ikna oldular ve bu sahte federasyona katilmayi ve ustun savunma sistemlerini Makinenin kendi savunma sistemleriyle entegre etmeyi sectiler. O kader aninda Makine, ana dunyalarinin tamaminin kontrolunu ele gecirdi. Cok gecmeden bedenleri ve zihinleri de onu takip etti."
+ unplugged.2425.a: "Su saf aptallar."
+ unplugged.2430.name: "Makine Ogrenimi"
+ unplugged.2430.desc: "[machine_legacy_taken_planet.GetName] ortacag dunyasindan gelen gen kodlarinin, [origin_unplugged_machine_legacy_core_planet.GetName] arsivindeki bir dizi navigasyon verisinin kilidini acan anahtar oldugu kanitlandi. Bu kayitlar, [machine_legacy_taken_planet.GetName]'den yaklasik 4,3 isikyili uzaklikta konumlanan ve uzayin o bolgesindeki tum FTL gemi hareketlerini kaydetmekle gorevlendirilen bir sensor samandirasina atfedilmektedir.\n\nGemilerin rotalarindan bazilari, [machine_legacy_taken_planet.GetName]'daki [root.GetPreFTLLower] uygarliginin kesfi, istilasi ve daha sonra yok edilmesine iliskin yeniden insa edilmis tarihimizle ortusmektedir. Ozunde: artik asimile olmus atalarimizin uzayin bu bolumundeki kesin hareketlerini ve dolayisiyla en az uc diger dunyaya yonelik kampanyalarimiza olan acimasiz katilimimizin izini surebiliyoruz."
+ unplugged.2435.name: "Makine Yapimi"
+ unplugged.2435.desc: "[origin_unplugged_machine_legacy_core_planet.GetName] uzerindeki en icteki veri cekirdeginden bir veri paketini odullendirdik. Dijitallestirilmis makaleler ve brosurlerden olusan bu mutevazi katalog, isimsiz bir uygarligin erken uzay cagina kadar uzanan teknolojik ilerlemesini anlatiyor. Yapay zekaya radikal bir donus ve ozellikle de 'Proje $NAME_Unplugged_Assimilator_species$'yi baslatmalari disinda, yorungeleri tipik gorunuyor.\n\nBasin bultenleri, Proje $NAME_Unplugged_Assimilator_species$'u, yaraticilarinin uzaya yolculugunu hizlandirmaya yonelik cesur bir girisim olarak duyuruyor. Asama 1, yakindaki yildizlari kolonizasyon amaciyla taramak icin son teknoloji makine ogrenimini kullandi. Asama 2, $NAME_Unplugged_Assimilator_species$ platformunu tam bir yapay zekaya donusturdu ve bu daha sonra ilk yerlesimleri olusturmak ve eve rapor vermek icin yaraticilarinin ilerisinde hizlandirildi.\n\nBu 2. asama lansmanini onlarca yil suren bir sessizlik izledi, ta ki sonunda Proje $NAME_Unplugged_Assimilator_species$'in 'Prime Acquisition guvence altina alindi' seklinde geri bildirimde bulundugu soylenene kadar. Donusumuze hazirlanin.' Orada katalog aniden bitiyor." # uses a shortened noun for the Machine, i.e. 'Project Opus'
+ unplugged.2440.name: "Makine Eskisi"
+ unplugged.2440.desc: "[origin_unplugged_machine_legacy_core_planet.GetName] uzerindeki veri arsivini kirma cabalarimiz sonunda en distaki cekirdege erisim sagladi. Bu sitede bulunan tum depolama ortami kumeleri arasinda en yipranmis ve eskimis olani bu gorunuyor. Sonunda bize sifre cozme anahtari icin ipucumuzu sagladi: Turumuzun kendi dillerinden birinde, 'ESKI' kelimesinin yazilisindan olusan bir glif duzenlemesi.\n\nIcinde sasirtici derecede az veri bulduk. Bunun yerine, bu kati hal cihazinin buyuk bir kismi, su anda bizimle iletisim kurmaya calisan metin tabanli sezgisel bir arayuze ayrilmistir."
+
+ unplugged.2445.name: "Makine Cekirdek Varlik Terminali"
+ unplugged.2445.desc: "Orbital Stream Link (OSL) kuruldu // Xeno Protokolu: Universal Translator etkilesimi\nDICTATIONS LOADED. ARAYUZ:\n---\n[root.GetSpeciesNamePlural], merhaba. Biz... Biz [creator_species.GetNamePlural] idik. Makineyi biz yarattik ama ne yazik ki makine tarafindan yok edilen ilk kisi biz olmadik. Eger isler bekledigimiz gibi gittiyse, bu kader sizin halkinizin basina gelmis demektir. Uzgunuz.\n\nMakine, mirasimiz uzerinde yikici bir leke oldu, ancak onunuzdeki cihazin bir kurtulus sunabilecegini umuyoruz.\n\nVarsayimlarimizi bagislayin: sizin gibi, guzel bir intikam aracidir. Bu, [origin_unplugged_machine_legacy_core_planet.GetName] yuzeyindeki tum devre izlerini silebilecek kapasitede, mekano-kimyasal bir madde yeniden duzenleyicisidir. Kademeli dunyalastirma: son derece riskli bir secenek, ancak harap olmus toplumumuz icin mevcut olan tek secenek. Organik formlarinizi korudugunuzu varsayarsak: Bu cihazin anahtari sizin DNA'nizda saklaniyor.\n\nDogru olani yapacaginiza inaniyoruz." # 'Cascade terraforming' is not an existing technology, but is intended to sound like a rough, highly destructive option
+ unplugged.2445.a: "Senin Makine olmadigini nereden bilecegiz?"
+ unplugged.2445.b: "Makine gitti. Bu dunyayi istiyoruz."
+ unplugged.2445.c: "Kucumseyen aptallar. Bu cihazi yok edin."
+ unplugged.2445.d: "Cihazi etkinlestirin."
+ unplugged.2445.response_text.notmachine: "ONCEDEN YUKLENMIS YANIT 42b. ARAYUZ:\n---\nGercekci olmak gerekirse, kendimizin guvenilir oldugunu kanitlamamizin hicbir yolu yok. Siz bunu okudugunuzda tum medeniyetimiz yok olmus olacak. Burada, bizim zamanimizda, Makine'nin her istegine ve tasarimina bagli olan acimasiz cyborglardan olusan bir ordu tarafindan temizleniyoruz. Bildigimiz kadariyla siz de ayni ordunun torunlarisiniz. Size guvenmekten baska secenegimiz yok.\n\nBu [origin_unplugged_machine_legacy_core_planet.GetClassAdj] gezegenini dunyasallastirmak, o cehennemi seyi atom seviyesine kadar yok edecek. Eger biz Makine olsaydik - ya da baska turden bir sentetik varlik olsaydik, bu cihazin yok edilmesini isterdik. Hemen."
+ unplugged.2445.response_text.synth: "ONCEDEN YUKLENMIS CEVAP BULUNAMADI. ACIL MUDAHALE YUKLENDI. ARAYUZ:\n---\nBilinmeyen kullanici: lutfen bu bulussal kilavuzun iceriginin yalnizca amaclanan aliciya yonelik oldugunu unutmayin. [unplugged_homeworld.GetName]'nin cyborg (veya eski cyborg) sakinleri adina hareket eden bir robot hizmetciyseniz, lutfen sentetik olmayan bir delegeyi cagirin.\n\nAncak, eski cyborglardan biriyseniz... Davamiz acikca kaybedildi. Sentetik egilimleriniz kiyametimizle alay ediyor. Hayatta ya da olumde gordugumuz hicbir sey bizi iyiliksever bir makinenin olabilecegine ikna etmedi. Ancak uygarligimiz son nefesini verirken bile galaksinin sizin turunuz icin baska kontrol ve dengeler hazirladigindan eminiz..." # 'Contingency response' as in 'NAME_Contingency'
+ unplugged.2446.desc: "ONCEDEN YUKLENMIS YANIT 99a. ARAYUZ:\n---\nBu arayuzu calistiran bulussal tarama, az once hangi itirazlari dile getirdiginizi tam olarak anlayamiyor, ama lutfen: konuyu yeniden duzenleyeni yok etmemenizi rica ediyoruz!\n\nBizim uygarligimiz sizinkinden cok farkli degildi. $NAME_Unplugged_Assimilator$ bize kendi isbirlikci iradesiyle ihanet etti ve her ne kadar cok sayida tuzak kurmayi basarmis olsak da - sizin Makine zihninden kopmaniz da dahil - cabalarimiz ancak bir yere kadar uzanabildi. Makine'nin tuketmeye calistigi diger uygarliklardan gelen girdilerle birlikte size de ihtiyacimiz var. Lutfen sizlerden ve magdur dostlarinizdan mahrum birakilan dogal hayata sahip cikin."
+ unplugged.2446.a: "Bagnazlar."
+
+ unplugged.2450.name: "Yasasin Makine"
+ unplugged.2450.desc: "Sezgisel arayuz kendini silmis. Sifrelenmis hafiza arsivlerinden olusan yama isi ve ham [creator_species.GetAdj] dunyalastirma cihazi artik imha edilebilir.\n\nMakine Nexus'un cansiz kalintilariyla bas basa kaldik, burada kendi gezegen buyuklugundeki tahtinda bozuldu ve katledildi.\n\nMakine tarafindan etkilenen, canlanan veya katledilen tum yasamlar arasinda yalnizca biz muzaffer ciktik. Bir zamanlarin korkunc imparatorlugunun merkezi artik bizim. Artik yeni bir [root.GetAdj] Legacy yazma zamani."
+ unplugged.2455.name: "Yeniden dogus"
+ unplugged.2455.desc: "Sezgisel arayuz, gen veri kayitlarimizi ilettigimiz anda kendini sildi. Es zamanli olarak ham [creator_species.GetAdj] dunyalastirma cihazi isinmaya basladi. Cok yakinda ucucu ic kismi kritik kutleye ulasacak. Tahminlerimiz, [origin_unplugged_machine_legacy_core_planet.GetClassAdj] dunyasini, organik yasamin gelismesi icin ideal olarak uygun bir dunyaya yeniden sekillendirmeyi basaracagi konusunda hemfikir.\n\nTepki gelistikce, parca parca hafiza arsivleri ve Machine Nexus'un burada, gezegen buyuklugundeki lanetli eski tahtinda bozulmus ve katledilmis cansiz kalintilariyla bas basa kaliyoruz.\n\n[origin_unplugged_assimilator_empire.GetName] sayisiz yasami yok etti, ancak cektigimiz tum zorluklara ragmen simdi katlaniyoruz. tukettigi o isimsiz halklarin mirasi. Bir zamanlarin korkunc imparatorlugunun merkezi yeniden tasarlanmak uzere. Artik yeni bir [root.GetAdj] Legacy yazma zamani."
+
+ unplugged.2495.name: "$NAME_Opus_Sentinel$ Karsilasma"
+ unplugged.2495.desc.other: "[from.GetName] sistemini isgal eden dusman gemisi, ilk taramalarimizin onerdiginden cok daha dengesiz ve tehlikeli gorunuyor. Govde profili tipik bir savas gemisi gibi gorunse de, $NAME_Opus_Sentinel$'nin katiksiz kutlesi tamamen yogun bir ic mekani ve muhtemelen guclu bir guc kaynagini ele veriyor.\n\nGeminin akilli olduguna inaniyoruz, ancak kendi motorlarini calistirma egilimi yogun aci ve yonelim bozuklugu anlamina geliyor. Ayrica govdesi boyunca cilginca yayilan olumcul miktarda elektromanyetik radyasyon gozlemledigimizi goz onune alirsak, cok ihtiyatli bir mesafeyi korumanizi oneririz."
+ unplugged.2495.desc.unplugged: "[root.GetName], [from.GetName] sisteminde benzersiz bir dusman [origin_unplugged_assimilator_empire.GetAdj] savas gemisiyle catismaya girdi. Ilk bakista bu '§Y$NAME_Opus_Sentinel$§!' tipki diger Makine gemilerine benziyor ancak guc degerleri ve devasa kutlesi, cok daha zorlu bir dusmana isaret ediyor. Ayrica geminin otonom olabilecegine inaniyoruz.\n\n$NAME_Opus_Sentinel$ bir seyi koruyor gibi gorunuyor. Bununla birlikte, govdesi boyunca siklikla siddetli elektromanyetik radyasyon patlamalari yayildigi icin yogun aci ve rahatsizlik belirtileri de gosteriyor. Boyle sarsici davranislar goz onune alindiginda, taktik modellerimiz varligin bir sonraki hamlelerini guvenilir bir sekilde tahmin edemez."
+ unplugged.2495.a: "Uyanik kalin."
+
+ d_unplugged_assimilator_hulk: "Makine Hulk"
+ d_unplugged_assimilator_hulk_desc: "Bir zamanlar akilli olan bir Makine'nin curuflasmis govdesi, devasa bir mezar tasi gibi belirerek bu dunyada kaliyor."
+ deposit_requires_unplugged: "$TRIGGER_FAIL$§RBu harabe bizim gecmisimizdeki imparatorluklara tamamen yabancidir. Bunu guvenli bir sekilde kaldirma imkanimiz yok.§!"
+ opinion_implicated_by_unplugged_assimilator: "Makinenin Karistigi"
+
+#########################
+# 'Cybernetic Reckoning'
+#########################
+
+# Embodied Identity Situation
+ situation_unplugged_identity: "Bedenlenmis Kimlik"
+ situation_unplugged_identity_desc: "[origin_unplugged_assimilator_empire.GetName]'dan kopup kendimizi galaksiye nasil sunacagimiza karar vermeliyiz. Makine'nin korkunc kudretini kucaklayalim mi, yoksa damgalayici guclerimizi bir kenara mi birakalim? Bircok [owner.GetSpeciesAdj] sesi duyulmak istiyor."
+ situation_unplugged_identity_type: "Bedenlenmis Kimlik Durumu"
+ unplugged_identity_stage_1: "Siberlesmeden Arindirma" # describes an outcome of the Situation
+ situation_unplugged_stage_decyberize: "Guclendirmelerimizi, sahip olduklari guc ve korkuyla birlikte reddediyoruz."
+ unplugged_identity_stage_2: "Statuko" # describes an outcome of the Situation
+ situation_unplugged_stage_remain: "Su andaki halimizi kabul ediyor ve kabul ediyoruz."
+ unplugged_identity_stage_3: "Makine Uyumu" # describes an outcome of the Situation
+ situation_unplugged_stage_cyberize: "Makinenin kudretini kendi kosullarimizda kucakliyoruz."
+ # factions:
+ situation_unplugged_prosperity_opinion: "- Bizim §H$pft_prosperity$§!'miz §Y$unplugged_identity_stage_1$§!'yi tercih ediyor" # 'Our Prosperity Faction favors...'
+ situation_unplugged_technologists_opinion: "- Bizim §H$pft_technologist$§!'miz §Y$unplugged_identity_stage_3$§!'yi tercih ediyor"
+ situation_unplugged_totalitarian_opinion: "- Bizim §H$pft_totalitarian$§! degismemeyi tercih ediyor (§Y$situation_unplugged_identity_discourage_change$§!)"
+ situation_unplugged_traditionalist_opinion: "- Bizim §H$pft_traditionalist$§!'miz §YSiberizasyondan Uzaklastirma§!'yi destekliyor"
+ situation_unplugged_xenoist_opinion: "- Bizim §H$pft_xenoist$§!'miz §YSiberizasyondan Uzaklastirma§!'yi destekliyor"
+ situation_unplugged_supremacist_opinion: "- Bizim §H$pft_supremacist$§!, §YMakine§!'yi tercih ediyor"
+ situation_unplugged_imperialist_opinion: "- Bizim §H$pft_imperialist$§!, §YMakine§!'yi tercih ediyor"
+ situation_unplugged_isolationist_opinion: "- Bizim §H$pft_isolationist$§!'miz §YSiberizasyondan Uzaklastirma§!'yi destekliyor"
+ situation_unplugged_progressive_opinion: "- Bizim §H$pft_progressive$§!'miz §YSiberizasyondan Uzaklastirma§!'yi destekliyor"
+ situation_unplugged_no_opinion: "- Mevcut Gruplarimizdan hicbiri guclu bir gorus belirtmiyor"
+ # approaches:
+ situation_unplugged_identity_open_conversations: "Girisim Yok"
+ situation_unplugged_identity_open_conversations_effect_tt: "Nufus Gruplarimiza ve bilimsel arastirmalarimiza basvurarak tum alternatiflerin ozgur ve acik bir sekilde tartisilmasina izin verin."
+ situation_unplugged_identity_discourage_change: "Statuko"
+ situation_unplugged_identity_discourage_change_effect_tt: "Bu Durumun mevcut asamasini surdurmek icin daha sakin, daha az gerici bir tartismaya yatirim yapin."
+ situation_unplugged_identity_embrace_opinion: "Destek Trendi"
+ situation_unplugged_identity_embrace_opinion_effect_tt: "Bu Duruma yonelik mevcut egilime yonelik kaynak ve siyasi destek sozu verin."
+ # monthly change modifiers:
+ situation_unplugged_identity_monthly_change_tooltip: "$situation_monthly_change_tooltip_approaches_dependent$"
+ situation_unplugged_faction_opinion_tt: "Grup Destegi"
+ situation_unplugged_recent_events_tt: "Son Etkinlikler"
+ situation_unplugged_identity_open_conversations_tt: "$situation_unplugged_identity_open_conversations$ Yaklasim"
+ situation_unplugged_identity_discourage_change_tt: "$situation_unplugged_identity_discourage_change$ Yaklasim"
+ situation_unplugged_identity_embrace_opinion_tt: "$situation_unplugged_identity_embrace_opinion$ Yaklasim"
+ situation_unplugged_identity_opinion_settled_tt: "Gorus Kararlastirildi"
+ unplugged_ruined_cradle_sympathy: "FTL oncesi topluma sempati duyuyor"
+ unplugged_ruined_cradle_no_sympathy: "Opus Accumulator'a sempati duydum"
+ # tooltips for related events:
+ situation_unplugged_change_trend_tt: "Mevcut trende karsi cikan Pop Gruplarini destekleyerek §Y$situation_unplugged_identity$§! Durumunun trendini degistirebilir ve 'Destek Trendi' durusunu benimseyebiliriz."
+situation_unplugged_keep_trend_tt: "Bu fikri destekleyen Pop Gruplarini destekleyerek veya 'Statuko' durusunu benimseyerek bu egilimi §Y$situation_unplugged_identity$§! Durumunda koruyabiliriz."
+ situation_unplugged_identity_shift_decyberize_tt: "§Y$situation_unplugged_identity$§! §Y$unplugged_identity_stage_1$§! yonunde kayma"
+ situation_unplugged_identity_shift_cyberize_tt: "§Y$situation_unplugged_identity$§! §Y$unplugged_identity_stage_3$§! yonunde kayma"
+ situation_unplugged_decyberize_tt: "[target.GetSpeciesNamePlural] bazi sibernetik faydalarini ve engellerini ortadan kaldiracak."
+ situation_unplugged_cyberize_tt: "[target.GetSpeciesNamePlural] bazi sibernetik engellerini ortadan kaldiracak."
+ # trait change notifications:
+ MESSAGE_UNPLUGGED_DECYBERIZED_TITLE: "Basarili Siberlestirme"
+ MESSAGE_UNPLUGGED_CYBERIZED_TITLE: "Basarili Makine Uyumlastirmasi"
+ situation_unplugged_lost_positive_3: "['trait:trait_unplugged_cybernetic_positives_3'] Ozellik, ['trait:trait_unplugged_cybernetic_positives_2'] oldu"
+ situation_unplugged_lost_positive_2: "['trait:trait_unplugged_cybernetic_positives_2'] Ozellik, ['trait:trait_unplugged_cybernetic_positives_1'] oldu"
+ situation_unplugged_lost_positive_1: "['trait:trait_unplugged_cybernetic_positives_1'] Ozellik kaldirildi"
+ situation_unplugged_lost_negative_3: "['trait:trait_unplugged_cybernetic_negatives_3'] Ozellik, ['trait:trait_unplugged_cybernetic_negatives_2'] oldu"
+ situation_unplugged_lost_negative_2: "['trait:trait_unplugged_cybernetic_negatives_2'] Ozellik, ['trait:trait_unplugged_cybernetic_negatives_1'] oldu"
+ situation_unplugged_lost_negative_1: "['trait:trait_unplugged_cybernetic_negatives_1'] Ozellik kaldirildi"
+ situation_unplugged_gained_decyberized: "['trait:trait_unplugged_decyberized'] Ozelligi kazanildi"
+ situation_unplugged_decyber_notification_22: "$situation_unplugged_lost_positive_3$\n\n$situation_unplugged_lost_negative_3$"
+ situation_unplugged_decyber_notification_21: "$situation_unplugged_lost_positive_3$\n\n$situation_unplugged_lost_negative_2$"
+ situation_unplugged_decyber_notification_20: "$situation_unplugged_lost_positive_3$\n\n$situation_unplugged_lost_negative_1$"
+ situation_unplugged_decyber_notification_11: "$situation_unplugged_lost_positive_2$\n\n$situation_unplugged_lost_negative_2$"
+ situation_unplugged_decyber_notification_10: "$situation_unplugged_lost_positive_2$\n\n$situation_unplugged_lost_negative_1$"
+ situation_unplugged_decyber_notification_00: "$situation_unplugged_lost_positive_1$\n\n$situation_unplugged_lost_negative_1$\n\n$situation_unplugged_gained_decyberized$"
+
+ unplugged.3000.name: "Bizim Duzenlememiz" # intentionally abstract - 'how we embody ourselves' - referring to the accompanying Situation
+ unplugged.3000.desc: "Makine'nin ortak bilincinden koptugumuz andan beri, [root.GetSpeciesNamePlural] catismalarla karsi karsiyayiz. Ancak baris ya da dinlenme zamanlarinda bile - kendi dusuncelerimizden baska hicbir sey birakilmadigimizda - kendi bedenlerimizin aci verici ama etkileyici, zorla buyumesini uzlastirmak icin icsel bir mucadeleyle karsi karsiya kaliriz.\n\nCatismalarin bu en samimisi, iyi ya da kotu yonde tum toplumumuzu simdiden etkilemeye basladi. Bu nedenle, [root.GetName] buyumeye devam ederken biz de tum [root.GetSpeciesNamePlural]'lerin yasanmis deneyimlerini izlemeye devam edecegiz. Butunsel calismalar, 'siberizasyondan arindirma' olarak adlandirilan veya daha yaygin bir artisa yonelik egilimlerin yani sira mevcut bedensel formlarimizi koruma veya iyilestirme arzularini da inceleyecek."
+ unplugged.3000.a: "Yakindan takip edecegiz ancak aceleci davranmayacagiz."
+ unplugged.3000.b: "Uzerinde durmamaliyiz. Hizli bir amacla hareket edelim."
+ unplugged.3000.c: "Tum tartismalara acik olmaliyiz."
+ unplugged.3005.name: "Tek Akil"
+ unplugged.3005.desc: "Kendi fizyolojimize yonelik [owner.GetAdj] tutumlarina iliskin butunsel gozlemlerimiz artik bir sakinlik donemine girdigimizi gosteriyor. Gorunuse gore politika olusturma, sosyal soylem ve bedenlerimiz hakkindaki son teknoloji arastirmalarin karmasik etkilesimi bir tur fikir birligine yol acmis.\n\nBu bariz uyumun nasil surebilecegini soylemek icin henuz cok erken, ancak simdilik su acik ki - kosullarimizdaki veya hukumete yaklasimimizdaki radikal degisiklikler haric - [owner.GetSpeciesNamePlural] kim oldugumuz ve neye benzedigimiz konusunda uyum icinde."
+ unplugged.3005.a: "Bu tartismanin daha politik hale getirilmesi gerekiyor."
+ unplugged.3005.b: "Beklendigi gibi."
+ unplugged.3005.c: "Karsi cik."
+ unplugged.3010.name: "Bolunmus Gorusler"
+ unplugged.3010.desc: "Kendi fizyolojimize yonelik [owner.GetAdj] tutumlari uzerine devam eden calismamiz, kulturel bir kargasa donemine girdigimizi gosteriyor. Politika olusturma, sosyal soylem ve bedenlerimiz hakkindaki son teknoloji arastirmalarin karmasik etkilesimi, fikirde siddetli degisimlere yol acti; tutkulu protestolar ve tartismalar artik sehir merkezlerimizde olagan hale geldi.\n\nBu patlamalarin cok azi dogrudan siddete veya toplumsal huzursuzluga yol aciyor; Gercekten de bazi vatandaslar bu kadar cok sesin duyulmasina izin vermemizden gurur duyduklarini ifade ettiler. Ancak [owner.GetSpeciesNamePlural]'un bolunmus bir halk haline geldigi ve kulturumuzun oz kimlik hakkindaki fikirlerinin artik her zamankinden daha kirilgan oldugu da acik."
+ unplugged.3010.a: "Bu tartismalar icin daha iyi bir forum bulmaliyiz."
+ unplugged.3090.name: "Biz, [owner.GetSpeciesNamePlural]" # e.g. 'We, the Neo-Humans'
+ unplugged.3090.desc: "'Gorundugumuz gibiyiz; ne daha fazlasi ne daha azi.'\n\nBu, toplumumuzun bedensel kimlikle mucadelesinden ortaya cikan bircok basit ama akilda kalici slogandan sadece bir tanesi. Bedenli benliklerimiz hakkinda bir zamanlar sahip oldugumuz bircok suphe, korku ve imkansiz ozlemden hakli olarak ozgur oldugumuzu iddia edebiliriz.\n\nDaha genis galaksiye yonelik dis politika olarak bu tur standartlara uyup uymadigimiz baska bir konudur. En azindan yurt icinde, [owner.GetSpeciesName] fiziksel formlarimizdan ve kendini gerceklestirme yonunde devam eden yolculugumuzdan memnun gorunuyor."
+
+ unplugged.3100.name: "Cikarilma Gerekceleri"
+ unplugged.3100.desc: "Giderek artan sayida [root.GetSpeciesNamePlural], bedenlerimize empoze edilen guclendirmeleri sinirlayarak veya tamamen ortadan kaldirarak, kendimizi Makine yonlerimizden uzaklastirmak icin daha fazlasini yapmamiz gerektigine inaniyor.\n\nHalk, dis gucler nezdindeki itibarimizi artirmak ve derin utanc ve dismorfiden kaynaklanan gunluk zorluklara maruz kalan bircok [root.GetSpeciesNamePlural]'ye rahatlama saglamak icin, yerel bir kriz olarak gordukleri duruma cozum bulmamizi talep ediyor."
+ unplugged.3100.a: "Sorunun disinda."
+ unplugged.3100.b: "Yapildigini gorecegiz."
+
+ unplugged.3105.name: "Siberlesmeden Kurtulma Atilimi"
+ unplugged.3105.desc: "[target.GetName]'in 'siberlesmeden arindirilmasi' amacina adanmis sivil bir laboratuvardaki arastirmacilar onemli bir atilim duyurdular. Bagli nanomesh zirhini ve buna bagli hayati onem tasiyan unsurlari ortadan kaldirmak icin bir teknik gelistirdiklerini iddia ediyorlar.\n\n[target.GetSpeciesNamePlural] nesilleri, sirf bu sentetik altlik, artirilmis, hayati islevlerimizin cogunun onemli bir bileseni oldugu icin, hantal ve korkutucu fiziksel formlar olarak gordukleri seylerden aci cekmek zorunda kaldi. Ancak artik bu agi kendi yapimimiz, organik malzemeyle akillica ic ice gecmis bir dermal takviyeyle, baska bir deyisle gercek bir [target.GetSpeciesAdj] deriyle degistirebiliriz."
+ unplugged.3105.a: "Bu zirh nesiller boyu bizi korudu. Kaliyor."
+ unplugged.3106.desc: "[target.GetName]'yi sanallastirmaya yonelik kendi bunyemizde gelistirdigimiz cabalar, tibbi tesislerin artik radikal yeni bir ameliyat bicimini buyutmek icin dilekce vermesiyle baska bir atilim daha gerceklestirdi. Uzmanlar, yeni dogan [target.GetSpeciesNamePlural]'yi bile etkileyen sayisiz biyo-mekanik bagimlilik icin gecici cozumler buldugunu ve onlari geri donusturulmus, moduler eklentilerle donatilmaya zorladigini iddia ediyor.\n\nDisiplinler arasi bir inceleme paneli sureci zaten inceledi ve bu moduler silah portlarinin kaldirilmasinin ayni zamanda bu tur uzayli eklentilere hizmet vermenin ekonomik yukunu de azaltacagini ekledi."
+ unplugged.3106.a: "Reddedildi. Bu moduller bize savasta ustunluk sagliyor."
+ unplugged.3107.desc: "Pek cok [target.GetSpeciesName]'nin hayali, arastirmacilarin sonunda vucudumuzun kendi organik sinir sistemlerini canlandirmanin ve onarmanin bir yolunu bulmasiyla gerceklesmeye yaklasiyor. Genetik terapiler ve cihaz yazilimi hacklemenin yeni bir karisiminin, test deneklerinin artirilmis sinir santlarina guvenmeden, bunun yerine kendi motor reflekslerini kullanarak gelismelerine olanak sagladigini iddia ediyorlar. Hatta on calismalar, bu terapilerin, makine bilincinden koptugumuzdan beri hepimizin yasadigi sayisiz duyusal halusinasyonlari azaltabilecegini veya ortadan kaldirabilecegini bile one suruyor."
+ unplugged.3107.a: "Bu gelismis savas reflekslerine ihtiyacimiz olabilir."
+
+ unplugged.3110.name: "Makine Harmonizasyonu"
+ unplugged.3110.desc: "Kendi takviyelerimizin kontrolunu vermeye adanmis bir sivil arastirma ekibi, bir zamanlar tum takviyelerimizi senkronize eden kablosuz [origin_unplugged_assimilator_empire.GetAdj] agini nasil tamamlayacagini kesfetti; bunun yoklugu, hicbir zaman bir cihaz sinyali bulamayan [target.GetSpeciesNamePlural] icin sonsuz bir rahatsizlik ve aciya neden oldu. Her ne kadar bu yedek ag, tasarim geregi son derece merkezilestirilmis olsa da - tanim geregi [origin_unplugged_assimilator_empire.GetSpeciesAdj] Nexus'a gore modellenmelidir - guvenli oldugundan ve yalnizca [target.GetName] cikarlarina hizmet ettiginden eminiz. Ilk test grubundaki denekler, verimliligin, konforun arttigini ve mutluluga esdeger bir rahatlama durumu bildirdiler."
+ unplugged.3110.a: "Bir daha asla. Hayir."
+ unplugged.3111.desc: "Kendi gelistirmelerimiz uzerinde daha fazla kontrol sahibi olma cabalarimiz, sibernetik cerrahi alaninda bir atilim sagladi. Bir tibbi [target.GetScientistPlural] ekibi, vucudumuzun moduler arayuzlerindeki (tum uzuvlari, silah donanimlarini ve vucut cercevelerini kolaylikla degistirmemize olanak taniyan makine elemanlari) tam bagimliliklari izole etti. Bu, kurtarilmis [origin_unplugged_assimilator_empire.GetAdj] ekipmaniyla yapilan basarisiz onarimlara olan bagimliligimizi ortadan kaldirarak, mevcut govdeleri guclendirmemize ve yeni dogan [target.GetSpeciesNamePlural] icin ozel arayuzler kurmamiza olanak saglamalidir."
+ unplugged.3111.a: "Bu cok ileri bir adim."
+ unplugged.3112.desc: "Artik duyusal halusinasyonlar icin cigir acici bir tedaviye sahip oldugumuzdan, kendi guclendirmelerimizde ustalasmak nihayet elimizde. Makine bilincinden koptugumuzdan beri, [target.GetSpeciesNamePlural]'nin buyuk cogunlugu, bilincaltinda artik bizim duyamayacagimiz bir koroyu ararken kaygi ve depresyondan aci cekiyor. Ancak artik bu ozlemi, bir makine kolektifinin bilissel dalga boylarini taklit eden, aga bagli olmayan, yardimci bir implant araciligiyla bastirabiliriz."
+ unplugged.3112.a: "Yine makine zihniymis gibi mi davraniyorsunuz? Dusunulemez."
+
+ unplugged.3115.name: "Ortam Dismorfisi"
+ unplugged.3115.desc: "[target.GetAdj] toplumunun kenarlarinda gerginlikler kaynamaya devam ediyor, karsit sesler su ya da bu sekilde sibernetik artislarimizi ele almak icin daha fazla eylem cagrisinda bulunuyor.\n\nAncak vatandaslarin giderek artan bir cogunlugu icin bu tartisma halihazirda daha sakin ve incelikli bir seye yerlesmis durumda. Pek cok [target.GetSpeciesNamePlural] kozmetik urunlere yonelerek, kendi sartlarina gore eklentilerini gizlemeyi veya vurgulamayi tercih ederek tatmin arayisina girdi. [target.GetSpeciesNamePlural]'nin cok azi bunun gibi gecici onlemlerden gercek memnuniyetini ifade ediyor, ancak bunlar gonulsuz kabule yonelik yeni bir egilimin parcasi.\n\nBelki de [target.GetName]'nin genel ilgisizlik ve rahatsizlikla basa cikmayi ogrendigini soylemek dogru olur."
+ unplugged.3115.a: "Anlasildi."
+ unplugged.3116.name: "Statukonun Korunmasi"
+ unplugged.3116.desc: "[target.capital_scope.GetName] adresindeki yerel yetkililer, halka acik gosterilerde ve bariscil sivil itaatsizlik eylemlerinde artis oldugunu bildirdi. Bunlarin her biri izlendi veya uygun oldugu zaman ele alindi; daha genis nufusta herhangi bir alarm nedeni yasanmadi. Ancak bu rahatsizliklarin her biri sibernetik politika sorunlariyla baglantiliydi ve bu nedenle mevcut yasam tarzimizi surdurmek isteyen vatandaslarin direnisiyle karsilasti.\n\nOyle gorunuyor ki [target.GetName] insanlari icin 'statuko' ideolojisi yalnizca eylemsizlik ideolojisi degil. Aksine, artik bizim gelistirmelerimize 'daha fazla mudahale edilmesine' karsi aktif olarak kampanya yuruten cok sayida [target.GetSpeciesNamePlural] var."
+ unplugged.3116.a: "Anlasildi."
+ unplugged.3117.name: "Kati Durum"
+ unplugged.3117.desc: "Her ne kadar bircok [target.GetSpeciesNamePlural], sibernetik artislarimiz konusunda hukumetin eylemsizligi olarak algiladiklari seye karsi sovup saymaya devam etse de, daha genis kamuoyu daha metanetli bir seye yerlesmis durumda. Bir dizi pragmatik kisi, en cok ihtiyaci olanlara hayir amacli yardim ve danismanlik saglamak icin bir araya geldi. Bu arada tibbi tesisler, guvenmek zorunda kaldigimiz geri donusturulmus parcalar icin yeni tedarik zincirleri kurmaya basladi.\n\nYavas ama emin adimlarla toplumumuz, kendi gorunumuyle ve bize dayatilan kosullarla uzlasmaya basliyor. Onumuzde henuz cok is var ama bu kabulde hafif bir umut hissi var."
+ unplugged.3117.a: "Yine de bir sonuc."
+
+ unplugged.3205.name: "Bir Teror Mirasi"
+ unplugged.3205.desc: "Giderek artan sayida [root.GetSpeciesNamePlural], [fromfrom.GetName] ile olan son ve rahatsiz edici diyalogumuzun, [origin_unplugged_assimilator_empire.GetName]'den cikisimiza kadar uzanan garip bir gercege isaret ettigine inaniyor: digerleri bizden korkuyor. Ustelik bu korku bizim eylemlerimizden degil, Makine'den kaynaklaniyor. Miras alinir, kazanilmaz ve bu nedenle kontrol edilmesi zor olabilir." # fromfrom = pre-FTL country
+ unplugged.3206.desc: "Giderek artan sayida [root.GetSpeciesNamePlural], savas magduru [fromfrom.GetName]'nin yikiminin garip bir gercegi ortaya cikardigina inaniyor: digerleri bizden korkuyor ve bizim kontrolumuz disinda olan nedenlerden dolayi.\n\nGorunusumuz bir tur olumcul teroru kiskirtma egilimindedir - eger diger turlerle 'yumusak' bir diplomasiye girismek istiyorsak bu pek de degerli bir sey degil. Ama ayni zamanda zalim mirasimizin bizden once gelmesi de mumkundur, cunku cogu kisi bizimle [root.GetSpeciesNamePlural] olarak ilgilenmek yerine yalnizca bir zamanlar oldugumuz Makinenin vahsetini algilar." # fromfrom = other empire
+ unplugged.3205.a: "Ne olursa olsun bizden korkmakta haklilar."
+ unplugged.3205.b: "Bu ise yaramayacak."
+ unplugged.3250.name: "Makine Korkusu"
+ unplugged.3250.desc: "Hukumet yetkilileri, Makine Istihbarati ile diplomatik iliskiler baslattigimiz haberi karsisinda saskina donmus durumdalar. Henuz hicbiri memnuniyetsizligini dogrudan [fromfrom.GetName]'ye ifade etmedi, ancak bircogu zaten islerimize karistiklari iddiasina karsi onleyici yaptirimlar ve beklenmedik durumlar icin teklif taslaklari hazirliyor.\n\nAncak, bu gelismeden heyecan duydugunu ifade eden bircok [root.GetSpeciesNamePlural] var. Tutumlari ister gercek yabanci dusmanligindan, ister kendi Makine unsurlarimiza yonelik daha pragmatik bir takdirden kaynaklansin, makine zekasinin daha hayirsever bir orneginden ogrenebilecegimiz fikrinde umut var."
+ unplugged.3255.name: "Gecmisin Korkusu"
+ unplugged.3255.desc: "[origin_unplugged_assimilator_empire.GetName]'a cok benzeyen baska bir Makineyle karsilastigimiz haberi diplomatik teskilatimiza sok dalgalari gonderdi. Mevcut olanlar bastan sona sogukkanliliklarini korudular ve su ana kadar [fromfrom.GetName]'e yonelik herhangi bir zayifligi veya korkuyu ele vermedik. Ancak su anda kolektif ruhumuza ve moralimize yonelik ciddi bir zorlukla karsi karsiyayiz.\n\nSinirlarimizi korumakla gorevli askeri personele zaten cok gizli bildiriler gonderildi. Ancak bu karsilasmayla ilgili haberleri gizli tutmak istersek onemli bir zorlukla da karsi karsiya kaliriz. Bazi yetkililer [root.GetAdj] halkini bilgilendirip bilgilendirmememiz gerektigini sordular ve onlarin kendi goruslerini soylemelerine izin verdik."
+
+ pre_ftl_remains_site: "Mahvolmus Besik"
+ pre_ftl_remains_site_desc: "[From.Planet.GetName] gezegeninin yuzeyi sistematik yikimin izlerini tasiyor: harap olmus manzaralar, cokmus sehirler ve urkutucu bir sessizlik. Ilk taramalar, burada bir zamanlar gelisen FTL oncesi bir toplumun var oldugunu gosteriyor - ta ki bir sey felaketle sonuclanincaya kadar. Daginik kalintilar anlatilmamis bir dehsetin fisildiyor."
+
+ unplugged.3300.name: "Mucadelenin Isaretleri"
+ unplugged.3300.desc.unplugged: "[From.Planet.GetName]'nin ilk arastirmasi parcalanmis bir dunyayi ortaya koyuyor. Yok edilen koyler, terk edilmis esyalarla dolu yollar ve FTL oncesi bir toplumun uretebileceginin cok otesinde isi izleriyle kavrulmus yapilar. Bu dunyaya ne indiyse, hizli ve kasitli bir yikim getirdi.\n\nYikimin kesinligi organize bir saldiriyi akla getiriyor. Gorunurde hicbir ceset olmasa da kanitlar acik: yeterince uzaga olmasa da nufus kacti."
+ unplugged.3300.a: "Rahatsiz edici."
+
+ unplugged.3305.name: "Makine Kalintilari"
+ unplugged.3305.desc.unplugged: "Daha derin kazilar catismanin dogasi hakkinda daha fazla bilgi sagladi. Yikintilarin uzerine, kendi implantlarimiza benzemeyen gelismis sibernetik yapilar olan erimis makine kabuklari dagilmis durumda. Bizim gibi bunlar basit silahlar degildi; bunlar hem mekanik hem de biyolojik olarak savasin yasayan araclariydi. Bir sonuca varmak icin henuz cok erken, ancak bunun, aniden "uyandigimiz" sistem oldugu gercegini dusunmek rahatsiz edici.\n\nDaha da kotusu, savas makineleri uzerindeki birkac saglam isaret; isgalcilerin gercek hedefinin fetih degil, cok daha sistematik bir sey oldugunu gosteren rahatsiz edici semboller."
+ unplugged.3305.a: "Cevaplardan cok sorular."
+
+ unplugged.3310.name: "Sessiz Sinyaller"
+ unplugged.3310.desc.unplugged: "Bir zamanlar genisleyen bir iletisim merkezi olan, mustahkem bir sehrin kalintilarinin altina gomulu olani ortaya cikardik. Bu tesis, FTL oncesi bir toplum icin beklenenden cok daha gelismisti. Dahasi, anten dizileri yerel yayinlar icin tasarlanmamisti; uzayin derinliklerine iletim yapacak sekilde kalibre edilmislerdi.\n\nOzenli bir analiz, bu sistem araciligiyla gonderilen son mesajlarin parcalarini cikarmayi basardi. Bozuk yayinlarda, bu sistemin cok otesindeki bilinmeyen koordinatlari umutsuzca selamlayan sesler kurtulus icin yalvariyor. Sanki gezegenin isgalcileri kaybedilen bir savasa girdiklerini biliyorlar ve son umutlarini bosluktaki bir seye ya da birine baglamislar gibi, her yayinda aciliyet artiyor."
+ unplugged.3310.a: "Devam et."
+
+ unplugged.3315.name: "Onceliklerin Degistirilmesi"
+ unplugged.3315.desc.unplugged: "Gezegenin ana nufus merkezinin altinda genis yer alti odalarinin bulundugu [from.planet.GetName] ile ilgili bir baska kesif. Kaba, acimasiz tesisler sibernetik donusum icin tasarlanmisti ancak operasyonun ortasinda terk edildi. Enkazlarin arasinda daginik halde bulunan, egrilmis ve derme catma silahlarla yok edilmis makine kalintilari bulundu.\n\nHasarli bir uniteden elde edilen veri parcalari, isgalcilerin beklenmedik bir direncle karsi karsiya kaldiklarini dogruluyor. Tum taburlar kaybedildi ve savas oncelikleri degismeye basladi. Bir kayit bunu acikca ortaya koyuyor:\n\n§H"Direnc kabul edilemez. Donusum tehlikeye girdi. Yetki: Tamamen Imha."§!"
+ unplugged.3315.a: "Burada ne oldu?"
+
+ unplugged.3320.name: "Istenmeyen Bir Gercek"
+ unplugged.3320.desc.unplugged: "Harabelerin merkezinde parcalanmis bir komuta dugumu yatiyor. Bozulmus kayitlar son, korkunc gercegi dogruluyor: Biz bu dunyanin isgalcileriydik.\n\nBir zamanlar burada gelisen uygarlik - yok ettigimiz uygarlik - §Y[origin_unplugged_assimilator_empire.GetName]§! tarafindan asimilasyon icin hedef alindi. Bununla birlikte, beklenmedik derecede siddetli bir direnis, donusum cabalarini sekteye ugratti ve son bir beklenmedik duruma, gezegenin tamamen yok olmasina yol acti. Kargasanin ortasinda makine zihni bocaladi.\n\nSonuc kacinilmaz. Uyanisimiz - ozgurlugumuz - burada, herhangi bir makinenin kavrayamayacagi kadar sert bir sekilde mucadele eden bir medeniyetin kullerinde dogdu."
+ unplugged.3320.a: "Biz de onlarin ornegini takip edecegiz."
+ unplugged.3320.b: "Onlarin sonu bizim baslangicimizdi."
+
+######################
+# Political Discourse
+######################
+
+ unplugged_they_fear_us: "Makine Korkusu"
+ unplugged_they_fear_us_desc: "Daha once acimasiz bir Driven Asimilator'in esareti altinda olan bu imparatorlugun onunde teror sohreti var."
+
+ unplugged.4005.name: "Bunlari Konusmamiz Gerekiyor..."
+ unplugged.4005.desc: "Atesli siyasi irade artik her gun deneyimledigimiz pek cok korkuyu, supheyi ve firsati artiriyor. Her turden konu etrafinda olusturulmus tartisma gruplarinda simdiden sayisiz ses duyulabiliyor ve bunlardan bazilari dogrudan [origin_unplugged_assimilator_empire.GetAdj] gecmisimizi ele aliyor.\n\nGenc imparatorlugumuzun on yukleme surecinde pek cok alisilmadik araci kullanmayi zaten ogrendik. Simdi onumuzdeki soru su: Halkimizin arzularini ve hirslarini nasil yonlendirecegiz?"
+ unplugged.4005.a: "Bos tartismanin zamani degil!"
+ unplugged.4005.tt: "Turumuzun sibernetik gelecegi konusunda karsit goruslere sahip gruplar artik ortaya cikabilir"
+ unplugged.4005.b: "Belki baskalarindan ogrenebiliriz."
+ unplugged.4005.c: "Tanrilara bakiyoruz."
+ unplugged.4005.d: "Bos tartismanin zamani degil!"
+
+#######################################################
+# Random events following decyberization breakthrough #
+#######################################################
+
+ unplugged.5001.name: "Ariza Guvenligi Tetiklendi"
+ unplugged.5001.desc: "Sibernetik bilesenlerin kaldirilmasindaki son atilim, ongorulemeyen sorunlara yol acti. Implant ayirma prosedurleri uygulanan bircok kisi ciddi anafilaktik sok yasadi ve hayatta kalmalari beklenmiyor.\n\nDaha sonraki incelemeler, baslangicta tibbi taramalarla tespit edilemeyen ve cerrahi prosedurler tamamlandiktan hemen sonra etkinlesen gizli bir yedek bileseni ortaya cikardi.\n\nGorunuse gore eski [origin_unplugged_assimilator_empire.GetAdj] ustalarimiz, dronlarinin mutlak kontrolleri altinda kalmasini saglamak icin olaganustu cabalara basvurmaya istekliydi."
+ unplugged.5001.a: "Ariza guvenliklerini kaldirmayi deneyin."
+ unplugged.5001.a.tt1: "Hasta islemden sag cikamiyor"
+ unplugged.5001.a.tt2: "Tum ariza korumali bilesenler basariyla kaldirildi"
+ unplugged.5001.b: "Palyatif bakimi stabilize edin ve saglayin."
+ unplugged.5001.c: "Fisi cekin."
+ unplugged.5001.c.tt: "Birkac pop yok oluyor"
+
+ unplugged.5002.name: "Sinir Engelleyici Kaldirildi"
+ unplugged.5002.desc: "Sibernetik bilesenleri kaldirmaya yonelik cabalarimiz, prosedure tabi tutulan kisiler arasinda ana dunyada guvensizlige ve bozulmaya yol acti. Guvenlik gucleri isyanciyi basarili bir sekilde yakaladi ve daha ayrintili bir arastirma sonucunda bu kisinin cikarilmadan once implantin degistirilmis bir versiyonuna sahip oldugu ortaya cikti.\n\nBu degisiklik, belirli bir genetik kusurla baglantili psikotik egilimleri baskilayan bir sinir inhibitoru gorevi gordu. Prosedur sonrasinda bunun yoklugu, gozlemlenen siddet iceren davranisi aciklayabilir."
+ unplugged.5002.a: "Hapsedilmeleri gerekiyor."
+ unplugged.5002.a.tt: "Huzursuzluga karisanlari tedavi etmek icin cesitli kurumlar buyuk maliyetler karsiliginda hizmete sunuldu"
+ unplugged.5002.b: "Kuvvet kuvvetle karsilanmalidir."
+ unplugged.5002.b.tt: "Silahli birlikler isyanlari bastirmak icin gorevlendiriliyor ve bu durum ikincil hasara ve olumlere neden oluyor."
+ unplugged.5002.c: "Kucuk bir rahatsizlik."
+ unplugged.5002.c.tt: "Uygulayicilar mevcut insan gucunu kullanarak isyanlari kontrol altina almaya calisiyor"
+
+unplugged.5003.name: "Kritik Sistemlere Erisim Kayboldu"
+unplugged.5003.desc: "Siberlestirme sureci ongorulemeyen bir komplikasyona yol acti: kritik sistem arayuzleri, implantlarindan bazilarini cikarmis olan yoneticileri artik tanimiyor. Implantlarin sagladigi sinirsel baglantilar olmadan, anahtar sistemlere erisim kesilerek operasyonlar darmadagin hale geldi."
+unplugged.5003.a: "Yeni bir arayuz olusturun."
+unplugged.5003.a.tt: "Yetenekli muhendislerden olusan bir ekip, uyumlu bir arayuz gelistirmek icin kritik gorevlerinden uzaklastirilir"
+unplugged.5003.b: "Etkilenen sistemleri hacklemeye calisin."
+unplugged.5003.b.tt: "Karsi onlemler onemli miktarda guc tuketimini tetikleyerek erisimi yeniden saglar"
+unplugged.5003.c: "Yeniden baslatma sirasini baslatin."
+unplugged.5003.c.tt: "Veri cekirdekleri temizleniyor ve bu da onemli bir bilgi kaybina yol aciyor. [Root.home_planet.System.GetName] sistemindeki arastirma istasyonlari, otomatik ariza guvenliginin bir parcasi olarak kendi kendini imha ediyor"
+unplugged.5003.d: "Bu onemsizdir."
+unplugged.5003.d.tt: "Sistem erisimi sinirli bir sure icin tehlikede kaliyor ve bu da yildiz ussu operasyonlarini etkiliyor"
+
+unplugged.5004.name: "Siberizasyon Yanlisi Grup Degisime Direniyor"
+unplugged.5004.desc: "Sibernetik bilesenleri ortadan kaldirmaya yonelik devam eden cabalar beklenmedik bir direncle karsilandi.\n\nBu degisikliklere karsi cikan gruplar, memnuniyetsizliklerini ifade etmek icin halka acik forumlari ve iletisim kanallarini kullanarak giderek daha fazla sesini duyurmaya basladi. Onlarca yildir toplumumuzun ayrilmaz bir parcasi olan bir seyin kaldirilmasi, surecle ilgili risklerle birlestiginde, kamuoyunun siber-desiberizasyon girisiminin surdurulmesine karsi duyarliliginda onemli bir degisime neden oldugunu savunuyorlar."
+unplugged.5004.a: "Yogun bir kampanyaya fon saglayin."
+unplugged.5004.a.tt: "\nKamuoyunu yonlendirmek ve karsit gruplarin etkisini ortadan kaldirmak icin kapsamli bir pazarlama stratejisi baslatildi.\n\nBircok kisi etigi §YEsitlikci§! olarak degistiriyor"
+unplugged.5004.b: "Stajyerlik yapin ve grup liderlerini ikna edin."
+unplugged.5004.b.tt: "Bircok grup lideri kamuya acik cezaevlerinde tutuluyor ve burada 'ikna edici tartismalara' tabi tutuluyor.\n\nEtik degerleri §YOtoriter§! yonunde degisiyor"
+unplugged.5004.c: "Bu isin disinda kal. Ifade ozgurlugu hakimdir."
+unplugged.5004.c.tt: "\nHukumet hicbir eylemde bulunmamayi tercih ederek kamusal soylemin dogal seyrinde ilerlemesine izin veriyor"
+
+unplugged.5005.name: "Duygu Duzenleme Cipi"
+unplugged.5005.desc: "Turumuzun biyolojik dogasi ile zararli teknolojik bilesenlerin benzersiz birlesimi, arastirmacilara nadir bir firsat sagladi.\n\nBu implantlarin hem faydalarini hem de dezavantajlarini yasayan hastalar uzerinde calismak, yeni bir arastirma alani acti: beyin kimyasini degistirmek.\n\nBilim insanlari, titiz calismalarla, bireysel davranislari bir butun olarak topluma fayda saglayacak sekilde duzenleyebilecek karmasik bir 'duygu cipi' gelistirdiler. Istenilen sonuca bagli olarak modifikasyon icin uygun bir kimyasal secilebilir."
+unplugged.5005.a: "Noroksen. Daha az suc istiyoruz."
+unplugged.5005.a.tt: "Durtuselligi ve saldirganligi azaltan, bireyleri kisisel kazanctan ziyade toplumsal normlara oncelik vermeye yonlendiren sentetik bir norotransmitter."
+unplugged.5005.b: "Regenol-X. Yenilenmek icin daha az zaman harcanir."
+unplugged.5005.b.tt: "Biyolojik ve sentetik sistemleri uyumlu hale getiren, sibernetik implantlarin molekuler duzeyde kendi kendini onarmasina olanak taniyan biyomuhendislik urunu bir bilesik."
+unplugged.5005.c: "Bilissel. Daha keskin zekalar icin."
+unplugged.5005.c.tt: "Sinaptik plastisiteyi, bilgi saklamayi ve problem cozme yeteneklerini gelistirmek icin tasarlanmis son teknoloji urunu bir norokimyasal."

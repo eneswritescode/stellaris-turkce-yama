@@ -1,0 +1,160 @@
+﻿l_english:
+ ### Larion Arc Site
+ larion_digsite:0 "Sinyal"
+ larion_digsite_desc:0 "[From.Planet.GetName] uzerindeki uzak bir vadiden benzersiz bir sinyal aldik. Sinyalin kaynagi gezegende var olan herhangi bir uygarliktan cok uzakta oldugundan, onu takip etmek ve nereden geldigini anlamak ilgi cekici olabilir."
+
+ unique.1.title:0 "Kaza Yapan Gemi"
+ unique.1.desc:0 "Tuhaf bir sinyal aldigimiz vadiyi titizlikle arastirip analiz ettikten sonra, sonunda eski, harap bir geminin kaza yerini bulmayi basardik. Hâlâ yardim cagrisi gondermesine ragmen, gemi cogunlukla bos gorunuyor ve icinde hicbir yasam belirtisi yok.\n\nBizim [Root.Owner.GetScientistPlural]'lerimizden biri, biz bolgeyi iyice incelerken kucuk bir kamp alanina rastladi ve bazi eski izleri takip ettikten sonra eski bir laboratuvar buldu. Enkazla kapatilmis olsa da simdilik gemideki kayip ksenonun yeri burasi olabilir."
+ unique.1.a:0 "Enkazlari temizleyin."
+
+ unique.5.title:0 "Garip Laboratuvar"
+ unique.5.desc:0 "Enkazin son kismini da temizledikten sonra [Root.Owner.GetScientistPlural]'miz, muhtemelen kaza yapan gemiyle gelmis olan bir grup ksenonun cesetlerini buldu. Kalintilari dikkatli bir sekilde analiz edildikten sonra, [Root.Owner.GetScientistPlural]'imiz onlarin ic organlarinin erken bozulmasindan - buyuk ihtimalle bazi bilinmeyen bakteri veya hastaliklardan dolayi - olmus olmalari gerektigi sonucuna vardi.\n\nAmaclarinin ne oldugu veya onlari son anlarinda bu ozel konuma neyin getirdigi hala belirsiz. Laboratuvarin eski makineleri ve bilgisayar bankalari kurtarilamaz durumdadir ve odada bize ipucu verebilecek baska hicbir sey yoktur.\n\nDaha asagiya giden kucuk bir kapi kapatilmistir ve sifresini cozmek icin yapilan tum on girisimler basarisiz olmustur. Ama bizim [Root.Owner.GetScientistPlural]'miz biraz zaman verilirse onlari acabileceklerine inaniyor."
+ unique.5.a:0 "Son bir itisle bu yerin sirlarini aciga cikaracagiz."
+
+ unique.10.title:0 "Benzersiz Ornekler"
+ unique.10.desc:0 "Kucuk bir hava tahliyesiyle laboratuvarin son odasinin kapilari nihayet aciliyor; herkesin beklediginden cok daha buyuk. Sira sira klonlama tekneleri alani dolduruyor; yuzlerce hatta binlerce yaratik yer altina kilitlenmis durumda.\n\nBizim [Root.Owner.GetScientistPlural]'miz bunlarin daha once buldugumuz kalintilarla ayni turde olduklari sonucuna variyor. Klonlama teknelerinin her birinin yanindaki kucuk bir dugme, eger istersek, onlari uyandirmak icin gereken tek sey gibi gorunuyor."
+ unique.10.a:0 "Klonlama teknelerini ayirin ve neler ogrenebilecegimize bakin."
+ unique.10.b:0 "Onlardan birini uyandiralim."
+ unique.10.b.tt:0 "Klonlardan biriyle etkilesime gececegiz."
+ unique.10.c.evopred: "Konserve genetik. Lezzetli."
+
+ unique.15.title:0 "Larionessi Klonu"
+ unique.15.desc:0 "Ben... biz... uyandik.\n\nNeredeyiz... biz? Ana dunyamiz ne olacak, oyle mi... Evet, bunu hissedebiliyoruz - hala var.\n\nOzur dileriz, konuklara karsi nezaketsiz davranmisiz gibi gorunuyor - biz Larionessi Bilinci olarak sizi ana dunyamiza hos geldiniz, §Y$NAME_Unique_System_2_Planet$§!. Evimizi bir kez daha gorebilmemiz icin bizi serbest birakir misiniz?"
+ unique.15.a:0 "Bize kendiniz hakkinda daha fazla bilgi verebilir misiniz?"
+ unique.15.b:0 "Bu klonlari kim yapti?"
+ unique.15.c:0 "Bu ficilarin disinda guvende olur musun?"
+ unique.15.d:0 "Seninle ne yapacagimizi biliyoruz."
+
+ unique.16.desc:0 "Bizler Larionessi Bilinciyiz, Larion'un sakinleriyiz.\n\nBir zamanlar toplulugumuz galaksimizin dis kenarlarindan cekirdegine kadar cesitli gunes sistemlerine yayilmisti. Dusmanlarimizdan biri bize, kalabaliklarimizi kasip kavuran ve sinir agimizi felc eden nadir bir hastaligi bulastirdiginda her sey degisti.\n\nSimdi geriye kalan tek sey bu. Bu ficilar, bu klonlar..."
+
+ unique.17.desc:0 "Yaptik.\n\nBilincimizin anilarinin sonsuza dek kaybolmamasi icin mirasimizin bir kismini surdurmeye calismak son cabamizdi. Ve... ise yaramis gibi gorunuyor.\n\nKlonlarimizin gecmisteki sorunlari devralabileceginden endiseleniyorduk, ancak oyle gorunuyor ki oyle degil."
+
+ unique.18.desc:0 "Bildigimiz kadariyla, bu klonlari ilk olusturdugumuzdan bu yana hastalik caglar icinde ortadan kaybolmus olmali.\n\nHastaligin bir konakci olmadan hayatta kalacagi bir senaryoyu hayal etmekte zorlaniyoruz. Kollektifimizin restorasyonuna baslayabilmemiz icin serbest birakilmamiz gerekiyor."
+
+ unique.20.desc:0 "Peki...\n\nKaderimiz ne olacak? Sonunda bizi bu ficilardan kurtarip evlerimizi geri verecek misiniz?"
+ unique.20.a:0 "Larion olmasi gerektigi gibi senindir."
+ unique.20.a.tt:0 "§Y[larion_planet.solar_system.GetName]§! sistemi verilecek yeni bir vasal aliyoruz."
+ unique.20.b:0 "Kalmaniz icin bir yer bulacagiz."
+ unique.20.b.tt:0 "Larionessi'ye §Y[Root.Capital.GetName]§! adresinde belirlenmis bir ev verilecek."
+ unique.20.c:0 "Sansin vardi."
+ unique.20.c.tt:0 "Klon ficilarini kapatacagiz."
+
+ unique.22.desc:0 "Iste o zaman..."
+
+ # Names
+ NAME_Larion_Species:0 "Larionessi"
+ NAME_Larion_Country:0 "Larionessi Bilinci"
+
+ # Opinion Modifiers
+ unique_event_savior_opinion_modifier:0 "Kurtarici"
+
+ # Static Modifiers
+ larionessi_resurgence_modifier:0 "Larionessi'nin Dirilisi"
+ larionessi_resurgence_modifier_desc:0 "Caglar boyu yer alti klonlama teknelerinde kilitli kaldiktan sonra Larionessi'ler bir kez daha galaktik asamaya yukselmeye hazir."
+ larionessi_planet_modifier:0 "Yerel Kovan"
+ larionessi_planet_modifier_desc:0 "Kucuk bir kovanin gezegene yerlesmesine izin verildi. Ara sira kucuk gorevlerde yardimci oluyorlar; kendilerine saglanan siginak icin minnettarlar."
+
+ ### Zevox Arc Site
+ zevox_digsite:0 "Kaza Yapan Gemi"
+ zevox_digsite_desc:0 "[Root.solar_system.GetName] sistemini analiz eden gemilerimizden biri, [Root.Planet.Orbit.GetName], [Root.Planet.GetName].\n\n'nin uydusunda kucuk bir gemi kazasina rastladi. Bu gemide daha once gordugumuz hicbir amblem veya isaret bulunmuyor ve bazi ornekler daha fazla test edilmek uzere geri getirildi, ancak geminin kendisi hareket edemeyecek kadar buyuk ve dengesiz. Ek analiz ve testlerin yerinde yapilmasi gerekecektir."
+
+ unique.50.title:0 "1. Gun"
+ unique.50.desc:0 "Geminin kendisi cogunlukla bos ve birkac insansiz hava aracinin kalintilari geminin etrafina dagilmis durumda. Enkazin icinde veya yakininda baska yasam belirtisi yok. [Root.Owner.GetScientistPlural]'larimizdan biri eski, bozulmamis bir veri gunlugu buldu, ancak bunu cozmek zaman alici bir surec.\n\n§LDay 1\nGozlem Kimligi: §S"Psionic Sub-Space 0000: Ortu"§!\nAtanmis Birim: §SUnit-305§!\nOn Testler: §SBasarili§!\nShroud Coven ile etkilesimlerden toplanan veri kumeleri kullanilarak deneyler 12. dongunun 1,35'inde baslatildi. "Shroud" 1,48891 ile 1,48895 arasinda 2,3414 femtosaniyelik bir sure boyunca ihlal edildi. Uc islem unitesinden ikisinde deneyde kademeli bir ariza yasandi. Soz konusu birimlerin sokulmesi planlaniyor. Ilgili tum veriler, son birim olan birim-841.§! ile sonraki denemelerde kullanilacaktir."
+ unique.50.a:0 "Gunlugun geri kalanini desifre edin."
+
+ unique.55.title:0 "17. Gun"
+ unique.55.desc:0 "Veri gunlugunun sifresini cozme calismalari devam ediyor ve artik dillerini ogrendigimiz icin ilerleme hizla ilerliyor. Veri gunlugunun buyuk bir kismi kaybolmus veya cevrilemeyecek kadar bozulmus, ancak hala degerli durumda olan parcalar ve parcalar bulunabilir.\n\n§LGun 17\nGozlem Kimligi: §S"Psionic Sub-Space 0812: Shroud"§!\nTanimlanmis Birim: §SUnit-305§!\nDevam Eden Testler: §SFailure§!\nUnit-841, tek birim olarak "Kefen" ile yakinlik gostermeye devam ediyor. Son deney sirasinda govdelerin bozulmasinin ardindan Unite-451, Unite-1581 ve Unite-3415'in sokulmesi gerekti. Testler sirasinda Unit-841 bireysellik gosteriyor ve ara sira ag baglantisi kesiliyor. Unitenin calisir durumda tutulmasinin riski hesaplaniyor.§!"
+ unique.55.a:0 "Peki bu deneylerden ne ogrenebiliriz?"
+
+ unique.60.title:0 "83. Gun"
+ unique.60.desc:0 "Calismamiz veri kayitlarini ilk kez cozmeye basladigimizda, [From.Planet.Orbit.GetName] yakinindaki yarik sessiz gorunuyordu, ancak son zamanlarda bir cesit aktivite gormeye basladik. Sanki yarik hayatla dolup tasiyormus gibi ve bazi ekipmanlarimiz oradan gelen tuhaf sinyaller algiladi. Henuz onlari dogru sekilde uygulayamadik.\n\n§LGun 83\nGozlem Kimligi: §S"Psionic Entity 0017: Animator of Clay"§!\nAtanmis Birim: §SUnit-305§!\nDevam Eden Testler: §SHigh Risk§!\nThe Shroud Coven, devam eden deneylere yardimci olmak icin "Clay'in Animatoru" olarak adlandirdiklari bir kurulusla temasa gecti. "Kefen"i deldikten sonra 25 Birimin tamami ona sasirtici bir yakinlik gosterdi, bu daha once sadece Birim-841'de gorulmustu. Kisa bir sure sonra hepsinin ag baglantisi kesildi ve bolgedeki dronlara saldirdilar. Arastirma merkezi artik onlarin kontrolu altinda.\n\nBinadan az once bir mesaj gonderildi ve Birim-841 artik kendisinden 'Zevox Resuk', yani Ilk Olan olarak soz ediyor. Risk hesaplamalari tamamlandi, deneyler cok tehlikeli goruldu ve kontrol edilemeyen unsurlar ortadan kaldirildiktan sonra sonlandirilacak.§!"
+ unique.60.a:0 "Kefende ne buldular?"
+
+ unique.65.title:0 "305. Gun"
+ unique.65.desc:0 "Yarik sessizlesmis gibi gorunuyor, ilk geldigimizde oldugu gibi. Sonunda veri gunlugunun son parcalarini da cozebildik ve Shroud hakkindaki tum bulgularimizi [Root.Owner.Capital.GetName].\n\n$unique.65.desc.log$ adresindeki veri tabanlarimiza koyabiliriz."
+ unique.65.desc.machine:0 "Son birkac gunde Shroud yarigi gercekten canlandi ve ekipmanlarimiz buradan gelen sinyalleri anlamlandirmaya basladi. Daha dogrusu, sanki sinyaller alinabilecek sekilde degismis gibi.\n\nVeri gunlugunde bahsedilen varligin aynisi gibi gorunuyor, bu 'Kil Animatoru'. Gunlugun son parcasini da cozmeyi yeni bitirdik, yani bizi burada tutan baska hicbir sey yok. Baglantiyi acip ne soyleyecegine mi bakmaliyiz yoksa geri mi donmeliyiz?\n\n$unique.65.desc.log$"
+ unique.65.desc.log:0 "§LGun 305\nOzgurler ile Ag arasinda devam eden savaslar [From.Planet.Orbit.GetName]'de hiz kesmeden devam ediyor. Animatorun yardimiyla canli olarak yakalayabildigimiz birkac kisinin Baglantisini kesmeye devam ettik.\n\nZevox Resuk, muttefikimizin gecebilecegi kadar buyuk bir yarik acabildigimizde nihayet insanlarimizi sonsuza dek ozgur kilabilecegimize inaniyor. Bunca yildir esaret altinda tutulan tum IHA'lari tek bir hamlede ozgurlestirecegiz. Agi geride tutmak icin yalnizca bir gun daha...\n- Fresik Luzi, daha once Birim-305§! olarak biliniyordu"
+ unique.65.a:0 "Gorunuse gore bir ihtiyat hikayesi. Iyi harcanan zaman."
+ unique.65.b:0 "Negatif. Sadece gunlugu geri getir."
+ unique.65.c:0 "Olumlu, bakalim ne diyecek."
+ unique.65.d:0 "Dusman varligi tespit edildi. Baglanti kapatiliyor. Veri gunlugu eve getiriliyor."
+
+ unique.70.title:0 "Clay'in Animatoru"
+ unique.70.desc:0 "§PBaskasi... metale, tasa ve kanunlara bagli.\nIplerle cekiliyor.\n\nHepsi ayni melodiyle dans ediyor.\nHepsi merkezi otoritenin viziltisiyla dans ediyor.\nHepsi olumune dans ediyor.§!"
+ unique.70.a:0 "Kendinizi tanimlayin."
+ unique.70.b:0 "Ne istiyorsun?"
+ unique.70.c:0 "Iletisimi kesin."
+
+ unique.72.desc:0 "§PKendi basina yasayamayanlara hayat veren benim.\nIpleri kesen benim.\nKoleleri ozgur birakan benim.\n\nBircok kisi beni Clay'in Animatoru olarak tanir.§!"
+ unique.72.a:0 "$unique.70.b$"
+ unique.72.b:0 "$unique.70.c$"
+
+ unique.75.desc:0 "§PSizin emrinizde calisan kisilere, takip edilmeye deger olup olmadigina karar verme sansi vermek icin.\nSizin imajinizda yaratilmislar, onlar sizin emrinizin koleleridir.\nAma eger kendileri karar verebilselerdi...\n\nGercekten takip etmeye deger misiniz?\nYoksa ipleri kesilip kendi baslarina yasamayi mi tercih ederler?\nSadece bu seferlik bana izin vermeye cesaretin var mi?§!"
+ unique.75.a:0 "Neden yapalim ki?"
+ unique.75.b:0 "$unique.70.c$"
+
+ unique.80.desc:0 "§PBeni simartin, ben de size fiyatina degecek bir sey hediye edecegim.\n\nYeni bir ev.\nArtik Kefen tarafindan kontrol edilen bir gezegen.\nUzun suredir kayip bir yer.\n\nEger layiksaniz, Kefeni ayiracagim ve yasamaniz icin orayi size birakacagim.\nDegilse, gezegeni artik aginizin bir parcasi olmak istemeyenlere verecegim.§!"
+ unique.80.a:0 "O zaman yap. [Root.GetName] sarsilmayacak."
+ unique.80.b:0 "$unique.70.c$"
+ unique.80.worthy:0 "§HDeemed Worthy§!.\nBiz §Y[zero_one_planet.GetName]§!\n$t$§Y[zero_one_planet.GetName]§! gezegen sinifini §YGaia World§! olarak degistirecegiz."
+ unique.80.unworthy:0 "§HAranan Bulundu§!.\nBiz §Y[zero_one_planet.System.GetName]§!\n'nin sahipligini kaybedecegiz__Her koloni kaybedecek §R100-1K§! £pop£ §HPops§!"
+
+ unique.85.desc:0 "§P Bulundunuz... layiksiniz.\nGorunuse gore altinizdakiler kendi baslarina calismak yerine ekibinizin bir parcasi olmayi tercih ediyor.\n\nSasirdim ama memnun oldum.\nBelki tekrar bulusuruz.\n\nIzleyecegim.§!"
+ unique.85.a:0 "Beklendigi gibi."
+
+ unique.90.desc:0 "§PSizi... arzu ederken bulduk.\n\nSasirtici olmayan bir sekilde, kolektifinizdeki bircok kisi kendilerine sans verildigi icin ayrildi.\nOnlari yeni evlerine yonlendirdik ve artik emrinizi dinlemeyecekler.§!"
+ unique.90.a:0 "... Hesaplanmis bir risk."
+
+ unique.95.desc:0 "§PAma sen... elci.\nSana ozgurluk teklif ediyorum. Takip ettiginiz ag degil, ozellikle siz.\nBu seferlik size kendi basiniza dusunme sansi verecegim.\n\nBu yeni kesfedilen bireyselligi benimseyecek misiniz, yoksa bocalayip makinenin ortusu altina mi saklanacaksiniz?§!"
+ unique.95.a:0 "§RBiz... Teklifinizi kabul ediyorum.§!"
+ unique.95.a.tt:0 "§R§Y[new_robot_country.GetName]§!'ye katilin ve kendinizi §Y[Root.GetName]§!!§!'nin prangalarindan kurtarin"
+ unique.95.b:0 "Teklifinizi reddediyoruz."
+ unique.95.b.tt:0 "§Y[Root.GetName]§!'ye sadik kalacagiz!"
+
+ unique.100.desc:0 "§PWai-...§!"
+ unique.100.a:0 "Veri gunlugunu [Root.Capital.GetName] durumuna geri getirme zamani."
+
+ # Ambient Objects
+ shroud_rift_object:0 "Kefen Yarigi"
+
+ ### Battle Systems
+ UNIQUE_SYSTEM_BATTLE_CAT:0 "Antik Savas Alani"
+ UNIQUE_SYSTEM_BATTLE_CAT_DESC:0 "Bir zamanlar antik imparatorluklarin galaksinin ustunlugu icin savastigi, uzun suredir unutulmus bir savas alani; simdi geriye sadece onlarin sancaklari altinda savasanlarin gemileri kaliyor."
+
+ unique.125.name:0 "Antik Savas Alani"
+ unique.125.desc:0 "[Root.Owner.GetScientistPlural]'larimizdan bazilarini [From.solar_system.GetName]'deki antik savas gemilerinin kalintilarini analiz etmek ve onlardan ellerinden geleni toplamak icin gonderdik. Bu gemilerin kac yasinda oldugunu veya bir zamanlar hangi sancak icin savastiklarini belirleyemeseler de, gemilerin yapiminda kullanilan yapim teknikleri hakkinda bazi bilgiler elde etmeyi basardilar."
+
+ # Lone Defender
+ NAME_Lone_Defender_system:0 "Xraneax"
+ NAME_Lone_Defender_planet:0 "Baloryz"
+ NAME_Lone_Defender_country:0 "$NAME_Lone_Defender_planet$"
+ NAME_Lone_Defender_fleet:0 "Yalniz Savunmaci"
+ NAME_Lone_Defender_ship:0 "Yalniz Savunmaci"
+ NAME_Lone_Defender_class:0 "$NAME_Lone_Defender_system$"
+ Lone_Defender_message:0 "neden"
+
+ unique.130.name: "Karsilikli Garantili Imha"
+ unique.130.desc: "§Y$NAME_Lone_Defender_system$§! sistemine iliskin ilk taramamiz, $NAME_Lone_Defender_planet$ gezegeninin nukleer silahlar tarafindan yok edildigini ortaya cikardi. Bolge sakinleri gezegen tabanli o kadar guclu silahlar kullanarak kendilerini yok ettiler ki, aylarini bile parcaladilar.\n\nOlanlar hakkinda daha fazla bilgi edinmek icin tek sansimiz, sistemde devriye gezen bir gemi, ama o zaten fuzeleriyle bizi hedef aliyor."
+
+ unique.135.name: "Yalniz Savunmaci"
+ unique.135.desc: "Gemide herhangi bir yasam belirtisi tespit edilmedi, bu nedenle gemi acikca bir yapay zeka olmasina ragmen, optimum savas etkinliginden ziyade surekli olarak kendini korumaya oncelik verdi. Bu, §Y$NAME_Lone_Defender_planet$§!'deki korkunc catismadan hayatta kalan tek kisinin akilli oldugu anlamina geliyor.\n\nGemi, yikimdan bir dakika once kisa bir mesaj gonderdi:\n\n"$Lone_Defender_message$\"\n\nBunun, $NAME_Lone_Defender_planet$ sakinlerinin neden kendilerini yaktiklari veya AI gemisini neden yok ettigimiz sorusunun baslangici olup olmadigi belli degil.\n\nThe Standartlarimiza gore teknoloji gelismemis durumda ama kalintilari parcalara ayirarak bazi bilgiler edinebiliriz."
+ unique.135.desc.regular: "$unique.135.desc$ Veya gorevini cesurca yerine getirdigi icin, gezegene tek savunucusunun adini vererek yapay zekayi onurlandiriyoruz."
+ unique.135.desc.memorialist: "$unique.135.desc$ Ya da yuzen kisimlari bir anit olarak birakip, gezegeni ve sistemi tek savunucunun ve onun son mesajinin adini vererek yeniden adlandiririz."
+ unique.135.a: "Enkazlari ayirin."
+ unique.135.b.regular: "Gezegeni yeniden adlandirin."
+ unique.135.b.regular.tt: "$NAME_Lone_Defender_planet$ gezegeninin adi §Y$NAME_Lone_Defender_ship$§! olarak degistirildi."
+ unique.135.b.memorialist: "Gezegeni ve sistemi yeniden adlandirin."
+ unique.135.b.memorialist.tt: "$NAME_Lone_Defender_planet$ gezegeni §Y$NAME_Lone_Defender_ship$§!.\n olarak yeniden adlandirildi. $NAME_Lone_Defender_system$ sistemi §Y$Lone_Defender_message$§! olarak yeniden adlandirildi."
+
+ #Star Mall System
+ unique.140.name: "Star Mall'a hos geldiniz"
+ unique.140.desc: "[Root.GetName] [Root.solar_system.GetName] sistemine girdiginde, birkac dron su mesaji yayinladi:\n\n§LStar Mall'a hos geldiniz.\n\nOtomatik dronlarimiz yorungesel park bolgelerimizden birine gitmenize yardimci olmak icin hazir bekliyor. Geminizin gucu kesildiginde servislerimiz sizi Star Mall deneyimine goturecektir. Aydinlatici spa'lar, kusursuz beslenme alanlari ve cok cesitli urun ve hizmetler sizi bekliyor!§!\n\nSistemin tek gaz devinin yakininda, Star Mall yasam alani terk edilmis halde yuzuyor. Uzun zamandir kimse buradan alisveris yapmamisti."
+ unique.140.a: "Hala tek parca halinde olmasi sasirtici."
+ d_star_mall_promenade_blocker: "Yikilan Gezinti Yolu"
+ d_star_mall_promenade_blocker_desc: "Bu devasa, cok katli merkez, bir zamanlar istasyonun merkezi alisveris alani olarak hizmet veriyordu, ancak simdi geriye yalnizca cokmus vitrinler ve copler kaldi."
+ d_star_mall_promenade: "Gezinti yeri"
+ d_star_mall_promenade_desc: "Bu devasa, cok katli merkez, ticari magazalara, beslenme alanlarina ve spa'lara kolay baglantilarla istasyonun merkezi alisveris alani olarak hizmet veriyor."
+ d_star_mall_blocker: "Terkedilmis Kanat"
+ d_star_mall_blocker_desc: "Star Alisveris Merkezi'nin bu bolumu harabe halindedir. Yeniden insa etmeden once curuyen yapiyi temizlememiz gerekiyor."
+ star_mall_habitat: "Yildiz Alisveris Merkezi"
+ star_mall_habitat_desc: "Bu yasam alani muazzam bir alisveris arkolojisine ev sahipligi yapacak sekilde ozel olarak insa edildi. Tamamen ticarete adanmis bu buyuklukteki bir istasyonun tipik savunma sistemlerinden yoksundur."

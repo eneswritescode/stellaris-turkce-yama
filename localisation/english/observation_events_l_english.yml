@@ -1,0 +1,401 @@
+﻿l_english:
+
+# Observation Events from base game
+# Refactored as part of the 3.7 "Canis Minor" update.
+
+# Asteroid Sighted!
+ observation.2.name:1 "Asteroit Yaklasiyor [pre_ftl_planet.GetName]"
+ observation.2.desc:2 "[pre_ftl_planet.GetName] yorungesindeki Gozlem Noktamizdaki kucuk astrometrik laboratuvar, yaklasan yorungede bir Sinif-4 asteroit tespit etti. Harekete gecilmedigi surece, [pre_ftl_planet.GetPlanetHabitat]'nin [GetRandomCompassDirection] yarimkuresini yok olus duzeyinde bir olaya neden olacak kadar guclu bir sekilde etkileyecektir.\n\nPasif gozlem misyonumuz genellikle mudahale etmemizi yasaklar, ancak bilim adamlarimizin cogu bu durumda bir istisna oldugunu ileri surmustur. Hicbir sey yapmamak, [pre_ftl_planet.GetName] uzerindeki [pre_ftl_country.GetName]'yi kesin olume mahkum etmek anlamina gelir."
+ observation.2.a:1 "Zor bir durum."
+# Asteroid Impacts Pre-FTL planet.
+ observation.4.name:1 "Asteroit Etkileri [pre_ftl_planet.GetName]"
+ observation.4.desc:1 "Tahmin edildigi gibi, [pre_ftl_planet.GetName] yonunde ilerleyen asteroit [pre_ftl_planet.GetPlanetHabitat]'nin yuzeyini etkileyerek ekosisteminde onarilamaz hasara neden oldu. Gozlem Noktamizdaki bilim insanlari, inceledikleri [GetPreFTLLower] uygarliginin cogunlugunun cok asagida yok olmasini ancak sessizce izleyebildiler."
+ observation.4.a:1 "Trajik bir kader ama mudahale etmek bize dusmez."
+ observation.4.a.tt:0 "§Y[pre_ftl_country.GetName]§!: §YTas Devri§!'e geriler."
+# Asteroid Collides with Observation Post.
+ observation.5.name:1 "Gozlem Noktasi Imha Edildi"
+ observation.5.desc:1 "[pre_ftl_planet.GetName] uzerindeki Gozlem Noktamizdaki arastirmacilar, istasyonun yorungesel iticilerini kullanarak, yaklasan asteroitle dogrudan carpisma rotasinda manevra yapti. Onlarin fedakarliklari asteroitin yonunu guvenli bir sekilde [pre_ftl_planet.GetPlanetHabitat]'den uzaklastirdi, ancak karakolda hayatta kalan kimse yoktu.\n\nBelli ki kariyerlerini inceleyerek gecirdikleri medeniyetin yok olusunu izlemeye dayanamadilar."
+ observation.5.a:1 "Bilime darbe!"
+# Observing Empire Destroys Asteroid
+ observation.7.name:1 "Asteroit yok edildi"
+ observation.7.desc:1 "[pre_ftl_planet.GetName]'a dogru ilerleyen asteroit, [pre_ftl_planet.GetPlanetHabitat]'nin yuzeyine ulasamadan yok edildi. Atmosfere ulasan parcalar herhangi bir zarar vermeden once guvenli bir sekilde yandi.\n\nMuhtesem bir meteor yagmuruna tanik olmalari bir yana, [pre_ftl_country.GetName]'in [GetPreFTLLower] uzaylilari yok olmaya ne kadar yaklastiklarina dair hicbir fikre sahip degiller..."
+ observation.7.a:1 "Onlar da yapmayacaklar."
+# Third Party Destroys Asteroid (Event for Third Party)
+ observation.8.name:0 "$observation.7.name$"
+ observation.8.desc:0 "$observation.7.desc$"
+ observation.8.a:0 "$observation.7.a$"
+# Third Party Destroys Asteroid (Event for Observing Empire)
+ observation.9.name:0 "$observation.7.name$"
+ observation.9.desc:0 "$observation.7.desc$"
+ observation.9.a:0 "$observation.7.a$"
+# Pre-FTL civilization Diverts Asteroid (Event for Observing Empire)
+ observation.10.name:0 "Asteroit Yonu Degistirildi"
+ observation.10.desc:0 "[pre_ftl_planet.GetName]'yi kurtarmak icin son care olarak [pre_ftl_country.GetName], asteroide birkac nukleer fuze firlatti. Her ne kadar bu fuzeler onu yok etmek icin yeterli olmasa da, olaganustu bir yorunge mekanigi sergileyerek, [pre_ftl_planet.GetName] uzerindeki [GetPreFTLLowerPlural] asteroitin yonunu basariyla saptirdi."
+ observation.10.a:0 "Olaganustu!"
+ observation.10.a.tt:0 "§Y[pre_ftl_country.GetName]§! kazanimlari: §G+%25§! 24 ay boyunca Teknolojik Ilerleme."
+
+# Missing Scientist
+ observation.101.name:1 "Kayip Bilim Adami"
+ observation.101.desc:2 "[pre_ftl_planet.GetName] yorungesindeki Gozlem Noktasinda calisan bilim adamlarindan birinin kayip oldugu bildirildi. [missing_scientist.GetHeSheCap] [missing_scientist.GetWasWere], [pre_ftl_planet.GetPlanetHabitat]'un yuzeyinden bitki ornekleri toplamak icin gizli bir gorevde yer aliyor ancak [missing_scientist.GetHisHer] ekibinin geri kalaniyla birlikte mekige geri donmedi.\n\n[GetPreFTLLowerPlural]'yi uyarmamak icin sinirli bir arama yurutuyoruz, ancak su ana kadar basarili olamadik."
+ observation.101.a:1 "Aramaya devam edin."
+ observation.102.name:1 "Bilim Adami Olu Bulundu"
+ observation.102.desc:1 "Nihayet [pre_ftl_planet.GetName]'da kayip bilim adaminin cesedini bulduk... ya da en azindan ondan geriye kalanlari. Gorunuse gore [missing_scientist.GetHeShe] buyuk, yerli bir avcinin kurbani oldu. Bilim ekibimiz icin talihsiz bir kayip ama en azindan [GetPreFTLLowerPlural] hâlâ varligimizdan habersiz."
+ observation.102.a:1 "Direktif onaylandi."
+ observation.103.name:1 "[pre_ftl_planet.GetName]'dan Tuhaf Raporlar"
+ observation.103.desc:1 "[pre_ftl_planet.GetName] uzerindeki gozlemcilerimizden garip raporlar aliyoruz. Yerli kralliklardan biri gizemli bir dini sahsiyetin onderliginde toplandi ve onlarin su anki gelismislik seviyelerinin cok otesinde ileri teknoloji kullandiklarina dair kanitlar gorduk. Bunun kayip bilim adamimizla ilgisi olabilir mi?"
+ observation.104.desc:1 "Selamlar arkadaslar. Uzun zaman oldu.\n\nOncelikle, beni aramak icin gosterdiginiz onca cabadan dolayi ozur dilemek istiyorum. [pre_ftl_planet.GetName]'de ortadan kaybolmam tamamen kasitliydi.\n\nBuradaki [GetPreFTLLowerPlural] beni bir tanri gibi gormeye basladi... ve neden gormesinler ki? Uzun uzun dusundukten sonra bu [GetPreFTLLowerPlural]'ya gercek medeniyeti getirmeye karar verdim."
+ observation.104.a:1 "Sana ne oldu?"
+ observation.104.a.response:1 "Yorgundum. Kisa goruslu etik kisitlamalardan biktim, akranlarimin elinde maruz kaldigim alaylardan biktim. En onemlisi 'pasif' gozlemden yorulmustum.\n\nNe sacmalik! [GetPreFTLLower] kulturlerine mudahale etmek, onlari kendi sececegimiz yolda yonlendirmek ve sekillendirmek bizim gorevimizdir. Kenardan sessizce gozlemlemek, sorumluluktan kacmanin utanc verici bir yoludur."
+ observation.104.b:1 "Derhal cikarilmak uzere rapor vereceksiniz!"
+ observation.104.b.response:1 "Korkarim bunun icin cok gec. Istasyonumun altindakilerden emir almaktan biktim. Aklim emrinizdeydi ama siz onu israf etmeyi sectiniz.\n\nBurada bana hak ettigim saygiyla davraniliyor. Burasi artik benim evim. Bilgim ve yanimda getirdigim teknik semalarla bu kulturu yeniden baslatacagim ve altin caga onculuk edecegim."
+ observation.104.c:1 "Sen delisin."
+ observation.104.c.response:1 "Tam tersine! Hic bu kadar berrak olmamistim! [Root.GetName]'nin olumu kacinilmazdir. Isaretleri gormemek icin kor olmak gerekir.\n\nOh, on yildan bir yuzyila kadar surebilir, ama cokusunuz gelecektir. Hareketsizlikle kendinizi yok etmeyi bitirdikten sonra galaksi, benim insa etmekte oldugum gibi canli genc kulturlere ait olacak.\n\nSoylenecek cok az sey var. Sana veda ediyorum."
+ observation.105.name:1 "Serseri Bilim Adami Gucunu Birlestiriyor"
+ observation.105.desc:2 "[pre_ftl_planet.GetName] yuzeyinden endise verici raporlar aldik. Gorunuse gore haydut bilim adamimiz gucunu pekistiriyor - [missing_scientist.GetHeShe] [missing_scientist.GetHasHave] feodal kralliklardan birine gelismis silahlara erisim hakki verildi ve onlar su anda [missing_scientist.GetHisHer] adina [pre_ftl_planet.GetPlanetMoon]'nin geri kalanini fethetme surecindeler.\n\n[missing_scientist.GetHimHer]'yi zorla cikarmak icin bir plan onerildi, ancak bu onemli miktarda kara kuvvetleri gerektirecek. Pek cok kisi [missing_scientist.GetHimHer]'yi bir tanri olarak gormeye basladigindan, bunun yerli nufus uzerinde ne gibi bir etki yaratacagini soylemek mumkun degil."
+ observation.105.a:1 "Operasyon devam ediyor. [missing_scientist.GetHimHer] ogesini kaldirin."
+ observation.105.b:1 "Bu sadece isleri daha da kotulestirirdi..."
+ observation.106.name:1 "Basarili Ekstraksiyon"
+ observation.106.desc:1 "Serseri bilim adamini [pre_ftl_planet.GetName]'den basariyla cikardik! Yuzlerce [owner.GetPreFTLLowerPlural], 'tanrilarini' korumak icin guclerimize karsi intihar saldirilari baslattiklarinda trajik bir sekilde vurularak olduruldu.\n\nHukuk sistemimiz artik bilim insaniyla ilgilenecek, ancak bu olaylarin [pre_ftl_planet.GetPlanetHabitat] uygarligi uzerindeki etkisi cok buyuk olmali. Hala teknolojimizin bir kismina sahipler ve tanrilari yildizlardan gelen istilacilar tarafindan kacirildi."
+ observation.106.a:1 "En azindan bir sorun cozuldu."
+ observation.107.name:1 "[pre_ftl_planet.GetName]'da Dini Catismalar"
+ observation.107.desc:1 "Serseri bilim adamimizin basarili bir sekilde cikarilmasinin ardindan [pre_ftl_planet.GetName] savasa suruklendi. [missing_scientist.GetHeShe] insa edilen imparatorluk, her biri kendi [missing_scientist.GetHisHer] dini dogma yorumuna sahip, birbiriyle catisan birkac gruba bolunmus durumda.\n\nYerlilerin su anda kullanmakta oldugu yikici silahlar nedeniyle catismalar ozellikle siddetli oldu. Su ana kadar karsit gruplar tarafindan cok sayida radyolojik 'kirli bomba' patlatildi ve catismanin daha yeni basladigi goruluyor."
+ observation.107.a:1 "Bunun sonu iyi olmayacak..."
+ observation.108.name:1 "[pre_ftl_planet.GetName]'da Durum Sakinlesiyor"
+ observation.108.desc:1 "[pre_ftl_planet.GetName]'daki durum, haydut bilim adamimizin basarili bir sekilde cikarilmasindan bu yana biraz sakinlesmis gibi gorunuyor. Verileri yorumlayacak [missing_scientist.GetHimHer] olmadan, [missing_scientist.GetHimHer] ile birlikte getirilen [missing_scientist.GetHeShe] teknik semalari [pre_ftl_planet.GetName] halkina hicbir fayda saglamaz. [GetPreFTLLowerPlural] yavas yavas eski yontemlerine geri donuyor."
+ observation.108.a:1 "Sonunda iyi bir haber geldi."
+ observation.109.name:1 "Fuze Saldirilari Gozlem Noktasi!"
+ observation.109.desc:1 "Bugun erken saatlerde, Gozlem Noktamiza [pre_ftl_planet.GetName] yuzeyinden karadan uzaya fuzelerden olusan bir baraj firlatildi! Istasyon, hayatta kalan kimse olmadan yok edildi.\n\nSozde 'tanri'nin etkisini ortadan kaldirmis olmamiza ragmen, [pre_ftl_planet.GetPlanetHabitat] yuzeyindeki [GetPreFTLLower] uygarliginin inanilmaz bir hizla ilerlemeye devam ettigine suphe olamaz. [missing_scientist.GetHeShe]'in onlara sagladigi teknoloji kalici bir bilimsel devrimi tetiklemis olmali."
+ observation.109.a:1 "Bu yuzden mudahale etmeme direktifimiz var."
+ observation.110.desc:1 "Ruhlar beni koruyor! Kutsal Kurtaricimiza benziyorsunuz ama aradaki farklar cok acik. [missing_scientist.GetHeSheCap], [missing_scientist.GetHimHerCap] gorunumunu taklit eden ve bir gun goklerden inip [missing_scientist.GetHimHerCap]'yi calabilecek seytanlardan bahsetti. Kehanet gerceklesti ve bunun senin yaptigina dair aklimda hicbir suphe yok.\n\nKutsal Kurtaricimiz nerede, zavalli yaratik? [missing_scientist.GetHimHerCap]'in derhal serbest birakilmasini talep ediyorum!"
+ observation.110.a:1 "'Kutsal Kurtariciniz' uzayli bir bilim adamiydi."
+ observation.110.a.response:1 "Kufurunuze son verin! Kutsal Kurtarici'nin ismine iftira atmak affedilemez bir gunahtir ve olumle cezalandirilir. Medeniyetimizin sahip oldugu her seye ancak [missing_scientist.GetHisHerCap] kutsal uygulamalar sayesinde ulasabildi. Kutsal Kurtarici'yi bize geri getirdigin surece, sucunu bagislayacagim."
+ observation.110.b:1 "[missing_scientist.GetHeSheCap], halkina karsi isledigi [missing_scientist.GetHisHer] suclardan dolayi idam edildi."
+ observation.110.b.response:1 "Katiller. Asagilik, hain seytanlar.\n\nSozlerime dikkat edin: bu suc cezasiz kalmayacak. Bin yil surse de halkim seytani imparatorlugunuzun toza donustugunu gorecek."
+ observation.110.c:1 "Cok iyi. [missing_scientist.GetHeSheCap] sizin gozetiminize birakilacak."
+ observation.110.c.response:1 "Kutsal Kurtarici suclarini bagislasin, iblis. Belki sizin icin henuz bir umut vardir."
+ observation.111.desc:1 "Sanirim beni ogrencilerime geri verdigin icin minnettar olmaliyim. Gordugum haksiz muameleye, tecrit ve gulunc psikolojik degerlendirmelere ragmen, gecmisin gecmiste kalmasina izin vermeye hazirim. Beni ve halkimi yalniz biraktiginiz surece bir arada yasamanin bir yolunu bulabiliriz. Sonucta uzay cok buyuk."
+ observation.111.a:1 "Bakalim."
+ observation.112.desc:1 "Bugun erken saatlerde, [pre_ftl_planet.GetName] yuzeyinden yuksek yorungedeki gozlem noktamiza karadan uzaya fuzelerden olusan bir baraj firlatildi! Istasyon yok edildi ve hic kurtulan olmadi.\n\n[pre_ftl_planet.GetPlanetHabitat]'un yuzeyindeki medeniyet inanilmaz bir hizla ilerledi - suphesiz haydut bilim adamimizin cabalari sayesinde. Artik onlara potansiyel bir tehdit olarak bakmaliyiz ve bilim adamini iktidardan uzaklastirma firsat penceresi kapandi."
+
+# Shuttle Intercepted
+ observation.201.name:1 "[pre_ftl_planet.GetName]'da Mekik Kazasi"
+ observation.201.reg_pre_ftl.desc:0 "[pre_ftl_planet.GetName] yuzeyine yapilan gizli bir gorev sirasinda, mekiklerimizden birinin yolu, yerel bir ulus devlete ait atmosferik savascilardan olusan bir filo tarafindan durduruldu. Sansli bir fuze isabeti mekigin motorlarini devre disi birakti ve issiz bir yere dustu.\n\nEger [GetPreFTLLowerPlural] kaza alanina ulasmadan hayatta kalanlari tahliye etmek istiyorsak hizli hareket etmemiz gerekiyor. Varligimiza dair tum kanitlar ortadan kaldirilmalidir!"
+ observation.201.hive_pre_ftl.desc:0 "[pre_ftl_planet.GetName] yuzeyine yapilan gizli bir gorev sirasinda, mekiklerimizden birinin yolu, kimligi belirsiz bir zihne ait atmosferik savascilardan olusan bir filo tarafindan durduruldu. Sansli bir fuze isabeti mekigin motorlarini devre disi birakti ve issiz bir yere dustu.\n\nEger [GetPreFTLLowerPlural] kaza alanina ulasmadan hayatta kalanlari tahliye etmek istiyorsak hizli hareket etmemiz gerekiyor. Varligimiza dair tum kanitlar ortadan kaldirilmalidir!"
+ observation.201.reg_pre_ftl.desc.gestalt:0 "[pre_ftl_planet.GetName] uzerinde gizli gozlem gorevi V45-BM icin gelen XB-23-968H mekigi, kimligi belirsiz bir yerel ulus devlete ait atmosferik savas ucaklarindan olusan bir filo tarafindan durdurulduktan sonra kritik ariza bildirdi. Yerini issiz bir bolgeye kadar takip ettik.\n\nTum otonom dronlar tahliye edilmeli ve herhangi bir [GetPreFTLLowerPlural] kaza alanina ulasmadan once varligimiza dair tum kanitlar ortadan kaldirilmalidir."
+ observation.201.hive_pre_ftl.desc.gestalt:0 "[pre_ftl_planet.GetName] uzerinde gizli bir gozlem gorevi icin gelen mekigimiz, atmosferik savas ucaklarindan olusan bir filo tarafindan durdurulduktan sonra kritik bir ariza bildirdi. Yerini issiz bir bolgeye kadar takip ettik.\n\nButun otonom [GetIndividualNamePlural] tahliye edilmeli ve herhangi bir [GetPreFTLLowerPlural] kaza alanina ulasmadan once varligimiza dair tum kanitlar ortadan kaldirilmalidir."
+ observation.201.a:1 "Zaman kisa."
+
+ observation.202.name:1 "Operatorler [pre_ftl_planet.GetName] tarihinde kurtarildi"
+
+ observation.202.start:0 "[Root.GetName] operatorleri, [pre_ftl_planet.GetName]'de dusen mekikten hayatta kalanlardan birkacini tahliye etmeyi basardi. Kalan enkaz kontrollu bir patlamayla yok edildi ve [GetPreFTLLowerPlural]'nin bulmasi icin kucuk bir kraterden baska bir sey kalmadi."
+ observation.202.gestalt.start:0 "[Root.GetName] operatorleri, [pre_ftl_planet.GetName]'de dusen mekikten birkac otonom birimi tahliye etmeyi basardi. Kalan enkaz kontrollu bir patlamayla yok edildi ve [GetPreFTLLowerPlural]'nin bulmasi icin kucuk bir kraterden baska bir sey kalmadi."
+ observation.202.reg.end:0 "Olayin meydana geldigi ulus devlet, bu sinir ihlali nedeniyle hic suphesiz komsularini suclayacak, ancak dogal gelisimlerindeki bozulmanin minimum duzeyde olacagini umuyoruz."
+ observation.202.hive_mind.end:0 "Bu olayin meydana geldigi yerdeki kolektif bilinc, sinir ihlali nedeniyle suphesiz komsularini suclayacak, ancak dogal gelisimlerindeki bozulmanin minimum duzeyde olacagini umuyoruz."
+
+ observation.202.reg_pre_ftl.desc:0 "$observation.202.start$\n\n$observation.202.reg.end$"
+ observation.202.hive_pre_ftl.desc:0 "$observation.202.start$\n\n$observation.202.hive_mind.end$"
+ observation.202.reg_pre_ftl.desc.gestalt:0 "$observation.202.gestalt.start$\n\n$observation.202.reg.end$"
+ observation.202.hive_pre_ftl.desc.gestalt:0 "$observation.202.gestalt.start$\n\n$observation.202.hive_mind.end$"
+
+ observation.203.name:1 "[pre_ftl_planet.GetName]'da Yakalanan Operatorler"
+
+ observation.203.start:0 "[pre_ftl_planet.GetName] uzerindeki [GetPreFTLUpper] gucleri, biz dusen arastirma ekibimize ulasamadan kaza alanina ulasti ve hayatta kalanlarin tumu yakalandi."
+ observation.203.gestalt.start:0 "[pre_ftl_planet.GetName] uzerindeki [GetPreFTLUpper] gucleri, biz dusen arastirma ekibimize ulasamadan kaza alanina ulasti ve tum otonom operatorler yakalandi."
+ observation.203.reg.end:0 "[GetPreFTLLowerPlural] mekik enkazinin etrafinda bir cevre olusturdu ve en iyi bilim adamlari hic suphe yok ki bunu analiz etme surecindeler.\n\nArtik kendi dunyalarinin otesinde yasamin var olduguna dair tartisilmaz kanitlara sahipler. Bunun toplumlari uzerinde tam olarak nasil bir etki yaratacagini zaman gosterecek..."
+ observation.203.hive_mind.end:0 "[GetPreFTLLowerPlural] mekik enkazinin etrafinda bir cevre olusturdu ve hic suphe yok ki onu analiz etme surecindeler.\n\nArtik kendi dunyalarinin otesinde yasamin var olduguna dair tartisilmaz kanitlara sahipler. Bunun toplumlari uzerinde tam olarak nasil bir etki yaratacagini zaman gosterecek..."
+
+ observation.203.reg_pre_ftl.desc:0 "$observation.203.start$\n\n$observation.203.reg.end$"
+ observation.203.hive_pre_ftl.desc:0 "$observation.203.start$\n\n$observation.203.hive_mind.end$"
+ observation.203.reg_pre_ftl.desc.gestalt:0 "$observation.203.gestalt.start$\n\n$observation.203.reg.end$"
+ observation.203.hive_pre_ftl.desc.gestalt:0 "$observation.203.gestalt.start$\n\n$observation.203.hive_mind.end$"
+ observation.203.a:1 "Bu iyi degil."
+
+# Nuclear War, everyone dead, planet is a tomb world
+ observation.205.name:0 "[pre_ftl_planet.GetName] Nukleer Savasa Iniyor"
+
+ observation.205.reg.start:0 "[pre_ftl_planet.GetName]'daki bircok ulus devlet, mekigimizi dusuren devlete karsi bir araya geldi; bunun ardindan, mekigimiz kaza mahallinden elde ettikleri teknolojileri paylasmayi reddetti."
+ observation.205.hive_mind.start:0 "Olaylarin benzeri gorulmemis bir sekilde degismesiyle, [pre_ftl_planet.GetName] uzerindeki bilinclerden bircogu, mekigimizi dusuren mekige karsi birlesti, ardindan mekigimiz kaza alanindan kurtardiklari teknolojileri paylasmayi reddetti."
+ observation.205.end:0 "Kisa bir konvansiyonel savasin ardindan, her iki taraf da buyuk bir nukleer fuze degisimiyle birbirini yok etti ve bu da [pre_ftl_planet.GetPlanetHabitat].\n\nYakalanan bilim adamlarimiz da dahil olmak uzere yuzeyde hayatta kalan kimse yok ve cevre ciddi hasar aldi."
+ observation.205.gestalt.end:0 "Kisa bir konvansiyonel savasin ardindan, her iki taraf da [pre_ftl_planet.GetPlanetHabitat].\n\n'nin cogunu harap eden buyuk bir nukleer fuze degisimiyle birbirini yok etti. Yuzeyde hayatta kalan kimse yok - ele gecirdigimiz [GetIndividualNamePlural] bile - ve cevre ciddi hasar aldi."
+
+ observation.205.reg_pre_ftl.desc:0 "$observation.205.reg.start$\n\n$observation.205.end$"
+ observation.205.hive_pre_ftl.desc:0 "$observation.205.hive_mind.start$\n\n$observation.205.end$"
+ observation.205.reg_pre_ftl.desc.gestalt:0 "$observation.205.reg.start$\n\n$observation.205.gestalt.end$"
+ observation.205.hive_pre_ftl.desc.gestalt:0 "$observation.205.hive_mind.start$\n\n$observation.205.gestalt.end$"
+
+ observation.205.a:1 "Keske mekigimiz cikabilseydi..."
+
+# Nuclear War, everyone dead, planet is a toxic world
+ observation.206.name:0 "$observation.205.name$"
+
+ observation.206.reg.start:0 "$observation.205.reg.start$"
+ observation.206.hive_mind.start:0 "$observation.205.hive_mind.start$"
+ observation.206.end:0 "Kisa bir konvansiyonel savasin ardindan, [pre_ftl_planet.GetPlanetHabitat].\n\n'nin cogunu yok eden devasa bir nukleer fuze degisimiyle her iki taraf da birbirini yok etti. Yuzey populasyonu yok edildi ve [pre_ftl_planet.GetName] artik yasami destekleme kapasitesine sahip degil. Yakalanan bilim adamlarimiz milyarlarca olu arasinda sayiliyor."
+ observation.206.gestalt.end:0 "Kisa bir konvansiyonel savasin ardindan, [pre_ftl_planet.GetPlanetHabitat].\n\n'nin cogunu yok eden devasa bir nukleer fuze degisimiyle her iki taraf da birbirini yok etti. Yuzey populasyonu yok edildi ve [pre_ftl_planet.GetName] artik yasami destekleme kapasitesine sahip degil. Yakalanan [GetIndividualNamePlural]'umuz milyarlarca olu arasinda sayiliyor."
+
+ observation.206.reg_pre_ftl.desc:0 "$observation.206.reg.start$\n\n$observation.206.end$"
+ observation.206.hive_pre_ftl.desc:0 "$observation.206.hive_mind.start$\n\n$observation.206.end$"
+ observation.206.reg_pre_ftl.desc.gestalt:0 "$observation.206.reg.start$\n\n$observation.206.gestalt.end$"
+ observation.206.hive_pre_ftl.desc.gestalt:0 "$observation.206.hive_mind.start$\n\n$observation.206.gestalt.end$"
+
+ observation.206.a:1 "$observation.205.a$"
+
+# Nuclear War, pre-ftls regress to stone age, planet is a tomb world
+ observation.207.name:0 "$observation.205.name$"
+
+ observation.207.reg.start:0 "$observation.205.reg.start$"
+ observation.207.hive_mind.start:0 "$observation.205.hive_mind.start$"
+ observation.207.end:0 "Kisa bir konvansiyonel savasin ardindan, her iki taraf da [pre_ftl_planet.GetPlanetHabitat].\n\n'nin cogunu harap eden buyuk bir nukleer fuze degisimiyle birbirini yok etti. [pre_ftl_planet.GetPlanetHabitat], tum buyuk sehirlerin ve nufusun %90'indan fazlasinin yok edilmesiyle birlikte buyuk hasar gordu. Enkazlarin altindan daginik bir sekilde hayatta kalanlar cikti, ancak arastirmacilarimiz [pre_ftl_planet.GetPlanetHabitat] uygarliginin cok daha az gelismis bir duruma gerileyecegini tahmin ediyor. Yakalanan bilim adamlarimiz milyarlarca olu arasinda sayiliyor."
+ observation.207.gestalt.end:0 "Kisa bir konvansiyonel savasin ardindan, her iki taraf da [pre_ftl_planet.GetPlanetHabitat].\n\n'nin cogunu harap eden buyuk bir nukleer fuze degisimiyle birbirini yok etti. [pre_ftl_planet.GetPlanetHabitat], tum buyuk sehirlerin ve nufusun %90'indan fazlasinin yok edilmesiyle birlikte buyuk hasar gordu. Daginik hayatta kalanlar enkazdan cikti, ancak [pre_ftl_planet.GetPlanetHabitat] uygarliginin cok daha az gelismis bir duruma gerileyecegini tahmin ediyoruz. Yakalanan [root.GetIndividualNamePlural]'miz milyarlarca olu arasinda sayiliyor."
+
+ observation.207.reg_pre_ftl.desc:0 "$observation.207.reg.start$\n\n$observation.207.end$"
+ observation.207.hive_pre_ftl.desc:0 "$observation.207.hive_mind.start$\n\n$observation.207.end$"
+ observation.207.reg_pre_ftl.desc.gestalt:0 "$observation.207.reg.start$\n\n$observation.207.gestalt.end$"
+ observation.207.hive_pre_ftl.desc.gestalt:0 "$observation.207.hive_mind.start$\n\n$observation.207.gestalt.end$"
+
+ observation.207.a:1 "$observation.205.a$"
+
+ observation.209.name:1 "[pre_ftl_planet.GetName]'da Yeni Silahlar"
+
+ observation.209.reg_pre_ftl.desc:0 "Mekigimizi dusuren [pre_ftl_planet.GetName] ulus devleti, esir alinan bilim adamlarimizi ordulari icin yeni savas araclari tasarlamaya zorladi. Bu ekipmanla bircok komsu eyaleti basariyla isgal ettiler ve su anda tum [pre_ftl_planet.GetPlanetHabitat]'yi kendi yonetimleri altinda birlestirme surecindeler."
+ observation.209.hive_pre_ftl.desc:0 "Mekigimizi dusuren [pre_ftl_planet.GetName] uzerindeki bilinc, yakalanan bilim adamlarimizi ordulari icin yeni savas araclari tasarlamaya zorladi. Bu ekipmanla, birkac komsu kovani basariyla istila ettiler ve su anda tum [pre_ftl_planet.GetPlanetHabitat]'yi kendi yonetimleri altinda birlestirme surecindeler."
+ observation.209.reg_pre_ftl.desc.gestalt:0 "Mekigimizi dusuren [pre_ftl_planet.GetName] ulus devleti, ele gecirilen dronlarimizi kendi ordulari icin yeni savas araclari tasarlamaya zorladi. Bu ekipmanla bircok komsu eyaleti basariyla isgal ettiler ve su anda tum [pre_ftl_planet.GetPlanetHabitat]'yi kendi yonetimleri altinda birlestirme surecindeler."
+ observation.209.hive_pre_ftl.desc.gestalt:0 "Mekigimizi dusuren [pre_ftl_planet.GetName] uzerindeki bilinc, ele gecirilen [root.GetIndividualName]'yi ordulari icin yeni savas araclari tasarlamaya zorladi. Bu ekipmanla, birkac komsu kovani basariyla istila ettiler ve su anda tum [pre_ftl_planet.GetPlanetHabitat]'yi kendi yonetimleri altinda birlestirme surecindeler."
+
+ observation.209.a:1 "Bu kabul edilemez!"
+
+ observation.211.name:1 "Rehine Anlasmasi"
+
+ observation.211.reg.start:0 "Mekigimizi dusuren [pre_ftl_planet.GetName] uzerindeki ulus devlet, uydularindan biri araciligiyla uzaya acik bir iletim gonderdi. Bizim icin tasarlanmis gibi gorunuyor."
+ observation.211.hive_mind.start:0 "Mekigimizi dusuren [pre_ftl_planet.GetName] uzerindeki bilinc, uydularindan biri araciligiyla uzaya acik bir iletim gonderdi. Bizim icin tasarlanmis gibi gorunuyor."
+ observation.211.end:0 "Mekik kazasinda yakaladiklari bilim adamlarinin hayatlari karsiliginda ileri teknolojimizin bir kismini kendileriyle paylasmamizi talep ediyorlar. Eger reddedersek, bilim adamlarimiz kaba televizyon yayin sistemlerinde canli olarak halka acik bir sekilde idam edilecek."
+ observation.211.gestalt.end:0 "Mekik kazasinda yakaladiklari [GetIndividualNamePlural]'nin canlari karsiliginda ileri teknolojimizin bir kismini kendileriyle paylasmamizi talep ediyorlar. Eger reddedersek, bizim [GetIndividualNamePlural]'imiz kaba televizyon yayin sistemlerinde halka acik olarak canli olarak idam edilecek."
+
+ observation.211.reg_pre_ftl.desc:0 "$observation.211.reg.start$\n\n$observation.211.end$"
+ observation.211.hive_pre_ftl.desc:0 "$observation.211.hive_mind.start$\n\n$observation.211.end$"
+ observation.211.reg_pre_ftl.desc.gestalt:0 "$observation.211.reg.start$\n\n$observation.211.gestalt.end$"
+ observation.211.hive_pre_ftl.desc.gestalt:0 "$observation.211.hive_mind.start$\n\n$observation.211.gestalt.end$"
+ observation.211.a:1 "Halkimizin guvenligi her seyden once gelir."
+ observation.211.a.gestalt:1 "Otonom birimlerimizin guvenligi her seyden once gelir."
+ observation.211.b:1 "Acikca hazir degiller."
+
+ observation.212.name:1 "Rehineler Idam Edildi"
+
+ observation.212.desc:1 "Sadece mustehcen bir gosteri olarak tanimlanabilecek bir olayda, [pre_ftl_planet.GetName]'da yakalanan bilim adamlarimiz, canli televizyonda kameralarin onunde "uzayli dehsetleri" olarak gosterildi."
+ observation.212.desc.mach:1 "Sadece mustehcen bir gosteri olarak tanimlanabilecek bir sekilde, [pre_ftl_planet.GetName]'da ele gecirilen bilim birimlerimiz, canli televizyonda kameralar onunde "yildizlarin otesinden gelen makine dehsetleri" olarak gosterildi."
+ observation.212.a:1 "Icler acisi!"
+
+# Smuggler Outpost
+ observation.301.name:1 "Kacakci Karakolu"
+ observation.301.desc:1 "[pre_ftl_planet.GetName] uzerindeki gozlem noktamiz [pre_ftl_planet.GetPlanetHabitat]'nin yuzeyinde yasadisi bir yerlesim tespit etti. [Root.GetSpeciesName] kacakcilari ve [Root.GetName].\n\n'den diger suc unsurlari tarafindan kurulmus bir tur karakol gibi gorunuyor. Kacakcilarin yerli [GetPreFTLLowerPlural] ile temasa gectigi munferit olaylar zaten yasandi ve bunlarin bazilari siddetle sonuclandi. Bu durumu kontrol altina almak ve suclulari daha fazla zarara yol acmadan ortadan kaldirmak icin hizli hareket etmemiz gerekiyor."
+ observation.301.a:1 "Onlari temizleyin."
+ observation.301.b:1 "Birkac kacakcinin ne zarari olabilir ki?"
+ observation.302.name:1 "Kacakcilara baskin"
+ observation.302.desc:1 "Kara kuvvetlerimiz yildirim baskini ile [pre_ftl_planet.GetName] uzerindeki kacakci karakoluna baskin duzenledi. Kisa bir catismanin ardindan hayatta kalan suclular tutuklandi ve yorungeye nakledildi. Bos bina daha sonra yikim suclamalariyla buharlastirildi.\n\nKulturel kirliligin minimum duzeyde olduguna inaniliyor ve guclerimiz ayrica buyuk miktarda yasa disi kacak mala da el koydu. Bu el koymadan elde edilen kârlar hazinemize eklendi."
+ observation.302.a:1 "Onemli bir zafer."
+ observation.303.name:1 "Kacakci Silah Ticareti"
+ observation.303.desc:3 "Cok gec kaldik. [pre_ftl_planet.GetName] uzerindeki kacakcilar, degerli metaller ve koleler karsiliginda yerel [GetPreFTLLowerPlural]'ye modern silahlar ve ham narkotik uyaricilar satmaya basladi.\n\nCesitli [GetPreFTLLower] gruplari arasinda kavga cikti. Artik ellerinde bulunan yuksek teknolojili silahlar nedeniyle her iki taraftaki kayiplar da korkunctu. Kulturel kirlenmenin artik geri donusu yoktur."
+ observation.303.a:1 "Bu bir felaket."
+
+# Scientist Abduction
+ observation.1001.name:0 "Kacirma Teklifi"
+ observation.1001.desc:1 "[pre_ftl_planet.GetName]'deki [owner.GetPreFTLLower] [pre_ftl_country.GetSpeciesNamePlural] arasinda buyuk umut vaat eden bir bilim insani belirledik. [abducted_scientist.GetHisHerCap] parlak arastirmasi [abducted_scientist.GetHisHer] akranlarinin cok ilerisindedir ve bazi kisimlari standartlarimiza gore bile devrim niteligindedir.\n\nHer ne kadar [abducted_scientist.GetHisHer] calismasi [pre_ftl_country.GetSpeciesNamePlural]'nin teknolojik ilerlemesini kesinlikle arttirsa da, [abducted_scientist.GetHisHer] potansiyeli onlarin [owner.GetPreFTLLower] uygarligi icin bosa harcanmaktadir. Gelismis laboratuvarlarimizda [abducted_scientist.GetHeShe] gercek bilim yapma firsatina sahip olacakti."
+ observation.1001.a:0 "Bir kacirilma senaryosu hazirlayin."
+ observation.1001.b:1 "[abducted_scientist.GetHeSheCap] hala bir [owner.GetPreFTLLower]. [abducted_scientist.GetHimHer]'yi [abducted_scientist.GetHisHer] kisiyle birakin."
+ observation.1002.name:0 "Kacirma Basarili"
+ observation.1002.desc:2 "Ajanlarimiz [owner.GetPreFTLLower] bilim adamini [pre_ftl_country.GetName]'den basariyla kacirdi! [abducted_scientist.GetHeShe] gece gec saatte isten eve donerken yer mekiklerimizden biri [abducted_scientist.GetHisHer] otomobilini yakaladi ve onu bir EMP patlamasiyla devre disi birakti.\n\nBilim adami gecici olarak felc oldu ve mekige getirildi, bu arada [abducted_scientist.GetHisHer] koruma detayinin anilari silindi. Iyi bilim adamini bizim icin calismaya "ikna etme" yetenegimize guveniyoruz."
+ observation.1002.tt:0 "§Y$leader_trait_spark_of_genius$§! ozelligine sahip bir §YSeviye 6 [pre_ftl_country.GetSpeciesName] Bilim Adami§! kazanin."
+ observation.1003.name:0 "Kacirma Basarisiz"
+ observation.1003.desc:2 "Ne yazik ki, [owner.GetPreFTLLower] bilim adamini [pre_ftl_country.GetName]'den kacirma girisimimiz basarisiz oldu. Kara mekiklerimizden biri [abducted_scientist.GetHisHer] motorlu tasitin onunu kesti, ancak felcli bilim adami bir havaya yukselme isiniyla ambarina tasinirken, bir [pre_ftl_country.GetSpeciesName] atmosferik savas ucagi olay yerine geldi.\n\nMekik guvenli bir sekilde yorungeye kacti, ancak havaya yukselme isini kesintiye ugradi ve bilim adami... yani, uzun bir dusustu. Umarim [abducted_scientist.GetHisHer]'nin olumu rakip bir [pre_ftl_country.GetSpeciesName] ulus devletinin uzerine yikilir."
+ observation.1004.name:0 "[pre_ftl_planet.GetName]'da atilim!"
+ observation.1004.desc:0 "Ilk olarak [pre_ftl_planet.GetName]'da tespit ettigimiz bilim adami olaganustu bir yetenege donustu. [abducted_scientist.GetHisHer] alisilmadik arastirma ve keskin analitik zihin, [pre_ftl_country.GetName]'nin teknolojik gelisimini hizla hizlandirdi."
+ observation.1004.a:0 "Olaganustu!"
+
+# Defense Force
+ observation.1101.name:1 "[pre_ftl_planet.GetName]: Uzaylilarla Mucadele Gorev Gucu"
+ observation.1101.desc:1 "[GetPreFTLLower] dunyalarina yonelik operasyonlarimiza acik bir tepki olarak, [pre_ftl_planet.GetName]'deki [pre_ftl_country.GetSpeciesName] ulus devletlerinin cogu, yeni bir uluslarustu askeri orgut olusturmak icin cekismelerini gecici olarak bir kenara birakti.\n\nYerel medyaya gore, bu gorev gucu, [pre_ftl_planet.GetPlanetHabitat]'lerini "bilinmeyen bir uzayli orgutunun bir butun olarak [pre_ftl_country.GetSpeciesName] turune karsi gerceklestirdigi dusmanca faaliyetlere" karsi savunmakla suclandi."
+# Interceptions
+ observation.1102.name:1 "[pre_ftl_planet.GetName]: Gorev Gucu Faaliyetleri"
+ observation.1102.desc:1 "[pre_ftl_planet.GetName] uzerindeki Gozlem Noktamiz tarafindan cekilen kesif goruntuleri, [pre_ftl_planet.GetPlanetHabitat]'nin yuzeyinde birkac yeni askeri us ve radar tesisinin insa edildigini dogruladi; bunlarin tumu, kisa sure once [pre_ftl_country.GetSpeciesNamePlural].\n\n tarafindan kurulan uluslarustu yabancilarla mucadele gorev gucunun kontrolu altinda. Ulus devletleri arasinda benzeri gorulmemis duzeyde bir isbirligi goruyoruz ve kacirma ucuslarimiz artik bu guce ait atmosferik savascilar tarafindan rutin olarak durduruluyor. Teknolojik ustunlugumuze ragmen onlarin coklugu, kacirma mekiklerimizden birkacini dusurmelerini sagladi!"
+ observation.1102.a:0 "Bu bizim agresif gozlem faaliyetlerimizi olumsuz etkileyecektir."
+# Observation Post Lost
+ observation.1103.name:1 "[pre_ftl_planet.GetName]: Gozlem Noktasi Kayboldu"
+ observation.1103.desc:1 "[pre_ftl_planet.GetName] uzerindeki Gozlem Noktamiz imha edildi! Suclu, [pre_ftl_country.GetSpeciesName] uluslarustu gorev gucu tarafindan kontrol edilen bir askeri usten firlatilan buyuk bir karadan uzaya fuzeydi.\n\nVarligini [pre_ftl_country.GetSpeciesNamePlural]'den gizlemek icin kapsamli onlemler alindigindan, istasyonu nasil takip etmeyi basardiklarindan hâlâ emin degiliz. Bir teoriye gore yerliler, dusen mekiklerimizden yagmalanan teknolojilere tersine muhendislik yapmayi basardilar."
+ observation.1103.a:0 "Bu cok cirkin!"
+# Strike
+ observation.1105.name:1 "[pre_ftl_planet.GetName]: Cerrahi Grev"
+ observation.1105.desc:1 "[pre_ftl_planet.GetName] yorungesindeki Gozlem Noktamizin personeli, saldirgan gozlem cabalarimiza yanit olarak [pre_ftl_country.GetSpeciesNamePlural] tarafindan kurulan uzaylilarla mucadele gorev gucuyle basa cikmak icin yardim talep etti. Standartlarimiza gore eski olmasina ragmen, bu organizasyon kacirma operasyonlarimizi aksatma konusunda bir ustalik gelistirdi.\n\nAna usleri [pre_ftl_planet.GetPlanetHabitat]'nin yuzeyinde, [pre_ftl_planet.GetAMountainFeature]'nin derinliklerinde belirlendi. Yorunge bombardimani etkisiz olacak, ancak agir silahli bir saldiri ekibinin hizli bir baskini ussu gafil avlayabilir. Onun yok edilmesi kesinlikle bu sikici [pre_ftl_country.GetSpeciesName] gorev gucunun sonu anlamina gelecektir."
+ observation.1105.a:1 "Bunu gerceklestirin."
+ observation.1105.b:1 "Hayir, onlari daha fazla dusmanlastirmaktan kacinmaliyiz..."
+ observation.1106.name:2 "[pre_ftl_planet.GetName]: Basarili Saldiri"
+ observation.1106.desc:2 "[pre_ftl_country.GetSpeciesName] uluslarustu gorev gucunun ana ussunu yok etme gorevimiz tam bir basariydi! Usse saldiri ekibimiz tarafindan sizildi ve savunuculari ve sinirli silahlari bizim yetenekli operatorlerimize rakip olamadi.\n\nUssun derinliklerine patlayicilar yerlestirildikten sonra, saldiri ekibi bekleyen mekiklerle disari cikarildi. Artik bu bas belasi [pre_ftl_country.GetSpeciesName] gorev gucunden geriye hicbir sey kalmadi."
+ observation.1106.a:1 "Gorev basarili."
+ observation.1107.name:3 "[pre_ftl_planet.GetName]: Basarisiz Saldiri"
+ observation.1107.desc:2 "[pre_ftl_country.Owner.GetSpeciesName] uluslarustu gorev gucunun ana ussunu yok etme gorevimiz sefil bir sekilde basarisiz oldu! Saldiri ekibimizi tasiyan mekiklerden birkaci, usse ulasamadan gizli ucaksavar mevzileri tarafindan dusuruldu. Kalan operatorler sonunda ussun girisine ulastiklarinda beklenmedik derecede sert bir direnisle karsilastilar.\n\nYaklasan [pre_ftl_country.Owner.GetSpeciesName] takviye kuvvetlerinin isiginda, saldiri timi komutani sonunda geri cekilme emrini verdi. Ne yazik ki, kacis mekiklerimiz yorungeye dogru yol alirken devasa bir atmosferik savas ucagi olusumu onlari durdurdu. Kayiplar agirdi."
+ observation.1107.a:1 "Bu bir felaket!"
+# Disbanded
+ observation.1104.name:1 "[pre_ftl_planet.GetName]: Gorev Gucu Dagitildi"
+ observation.1104.desc:1 "[pre_ftl_country.GetSpeciesName] ulus devletlerinin [pre_ftl_planet.GetName] uzerindeki operasyonlarimizi engellemek icin kurdugu uluslarustu gorev gucu dagitildi! Mekiklerimize ve adam kacirma ekiplerimize karsi bir sekilde birkac onemli zafer elde etmeyi basarmis olsalar da, orgutun kurucu uyelerinden bazilari finansmani kesmeye ve projeden cekilmeye karar verdi.\n\nIstihbarat, olaylarin bu beklenmedik gidisatini [pre_ftl_country.GetSpeciesName] ulus devletleri arasindaki ic cekismelere ve diplomatik durusa bagliyor."
+ observation.1104.a:1 "Beklenmedik olsa da hos bir gelisme."
+
+# Malfunctioning Implants
+ observation.1201.name:1 "[pre_ftl_planet.GetName]: Implant Arizalari"
+ observation.1201.desc:1 "[pre_ftl_planet.GetName] ile ilgili gozlem cabalarimizin bir parcasi olarak, kacirma ekipleri, onlari takip etmek ve davranislarini izlemek icin bir dizi [pre_ftl_country.GetSpeciesName] test deneklerine cerrahi olarak beyin implantlari yerlestirdi. Ne yazik ki, uretim hatasindan dolayi bu implantlarin cogu arizalandi ve su anda deneklerimizin davranislari uzerinde olumsuz bir etki yaratiyor.\n\nBir takim intiharlar oldu ve en az uc kez siddetli histeri yasandi. Gozlem noktamizdaki [root.GetResearcherPlural], daha fazla olay yasanmadan geri kalan deneklerin toplanmasi ve implantlarinin cikarilmasi konusunda yardim talep etti."
+ observation.1201.a:0 "Bu karisikligi temizlememiz lazim."
+ observation.1201.b:0 "Bu bizim sorunumuz degil."
+ observation.1202.name:3 "[pre_ftl_planet.GetName]: Implantlar Cikarildi"
+ observation.1202.desc:2 "[pre_ftl_planet.GetName] uzerindeki Gozlem Karakolumuzun kacirma ekipleri, hatali beyin implantlari olan [pre_ftl_country.GetSpeciesName] test deneklerini hizli bir sekilde toplamak icin [Root.GetName] murettebatiyla birlikte calisti.\n\nGozlem Karakolu'nun cerrahi ekibi, implantlari islevsel versiyonlarla degistirdi ve denekler, [pre_ftl_planet.GetPlanetHabitat]'nin yuzeyine geri gonderildi. Ek bir avantaj olarak Bilim Gorevlisi [Root.GetLeaderName], kusurlarina ragmen cikarilan implantlardan zengin miktarda veri cikarmayi basardi."
+ observation.1202.a:0 "En azindan bundan iyi bir sey cikti."
+ observation.1203.name:3 "[pre_ftl_planet.GetName]: Implantlar Cikarilmadi"
+ observation.1203.desc:2 "[pre_ftl_planet.GetName]'deki [pre_ftl_country.GetSpeciesName] test deneklerimizin sonuncusu, kusurlu beyin implantlarinin etkilerine yenik dustu. Bircogu tamamen cilgina dondu, implantlarinda kullanilan [Root.GetSpeciesName] programlama dilinden rastgele kod bolumlerini ciglik atarak yakin cevrelerindeki herhangi birine veya herhangi bir seye vahsice saldirdilar."
+ observation.1203.a:0 "Bu nasil olmus olabilir?"
+ observation.1205.name:0 "[pre_ftl_planet.GetName]: Yerlestirilen Implantlar"
+ observation.1205.desc:1 "[pre_ftl_planet.GetName]'deki [pre_ftl_country.GetSpeciesName], geride biraktigimiz notr implantlar uzerinde kendi arastirmalarini yuruttu. Her nasilsa [GetPreFTLLower] arastirmacilari sibernetigi bizim yapabilecegimizden cok daha uyumlu bir sekilde [pre_ftl_country.GetSpeciesName] biyolojisiyle uyumlu hale getirmeyi basardilar."
+ observation.1205.a:0 "Olaganustu!"
+ observation.1205.tt:0 "§Y[pre_ftl_country.GetSpeciesName]§!, §YSibernetigi§! benimsemistir."
+
+# Ethic Shifts
+ observation.1301.name:1 "[pre_ftl_planet.GetName]: Etik Degisiklikler"
+ observation.1301.xenophobe:0 "[pre_ftl_planet.GetName] uzerindeki [GetPreFTLLower] [pre_ftl_country.GetSpeciesNamePlural] yollarinda belirgin bir degisiklik fark ettik. Toplumlari ice donuk hale geldi ve artik yabancilari cok daha az kabul ediyorlar.\n\nBizim [pre_ftl_planet.GetPlanetHabitat] genelindeki saldirgan gozlem ucuslarimiz ve adam kacirma olaylarimiz bunda bir rol oynamis gibi gorunuyor, [pre_ftl_country.GetSpeciesNamePlural]'yi bilinmeyene karsi daha temkinli hale getiriyor."
+ observation.1301.xenophile:0 "[pre_ftl_planet.GetName] uzerindeki [GetPreFTLLower] [pre_ftl_country.GetSpeciesNamePlural] yollarinda belirgin bir degisiklik fark ettik. Toplumlari disa donuk hale geldi ve artik yabancilari cok daha fazla kabul ediyorlar.\n\n[pre_ftl_planet.GetPlanetHabitat] boyunca yaptigimiz gozlem ucuslari bunda bir rol oynamis gibi gorunuyor, [pre_ftl_country.GetSpeciesNamePlural]'nin bilinmeyen hakkinda daha fazla bilgi edinme istegini artiriyor."
+ observation.1301.spiritualist:0 "[pre_ftl_planet.GetName] uzerindeki Gozlem Noktasinda konuslanmis olan kacirma ekiplerimizden birkaci, gorunuse gore [pre_ftl_planet.GetPlanetHabitat].\n\n'ye ozgu olan [GetPreFTLLower] [pre_ftl_country.GetSpeciesNamePlural]'ye ait ekin tarlalarina buyuk daireler ve karmasik desenler yakmak icin mekiklerinin iticilerini kullaniyor. Mekik murettebati bu sakadan dolayi ciddi sekilde azarlandi, ancak ekin cemberleri yerliler icin bir tur manevi anlam kazanmis gibi gorunuyor. Bu kaliplara dayali yeni bir din olustu ve [pre_ftl_country.GetSpeciesNamePlural] arasinda endise verici bir hizla populerlik kazaniyor."
+ observation.1301.materialist:0 "[pre_ftl_planet.GetName] uzerindeki Gozlem Noktasinda konuslanmis olan kacirilma ekiplerimizden birkaci gorunuse gore mekiklerinin iticilerini kullanarak [GetPreFTLLower] [pre_ftl_country.GetSpeciesNamePlural]'ye ait olan ve [pre_ftl_planet.GetPlanetHabitat].\n\n'ye ait olan ekin tarlalarina buyuk daireler ve karmasik desenler yakiyorlar. Mekik murettebati bu saka nedeniyle ciddi sekilde azarlandi, ancak yerliler ekin dairelerinin matematiksel bir anlami olduguna ikna olmus gorunuyor. Kaliplari incelemek icin yeni bir bilimsel hareket gelistirildi ve [pre_ftl_country.GetSpeciesNamePlural] arasinda endise verici bir hizla populerlik kazaniyor."
+
+# Nuclear War, everyone dead, planet is a tomb world
+ observation.1402.name:0 "[pre_ftl_planet.GetName] Nukleer Savasa Iniyor"
+
+ observation.1402.reg.start:0 "Yakin zamanda [pre_ftl_planet.GetName]'da en buyuk ulus devletlerin bircogu arasinda buyuk bir savas tetiklendi."
+ observation.1402.hive_mind.start:0 "Yakin zamanda [pre_ftl_planet.GetName]'daki bircok bilinc arasinda buyuk bir savas tetiklendi."
+ observation.1402.end:0 "Arastirmacilarimiz yorungeden guvenli bir sekilde gozlem yaparken, catisma hizla kuresel bir nukleer degisime donustu.\n\n[pre_ftl_planet.GetPlanetHabitat]'nin tum nufusu nukleer yanginda yok olmus gibi gorunuyor ve cevre ciddi hasar almis."
+ observation.1402.gestalt.end:0 "[root.GetIndividualNamePlural]'miz guvenli bir sekilde yorungeden gozlem yaparken, catisma hizla kuresel bir nukleer degisime donustu.\n\n[pre_ftl_planet.GetPlanetHabitat]'un tum nufusu nukleer yanginda yok olmus gibi gorunuyor ve cevre ciddi hasar almis."
+
+ observation.1402.reg_pre_ftl.desc:0 "$observation.1402.reg.start$\n\n$observation.1402.end$"
+ observation.1402.hive_pre_ftl.desc:0 "$observation.1402.hive_mind.start$\n\n$observation.1402.end$"
+ observation.1402.reg_pre_ftl.desc.gestalt:0 "$observation.1402.reg.start$\n\n$observation.1402.gestalt.end$"
+ observation.1402.hive_pre_ftl.desc.gestalt:0 "$observation.1402.hive_mind.start$\n\n$observation.1402.gestalt.end$"
+
+ observation.1402.a:1 "Trajik bir ders."
+
+# Nuclear War, everyone dead, planet is a toxic world
+ observation.1404.name:0 "$observation.1402.name$"
+
+ observation.1404.reg.start:0 "$observation.1402.reg.start$"
+ observation.1404.hive_mind.start:0 "$observation.1402.hive_mind.start$"
+ observation.1404.end:0 "Arastirmacilarimiz yorungeden guvenli bir sekilde gozlem yaparken, catisma hizla kuresel bir nukleer degisime donustu.\n\nYuzeydeki tum yasam yok edildi ve [pre_ftl_planet.GetPlanetHabitat]'nin tamami artik yasanmaz hale geldi."
+ observation.1404.gestalt.end:0 "[root.GetIndividualNamePlural] aracimiz guvenli bir sekilde yorungeden gozlem yaparken, catisma hizla kuresel bir nukleer degisime donustu.\n\nYuzeydeki tum yasam yok edildi ve [pre_ftl_planet.GetPlanetHabitat]'nin tamami artik yasanabilir degil."
+
+ observation.1404.reg_pre_ftl.desc:0 "$observation.1404.reg.start$\n\n$observation.1404.end$"
+ observation.1404.hive_pre_ftl.desc:0 "$observation.1404.hive_mind.start$\n\n$observation.1404.end$"
+ observation.1404.reg_pre_ftl.desc.gestalt:0 "$observation.1404.reg.start$\n\n$observation.1404.gestalt.end$"
+ observation.1404.hive_pre_ftl.desc.gestalt:0 "$observation.1404.hive_mind.start$\n\n$observation.1404.gestalt.end$"
+
+ observation.1404.a:1 "$observation.1402.a$"
+
+# Nuclear War, pre-ftls regress to stone age, planet is a tomb world
+ observation.1406.name:0 "$observation.1402.name$"
+
+ observation.1406.reg.start:0 "$observation.1402.reg.start$"
+ observation.1406.hive_mind.start:0 "$observation.1402.hive_mind.start$"
+ observation.1406.end:0 "Arastirmacilarimiz yorungeden guvenli bir sekilde gozlem yaparken, catisma hizla kuresel bir nukleer degisime donustu.\n\n[pre_ftl_planet.GetPlanetHabitat], tum buyuk sehirlerin ve nufusun %90'indan fazlasinin yok olmasiyla birlikte buyuk hasar gordu. Enkazlarin altindan daginik bir sekilde hayatta kalanlar cikti, ancak arastirmacilarimiz [pre_ftl_planet.GetPlanetHabitat] uygarliginin cok daha az gelismis bir duruma gerileyecegini tahmin ediyor."
+ observation.1406.gestalt.end:0 "[root.GetIndividualNamePlural] aracimiz guvenli bir sekilde yorungeden gozlem yaparken, catisma hizla kuresel bir nukleer degisime donustu.\n\n[pre_ftl_planet.GetPlanetHabitat] buyuk sehirlerin tamaminin ve nufusun %90'indan fazlasinin yok olmasiyla birlikte buyuk hasar gordu. Enkazlarin altindan daginik bir sekilde hayatta kalanlar cikti, ancak [pre_ftl_planet.GetPlanetHabitat] uygarliginin cok daha az gelismis bir duruma gerileyecegini tahmin ediyoruz.""
+
+ observation.1406.reg_pre_ftl.desc:0 "$observation.1406.reg.start$\n\n$observation.1406.end$"
+ observation.1406.hive_pre_ftl.desc:0 "$observation.1406.hive_mind.start$\n\n$observation.1406.end$"
+ observation.1406.reg_pre_ftl.desc.gestalt:0 "$observation.1406.reg.start$\n\n$observation.1406.gestalt.end$"
+ observation.1406.hive_pre_ftl.desc.gestalt:0 "$observation.1406.hive_mind.start$\n\n$observation.1406.gestalt.end$"
+
+ observation.1406.a:1 "$observation.1402.a$"
+
+# Research Proposal
+ observation.1501.name:1 "Arastirma Onerisi"
+ observation.1501.desc:2 "[pre_ftl_planet.GetName] uzerindeki Gozlem Noktasinda bulunan bilim adamlarimiz, [pre_ftl_planet.GetPlanetHabitat] yuzeyinden ornekler toplamalarina yardimci olacak bir Bilim Gemisi talep ettiler. Arastirma amaciyla [GetPreFTLLowerPlural]'nin bir kismini gizlice kacirip uzerlerinde testler yapmak istiyorlar. Daha sonra anilari silinerek guvenli bir sekilde yuzeye cikarilacaklar."
+ observation.1501.a:1 "Onlari daha iyi anlamamiza yardimci olacaktir."
+ observation.1501.b:1 "Hayir, onlari rahat birakmaliyiz."
+ observation.1501.b.tt:0 "§Y$mission_passive_observation$§! artik §G+2§! uretecek $r_unity$\n$t$§R$mission_passive_observation$!§!'ye kilitlenecek"
+ observation.1502.desc:2 "[Root.GetName], [pre_ftl_planet.GetName]'e yonelik bilimsel gorevini tamamladi. Geceleri yerden alcaktan gecen Bilim Gemisi'nin mekikleri, [GetPreFTLLowerPlural] tarafindan kullanilan eski yanmali araclari devre disi birakmak icin EMP darbelerini kullandi. Daha sonra yolculara sakinlestirici verildi ve toplandi, diger dis gorev ekipleri ise bazi yerel sigirlari parcalayarak ornekler aldi.\n\nGorevimiz, "aciklanamayan isiklar" ile ilgili birkac rapora ve mekik ekiplerimizden birinin iticilerini kasitli olarak bir mahsul tarlasinda dairesel desenler olusturmak icin kullandigi bir olaya ragmen, [pre_ftl_planet.GetPlanetHabitat] nufusu tarafindan buyuk olcude fark edilmemis gibi gorunuyor. Kinadilar."
+ observation.1502.a:0 "Iyi yapilmis bir is."
+
+# Special Projects for events above.
+ EXTRACT_MISSING_SCIENTIST:1 "Kayip Bilim Adamini Cikar"
+ EXTRACT_MISSING_SCIENTIST_DESC:1 "Bilim adamlarimizdan biri hile yapti ve [pre_ftl_planet.GetName]'de [GetPreFTLLowerPlural] tarafindan bir tanri gibi tapiniliyor. Gerekirse zorla [missing_scientist.GetHimHer]'yi kaldirmak icin bir operasyon baslatilmalidir."
+ SHUTTLE_INTERCEPTED:1 "Kurtarma Mekigi Hayatta Kalanlar"
+ SHUTTLE_INTERCEPTED_DESC:1 "Mekiklerimizden biri [pre_ftl_country.GetName] tarihinde yerliler tarafindan dusuruldu ve hayatta kalan tum ajanlari yerel gucler tarafindan yakalanmadan once kurtarmamiz gerekiyor."
+ ABDUCT_SCIENTIST_PROJECT:1 "[GetPreFTLUpper] Bilim Adamini Kacirin"
+ ABDUCT_SCIENTIST_PROJECT_DESC:1 "[pre_ftl_planet.GetName]'deki [GetPreFTLLower] [pre_ftl_country.GetSpeciesNamePlural] arasinda parlak bir bilim adami belirlendi. [abducted_scientist.GetHisHerCap] hatiri sayilir bir beceri [abducted_scientist.GetHisHer] [GetPreFTLLower] medeniyetinde israf ediliyor, ancak [abducted_scientist.GetHeShe] kendi arastirma programlarimiz icin oldukca buyuk bir nimet olacaktir. [abducted_scientist.GetHisHer]'yi kacirmak ve ardindan [abducted_scientist.GetHisHer]'yi bizim icin calismaya "ikna etmek" icin planlar uygulamaya konuldu."
+ DEFENSE_FORCE_STRIKE_PROJECT:1 "Yerli Savunma Gucunu yok edin"
+ DEFENSE_FORCE_STRIKE_PROJECT_DESC:1 "[pre_ftl_planet.GetName]'deki [pre_ftl_country.GetSpeciesName] ulus devletleri bir araya geldi ve kendi ana dunyalarindaki operasyonlarimizi engelleme misyonuyla bir uzaylilara karsi gorev gucu olusturdu. Bu tolere edilemez. Bu orgutun ana ussune karsi cezalandirici bir saldiri baslatmaliyiz."
+ IMPLANT_MALFUNCTIONS_PROJECT:1 "Arizali Implantlari Cikarin"
+ IMPLANT_MALFUNCTIONS_PROJECT_DESC:1 "[pre_ftl_planet.GetName]'deki [GetPreFTLLowerPlural] [pre_ftl_country.GetSpeciesNamePlural] arasinda cesitli test deneklerine verilen beyin implantlariyla ilgili sorunlar yasiyoruz. Siddet iceren davranislarla ve bazi durumlarda olumlerle sonuclanan bir dizi ariza meydana geldi. Daha fazla sorun yaratmadan bu implantlari cikarmamiz gerekiyor."
+ PROBE_ALIENS_PROJECT:1 "Uzaylilari Arastir"
+ PROBE_ALIENS_PROJECT_DESC:1 "Bilim adamlarimiz [pre_ftl_planet.GetName]'daki yerli uygarliktan test deneklerini toplamak istiyor. Testler gerceklestirildikten sonra denekler, deneyimlerine dair hicbir ani olmadan [pre_ftl_planet.GetPlanetHabitat]'nin yuzeyine geri donecek."
+
+ # Custom Tooltips
+ cannot_reveal_tt:1 "§RBu olaylar bitene kadar kendimizi aciga vuramayiz.§!"
+ cannot_dismantle_outpost_tt:1 "§RBu olaylar sonuclanana kadar Gozlem Noktamizi sokemeyiz.§!"
+ tech_progress_gain_tt:0 "§Y[pre_ftl_country.GetName]§!: §G+[pre_ftl_country.TechProgressPercentage]%§! Teknolojik Ilerleme."
+ tech_progress_loss_tt:0 "§Y[pre_ftl_country.GetName]§!: §R-[pre_ftl_country.TechProgressPercentage]%§! Teknolojik Ilerleme."
+ locked_to_passive_observation:0 "Gozlem Noktasi $mission_passive_observation$'a kilitlendi"
+ acquired_tech_tooltip:1 "§Y[pre_ftl_country.GetName]§!: §G+%50§! Teknolojik Ilerleme Hizi."
+ acquired_tech_tooltip_five_years:0 "§Y[pre_ftl_country.GetName]§!: §G+%50§! §Y5 Yil§! icin Teknolojik Ilerleme."
+ advance_to_age_tt:0 "§Y[pre_ftl_country.GetName]§!: §Y[pre_ftl_country.GetNewAge]§!'ye ilerlemeler."
+ regress_to_age_tt:0 "§Y[pre_ftl_country.GetName]§!: §Y[pre_ftl_country.GetNewAge]§!'ye geriler."
+
+# Scripted Loc
+ mountain:0 "bir dag"
+ mountain_habitat:0 "altyapi"
+
+ #Refactored Observation Events
+
+ observation.2011.name:2 "Teknolojik Gelisme: [pre_ftl_planet.GetName]'da Gerileme"
+ observation.2011.desc:1 "[pre_ftl_planet.GetName]'daki danismanlarimiz, yerel sakinleri daha yuksek bir teknoloji seviyesine getirme gorevlerinde onlarla calismakta zorluk yasiyor. Pek cok [pre_ftl_planet.Owner.GetSpeciesNamePlural] bizimle herhangi bir iliski kurmayi reddediyor ve aralarinda ogrenmeye en istekli olanlar bile bilim adamlarimiza supheyle ve tiksinti ile bakiyor.\n\nBu yabanci dusmanligi ne yazik ki programlarimizi altust etti. [pre_ftl_planet.Owner.GetSpeciesNamePlural]'u ogretmek beklenenden daha uzun surecektir."
+ observation.2014.name:1 "Teknolojik Gelisme: [pre_ftl_planet.GetName] ile ilgili ilerleme"
+ observation.2014.desc:1 "[pre_ftl_planet.GetName] halki kendileriyle paylastigimiz teknolojiden memnun. Bilim adamlarimizi kulturumuz ve tarihimizle ilgili sorularla bombalayarak, kendi dunyalarinin yuzeyinde kurdugumuz yerlesim bolgelerine akin ettiler.\n\n[pre_ftl_planet.Owner.GetSpeciesNamePlural]'nin hakkimizda daha fazla bilgi edinme hevesi, medeniyetlerinin teknolojik ilerlemesini ilerletme misyonumuzu hizlandirdi. Ilk zaman tahminlerimizi revize ettik."
+ observation.2014.tt:0 "§Y[pre_ftl_country.GetName]§!: §G+%20§! Teknolojik Ilerleme."
+ observation.2016.name:1 "Teknolojik Gelisme: [pre_ftl_planet.GetName]'da Gerileme"
+ observation.2016.desc:1 "[pre_ftl_planet.GetName] uzerindeki [pre_ftl_species.GetName]'nin ne yazik ki ogretilmesinin zor oldugu kanitlanmistir. Bilimsel danismanlarimiz, uzaylilarin kendi yollarini terk etmede yavas olduklarini, yeni kavram ve fikirleri benimsemede ise daha da yavas olduklarini bildiriyor. Aydinlanma misyonumuz beklenenden daha uzun surecek gibi gorunuyor."
+ observation.2016.tt:0 "§Y[pre_ftl_country.GetName]§!: §R-20%§! Teknolojik Ilerleme."
+ observation.2018.name:1 "Teknolojik Gelisme: [pre_ftl_planet.GetName]'da Gerileme"
+ observation.2018.desc:1 "[pre_ftl_planet.GetName]'daki teknolojik gelisme misyonumuzda yer almaya istekli bilimsel danismanlar bulmakta zorluk cekiyoruz. [pre_ftl_species.GetName]'nin... benzersiz gorunumu ve kokusu goz onune alindiginda, onlarin huzurunda olmak en hafif tabirle zorlu bir istir.\n\n[pre_ftl_planet.GetName]'nin yuzeyine atanmak bir ceza olarak gorulmeye baslandi. Bu ne yazik ki misyonumuzun ilerlemesini geciktirdi."
+ observation.2018.tt:0 "§Y[pre_ftl_country.GetName]§!: §R-20%§! Teknolojik Ilerleme."
+ observation.2020.desc:1 "[pre_ftl_planet.GetName]'nin [pre_ftl_species.GetNamePlural]'sinin doga bilimcisi oldugu kanitlanmistir. Ana gezegenlerinde gorev yapan danismanlarimiz, kaydettikleri ilerlemeden etkilendiler. Raporlari, [pre_ftl_species.GetName] uygarligini Uzay Cagi'na ilerletme gorevimizin planlanandan once tamamlanabilecegini gosteriyor."
+ observation.2022.desc:0 "[pre_ftl_planet.GetName]'de [pre_ftl_species.GetNamePlural]'a teknolojik gelisme getirme misyonumuz, buyuk olcude sira disi zekalari nedeniyle programin ilerisinde ilerliyor. Her ne kadar onlarinki nispeten genc bir medeniyet olsa da, bilimsel danismanlarimiz [pre_ftl_species.GetName]'de buyuk bir potansiyel goruyorlar."
+ observation.2030.name:0 "[pre_ftl_planet.GetName] ile ilgili etik degisiklikler"
+ observation.2030.desc:0 "[pre_ftl_planet.GetName]'daki bilimsel danismanlarimizla uzun sureli temas, yerlilerin diger turleri ve kulturleri daha fazla kabul etmesini saglamis gibi gorunuyor. [pre_ftl_species.GetNamePlural] artik kendilerine yabanci olan bir seye baktiklarinda tiksinti ile tepki vermede o kadar hizli degil."
+ observation.2031.desc:1 "[pre_ftl_planet.GetName] uzerinde bilim adamlarimiz ve danismanlarimizla yakin isbirligi icinde calistiktan sonra, [pre_ftl_species.GetNamePlural] kendilerine yabanci olan her seye karsi derin bir ilgi gelistirmis gibi gorunuyor."
+ observation.2031.tt:0 "[pre_ftl_planet.GetName] halki daha fazla yabanci dusmani olacak."
+ observation.social.intro:0 "[pre_ftl_planet.GetName] yerlileri yalnizca teknolojimize asik olmakla kalmiyor, ayni zamanda danismanlarimiz da bizim yontemlerimizi taklit etmeye basladiklarini bildiriyor."
+ observation.2032.desc:0 "$observation.social.intro$\n\nBaris ve siddet icermeyen felsefemizi buyuk olcude benimsemis gorunuyorlar. Bizim gelisimizden bu yana, cesitli [pre_ftl_species.GetName] kultur gruplari arasindaki catisma neredeyse tamamen sona erdi."
+ observation.2032.tt:0 "[pre_ftl_planet.GetName] halki pasifizme yonelecek."
+ observation.2033.desc:1 "$observation.social.intro$\n\nOnlara erisim hakki verdigimiz yeni silahlarla [pre_ftl_species.GetNamePlural], savas sanatina yonelik yeni bir anlayis gelistirdi. Bizim gelisimizden bu yana toplumlari onemli olcude askerilesti."
+ observation.2033.tt:0 "[pre_ftl_planet.GetName] halki militarizme yonelecek."
+ observation.2034.desc:0 "$observation.social.intro$\n\nOnlara guclu ve birlesik liderligin degerini ogreterek basarili bir ornek olduk. [pre_ftl_species.GetNamePlural] artik bunun bir medeniyet olarak buyukluge ulasmanin tek yolu oldugunun farkina variyor."
+ observation.2034.tt:0 "[pre_ftl_planet.GetName] halki otoriterlige yonelecek."
+ observation.2035.desc:1 "$observation.social.intro$\n\nSanatimiz ve kulturumuz hakkinda gorduklerinden ilham alan [pre_ftl_species.GetName] toplumu yeni bir esitlikcilik anlayisi gelistirmis gibi gorunuyor. Bizim gelisimizden bu yana kisisel ozgurlukleri buyuk olcude artti."
+ observation.2035.tt:0 "[pre_ftl_planet.GetName] halki esitlikcilige yonelecek."
+ observation.2036.desc:0 "$observation.social.intro$\n\nMisyonumuz [pre_ftl_species.GetName]'e bilimin degerini ogretme, toplumlarini derinden etkiledi. Organize din dususte ve bircok batil inanc terk ediliyor."
+ observation.2036.tt:0 "[pre_ftl_planet.GetName] halki materyalizme yonelecek."
+ observation.2037.desc:1 "$observation.social.intro$\n\nInancimizin gucune tanik olduktan sonra, [pre_ftl_species.GetNamePlural]'lerin bircogu kendi medeniyetlerinin eski dinlerine akin ediyor ve bizim inanclarimizin unsurlarini kendi inanclarina dahil ediyor."
+ observation.2037.tt:0 "[pre_ftl_planet.GetName] halki daha manevi olacak."
+ observation.2038.desc:0 "[pre_ftl_planet.GetName]'nin [pre_ftl_species.GetNamePlural]'sine tavsiyelerde bulunmak uzere gonderdigimiz bilim adamlarindan bazilari, oradaki gorevimizin bilgeligini sorguladilar. Yerlilerin yalnizca yeni silah teknolojisi elde etmekle ilgilendiklerini bildiriyorlar.\n\nOnlarin onlara sundugumuz bariscil teknolojileri savas araclarina donusturme konusundaki yorucu cabalari ne yazik ki misyonumuzun ilerlemesini geciktirdi."
+ observation.2039.desc:1 "[pre_ftl_planet.GetName]'daki yerli uygarligi aydinlatma misyonumuz planlandigi gibi ilerlemiyor. [pre_ftl_species.GetName] bilim adamlari, onlara yeni silah teknolojisini ogretmeye calistigimizda siklikla dehsete dusuyorlar.\n\nNufuslu bir sehir uzerinde bir fuzyon bombasinin patlatilmasinin etkilerini gosteren bir simulasyon gosterdikten sonra bilimsel danismanlarimizin onlari sakinlestirmesi haftalar surdu. Bu maalesef ilerlememizi geciktirdi."
+ observation.2040.desc:0 "[pre_ftl_planet.GetName]'daki insanlarla medeniyetlerini yukseltme misyonumuzda calisirken zorluk yasiyoruz. [pre_ftl_species.GetNamePlural]'nin batil inancli bir grup oldugu kanitlandi ve bilimsel danismanlarimiz, gizemli dini gelenekleri ve maddi kanitlari kabul etmeyi inatla reddetmeleri yuzunden sik sik husrana ugruyor.\n\nMaalesef, bu gorev icin ilk zaman tahminlerimiz cok iyimsermis gibi gorunuyor."
+ observation.2041.desc:1 "[pre_ftl_species.GetNamePlural]'u aydinlatma ve onlari yildizlara dogru dogru yola yonlendirme cabalarimiz bosa cikti. [pre_ftl_planet.GetName]'deki dini ve bilimsel danismanlarimiz yerli halk adina rahatsiz edici bir inanc eksikligi oldugunu bildiriyor. Teknolojimizi yeterince kolaylikla kabul etmeye istekliler, ancak onu sorumlu bir sekilde kullanmak icin gereken manevi dersleri degiller.\n\nBu, [pre_ftl_species.GetNamePlural]'u aydinlanmaya yonlendirme misyonumuzu onemli olcude engelledi. Belirtilen isaretlerden daha uzun surecektir."
+ observation.2042.desc:0 "[pre_ftl_planet.GetName]'daki baskici, otokratik toplum, [pre_ftl_species.GetNamePlural]'nin teknolojik seviyesini yukseltme cabalarimizi bosa cikardi. Bilimin gelistigi bireysel dusunce ve girisimler [pre_ftl_species.GetNamePlural].\n\n arasinda cesaret kiriliyor. Asiri otoriterlikleri misyonumuzu engelledi - gonderdigimiz bilimsel danismanlar bunun muhtemelen beklenenden daha uzun surecegini bildiriyor."
+ observation.2043.desc:1 "[pre_ftl_planet.GetName] yuzeyinde anarsi hukum suruyor ve danismanlarimiz [pre_ftl_species.GetNamePlural]'ye modern bilimi ogretmekte zorlaniyor. Zaman zaman her bilim insaninin, ekibinin ihtiyaclarini veya ortak cikari gozetmeden, proje icin farkli bir vizyonu oldugu goruluyor.\n\nAydinlanma misyonumuz, yerel halkin sergiledigi yanlis yonlendirilmis esitlikcilige ragmen devam ediyor, ancak beklenenden daha uzun surecek."
+
+ ### New events which fire before nuclear war/apocalypse gatekeepers, giving the player a final chance to stop pre-FTLs from blowing themselves up! ###
+ # This event appears prior to observation.107 (religious nuclear war) #
+ observation.3205.name:0 "[pre_ftl_planet.GetName]'da Yaklasan Kiyamet"
+ observation.3205.desc:0 "Kurtaricilarinin bariz coskusuna tanik olan [pre_ftl_planet.GetName] sakinleri iyi bir durumda degil. Toplum parcalaniyor ve gerginlikler savunulamaz seviyelere yukseldi.\n\nEger harekete gecmezsek, gezegen capinda bir din savasinda kendilerini parcalamak icin teknolojimizi kullanacaklar."
+ observation.3205.a:0 "Teknolojimizi geri alin."
+ observation.3205.b:0 "Daha fazla kulturel kirlenme riskini goze almamaliyiz."
+ # This event appears prior to observation.204 (nuclear war following downed shuttle and stolen tech) #
+ observation.3210.name:0 "[pre_ftl_planet.GetName]'da Felaket Yaklasiyor"
+ observation.3210.desc:0 "[pre_ftl_planet.GetName]'da dusen mekigimizden elde edilen teknoloji, gezegendeki tum yasam icin bir tehdit olusturuyor. Bizim bilimsel anlayisimiz olmadigi icin teknolojimizi kullanarak kendilerini yok edebilirler.\n\nBiz mudahale etmezsek bu bir felaket olacak."
+ observation.3210.a:0 "Mekigin kendi kendini yok etmesini etkinlestirin."
+ observation.3210.b:0 "Hasar zaten yapildi."
+ # This event appears prior to observation.1400 (random nuclear war) #
+ observation.3215.name:0 "[pre_ftl_planet.GetName]'da Nukleer Artis"
+ observation.3215.desc:0 "[pre_ftl_planet.GetName] uzerinde gerginlikler artiyor. Nukleer savas ufukta gorunuyor. Eger hicbir sey yapmazsak kendilerini yok edecekler.\n\nOnlarin tek umudu biziz."
+ observation.3215.a:0 "Gizlice sizin ve gerilimi azaltin."
+ observation.3215.b:0 "Artik casusluga gerek yok."

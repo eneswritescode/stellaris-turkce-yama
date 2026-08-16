@@ -1,0 +1,21 @@
+﻿l_english:
+
+ #No need to translate any of these. Made to handle neutral personal pronoun being plural in English.
+
+ ENGLOC_is:0 "oyle"
+ ENGLOC_are:0 "oyle"
+ ENGLOC_Is:0 "oyle mi"
+ ENGLOC_Are:0 "oyle mi"
+ ENGLOC_has:0 "var"
+ ENGLOC_have:0 "sahip olmak"
+ ENGLOC_does:0 "yapar"
+ ENGLOC_do:0 "yap"
+ ENGLOC_was:0 "oyleydi"
+ ENGLOC_were:0 "vardi"
+ ENGLOC_f:0 "f"
+ ENGLOC_ves:0 "ves"
+ ENGLOC_es:0 "es"
+ ENGLOC_s:0 "s"
+ ENGLOC_ve:0 "ve"
+ ENGLOC_re:0 "yeniden"
+ ENGLOC_xx:0 ""

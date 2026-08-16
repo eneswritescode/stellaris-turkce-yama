@@ -1,0 +1,170 @@
+﻿l_english:
+####################
+# ARCHAEOLOGY SITES
+####################
+
+# Ice Trauma (by Gemma Thomson)
+ site_ice_trauma:0 "Buzun Altinda"
+ site_ice_trauma_desc:0 "[from.planet.GetName]'in ucsuz bucaksiz, donmus corak arazileri bir zamanlar denizdi ve cok sayida derin volkanik kanyonun uzerine yayilmisti. Cevre artik yasami destekleyemese de, gezegenin yuzeyine yakin buz kapli cukurlarda antik denizalti yerlesimlerinin kalintilarini tespit ettik."
+
+ arcsite.1000.name:0 "Hayalet Kuleler"
+ arcsite.1000.desc:0 "[owner.GetScientistPlural]'larimiz kamplarini cam gibi donmus bir golun kenarlarina kurdular. Yeterli isik altinda, alttaki spektral kuleler gorulebilir. Sabit dallar gibi gol yatagindan yukariya dogru tutunuyorlar.\n\nDaha az deneyimli ekiplerimiz hâlâ boylesi isiran, kisir sogukta calismaya alismaya calisiyor. Buna ragmen kazilarimiz hizla ilerledi. Hepsi ilkel denizalti gemileri icin tasarlanmis cok sayida hava kilidini aciga cikardik. Henuz gemilerden herhangi bir iz yok. Kulenin sakinleri ister kalsin ister kacsin, iskelelerin hepsi bos kaldi."
+ arcsite.1000.a:0 "Bu buzlari kiran tekniklere daha fazla yatirim yapmaliyiz."
+
+ arcsite.1005.name:0 "Bazi Asinma ve Yipranma"
+ arcsite.1005.desc:0 "Buzla kapli cesitli yasam alanlarinin etrafindaki buyuk buz parcalarini kaldirmaya devam ederken, yanasma kulesindeki [owner.GetScientistPlural]'miz ilkel bir bilgisayar terminali kesfetti. Kirilgan metal kasasi... cignenmis gibi gorunuyor.\n\nTerminal bazi kucuk onarimlardan sonra dogru sekilde baslatildi. Habitatin veri aginin buyuk bir kismi cevrimdisi kaliyor, ancak yerel stok listelerinden, personel dosyalarindan ve gorev kayitlarinin bir zulasi gibi gorunen onbelleklerden cok sey cikarabiliyoruz."
+
+ arcsite.1010.name:0 "Sikintili Gelismeler"
+ arcsite.1010.desc:0 "[from.planet.GetName] uzerindeki antik yerlesime iliskin bilgilerimiz derinlesiyor ama ayni zamanda endiselerimiz de artiyor. Ortaya cikardigimiz sey, bir sinir kolonisinin kalintilaridir; uzun zamandir unutulmus, adini bile anlayamadigimiz bir medeniyetin kalintisi.\n\nDenizler bu dunyada daha baskin bir ozellik oldugunda, farkli yerlesimci gruplari kendi ana dunyalarindan getirildi ve oncu denizalti murettebatina askere alindi. Amaclari koloniler kurmak ve gezegenin dogal kaynaklarindan yararlanmakti. Ancak onlarin gercekligi, kontrolsuz biyolojik deneyler, radikal siyasi degisim ve §Ydusman bitki ortusu ve fauna§!.\n\n'yi savusturan onemli tehlikelerden biriydi. Bir navigasyon samandirasindan alinan sensor kayitlari, boyle bir murettebati yakindaki bir karakola giderken takip etmis gibi gorunuyor. Gemilerinin hâlâ orada, buzun icinde sikisip kalmis ve yararli malzemelerle dolu bir depoda olabilecegine inaniyoruz."
+ arcsite.1010.a:0 "Derhal bir arastirma ekibi gonderin."
+ arcsite.1010.b:0 "Okyanusta yasayan dusmanlar hakkinda neler ogrenebilecegimizi gorun."
+
+ arcsite.1016.name:0 "Ates ve Su"
+ arcsite.1016.desc:0 "Eski bir denizaltinin burusmus, yanmis enkazini buldugumuz magaranin etrafi kararmis buzla cevrili. Bu gezegenin en kotu donma-cozulme dongulerinden korunan bu kavrulmus magara, bu murettebatin basina gelen cok sayida felaketin kanitlarini korudu.\n\nGeminin ham nukleer motoru, aceleyle yapilan yama onarimlarinin isaretlerini tasiyor; murettebat kamaralarinda kimyasal yaniklardan kaynaklanan cizik izleri ve hafif kalintilar bulduk. Bir noktada denizaltinin tum kacis mekigi konuslandirildi, ancak yakinlarda yalnizca bir tanesi kaldi; hareketsiz bir lav menfezinin icine sikisti.\n\nBu yanmis enkazdan toplanacak cok az sey var, ancak murettebatin eski varis noktasi olan koloni donemi §Yikmal onbellegi§! saglam kaldi. Bu nedenle kurtarma ekibimiz, mahkum denizaltilarin yapamadigini geri getirmeyi basardi."
+
+ arcsite.1017.name:0 "Egemen Denizalti"
+ arcsite.1017.desc:0 "Hava gecirmez bir magarada muhurlenmis bir denizaltinin saglam enkazini bulmak icin onemli miktarda buzun icinden tunel kazdik. Tundral kosullar uzun zamandan beri tum organik maddeleri ince toz haline getirdi, ancak ayni zamanda cok sayida kulturel eseri de korudu.\n\nAntropolojik arastirmamiz, bu denizaltinin murettebati yakindaki koloniden ayrilirken siyasi faaliyetlerin yuvasi oldugunu gosteriyor. Her turlu siyasi ideolojiyi benimseyerek, kendi denizaltilarinin govdesinde cesitli egemen sinirlar ilan ettiler. Sasirtici bir sekilde, bu asiri hizipcilik, bu murettebati birbirinden ayirmak yerine sosyal baglarini guclendirmis gibi gorunuyor. Bu konunun kendi siyaset bilimcilerimiz arasinda hararetli tartismalara yol acacagi kesindir."
+ arcsite.1017.auth.a:0 "... Muhaliflerden bir adim onde olmamizi sagliyor."
+
+ arcsite.1018.name:0 "Genetik Miras"
+ arcsite.1018.desc:0 "Bu kadar eski bir enkazin coktan yikilmis olmasini bekliyorduk. Bunun yerine, bu zarar gormus devasa geminin aniden donarak ust yapisini ve cok sayida yaratigin cesedini korudugunu goruyoruz. Bunlardan bazilarinin yerli fauna oldugu anlasiliyor: Buyuk, vahsi ve kesinlikle yirtici bir dogaya sahipler. Digerleri onlarin avi gibi gorunuyor: cevre kiyafetleri giyen kucuk bir akilli varlik grubu.\n\nBu kisiler - denizaltinin murettebati - [fromfrom.planet.GetName]'den kaynaklanmadi. Aksine, otopsimiz bu uzaylilarin yerel yasam formlarindan gelen materyalle genlerini birlestirdiklerini gosteriyor. Kolonistleri kendilerini bu kadar kapsamli bir sekilde degistirmeye iten seyin ne oldugunu yalnizca hayal edebiliyoruz, ancak yine de inkar edemeyiz: Bu genetik materyali kendi iclerinde koruyarak degerli bir genetik tarihin hayatta kalmasini sagladilar."
+ arcsite.1018.phobe.a:0 "Ne kadar igrenc bir mustehcenlik."
+ arcsite.1018.b.evopred: "Ne kadar aydinlanmis bir tur!"
+
+ arcsite.1020.name:0 "Dondurulmus Sinavlar"
+ arcsite.1020.desc.intro:0 "Enkaz halindeki denizalti ve terkedilmis yasam alanlarindan mumkun olan her seyi arastiran [from.planet.GetName]'daki ekiplerimiz, gezegenin yuzeyi yakininda yeniden toplanmaya hazirlaniyor. Bu koloni hakkinda hâlâ bilmedigimiz cok sey var. Buldugumuz seylerin cogu, ozellikle issiz bir sinirdaki yasamin eklektik bir mirasina tekabul ediyor."
+ arcsite.1020.tech.desc:0 "$arcsite.1020.desc.intro$\n\nHer ne kadar isiktan hizli seyahat etme konusunda eksiklikleri olsa da, bu eski denizaltilar bizi diger alanlarda dikkate deger atilimlara yonlendirdi. Bu kesifleri, bizim de yasamamak icin cabalayabilecegimiz zorluklar icinde yaptilar."
+ arcsite.1020.default.desc:0 "$arcsite.1020.desc.intro$\n\nMedeniyetleri henuz isiktan hizli teknolojiye sahip olmasa da, zorluklar bir zamanlar denizalti olan bu koloniyi bilim ve ekonomide artik faydalanma ozgurlugune sahip oldugumuz bazi benzersiz atilimlara yonlendirmis gibi gorunuyor."
+ arcsite.1020.a:0 "Bu uyarici hikayeler somurgecilerimize fayda saglayabilir."
+ arcsite.1020.b:0 "Yer alti habitatlari ilginc bir fikir."
+ arcsite.1020.c:0 "O denizaltinin silahlarini iyi bir sekilde kullanabiliriz."
+ arcsite.1020.a.memorialist:0 "Onlarin anisina sahip cikacagiz."
+ arcsite.1020.a.prospectors:0 "Merakli bir girisim."
+
+ ice_trauma_insights_colony:0 "Donmus Denizalticilarin Mirasi" #modifier
+ ice_trauma_insights_engineering:0 "Donmus Denizalticilarin Yaraticiligi" #modifier
+ ice_trauma_memorialist_unity:0 "Donmus Denizaltilarin Anisina" #modifier
+
+# Engineered Species
+ site_engineered_species:0 "Bol Fosil"
+ site_engineered_species_desc:1 "[from.planet.GetName] standart yasanabilir bir gezegen gibi gorunuyor, ancak daha yakindan incelendiginde arastirma ekibimiz gorunuste iyi korunmus kosullarda buyuk miktarda fosil birikintisi tespit etti. Ilginc bir sekilde, daha buyuk kumeler ayni katman uzerinde birden fazla ornek iceriyor; bu da bunlarin ya ayni anda oldugunu ya da oraya kasitli olarak yerlestirildigini gosteriyor. Bu kalintilarin incelenmesi bize bu gezegende yasayan turlerin evrim surecini daha iyi anlama firsati veriyor."
+
+ arcsite.2000.name:0 "Bir suru kemik"
+ arcsite.2000.desc:0 "Yuzeyi taradik ve cesitli farkli turlerin kalintilariyla dolu birkac umut verici kalinti bulduk. Bazilari hala yuzeyde yasayanlara benziyor, bazilari ise daha once gorduklerimize hic benzemiyor.\n\nIs zor olmasina ve yaban hayati bizim varligimizdan tedirgin olmasina ragmen, [leader.GetName] simdiden kayda deger kesifler yapti ve nesli tukenen turlerin bazilarini yeniden yapilandirmayi basardi. Bu da arastirma ekibi arasinda bir anlasmazliga yol acti. Bazilari bu turleri sergilerde sergilemek isterken, digerleri bugune kadar bulunan en iyi korunmus fosiller oldugundan ve bu kazi alani neredeyse tukenmis oldugundan materyali incelemeyi tercih ediyor."
+ arcsite.2000.study:0 "Fosilleri inceleyin."
+ arcsite.2000.use:0 "Bunlardan bir sergi yapin."
+ arcsite.2001.name:0 "Fosil Calismasi" #Study
+ arcsite.2001.desc:0 "[from.planet.GetName]'daki fosil turlerin mevcut biyosferle iliskisini belirlemek icin kapsamli arastirmalar yaptik. Bazilarinin ayni cinse ait oldugu ve pek cok benzerlige sahip oldugu ortaya cikti. Daha ileri calismalar bize daha fazla cevap getirebilir."
+ arcsite.2002.name:0 "Gezegenlerarasi Sergi" #Use
+ arcsite.2002.desc:0 "Sergimize cok sayida kisi geldi. Toplanan materyali arastirmamiz icin kullanamasak da, bazi comert fon saglayicilari cezbettik ve fosilleri gezegenler arasi bir tura gonderdik. Sergilerin yabanci gorunumu, ksenoarkeolojiyle ilgilenen kucuk bir insan patlamasina neden oldu."
+
+ arcsite.2010.name:0 "Magara Sakinleri"
+ arcsite.2010.desc:0 "Ilk siteyi tukettikten sonra arastirma icin daha fazla malzeme bulmak amaciyla daha uzak yerlere tasinmaya karar verdik. [leader.GetName] yeterince iyi bir yer buldu; soyu tukenmis bazi akilli turlere ev sahipligi yapan bir magara. Dikkatli inceleme ve incelemeler alisilmadik bir seyi ortaya cikardi: Bu magarada yasayan her sey, isiya ve isiga maruz kaldiginda kendini gosteren ustaca bir boya kullaniyordu.\n\nIki tur resim belirledik: Biri gecmisin oykusunu anlatiyor, digeri ise gunluk yasami tasvir ediyordu. Maalesef cizimleri koruyan hassas ekosistemi bozduk. Ortaya cikan zincirleme reaksiyon, boyanin eskimesiyle birlestiginde boyanin kisa surede solmasina ve kaybolmasina neden olur. Ekip hangisinin kurtarilmaya deger olduguna karar vermelidir."
+ arcsite.2010.study:0 "Tarihi koruyun."
+ arcsite.2010.use:0 "Gunluk yasami koruyun."
+ arcsite.2011.name:0 "Magara Sakinlerinin Tarihi" #Study
+ arcsite.2011.desc:0 "Gecmise ait cizimler yakaladik ve turun tarihine dair fikir sahibi olduk. Gorunuse gore bu magara sakinleri, gorunuslerini ve gelisimlerini bir sekilde etkileyen gelismis bir medeniyetle temasa gecmisler. Yaratiklarin tasvirleri goz onune alindiginda, turun hizli genetik mutasyonlara yatkin oldugunu ve nesillerinin gorunum acisindan buyuk farkliliklar gosterdigini varsayiyoruz."
+ arcsite.2012.name:0 "Magara Sakinlerinin Hayati" #Use
+ arcsite.2012.desc:0 "Gunluk hayata iliskin cizimler yaparak turun gecmisine dair fikir sahibi olduk. Magara sakinlerini, karmasik rituellere katilan, farkli gorunuslu ancak benzer sekilde zeki turlerin bir araya geldigi bir grup olarak tasvir ediyorlar. [leader.GetName] cesitli yaratiklarin tanrinin isiginin tadini cikardigini, onun icin calistigini ve karsiliginda ozgurluk verildigini varsaydi."
+
+ arcsite.2020.name:0 "Kemik Yapisi"
+ arcsite.2020.desc:0 "Magaranin derin ucurumlarini arastirdigimizda, icinde tuhaf bir kemik yapisi bulunan bir magarayla karsilastik. Yapinin mevcut durumuna bakilirsa, muhtemelen deprem sonucu cokmus ve yerin dibine batmis gibi gorunuyor. [Leader.GetName] bir kamp kurulmasini emretti ve biz zaten bazi cevre taramalari yaptik, ancak zemin saglam degil. Iceri girdigimizde yapiyi tam olarak incelemek icin yeterli zamanimiz olmayabilir.\n\nCalismalarimiz icin en buyuk potansiyel getiri binanin kendisinde yatmaktadir. Ilgi cekici kemik benzeri malzemeyi inceleyebilir veya cabalarimizi kesfetmeye odaklayabilir, onu insa eden ve kullanan uzaylilar ve onlarin gunluk rutinleri hakkinda daha fazla ipucu bulmak icin yapiyi arastirabiliriz."
+ arcsite.2020.study:0 "Binayi inceleyin."
+ arcsite.2020.use:0 "Icini inceleyin."
+ arcsite.2021.name:0 "Yasayan Yapi" #Study
+ arcsite.2021.desc:0 "Olaysiz bir arastirmanin ardindan [Leader.GetName] binanin... canli oldugu sonucuna vardi. Simdi degil, yillar once, yaratilisi sirasinda bir ara. Istenilen amaca gore yeniden sekillendirilebilecek bir bina olusturmak icin bir araya getirilmis bir kemik ve doku kutlesiydi. Binanin cokme sekli goz onune alindiginda bunun yapinin kasitli bir eylemi oldugu bile dusunulebilir.\n\nMaalesef calismalarimiz sirasinda yapiyi tehlikeye attik ve yapi daha da cokerek binayi daha fazla arastirma icin kullanilamaz hale getirdi. [Leader.GetName] takima ilerleme emrini verdi."
+ arcsite.2022.name:0 "Yeralti Medeniyeti" #Use
+ arcsite.2022.desc:0 "Bu urpertici yapinin ici, her yerde kemik benzeri malzemelerle dolu, yari cokmus koridorlardan olusan bir labirent haline geldi. Biraz zorlukla da olsa, bu gezegende karmasik bir kulturun yasadigini gosteren bircok alet ve nesneyi cikarmayi basardik. Bu soyu tukenmis turler icin yasamin nasil olabilecegine dair bize buyuk bir fikir verecekler.\n\nMaalesef calismalarimiz sirasinda yapiyi tehlikeye attik ve yapi daha da cokerek binayi daha fazla arastirma icin kullanilamaz hale getirdi. [Leader.GetName] takima ilerleme emrini verdi."
+
+ arcsite.2030.name:0 "Yeralti Tesisi"
+ arcsite.2030.desc:0 "Sonunda magaranin sonuna ulastik. Yerin derinliklerinde insa edilmis eski, terk edilmis bir siginaga benzeyen bir seye girdik. Daha once buldugumuz hicbir seye benzemiyor: Uzayli ziyaretcilerin burada bir arastirma laboratuvari kurdugunu varsayiyoruz. Ve etraftaki harap olmus tanklar, cesitli kemikler ve fosiller goz onune alindiginda, onlar da bizim gibi bu turleri inceliyorlardi... Sadece ornekleri hala hayattayken arastirma yapma firsatina sahip oldular.\n\n[Leader.GetName] onlari guc kaynagina taktigimiz anda siteden ve veri bankalarindan yararli bilgiler toplamaya calisarak hemen ise koyuldular."
+ arcsite.2030.proceed:0 "Hangi gizemleri aciga cikaracagiz?"
+
+ arcsite.2040.name:0 "Atilim"
+ arcsite.2040.revelation.desc:0 "Onceki calismalardan elde ettigimiz bilgilerimizi veri bankalarindan elde ettigimiz bilgilerle karsilastirdik. Vardigimiz sonuc endise verici. Gorunuse gore binlerce yil once uzay yolculugu yapan bir uygarlik bu dunyaya ayak basti ve yerli orneklerin genetik manipulasyon tekniklerini kullanarak egitilmesini kolay buldu. Ilk basta, tam gelismis olmasa da zeki otokton populasyonunu kolelestirdiler ve uzerlerinde cesitli deneyler yaptilar. Bunlar arasinda insaat amaciyla onlari canli dokuya donusturmek de vardi. Veya itaatkar kolelere. Veya evcil hayvanlara ve besi hayvanlarina.\n\nBuldugumuz onceki ornekler muhtemelen bu turlerin su anda [from.planet.GetName] uzerinde gelisen akilli olmayan biyosfere gecmeden onceki kalintilariydi. Bir gun galaksiyi bizim gibi dolasabilecek bir tur icin korkunc bir son."
+ arcsite.2040.ignorance.desc:0 "Gorunuse gore binlerce yil once gelismis bir uygarlik, burada yasayan ornekleri ilginc bir calisma olarak bulmus. Biyosfer cesitliligi onlari buyulemisti. Tuhaf sonuclarla ve biraz endise verici deneylerle dolu eski veri bankalari hâlâ calisiyor. Turun temel genetik bilesimini ve bunlarin gecmiste ve gelecekte nasil gelismis olabilecegini icerirler.\n\nArastirmacilarin kendilerine ne oldu? Daha once buldugumuz magara sakinlerinin durumuna mi gectiler? Ya da belki tam tersidir ve bir noktada gezegeni terk ederek onlardan evrimlesmislerdir? Bu bizi meraklandiriyor: Evren baska hangi gizemleri barindiriyor?"
+ arcsite.2040.revelation:0 "Bu cok korkunc."
+ arcsite.2040.ignorance:0 "Evren harikalarla dolu."
+ arcsite.2040.phobe:0 "Bu, Xenos'a guvenilemeyecegini kanitliyor!"
+ arcsite.2040.phile:0 "Bu tur suclar bizim hukumetimiz altinda imkansizdir!"
+ arcsite.2040.evopred.ignorance: "Ne kadar fedakar bir girisim!"
+ arcsite.2040.evopred: "Galaksi zorlu bir yer."
+
+ engineered_species_revelation:0 "Aci Gercek" #modifier
+ engineered_species_revelation_desc:0 "Uzun zaman once olmus uzaylilar ve onlarin genetik manipulasyon testi denekleriyle ilgili bilgileri benimsemis olsak da, bu bize uzayin dostane bir yer olmadigini da kanitladi. Yirticidan ava donusmek kolaydir."
+ engineered_species_ignorance:0 "Gizemli Evren" #modifier
+ engineered_species_ignorance_desc:0 "Evreni kesfetmek harikalarla dolu bir girisimdir. Galaksinin en uzak koselerinde ve en tehlikeli kosullarda bile hayatin gelisebilmesi sasirtici. Farkli canlilarin uyum icinde bir arada yasama hikayelerinden etkilenen halkimiz, evrenin gizemleriyle yuzlesmeye hazir."
+ engineered_species_ownway:0 "Birlesik Dusunce"
+ engineered_species_ownway_desc:0 "Evren serttir ama biz yolumuza sadik kalmaliyiz ki bizden once gidenlerin hatalarini takip etmeyelim."
+
+ # Debris Belt
+ site_debris_belt:0 "Enkaz Kemeri"
+ site_debris_belt_desc:0 "[From.Planet.System.GetName] sistemi uzerinde yaptigimiz taramalar, asteroit kusaginin alisilmadik bir cesitlilikte oldugunu gosteriyor. Genellikle bu tur olusumlari olusturan standart kaya, buz ve uzay moloz karisimi yerine, bir dizi buyuk, yapay habitatin kalintilari gibi gorunuyor. Bunlar son birkac bin yilda inanilmaz bir siddetle yok edilmis olmali. Ortaya cikan enkaz alaninda anlatilmamis sirlar bulunabilir, ancak bu alan o kadar kapsamlidir ki, onu ortaya cikarmak oldukca zaman alabilir."
+ r_odryskan_crystal:0 "Odryskia Kristali"
+ r_odryskan_crystal_desc:0 "Hesaplanamaz zenginligin kristali. Tek bir parcanin bile degerinin olumlu zihinleri delilige suruklemeye yettigi soylenir."
+ r_odryskan_crystal_regular_effect:0 "Bilim adamlarimizdan biri §Y$leader_trait_maniacal$§! ozelligini kazanabilir."
+ NAME_The_Cabin:0 "Kabin"
+
+ arcsite.2500.name:0 "Kabin"
+ arcsite.2500.desc:0 "§Y[From.Planet.System.GetName]§! sistemindeki enkaz kusagini kesfeden ilk kisi biz degiliz: Tek bir toksoid uzaylinin kalintilarini ve onemli sayida veri kristalini iceren [Root.Owner.GetResearchers]'umuz ona "uzay kabini" adini verecek kadar kucuk bir arac bulundu. Curume hizina bakilirsa en iyi tahminimiz, bu uzaylinin omrunun yalnizca birkac yuzyil once tukendigidir."
+ arcsite.2505.name:0 "Uzun Bir Misafirlik"
+ arcsite.2505.desc:0 "Uzaylinin uzay kabininde bulunan veri kristalleri aslinda gorev kayitlaridir. [Root.Owner.GetResearchers]'imiz on ceviriyle birlikte bize bir ornek gonderdi. Iyimser bir ses tonuyla basliyorlar:\n\n"Bu bir omur boyu sans. Efsanevi Odryskanlarin kalintilari ulasilabilir durumda. Yeni evim fazla degil ama benim icin yeterince iyi ve yakinda kizimin tedavisini odemek icin eve yeterince kredi gonderebilecegim."\n\nAncak cok gecmeden kutukler eksimeye basladi:\n\n"Karisi ve kizi oldu. Benim icin yas tutacak kimse kalmadi. Karaborsada ancak yasam masraflarini karsilamaya yetecek kadar hurda satildi. Artik geri donmek icin cok gec."\n\nTum bunlar, uzaylinin gorunuste nafile bir zenginlik arayisi icinde enkaz kusagini tarayarak gecirdigini gosteriyor."
+ arcsite.2505.A:0 "Bunca yil icinde mutlaka bir seyler bulmuslardir!"
+ arcsite.2515.name:0 "Cilginliga Inis"
+ arcsite.2515.desc:0 "Dogru degil\nDogru degil\nDogru degil\nDogru degil\n§RLIES!§!\n...\n...\n...\nAma ya dogruysa?\n\nUzayli delilige dogru ilerledikce kayitlar giderek daha rahatsiz edici hale geliyor."
+ arcsite.2520.name:0 "Sonunda Baris"
+ arcsite.2520.desc:0 "[Root.Owner.GetResearchers] bizim uzaylinin veri kristallerini cevirmeyi bitirdi. Son kayit hakkinda, olumlerinden kisa bir sure once, kayit cihazinin ender gorulen bir berraklik anini deneyimledigi bir yorum sunuyorlar:\n\n"Nihayet aradigimi buldum. Bu kadar uzun sure aramaya devam ettigim icin cogu kisi beni deli olarak dusunecektir. Muhtemelen hakli olduklarini dusunuyorum. Ben yaslandim, simdi - oluyorum, hatta akrabalarim tozdan bu yana coktan toz oldu. Eseri satmanin bir anlami yok, ama belki simdi huzuru bulabilirim."\n\nKutukler Uzaylinin hazineyi nereye sakladigini tespit etmeye devam edin. Onlari takip ederek, degeri olculemez derecede sasirtici derecede buyuk bir degerli tasin izini surduk."
+ arcsite.2520.A:0 "Kiymetlimiz..."
+
+ #Krazura Arcsite
+ site_krazura_dig: "Antik Baskent Sitesi"
+ site_krazura_desc: "[From.Planet.GetName]'da antik bir kentin kalintilarini kesfettik. Buyuklugu ve olcegi goz onune alindiginda, burasi muhtemelen buyuk bir uzay yolculugu uygarliginin baskenti veya merkezi idari merkeziydi.\n\nKokenini tam olarak belirlemek icin tam bir kazi yapilmasi gerekecek."
+
+ arcsite.3025.name: "Kirik Yuva"
+ arcsite.3025.desc: "Baskentin manzarasi buyuk kutsal alanlar ve yikik tapinaklarla doludur. Daha derin bir arastirma, bu uygarligin yarim milyon yildan fazla bir sure once yok edildigini ortaya cikardi.\n\nOldukca iyi korunmus birkac duvar resminin kesfine dayanarak, bu sakinlerin biyoloji acisindan kusa benzedigi ortaya cikti. Dillerinin kabaca cevirisi, kendilerine Krazura adini verdiklerini gosteriyor."
+ arcsite.3025.a: "Kazmaya devam edin."
+ arcsite.3030.name: "Yarik Kalintilari"
+ arcsite.3030.intro: "Daha fazla kazi yapilmasi sasirtici bir kesifle sonuclandi: Gezegenin daha kucuk daglarindan birine ev sahipligi yapabilecek kadar buyuk bir oda. Insaatinin muthis olcegine ragmen, bu 'Buyuk Salon' yalnizca tek bir giris ve cikis yolu ile gorunurde hicbir islev gormuyor.\n\nKabaca kuresel olan odanin duvarlari boyutsal carpikligin guclu kanitlarini gosteriyor; Odanin bir solucan deligi veya baska bir altuzay portali etrafinda insa edildigi sonucuna varmak mantiklidir."
+ arcsite.3030.a.desc: "$arcsite.3030.intro$\n\nDahasi, Salonun hemen disina kazinmis bir duvar resmi inanilmaz bir kesif sagladi: bu gezegen, unlu Amiral Skrand Keskingaga'nin atalarinin evi olan Skravird'den baskasi degil!"
+ arcsite.3030.b.desc: "$arcsite.3030.intro$\n\n Salonun hemen disina kazinmis bir duvar resmi, bu gezegenin bir zamanlar Skravird olarak adlandirildigini gosteriyor."
+ arcsite.3030.tt: "Gezegenin adini §YSkravird§! olarak degistirir."
+ arcsite.3031.name: "Ev Gibi Yuva Yok"
+ arcsite.3031.desc: "Skravird'i buldunuz. Evimin sonsuza dek kayboldugunu saniyordum.\n\nPencelerimi yere koyma sansina sahip olmak, ilik guney ruzgarinin tuylerimin arasindan estigini hissetmek... Benim ve halkim icin yaptiklarin olculemez.\n\nBedenen ve zihnen yenilendim. Minnettarligimi tasiyorsun."
+ arcsite.3031.a: "Size iyi sanslar Amiral."
+ arcsite.3035.name: "Acik Gozler"
+ arcsite.3035.desc: "Krazura'nin bizim boyutumuza ozgu olmadigini tespit ettik. Bir cesit portaldan gecerek kendilerini garip ve uzayli bir galakside suruklenmis halde buldular. Cok daha sonra Buyuk Salon onlarin varis yerinin etrafina insa edildi.\n\nKalan birkac kayit kendilerini buyuk ve mistik guce sahip hakemler olarak gorduklerini gosteriyor. 'Yakura' olarak bilinen yuce liderlerinin, her nesilde yeni bir bedene reenkarne olan tek bir birey olduguna inaniliyordu.\n\nBuyuk Salon'un altinda, bu turden birkac hukumdarin kalintilarini ortaya cikardik. Ilginctir ki, en eskileri daha sonra gelenlerden farkli bir genetik yapiya sahipti. Gorunuse gore bu evrene yapilan yolculuk Krazura'nin DNA'sini etkilemis ve 'cift' bir cift gozun ortaya cikmasiyla sonuclanmistir."
+ arcsite.3035.b.evopred: "Boyutlararasi DNA mi dedin?"
+ arcsite.3040.name: "Tehdit"
+ arcsite.3040.desc: "Krazura evrenimizde multeci olarak basladi. Bununla birlikte, Buyuk Salon yakininda kesfedilen kayitlar, onlarin hizla guclu bir yildizlararasi imparatorluk haline geldiklerini gosteriyor. Bircok nesil boyunca Altin Cag'in tadini cikardilar. Halklari zenginlesti ve Yakura'nin yetenegi ve ustunlugu tartisilmaz hale geldi. Sonra Tehdit ortaya cikti.\n\nDaha once karsilastiklarindan farkli bir dusman olan bu isimsiz dusman, onlari yok etmeye takintili gorunuyordu. Krazura'nin en buyuk bilgeleri, yenilmez tehdidin karsisinda gucsuz kaldilar; kudretli buyuleri ise yaramaz hale geldi."
+ arcsite.3045.name: "Son Goc"
+ arcsite.3045.a.desc: "Krazura'nin kaderi hakkinda ipuclari sunan bir onbellek kaydini ortaya cikardik.\n\nDonanmalarinin amiral gemisini komuta eden, halkinin buyuk bir kahramani olan efsanevi bir Amiraldi. Uzayli Tehdidi nihai bir zafere ulasmadan once, o ve ekibi son ve cesur bir goreve gonderildi. Dusmani kusatmak amaciyla denenmemis bir Gecit'e girdiler. Gemi ve murettebatindan bir daha haber alinamadi.\n\nNe oldugu bir sir olarak kaldi. Bu geminin hâlâ orada olmasi mumkun mu?"
+ arcsite.3045.b.desc: "Krazura'nin kaderi hakkinda ipuclari sunan bir onbellek kaydini ortaya cikardik.\n\nDusmani kusatmak icin cesur bir girisimde bulunan Yakura, amiral gemisine denenmemis bir Gecit'e girmesini emretti. Komuta efsanevi Amiral Skrand Sharpbeak'teydi.\n\nO ve murettebati dikkate deger bir mirasin mirascilaridir. Skrand unvani kabul etmek istese de istemese de halki artik ona Yakura olarak bakiyor."
+ arcsite.3045.a: "Kanatlari ucsun."
+
+ #Krazura Random Events
+
+ arcsite.3055.name: "Ugursuz Kus"
+ arcsite.3055.desc: "Genel ilerleme durmus olsa bile, [owner.GetResearchers]'miz daha once kesfedilmemis bir odanin girisini ortaya cikardi. Icinde guzel oldugu kadar heybetli de devasa bir heykel vardi.\n\nKus bicimindeki uzun, guclu boynu, bir sekilde yerinde durmayi basaran metalik baglantilardan yapilmistir. Soylu bir kafatasindan keskin tuyler fiskiriyor ve gozleri gucun altin habercileridir. Odanin icinden gecerken, bizim [owner.GetResearchers] izleniyormus gibi rahatsiz edici bir hisse kapildi.\n\nSuphelinin arkasinda bir kapi veya muhur sakli oldugunu kesfettiler, ancak bu ugursuz kusun korudugu sey her ne ise, coktan islevini yitirmis."
+ arcsite.3060.name: "Tuy Curuklugu"
+ arcsite.3060.desc: "Su ana kadar kesfettiklerimize gore, bu uygarlik trajediye yabanci degildi.\n\nBir tur mezar veya turbede saklanan antik kayitlar, turun kus fizyonomisini ozellikle korkunc sekillerde etkileyen buyuk bir vebanin ortaya cikisini detaylandiriyor.\n\nIlk olarak tuylerde ortaya cikan virus, tuylerin kokten curumesine neden oldu. Birkac gun icinde bu etkiler kana yayildi. Kesin olarak bilemeyiz, ancak ilk tahminler olum oraninin %30'un uzerinde oldugunu gosteriyor.\n\nSehrin merkezi meydanlarindan birine dokunakli bir anit dikildi. Bir kemik yigininin uzerinde tek bir iskelet kus umutsuzca gokyuzune bakiyor; dusen tuyleri bir cift kirilgan pencenin etrafina sacilmis."
+ arcsite.3060.a: "Dusunmesi bile korkunc."
+ arcsite.3060.b: "Korkunc."
+
+################
+# RANDOM EVENTS
+################
+
+ arcsite.9000.name:0 "Yalniz Nobet"
+ arcsite.9000.desc:0 "Bas arkeolog [leader.GetName] son zamanlarda giderek daha fazla icine kapaniyor. [leader.GetHeSheCap] gorunuyor[leader.GetSXX] arastirma hedeflerimize daha az yatirim yaptik, bunun yerine su ana kadar ortaya cikardigimiz cesitli gunluklere ve kayitlara takintili olmayi tercih ettik. [leader.GetHeSheCap] sik sik mirildaniyor[leader.GetSXX] "bu insanlar ne kadar yalniz olmali" diye.\n\nBu kazi alaninin kasvetli olmasinin olumsuz etki yaratmasi muhtemel. Ekip capinda danismanlik ayarlayabiliriz veya [leader.GetName]'nin [leader.GetHisHer] calismasinda cozum bulacagina guvenebiliriz." #Uses he/she/they loc., i.e. 'She appears' vs. 'They appear'
+ arcsite.9000.a:0 "Duzenlemeler yapin. Ekibimizin sagligi cok onemli."
+ arcsite.9000.b:0 "[leader.GetHimHer]'yi oldugu gibi birakin. Belki [leader.GetHeShe] [leader.GetIsAre] bir seyin uzerine."
+ arcsite.9001.desc:0 "Bas arkeolog [absconded_archaeologist.GetName], antropolojik verilerimizin buyuk bir kismini [absconded_archaeologist.GetHimHer] ile alarak kacti. Ekip bir kara aracinin kayboldugunu bildirdi, ancak tum cevre korumalarimiz uste kaldi.\n\nTundra boyunca bir yerde baska bir denizalti habitatina kacmis olmasi mumkun, ama gercekci olmak gerekirse... En kotusunu varsaymaliyiz."
+ arcsite.9001.a:0 "Cok pismanim."
+ arcsite.9002.desc:0 "Arkeolog [leader.GetName]'a agir bir ceza kesildi. Su anda oldukca bitkin gorunmelerine ragmen, [leader.GetHeShe] ekibe yeniden katildi ve ikna edici bir hipotez sundu. Gorunuse gore kisisel belgeler kulliyatindaki birkac ince ayrintiyi gozden kacirmisiz. Bu ipuclari bir araya geldiginde tam da umdugumuz turden bir atilim sagliyor."
+ arcsite.9002.a:0 "Ama bu maliyete deger miydi?"
+
+ arcsite.9005.name:0 "Buzkiran"
+ arcsite.9005.desc:0 "[fromfrom.planet.GetName] uzerindeki kazi ekibi, [owner.capital_scope.GetName] uzerindeki [owner.GetResearchers] ile yakin isbirligi icinde calisiyor ve zorlu tundrada calismak icin yeni cozumler deniyor. Yer ekibi, tasarimi agirlikli olarak dunyalastirma tekniklerine dayanan bir prototip ekskavator konuslandirdi.\n\nIlk denemeler, bu makinenin buradaki calismalarimizi onemli olcude hizlandiracagini gosteriyor. Ancak §Hbirkac risk§! tespit ettiler. Bunlari hafifletmeye calismak istiyorsak ek fonlara ihtiyac duyulacaktir."
+ arcsite.9005.a:0 "Riskler ve potansiyel maliyet cok buyuk."
+ arcsite.9005.tt.carefree:0 "§G4 ipucu§!'yi §H$site_ice_trauma$§!\n§H[leader.GetName]§!'ye eklemek, kazanclar:\n$t$§Y$leader_trait_carefree$§! ozellik\n$t$Deneyim: +§G150§!" #directly follows loc string 'RANDOM_EFFECT'
+ arcsite.9005.tt.paranoid:0 "§R-2 ipucu§!'yi §H$site_ice_trauma$§!\n§H[leader.GetName]§!'ye eklemek, kazanclar:\n$t$§Y$leader_trait_paranoid$§! ozellik\n$t$Deneyim: +§G50§!" #directly follows loc string 'RANDOM_EFFECT'

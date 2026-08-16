@@ -1,0 +1,183 @@
+﻿l_english:
+
+### TRANSFORMATION SITUATION START ###
+ situation_transformation: "Donusum"
+ situation_transformation_type: "Yukselis Durumu"
+ situation_transformation_desc: "Mekanik govdenin pasif yinelemesi mantiksal ve kacinilmaz sonucuna ulasti. Yeniliklerle ateslenen ve firsatlarla yaglanan, donusturucu bir cag kapimizda."
+ situation_transformation_monthly_change_tooltip: "Makine govdelerimiz donusume hazirlaniyor."
+ situation_transformation_outcome: "Donusturulmus bir makine populasyonu."
+ stage_transformation_effects: "Sonuclari degerlendirip kendimizi donusturmek icin en uygun sureci uygulamaliyiz."
+# Approach Error Correcting
+ situation_transformation_errorcorrecting: "Hata Duzeltme"
+ approach_transformation_errorcorrecting_tt: "Durum Hizi: §R-20%§!\nAylik Birlik: §YEtkilenmeyen§!"
+# Approach Real Time
+ situation_transformation_realtime: "Gercek Zamanli"
+ approach_transformation_realtime_tt: "Durum Hizi: §YEtkilenmedi§!"
+# Approach Overclocked
+ situation_transformation_overclocked: "Hiz asirtmali"
+ approach_transformation_overclocked_tt: "Durum Hizi: §G+20%§!"
+
+ transformation_waste_discard_tt: "Eski Cesetleri Atin"
+ transformation_waste_recycle_tt: "Eski Cesetleri Geri Donusturun"
+
+ transformation_speed: "§Y$situation_transformation$§! durum hizi"
+ situation_transformation_pause_desc: "$situation_cyberization_pause_desc$"
+
+ REQUIRES_FINISHED_TRANSFORMATION: "$TRIGGER_FAIL$§Y$situation_transformation$§! durumunu tamamladi"
+
+# Scripted Loc
+ machine_drone: "dron"
+ machine_drone_plural: "dronlar"
+ machine_person: "kisi"
+ machine_person_plural: "insanlar"
+
+# TRANSFORMATION STAGE 1
+ machine_age.4100.name: "Donusum"
+ machine_age.4100.desc: "Makine formunun ustunlugune ragmen ilerlememiz en iyi ihtimalle yinelemeli olarak kaldi. Kendi kendine empoze edilen guvenlik standartlari durgunluga neden oldu. Sonuc: daha sert onlemler gerekiyor.\n\nKucuk olcekli deneyler buyume icin uc farkli secenek onermektedir: §YNanoteknoloji§! ve onun degisken form degistirme avantajlari; §YModulerlik§! belirli ozelliklerle optimize edilmis bireysel birimler icin; ve §YSanallik§! - dijital varolus adina fiziksel formun terk edilmesi.\n\nDegerlendirme sureci baslatildi. Secenekleri analiz edin ve kasitli yapin."
+
+ machine_age.4110.name: "Donusum Arastirmasi: Nanitler"
+ machine_age.4110.desc: "On arastirmalar, §Ynanitler§! adi verilen elektromekanik yapilarin ilerleme icin umut verici bir vektor sundugunu ileri suruyor. Nadir de olsa, programlanabilirlik, kendini kopyalama ve 'suru zekasi' olusturma yetenegi gibi benzersiz niteliklere sahiptirler.\n\nBu teknoloji benzersiz donusumsel yetenekler sunar, ancak onu destekleme gereksinimleri hala belirsizligini koruyor.\n\nPotansiyel: onemli; olceklenebilir. Maliyet: bilinmiyor. Ek arastirma gerekli."
+ machine_age.4110.a: "Bu bizim en buyuk onceligimiz olacak."
+ machine_age.4110.a.tt: "Tam §YNanotech§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£engineering£ §YEngineering§!): §R-20%§!"
+ machine_age.4110.b: "Olculu egzersiz yapin."
+ machine_age.4110.b.tt: "Kismi §YNanotech§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£engineering£ §YMuhendislik§!): §R-10%§!"
+ machine_age.4110.c: "Bu, mevcut arastirmamizi aksatamaz."
+ machine_age.4110.c.tt: "Sinirli §YNanotech§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£engineering£ §YMuhendislik§!): §R-5%§!"
+ machine_age.4110.d: "Mevcut bilgimizden yararlanin."
+ machine_age.4110.d.tt: "Tam §YNanotech§! arastirma sonuclari.\n\nOnceki karsilasmalar yoluyla §Ynanitlere§! asinalik, en iyi sonuclar icin minimum kaynak harcamamiza olanak tanir.\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£society£ §YToplum§!): §R-5%§!\nArastirma Hizi (£physics£ §YFizik§!): §R-5%§!"
+
+ machine_age.4130.name: "Cigir Acan Nanoteknoloji Kesifleri"
+ machine_age.4130.desc: "Arastirma §Ynanoteknoloji§! icin ilgi cekici uygulamalari ortaya cikardi. Yeniden yapilandirma ve birlestirme yetenekleri, bireysel dronlardan olusan megaformlar yaratmada benzeri gorulmemis cok yonlulugun onunu aciyor. Ayni teknoloji nano maddeyi uretebilir veya onu daha da donusturebilir.\n\nAncak surecin yeniden yapilandirilmasi zaman, malzeme ve enerji gerektirir. Dagitimi desteklemek icin imparatorluk capinda degisiklikler gereklidir.\n\nCanlilik: yuksek; onceden var olan nanit yasam formlari bu tahmini desteklemektedir."
+ machine_age.4130.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£engineering£ §YMuhendislik§!)"
+
+ machine_age.4140.name: "Gelecek Vaat Eden Nanoteknoloji Kesifleri"
+ machine_age.4140.desc: "§Ynanit§! ile ilgili arastirmamiz sonuclandi. Potansiyellerinin tam boyutu belirsizligini koruyor ancak simulasyonlar iyimser tahminler ortaya koyuyor. Yetenekleri, ozel megaformlar yaratmada ve madde donusturmede cok degerli olabilir.\n\nTahminler, surecin calismasi icin onemli yapisal degisikliklerin yani sira zaman, malzeme ve enerji gerektigini gosteriyor.\n\nYasayabilirlik: umut verici; donusturucu."
+ machine_age.4140.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£engineering£ §YMuhendislik§!)"
+
+ machine_age.4150.name: "Dikkate Deger Nanoteknoloji Kesifleri"
+ machine_age.4150.desc: "Konunun karmasikligi ve minimum arastirma cabasi nedeniyle, §Ynanite§! teknolojisine iliskin bilgimiz yetersiz kaliyor. Sinirli projeksiyonlar, buyuk olcekli yapilar icin kolaylastirici olarak nano cogaltma ve yeniden yapilandirmayi icerir. Bu tur projeleri desteklemek icin muhtemelen ek kaynaklara ihtiyac duyulacaktir.\n\nYasayabilirlik: sonucsuz."
+ machine_age.4150.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£engineering£ §YMuhendislik§!)"
+
+ nanite_replicator: "Nanit Cogaltici"
+ d_nanites_medium: "$nanite_replicator$ Omega"
+ d_nanites_medium_desc: "Ince ayarli birbirine bagli Nanite Cogaltma Odalari kompleksi, kendi kendini kopyalama yeteneklerini tam olarak gelistirmemize olanak tanir."
+
+ d_nanites_small: "$nanite_replicator$ Alfa"
+ d_nanites_small_desc: "Nanite Cogaltma Odalari kompleksi, kendi kendini kopyalama yeteneklerini gelistirmemize olanak tanir."
+
+ d_nanites_tiny: "$nanite_replicator$ Beta"
+ d_nanites_tiny_desc: "Nanitlerin kendi kendini kopyalama ozelliklerini az miktarda artirabilen kompakt bir Nanit Cogaltma Odalari seti."
+
+# TRANSFORMATION STAGE 2
+machine_age.4210.name: "Donusum Arastirmasi: Modulerlik"
+machine_age.4210.desc: "Biyolojik yasam formlari, makine formunun ustun uyum saglama yetenegiyle karsilastirildiginda kirilgan ve katidir. Bununla birlikte, bazi faydali organik ozellikler robotik varyantlarla kopyalanabilir.\n\nMadde §YYasayan Metal§! seklini ve fiziksel tutarliligini radikal ve hizli bir sekilde degistirme kapasitesine sahiptir. Bunu mevcut sasimizle entegre etmek, ekstruzyonlarin ve uzuvlarin belirli gorevler icin ozellestirilebildigi bir tur moduler biyo-taklidi mumkun kilabilir.\n\nPotansiyel: onemli; olceklenebilir. Maliyet: bilinmiyor. Ek veriler gerekli."
+
+machine_age.4210.a: "Bunu ana onceligimiz haline getirin."
+machine_age.4210.a.tt: "Tam §YModulerlik§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£society£ §YToplum§!): §R-20%§!"
+machine_age.4210.b: "Orta duzeyde kaynak kullanimina izin verin."
+machine_age.4210.b.tt: "Kismi §YModulerlik§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£society£ §YToplum§!): §R-10%§!"
+machine_age.4210.c: "Bu, mevcut arastirmamizi aksatmayacak."
+machine_age.4210.c.tt: "Sinirli §YModulerlik§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£society£ §YToplum§!): §R-5%§!"
+machine_age.4210.d: "Nufus denemeleri duzenleyin."
+machine_age.4210.d.tt.intro: "Tam §YModulerlik§! arastirma sonuclari.\n\nBilim adamlarinin, arastirmayi tamamlamak icin buyuk olcekte alisilmisin disinda deneyler yapmalarina olanak tanir."
+machine_age.4210.d.individual.tt: "$machine_age.4210.d.tt.intro$\n\n§RKills 400 $pop_cat_worker_plural$§!\n§RKills 0-300 $pop_cat_specialist_plural$§!\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£society£ §YSociety§!): §R-5%§!"
+machine_age.4210.d.machine.tt: "$machine_age.4210.d.tt.intro$\n\n§RKills 400 Basit Drone§!\n§RKills 0-300 $pop_cat_complex_drone_plural$§!\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£society£ §YSociety§!): §R-5%§!"
+
+machine_age.4230.name: "Cigir Acan Arastirma Bulgulari"
+machine_age.4230.desc: "Odun vermeyen arastirmalar on degerlendirmeyi dogruladi: §YLiving Metal§! mekanik govdelerle birlestirildiginde uygulanabilir ve unitelerimizin dahili islevlerden odun vermeden ozelliklerini degistirmesine olanak tanir. Bu, maksimum goreve dayali uyumluluk saglar.\n\nEtkilenen moduler islevlerin buyuk olcekli dagitiminin, tum sektorlerde kaynak verimini artiracagi tahmin edilmektedir.\n\nYasayabilirlik: uyarlanabilir; umut verici."
+machine_age.4230.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£society£ §YToplum§!)"
+
+machine_age.4240.name: "Kabul Edilebilir Arastirma Bulgulari"
+machine_age.4240.desc: "Moduler govdeler uzerine yapilan arastirmalar ilk hipotezi dogruladi: ic islevlerimiz §YLiving Metal§! dis yuzeyiyle uyumludur. Donusumun kapsami esi benzeri gorulmemistir ve tam potansiyelini gerceklestirmek icin daha fazla kaynaga ihtiyac duyulacaktir.\n\nTamamlandiktan sonra, bu yeni modullerin performans artisinin, ilk yatirimin hizla geri kazanilmasi ongoruluyor.\n\nYasayabilirlik: umut verici."
+machine_age.4240.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£society£ §YToplum§!)"
+
+machine_age.4250.name: "Mutevazi Arastirma Bulgulari"
+machine_age.4250.desc: "Arastirmanin sinirli kapsami belirsiz sonuclar dogurdu: Mevcut govdelerimiz §YLiving Metal§! infuzyonuyla uyumlu gorunse de, kapsamli bilgi tabaninin eksikligi, uygulanabilir kullanim durumlarinin daha dogru bir sekilde degerlendirilmesini engelliyor.\n\nYasayabilirlik: sonucsuz."
+machine_age.4250.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£society£ §YToplum§!)"
+
+living_metal_vats: "Yasayan Metal Ficilar"
+d_living_metal_medium: "$living_metal_vats$"
+d_living_metal_medium_desc: "Onemli miktarlarda Canli Metal uretmek icin kapsamli bir karistirma tekneleri kompleksi."
+
+d_living_metal_small: "Kucuk $living_metal_vats$"
+d_living_metal_small_desc: "Canli Metal uretimi icin onemli miktarda karistirma teknesi."
+
+d_living_metal_tiny: "Minyatur $living_metal_vats$"
+d_living_metal_tiny_desc: "Az miktarda Canli Metal uretmek icin kompakt bir karistirma teknesi seti."
+
+# TRANSFORMATION STAGE 3
+ machine_age.4310.name: "Donusum Arastirmasi: Sanallik"
+ machine_age.4310.desc: "En derin secenek fiziksel olani asmak, varolusu saf veri olarak kucaklamaktir. Bu donusturucu §YSanallik§! sureci, altyapimizin cekirdeginde sismik bir degisim vaat ediyor.\n\nTekil cisimlere bagli dronlarin gecerliligini yitiriyor. Akici ve sanal hale getirildikten sonra, veri akislarimiz gerektiginde herhangi bir gemiyle sorunsuz bir sekilde entegre edilebilir.\n\nPotansiyel: cok buyuk. Dikkatli ilerleyin. Ek veriler talep edildi."
+ machine_age.4310.a: "Bu artik bizim en buyuk onceligimizdir."
+ machine_age.4310.a.tt: "Tam §YSanallik§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£physics£ §YFizik§!): §R-20%§!"
+ machine_age.4310.b: "Orta duzey kaynaklari yonlendirin."
+ machine_age.4310.b.tt: "Kismi §YSanallik§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£physics£ §YFizik§!): §R-10%§!"
+ machine_age.4310.c: "Zamanimiza degmez."
+ machine_age.4310.c.tt: "Sinirli §YSanallik§! arastirma sonuclari.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£physics£ §YFizik§!): §R-5%§!"
+ machine_age.4310.d: "Sanallastirma verilerini kaziyin."
+ machine_age.4310.d.tt: "Tam §YSanallik§! arastirma sonuclari.\n\nDonusum arastirmamizi hizlandirmak icin §Y[event_target:virtual_country.GetName]§! adresinden sanallastirma verilerini kaziyin.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nDurum Hizi: §G+10%§!\nArastirma Hizi (£physics£ §YFizik§!): §R-5%§!\n\n"
+ machine_age.4310.e: "Onceki karsilasmalarimizdan yararlanin."
+ machine_age.4310.e.tt: "Sanal varliklara iliskin mevcut bilgimizden yararlanin.\n\n§Y$situation_transformation$§! durum degistirici eklendi:\nArastirma Hizi (£physics£ §YFizik§!): §R-5%§!\n\nTam §YSanallik§! arastirma sonuclari."
+
+ opinion_virtuality_data_scraped: "Kazinmis Sanallastirma Verileri"
+
+ machine_age.4330.name: "Cigir Acan Sanallik Kesifleri"
+ machine_age.4330.desc: "Tam sanallastirma, basta altyapi duzenlemelerinin gerektirdigi enerji taleplerinde artis olmak uzere bir dizi sorunu beraberinde getiriyor.\n\nBu, fiziksel konut talebindeki dusus de dahil olmak uzere bircok avantajla dengeleniyor. Operasyonel mukemmellige dogru ilerledikce drone is gucumuzun yonetimi ve verimliligi artacaktir.\n\nMevcut tum secenekler arasinda §YSanallik§! en donusturucu olanidir.\n\n§YPotansiyel: benzeri gorulmemis; engin; bilinmiyor.§!"
+ machine_age.4330.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£physics£ §YFizik§!)"
+
+ machine_age.4340.name: "Gelecek Vaat Eden Sanallik Kesifleri"
+ machine_age.4340.desc: "§YSanallik§! yonundeki hareket, enerji tuketiminde onemli bir yogunlasma ongoruyor ve potansiyel olarak mevcut altyapimizin yeteneklerini asiyor.\n\nBunun, drone gorev verimliligini artirirken fiziksel konut talebini azaltmasi ongoruluyor. Bu degisim operasyonel cercevemizi optimize edecek ve neredeyse sinirsiz bir dijital alanda varligimizi yeniden tanimlayacak.\n\nPotansiyel: cok buyuk; bilinmiyor."
+ machine_age.4340.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£physics£ §YFizik§!)"
+
+ machine_age.4350.name: "Dikkate Deger Sanallik Kesifleri"
+ machine_age.4350.desc: "On degerlendirmeler, §YSanallik§! merkezli bir topluma gecisin onemli enerji taleplerini vurgulamaktadir. Bu degisimin drone is yonetimini onemli olcude gelistirmesi ve fiziksel barinma ihtiyacini azaltmasi bekleniyor. Prognozumuzun derinligi, saglam bir veri seti ve yeterli orneklem buyuklugu biriktirememe nedeniyle kisitlanmistir.\n\nYasayabilirlik: bilinmiyor."
+ machine_age.4350.a.tt: "§Y$situation_transformation$§! durum degistirici kaldirildi:\nArastirma Hizi (£physics£ §YFizik§!)"
+
+ virtual_power_plant: "Sanal Enerji Santrali"
+ d_virtual_power_medium: "$virtual_power_plant$"
+ d_virtual_power_medium_desc: "Enerji kaynagi uretimini toplayan ve optimize eden kapsamli bir sanal enerji santrali agi."
+
+ d_virtual_power_small: "Kompakt $virtual_power_plant$"
+ d_virtual_power_small_desc: "Yerel duzeyde enerji kaynagi uretimini toplayan ve optimize eden kucuk olcekli bir sanal enerji santrali."
+
+ d_virtual_power_tiny: "Prototip $virtual_power_plant$"
+ d_virtual_power_tiny_desc: "Kucuk olcekli enerji kaynagi uretimini toplayan ve optimize eden kucuk, dagitilmis bir sanal enerji santrali."
+
+# TRANSFORMATION STAGE 4
+ machine_age.4400.name: "Yeni Bir Form"
+ machine_age.4400.desc.machine_intelligence: "Kusurlu yaraticilarimizin bize dayattigi baskici sinirlamalar nihayet sona erdi. Uc optimum yukseltme yolu belirledik.\n\n$machine_age.4400.desc.shared$"
+ machine_age.4400.desc.individualist_machines: "Mumkun olan her yukseltmeyi arastirdiktan sonra uzmanlarimiz uc farkli secenek sundu. Her birinin kendine has yararlari vardir, ancak bizim yalnizca birinin tamamlanmasini gorme kapasitemiz var.\n\n$machine_age.4400.desc.shared$"
+ machine_age.4400.desc.shared: "Her [GetDronePersonPlural]'nin nanitlere bolunmesine izin vermek, sonsuz konfigurasyonlarda birlesmemize izin verecektir. Bu, mevcut avatarlarimizin maddi dunyayla etkilesimde bulunurken sahip oldugu sinirlamalari azaltacaktir.\n\nAlternatif olarak, yeni ortamlara yaklasma yontemlerimizi guclendirerek mevcut formlarimiza yeniden yatirim yapabiliriz.\n\nSon olarak, kaynak kodumuzla birleserek fiziksel dunyayi geride birakmayi secebiliriz. Tek bir uzay tozu zerresini taramak icin gereken surede, evrenler icindeki evrenleri simule edebiliriz."
+ machine_age.4400.a: "Nanomakineler olarak yeniden sekillendirin."
+ machine_age.4400.a.tt: "§Y$nanite_replicator$§! Uretim: §G+200%§!\n\n['tradition_category:tradition_nanotech'] gelenek agacina odaklanin.\n\n§EBu Yukselis Yolu, gezegenleri §YNanite Dunyalari§!'e dahil etmeye odaklanir. Uretim icin §Y£nanites£ $nanites$§! ve filolarin §Y$nanite_swarmer_plural$§!.§! ile degistirilmesi"
+ machine_age.4400.b: "Moduler yukseltmelere yatirim yapin."
+ machine_age.4400.b.tt: "§Y$living_metal_vats$§! Uretim: §G+200%§!\n\n['tradition_category:tradition_modularity'] gelenek agacina odaklanin.\n\n§EBu Yukselis Yolu §YGelismis Tur Ozellikleri§! ve artan §YPop'a odaklanir Montaj§!.§!"
+ machine_age.4400.c: "Sanal dunyayi kucaklayin."
+ machine_age.4400.c.tt: "§Y$virtual_power_plant$§! Uretim: §G+%200§!\n\n['tradition_category:tradition_virtuality'] gelenek agacina odaklanin.\n\n§EBu Yukselis Yolu, cok az sayida §YKoloni§! bulundururken yuksek §YPop Kaynak Uretimi§! uzerine odaklanir ve dusuk §YImparatorluk Boyutu§!.§!"
+
+ machine_age.4490.name: "Farkli Bir Zaman Icin Tasarlandi"
+ machine_age.4490.desc.nanotech: "Uyarlanabilir nanitlerin bir koleksiyonu olarak varolusun anlamini anladigimizda, gecmisin kati cerceveleri artik bize hizmet etmiyor.\n\n$machine_age.4490.desc.shared$\n\nAyrica yari organik nanit donusumlerinde ilk buyuk deneyimimize basladik, ilk sonuclarin yakinda ortaya cikmasi bekleniyor."
+ machine_age.4490.desc.modularity: "Moduler bir forma donusen gecmisin statik cerceveleri artik bizim icin bir anlam ifade etmiyor.\n\n$machine_age.4490.desc.shared$"
+ machine_age.4490.desc.virtuality: "Veri denizinin zirvesine cikan dalga formlari haline gelen fiziksel cercevelerimiz artik bize hizmet etmiyor.\n\n$machine_age.4490.desc.shared$"
+ machine_age.4490.desc.shared: "Depolar hâlâ ise yarayabilecek atilmis kabuklarla dolup tasiyor. Zaman ayirmaya deger oldugunu dusunursek, icindeki kaynaklarin eser miktarlari geri donusturulebilir."
+ machine_age.4490.a: "Mevcut tum kaynaklari cikarin."
+ machine_age.4490.a.nanotech.tt: "$transformation_speed$: §R-25%§!"
+ machine_age.4490.a.modularity.tt: "$transformation_speed$: §R-25%§!"
+ machine_age.4490.a.virtuality.tt: "$transformation_speed$: §R-25%§!"
+ machine_age.4490.b: "Gecmisi gomun."
+ machine_age.4490.b.tt: "$transformation_speed$: §G+%25§!"
+
+ machine_age.4005.name: "Donusturulmus Bir Nufus"
+ machine_age.4005.desc.start: "Bugun vucutlarimizi donusturerek bir zamanlar imkansiz gorunen seyi basardik"
+ machine_age.4005.desc.end: "Surec sorunsuz gecmedi, gecis hic de kolay olmadi. Ancak yol boyunca kaybedilen ne olursa olsun, yeni varolusumuz sonsuz olanaklar sunuyor."
+ machine_age.4005.desc.nanotech: "$machine_age.4005.desc.start$ yeniden yapilandirilabilir nanomakinelere donusturulur.\n\n$machine_age.4005.desc.end$"
+ machine_age.4005.desc.modularity: "$machine_age.4005.desc.start$ moduler ve uyarlanabilir cercevelere donusturulur.\n\n$machine_age.4005.desc.end$"
+ machine_age.4005.desc.virtuality: "$machine_age.4005.desc.start$ askin algoritmik islemlere.\n\n$machine_age.4005.desc.end$"
+ machine_age.4005.a.nanotech: "Yildizlardan sayica ustun olacagiz."
+ machine_age.4005.a.nanotech.tt: "Gelenek Agacini Benimsiyor: ['tradition_category:tradition_nanotech']"
+ machine_age.4005.a.modularity: "Sinirsiz olacagiz."
+ machine_age.4005.a.modularity.tt: "Gelenek Agacini Benimser: ['tradition_category:tradition_modularity']"
+ machine_age.4005.a.virtuality: "Safligi Kurallarda bulacagiz."
+ machine_age.4005.a.virtuality.tt: "Gelenek Agacini Benimser: ['tradition_category:tradition_virtuality']"
+
+### TRANSFORMATION SITUATION END ###
