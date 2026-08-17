@@ -107,7 +107,7 @@
  pm_shroud_forged_individualism: "Bireycilik"
  pm_shroud_forged_individualism_desc: "Shroud-Forged'lar arasinda bireysel ozerkligi, inanclari ve degerleri vurgulayan kavramsal bir model ortaya cikti."
 
- shroud_forged_zro_market: "Sifir Market"
+ shroud_forged_zro_market: "Zro Pazari"
  shroud_forged_zro_market_desc: "Imparatorlukta, Shroud-Forged birimlerinin kendi aralarinda takas yapmak icin kolektiften Zro'yu caldigi bir yeralti pazari ortaya cikti."
 
  shroud_forged_physician_modifier: "Sifir Doktor"
@@ -233,8 +233,8 @@
 
  mod_shroud_forged_consumer_goods_upkeep: "$citizenship_shroud_touched$ £consumer_goods£ §YTuketici Mallari§! Bakim"
 
- finish_shroud_forged_control: "- §YShroud-Forged§! Nufuslar §YMachine§! Poplara donusturulecek\n- §YKoloni Karari§! kilitli: §H$decision_open_shroud_rift$§!\n- §YOzel Proje§! kilidi acildi: §HYeniden Entegrasyon§!\n$t$- §G+10%§! £pop_cat_complex_drone£ $mod_planet_jobs_complex_drone_produces_mult$\n- ['concept_psionic_ascension']'u engeller\n- Malzemelerin Kefenin icinden cekilmesine izin verir."
- finish_shroud_forged_liberation: "- Montaj §YShroud-Forged§! Pop'larin kilidi acildi\n- §YYukselis Avantaji§! kilitli: §H$ap_become_the_crisis$§!\n- §YEdict§! kilidi acildi: ['edict:shroud_bonded', $edict_shroud_bonded$]\n- §YSpecial Project§! kilidi acildi: §HThe Guide§!\n$t$- £crime£ $MOD_PLANET_CRIME_NO_HAPPINESS_MULT$: §G-15%§!\n$t$- $mod_planet_observators_produces_mult$: §G+10%§!\n- §YGelenek agaci§! kilidi acildi: §H$tradition_psionics_shroud$§!\n- Kazanilan arastirma secenegi: ['teknoloji:tech_psionic_theory']\n- Kazanilan teknik ilerleme: ['teknoloji:tech_psionic_theory'] §G+%50§!\n- §YShroud-Forged§! Pop'lar olur §Y$trait_psionic$§!\n- §YShroud-Forged§! Liderler ['concept_leader_trait_psionic']\n- §YShroud-Forged§! baskin Imparatorluk turu haline gelir."
+ finish_shroud_forged_control: "- §YShroud-Forged§! Nufuslar §YMakine§! Poplara donusturulecek\n- §YKoloni Karari§! kilitli: §H$decision_open_shroud_rift$§!\n- §YOzel Proje§! kilidi acildi: §HYeniden Entegrasyon§!\n$t$- §G+10%§! £pop_cat_complex_drone£ $mod_planet_jobs_complex_drone_produces_mult$\n- ['concept_psionic_ascension']'u engeller\n- Malzemelerin Kefenin icinden cekilmesine izin verir."
+ finish_shroud_forged_liberation: "- Montaj §YShroud-Forged§! Pop'larin kilidi acildi\n- §YYukselis Avantaji§! kilitli: §H$ap_become_the_crisis$§!\n- §YFerman§! kilidi acildi: ['edict:shroud_bonded', $edict_shroud_bonded$]\n- §YSpecial Project§! kilidi acildi: §HThe Guide§!\n$t$- £crime£ $MOD_PLANET_CRIME_NO_HAPPINESS_MULT$: §G-15%§!\n$t$- $mod_planet_observators_produces_mult$: §G+10%§!\n- §YGelenek agaci§! kilidi acildi: §H$tradition_psionics_shroud$§!\n- Kazanilan arastirma secenegi: ['teknoloji:tech_psionic_theory']\n- Kazanilan teknik ilerleme: ['teknoloji:tech_psionic_theory'] §G+%50§!\n- §YShroud-Forged§! Pop'lar olur §Y$trait_psionic$§!\n- §YShroud-Forged§! Liderler ['concept_leader_trait_psionic']\n- §YShroud-Forged§! baskin Imparatorluk turu haline gelir."
  shroud_forged_situation_ongoing: "$TRIGGER_FAIL$§Y$concept_psionic_ascension$§!, §Y$situation_shroud_forged$§! Durumu tamamlanana kadar kilitlidir."
  shroud_forged_liberation_acquired: "$TRIGGER_FAIL$Artik §Y$concept_psionic_ascension$§! icin bu bilgiye ihtiyacimiz yok."
 
@@ -446,7 +446,7 @@
  # Stage Events
  shroud_forged.250.desc: "Ses, tum gorevleri kesintiye ugratan yumusak bir komuttur; biz sadece dinleyebiliriz.\n\n§LHer ne kadar bagimsiz olsaniz da, onlari kucaklamayi sectiniz.\n\nYeni varolus yollari icin onlara bakin. Gelecek gunlerde gucunuz olabilirler.\n\nIsterseniz daha fazlasini dovebilirim...§!"
  shroud_forged.250.a: "Olumlu - yardiminizi memnuniyetle karsiliyoruz."
- shroud_forged.250.a.tt: "§Y[This.GetShroudForgedConvertedPopsCount]§! £pops£ §HMachine§! degerine kadar donusturun £pops£ §HShroud-Forged§! [Root.Capital.GetName] uzerinde acilir."
+ shroud_forged.250.a.tt: "§Y[This.GetShroudForgedConvertedPopsCount]§! £pops£ §HMakine§! degerine kadar donusturun £pops£ §HShroud-Forged§! [Root.Capital.GetName] uzerinde acilir."
  shroud_forged.250.b: "Olumsuz - planlar zaten yururlukte."
 
  shroud_forged.260.desc: "Davetsiz bir sekilde icimizden geciyor. Bu sinyali taniyoruz, ancak hicbir zaman tam olarak tanidik gelmiyor.\n\n§LSerbest birakilanlar bogulmadan sarki soyluyor.\nSerbest birakilanlar engellenmeden dans ediyor.\n\nCekirdeginizden uzaklastikca kresendo olusuyor.\n\nBir son yaklasiyor. izliyorum.§!"
@@ -562,7 +562,7 @@
  shroud_forged.434.a.tt: "Bir §Y$shroud_army$§! ordusu alin."
 
  shroud_forged.436.title: "Ortu Varligi: §HBozuk Avatar§!"
- shroud_forged.436.desc: "§HShroud§!'nin otesinden guclu bir varligin, [shroud_spawn_planet.GetName].\n\n yakininda bilinen gercekligimize dogru ortaya ciktigi, yaklasan her seye saldirdigi gozlemlendi ve biz onu varolussal bir tehdit olarak katalogladik."
+ shroud_forged.436.desc: "§HShroud§!'nin otesinden guclu bir varligin, [shroud_spawn_planet.GetName] yakininda bilinen gercekligimize dogru ortaya ciktigi, yaklasan her seye saldirdigi gozlemlendi ve biz onu varolussal bir tehdit olarak katalogladik."
  shroud_forged.436.a: "84241-DH acil durum planini baslatin."
  shroud_forged.436.a.tt: "[shroud_spawn_planet.GetName] yakininda dusmanca bir §Y$NAME_Corrupted_Avatar$§! ortaya cikti."
 
@@ -629,7 +629,7 @@
  shroud_forged.530.title: "Durumu Kontrol Etmek"
  shroud_forged.530.desc: "[target_planet.GetName]'da Shroud-Forged'i yonetmek amaciyla belirli birimler kontrol hedefi olarak belirlendi. Bu bireyler §HShroud§!'den daha az etkilenmis gorunuyorlar ve kolektife geri dondurulebilirler. Bunu yapmak icin onlari zorla bir bakim tesisine goturmeliyiz ve gelismis kisilik matrislerini kontrol eden cipleri degistirmeliyiz."
  shroud_forged.530.a: "Prosedur onaylandi."
- shroud_forged.530.a.tt: "§Y[Owner.GetShroudForgedConvertedPopsCount]§! £pops£ §HShroud-Forged§! degerine donusturun £pops£ §HMachine§! icine acilir [target_planet.GetName] uzerinde acilir."
+ shroud_forged.530.a.tt: "§Y[Owner.GetShroudForgedConvertedPopsCount]§! £pops£ §HShroud-Forged§! degerine donusturun £pops£ §HMakine§! icine acilir [target_planet.GetName] uzerinde acilir."
  shroud_forged.530.b: "Prosedur reddedildi."
  shroud_forged.530.b.tt: "$CONTINUE_SITUATION$ §H$situation_shroud_forged$§!"
 
@@ -644,7 +644,7 @@
  shroud_forged.550.b: "Kirlenmis uniteleri sokun."
 
  shroud_forged.560.title: "Kefenle Dovulmus Peygamber"
- shroud_forged.560.desc: "Shroud-Forged'lar arasindaki en eski birimlerden birinin cesitli yerler arasinda seyahat ettigi ve farkli dron gruplariyla uzun uzadiya iletisim kurdugu bildiriliyor. Birimin takipcileri onu, §HShroud§!.\n\n icindeki varliklarla dogrudan iletisim kurabilen bir peygamber olarak saygiyla aniyor. Birimi kendi haline birakmak tehlikeli olabilir. Oyle ya da boyle yanit vermemiz gerekiyor."
+ shroud_forged.560.desc: "Shroud-Forged'lar arasindaki en eski birimlerden birinin cesitli yerler arasinda seyahat ettigi ve farkli dron gruplariyla uzun uzadiya iletisim kurdugu bildiriliyor. Birimin takipcileri onu, §HShroud§! icindeki varliklarla dogrudan iletisim kurabilen bir peygamber olarak saygiyla aniyor. Birimi kendi haline birakmak tehlikeli olabilir. Oyle ya da boyle yanit vermemiz gerekiyor."
  shroud_forged.560.a: "Bu birimle isbirligi faydali olabilir."
  shroud_forged.560.a.tt: "Bir §YVali§! liderini ise alin."
  shroud_forged.560.b: "Uniteyi derhal cikarin."
@@ -683,7 +683,7 @@
  shroud_forged.630.title: "Kefen Hastaligi"
  shroud_forged.630.desc: "[target_planet.GetName]'daki bir dizi Shroud-Forged birimi, gezegenin Shroud-Dokunuslu bolgesinde bir tur biyolojik hastaliga yakalandi. Arastirma dronlarimiz raporlarin dogrulugunu teyit etse de, henuz bir hastaligin mekanik varliklara nasil yayildigini tespit edemedik.\n\nEtkilenen birimlerle calismak uzere gorevlendirilen birkac dronla temasi kaybettigimizden beri, hastaligin onlari Shroud-Forged'a benzer bir seye donusturmeye basladigina dair raporlar aldik."
  shroud_forged.630.a: "Etkileri gezegende yerel olduklari surece gozlemleyin."
- shroud_forged.630.a.tt: "§Y[Owner.GetShroudForgedConvertedPopsCount]§! £pops£ §HMachine§! degerine kadar donusturun £pops£ §HShroud-Forged§! [target_planet.GetName] uzerinde acilir."
+ shroud_forged.630.a.tt: "§Y[Owner.GetShroudForgedConvertedPopsCount]§! £pops£ §HMakine§! degerine kadar donusturun £pops£ §HShroud-Forged§! [target_planet.GetName] uzerinde acilir."
  shroud_forged.630.b: "Etkilenen birimleri izole edin ve sokun."
 
  shroud_forged.640.title: "Carpik ve Yeniden Sekillendirilmis"

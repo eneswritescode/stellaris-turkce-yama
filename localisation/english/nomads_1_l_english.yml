@@ -1,4 +1,4 @@
-﻿l_english:
+l_english:
 
 #######################
 # NOMADS LOCALIZATION #
@@ -21,7 +21,7 @@
  policy_nomad_total_war: "Toplam Savas Davranisi"
  policy_nomad_total_war_desc: "Gezegenleri biz yonetmiyoruz ama bazen belki bir konu yerinde birakilabilir.\n"
  nomad_total_war_subject: "boyun egdirmek"
- nomad_total_war_subject_name: "Kalici Konular Olusturun"
+ nomad_total_war_subject_name: "Kalici Tabiyetler Olusturun"
  nomad_total_war_subject_desc: "Yeni fethedilen topraklar bize sadik bir tebaa tarafindan yonetilmelidir.\n\n§ETotal Wars'ta gezegenleri isgal ederken otomatik olarak Denekler olusturun§!"
  nomad_total_war_displace: "Yer degistir"
  nomad_total_war_displace_name: "Gezegenlerin Yerini Degistir"
@@ -55,7 +55,7 @@
  IS_NOT_NOMADIC: "Gocebe Imparatorluk DEGILDIR"
  IS_NOMADIC_ICON_TIP: "Bu secenek $WHO|H$'nin §YNomadic§! Imparatorlugu olmasi nedeniyle kullanilabilir."
  trait_pc_ark_preference: "Gemi Tercihi"
- trait_pc_ark_preference_short: "gemi gemisi"
+ trait_pc_ark_preference_short: "goc gemisi"
  trait_pc_ark_preference_desc: "$trait_pc_arctic_preference_desc$"
  nomadic_gov_default: "Gocebe $GOV_NAME$"
 
@@ -64,7 +64,7 @@
  nomadic_gameplay_tt: "§H$nomadic_gameplay_title$§!$NEW_LINE$$nomadic_gameplay_desc$"
 
  nomadic_gameplay_title: "Gocebe Oynanis"
- nomadic_gameplay_desc: "§RGocebe oynanis, birden fazla oyun mekaniginin yerini alir§!$DOUBLE_NEW_LINE$- £system£ §HSystems§! ve £planet£ §HPlanets§! $NEW_LINE$- ['concept_colonies'], £arkship£ ['concept_arkships'] tarafindan tasiniyor, bunlar da yerini aliyor ['concept_shipyards'] $NEW_LINE$- £construction_ship£ ['concept_logistic_ships'] £construction_ship£ ['concept_construction_ships'] $NEW_LINE$- £waystation£ ['concept_waystations'] degistirin £mining_station£ ['concept_mining_stations'] ve £science_ship£ ['concept_research_stations'] $NEW_LINE$- ['concept_operational_reserves'] §H$energy_with_icon$§! yerine ve §H$minerals_with_icon$§! $NEW_LINE$- £contract£ ['concept_contracts'] icin gerceklestirilebilir £planet£ ['concept_settled_empires'] $NEW_LINE$- Sahipsiz £archaeology£ ['concept_archaeology_site',Arkeolojik Alanlar] kazilabilir $NEW_LINE$- Goz Ardi Edilir §HKapali Sinirlar§!, Diplomatik Cezalara neden olur $NEW_LINE$- §H$w_strategic_plural$§!, $arkship_cap_plural$, $nomads_constructor_plural$ ve $waystation_plural$\n\nModifiers:\n- ['concept_empire_size'] ile §HArkships§!'den cikarilabilir: §G+100%§!\n- §HDistricts§!'dan ['concept_empire_size']: §G+%100§!"
+ nomadic_gameplay_desc: "§RGocebe oynanis, birden fazla oyun mekaniginin yerini alir§!$DOUBLE_NEW_LINE$- £system£ §HSistemler§! ve £planet£ §HGezegenler§! $NEW_LINE$- ['concept_colonies'], £arkship£ ['concept_arkships'] tarafindan tasiniyor, bunlar da yerini aliyor ['concept_shipyards'] $NEW_LINE$- £construction_ship£ ['concept_logistic_ships'] £construction_ship£ ['concept_construction_ships'] $NEW_LINE$- £waystation£ ['concept_waystations'] degistirin £mining_station£ ['concept_mining_stations'] ve £science_ship£ ['concept_research_stations'] $NEW_LINE$- ['concept_operational_reserves'] §H$energy_with_icon$§! yerine ve §H$minerals_with_icon$§! $NEW_LINE$- £contract£ ['concept_contracts'] icin gerceklestirilebilir £planet£ ['concept_settled_empires'] $NEW_LINE$- Sahipsiz £archaeology£ ['concept_archaeology_site',Arkeolojik Alanlar] kazilabilir $NEW_LINE$- Goz Ardi Edilir §HKapali Sinirlar§!, Diplomatik Cezalara neden olur $NEW_LINE$- §H$w_strategic_plural$§!, $arkship_cap_plural$, $nomads_constructor_plural$ ve $waystation_plural$\n\nModifiers:\n- ['concept_empire_size'] ile §HArkships§!'den cikarilabilir: §G+100%§!\n- §HDistricts§!'dan ['concept_empire_size']: §G+%100§!"
 
  toggle_nomad_disabled_missing_dlc: "§RMissing Nomads DLC§! Nomadic Gameplay, §YNomads§! genisletmesini gerektirir."
 # Voidfarers
@@ -164,7 +164,7 @@
  nomads.600.desc: "Bizi surgune gonderen korkak sonunda hareket ediyor.\n\n§Y[marauder_heir.GetName]§! dusmanimizi yeni Buyuk Han olarak atamak icin toplaniyor.\n\nSurgunumuz sona erecekse, simdi bitmeli. Bu [Species.GetSpeciesNameInsult] guclerini saglamlastirmadan ve mirasimizi sonsuza kadar lekelemeden once onlara meydan okumak icin on yilimiz var.\n\nRotanizi §Y[marauder_rally_point.GetName]§! icin belirleyin!"
  nomads.600.a: "Yeni Sozlesme: Tahti Kurtarin."
 
- nomads.605.desc: "Buyuk filo §Y[solar_system.GetName]§! adresinde pusuda bekliyor, kibirli bir sekilde §Y$NAME_Chosen_of_the_Great_Khan$§!.\n\nadini tasiyor, tanidik bir ses tantana olmadan bizi selamliyor:\n\n"Demek Surgun edilenler geri donmeye cesaret ediyor? Karanlikta, unutulmus ve onursuz bir sekilde tek basina olmenin nezaketi yok mu? O zaman biz sizin isinizi kendimiz bitiririz."\n\nAs Secilmisler silahlarina guc verir, geri kalan Capulcu soyumuz ise simsiki tutunur. Sonuc, aralarinda kimin Han olarak liderlik edecegini belirleyecegi zaman, boyle bir duelloya kimse izinsiz giremez.""
+ nomads.605.desc: "Buyuk filo §Y[solar_system.GetName]§! adresinde pusuda bekliyor, kibirli bir sekilde §Y$NAME_Chosen_of_the_Great_Khan$§! adini tasiyor, tanidik bir ses tantana olmadan bizi selamliyor:\n\n"Demek Surgun edilenler geri donmeye cesaret ediyor? Karanlikta, unutulmus ve onursuz bir sekilde tek basina olmenin nezaketi yok mu? O zaman biz sizin isinizi kendimiz bitiririz."\n\nAs Secilmisler silahlarina guc verir, geri kalan Capulcu soyumuz ise simsiki tutunur. Sonuc, aralarinda kimin Han olarak liderlik edecegini belirleyecegi zaman, boyle bir duelloya kimse izinsiz giremez.""
  nomads.605.a: "Tahtimizi bosaltin."
 
  nomads.610.name: "Dogrulama"
@@ -324,11 +324,11 @@
  species_is_not_cruise_passenger: "$TRIGGER_FAIL$Bu tur bir §Y$citizenship_cruise_passenger$§! degildir."
 
  living_standard_cruise_passenger: "Hersey Dahil"
- living_standard_cruise_passenger_tooltip: "Bu yasam standardi, hicbir ihtiyacin karsilanmamasini ve hicbir istegin goz ardi edilmemesini saglar.\n\n§YPops§!, £consumer_goods£ §YTuketici Mallari§! acigi olmadigi surece $20_HAPPINESS$'ye sahiptir."
+ living_standard_cruise_passenger_tooltip: "Bu yasam standardi, hicbir ihtiyacin karsilanmamasini ve hicbir istegin goz ardi edilmemesini saglar.\n\n§YPoplar§!, £consumer_goods£ §YTuketici Mallari§! acigi olmadigi surece $20_HAPPINESS$'ye sahiptir."
  living_standard_cruise_passenger_tooltip_delayed: "§LElbette daha iyi gorebilmek icin kara delige daha yakin ucabiliriz!§!"
 
  living_standard_cruise_economy_passenger: "Paket Firsati"
- living_standard_cruise_economy_passenger_tooltip: "Bir omur boyu surecek tura kaydolun ve yildizlari gorun.\n\n§R£pop£ §YPops§! calisamiyor $job_cruise_passenger$ Isler.§!"
+ living_standard_cruise_economy_passenger_tooltip: "Bir omur boyu surecek tura kaydolun ve yildizlari gorun.\n\n§R£pop£ §YPoplar§! calisamiyor $job_cruise_passenger$ Isler.§!"
  living_standard_cruise_economy_passenger_tooltip_delayed: "§LOzel* odalarla hayallerinizdeki galaktik yolculuk.\n\n* Ozel odalar diger yolcularla paylasilabilir.§!"
 
  citizenship_cruise_crew: "Murettebat"
@@ -491,7 +491,7 @@
 # Origin Start Screen
  START_SCREEN_FOREVER_CRUISE_REGULAR: "Yolcularin ve Murettebatin Dikkatine: [capital_scope.GetName] gemisinde tarih yaziliyor ve hepiniz bunun bir parcasisiniz!\n\nUzun suredir teorilestirilen, siklikla geciken, ara sira suphe duyulan hipersurucu artik tamamen calisir durumda! Yuzyillar boyunca tanidik bir alanda, eglence, gorev ve rutinle dolu yuzen bir dunyada rahatca yolculuk ettik. Ancak artik Yolcularimiza eski dongulerin saglayabilecegi her seyin otesinde deneyimler sunmaya haziriz.\n\nKesif, kesif ve belki de sadece bir miktar tehlike... bunlarin hepsi resmi olarak seyahat programina geri dondu! O halde kemerlerinizi baglayin, Yolcular: Yolculugumuzun bir sonraki bolumu kesinlikle unutulmaz olacak.\n\nGuncellenen protokoller ve hazirlik programlari tum guvertelere dagitilacaktir."
  START_SCREEN_FOREVER_CRUISE_MACHINE: "Yolcularin Dikkatine: Sefer Koordinasyon Sisteminiz konusuyor.\n\n[capital_scope.GetName] gemisinde tarih yaziliyor! Hipersurucu (hafiza cekirdeklerimizden bircogu disk iteleme diskleri olarak yeniden kullanildigi icin geri getiremedigimiz nedenlerden dolayi surekli olarak ertelendi) artik tamamen calisir durumda.\n\nUzun bir sure boyunca tanidik bir devrede dolastik: ayni gok cisimleri, duraklar ve yemek programlari. Sabit bir Saniye Basina Yolcu Talebi oranini koruyarak, artik seyahat programiniza kesif, kesif ve dikkatlice hesaplanmis tehlike miktarini da dahil edecek sekilde genisletiyoruz.\n\nLutfen manzaranin keyfini cikarin, tum guvenlik uyarilarina uyun ve dronlarimizin imkansizi zahmetsizce gostermesini izleyin. Yolculugumuzun bir sonraki bolumu... unutulmaz olacak!"
- START_SCREEN_FOREVER_CRUISE_HIVE: "Yolcularin Dikkatine: [capital_scope.GetName].\n\n icin buyuk degisiklikler ufukta gorunuyor Bir zamanlar ortak hafizada uzak bir kavram olan, siklikla ertelenen, bazen sorgulanan hipersurucu, artik tamamen uyanmis durumda. Yuzyillar boyunca tanidik bir mekanda birlikte hareket ettik; gemimiz eglence, emek ve uyumla dolu canli bir dunyaydi. Artik yeni bir yol aciliyor ve simdiye kadar bildiklerimizden daha zengin deneyimler sunacagiz.\n\nYol programimiz artik tanidik kaliplarin otesine gecerek kesfedilmemis yildizlara uzaniyor. Birlikte kesif, macera ve her seyi ilginc kilmaya yetecek kadar tehlikeyi deneyimleyecegiz.\n\nHerhangi bir sorunuz varsa, murettebatin herhangi bir uyesi size yanit verebilir."
+ START_SCREEN_FOREVER_CRUISE_HIVE: "Yolcularin Dikkatine: [capital_scope.GetName] icin buyuk degisiklikler ufukta gorunuyor Bir zamanlar ortak hafizada uzak bir kavram olan, siklikla ertelenen, bazen sorgulanan hipersurucu, artik tamamen uyanmis durumda. Yuzyillar boyunca tanidik bir mekanda birlikte hareket ettik; gemimiz eglence, emek ve uyumla dolu canli bir dunyaydi. Artik yeni bir yol aciliyor ve simdiye kadar bildiklerimizden daha zengin deneyimler sunacagiz.\n\nYol programimiz artik tanidik kaliplarin otesine gecerek kesfedilmemis yildizlara uzaniyor. Birlikte kesif, macera ve her seyi ilginc kilmaya yetecek kadar tehlikeyi deneyimleyecegiz.\n\nHerhangi bir sorunuz varsa, murettebatin herhangi bir uyesi size yanit verebilir."
 
 # Origin Situation
  situation_passenger_satisfaction: "Yolcu Memnuniyeti"
@@ -1335,7 +1335,7 @@
  SACRED_SITE_SEVEN_PROJECT_DESC: "§Y[this.GetName]§! atalarimiz tarafindan korkuluyordu. Efsaneleri, "yuzeyin altindaki bir cukurda gizlenen" "tehlikeli ve guclu bir canavardan" soz ediyor."
 
  SACRED_SITE_EIGHT_PROJECT: "Kutsal Site: Ayna"
- SACRED_SITE_EIGHT_PROJECT_DESC: "Bu konumda bir Kutsal Site vardir, adi kabaca ata dilimizde §YMirror§!.\n\n olarak tercume edilir. Goksel duzlemler arasindaki sinirin burada daha ince oldugu ve kisinin evrenimizin otesindeki diger dunyasal varliklarla karsilasabilecegi soylenir."
+ SACRED_SITE_EIGHT_PROJECT_DESC: "Bu konumda bir Kutsal Site vardir, adi kabaca ata dilimizde §YMirror§! olarak tercume edilir. Goksel duzlemler arasindaki sinirin burada daha ince oldugu ve kisinin evrenimizin otesindeki diger dunyasal varliklarla karsilasabilecegi soylenir."
 
  nomads.2050.name: "Askin Ortaya Cikis"
  nomads.2050.desc: "§YEmergence§! arastirmasindan sonra, [Root.Owner.GetRulerTitle] [Root.Owner.GetRulerName] aniden katatonik hale geldi. Saglik gorevlileri §Y[Owner.Capital.GetName]§! gemisindeki [Root.Owner.Ruler.GetHerHis] mahallelerine cagrildi, ancak vardiklarinda [Root.Owner.Ruler.GetSheHe] iyilesmisti.\n\n[Root.Owner.Ruler.GetHerHis] transinda, [Root.Owner.GetRulerTitle] hac yolculugumuzun baslangicini kutsayan tanrilarla iletisim kurdugunu iddia ediyor.\n\nBu bizim Ortaya Cikis Gunumuz."
@@ -1785,7 +1785,7 @@
  civic_void_reavers_desc: "Yildizlarin yagmacilari olan bu toplumun mulkiyet konusunda yalnizca belirsiz kavramlari var. Guclulerin ve kurnazlarin kotu korunan zenginlikleri kendileri icin ele gecirme hakkina saygi duyuyorlar."
  civic_tooltip_void_reavers_effects: "$t$- Bir gezegende uretilen kaynaklari calmamiza izin veren §YYagma§! bombardiman durusunun kilidini acar.$TABBED_NEW_LINE$- Ek Yol Istasyonu Modulleri: §Y$sm_defense_cat$§! ve §Y$sm_piracy_cat$§!."
  bombardment_plundering: "Yagma"
- bombardment_plundering_desc: "$bombardment_plundering$ Bombardiman, kaynaklarini tasiyan ozel baskin gemisiyle dusman altyapisini hedef alir.\n- §ECok Hafif§! §YArmies§!\n-'ye hasar §EOrta§! §YPlanet§!\n- §Y70% Yikim altindayken§!: Aylik sans: §YCalma§! §G40%§! §YPlanet§! tarafindan uretilen kaynaklarin. Gezegendeki her ordu icin sans azalir."
+ bombardment_plundering_desc: "$bombardment_plundering$ Bombardiman, kaynaklarini tasiyan ozel baskin gemisiyle dusman altyapisini hedef alir.\n- §ECok Hafif§! §YOrdular§!\n-'ye hasar §EOrta§! §YGezegen§!\n- §Y70% Yikim altindayken§!: Aylik sans: §YCalma§! §G40%§! §YGezegen§! tarafindan uretilen kaynaklarin. Gezegendeki her ordu icin sans azalir."
  councilor_master_gunner: "Usta Nisanci"
  councilor_master_gunner_desc: "Karakollarin savunmasina kendilerini adamis olan usta topcular, karakollarin patlayicilar, mermiler ve cesitli oldurucu aletlerle iyi bir sekilde stoklandigindan emin olurlar."
  mod_ship_military_alloys_cost_mult: "Askeri Gemi Alasimlari Maliyeti"
@@ -1863,7 +1863,7 @@
  ap_wanderlust_tooltip: "Ek §YModifiers§! kilidini acmak icin §YArkships§! ile olaganustu sistemleri ziyaret edin"
 
  nomad_exploration_chain_title: "Gocebe Yolculuk Tutkusu"
- nomad_exploration_chain_desc: "Degistiricilerin kilidini acmak ve £unity£ §YUnity§!:\n- Baslangic Degistiricisi kazanmak icin Arkship'lerinizle kesfedin: §G+1§! Arkship Max Bolgeleri ve §G-10%§! Lider Bakimi\n- §H4§! Kategorilerini Tamamlayin: §G+2§! Arkship Max Bolgeleri, §G-20%§! Lider Bakimi, §G-10%§! Gelenek Maliyeti"
+ nomad_exploration_chain_desc: "Degistiricilerin kilidini acmak ve £unity£ §YBirlik§!:\n- Baslangic Degistiricisi kazanmak icin Arkship'lerinizle kesfedin: §G+1§! Arkship Max Bolgeleri ve §G-10%§! Lider Bakimi\n- §H4§! Kategorilerini Tamamlayin: §G+2§! Arkship Max Bolgeleri, §G-20%§! Lider Bakimi, §G-10%§! Gelenek Maliyeti"
  ancient_wonders_modifier: "Kadim Harikalar Ziyaretcisi"
  ancient_wonders_modifier_desc: "Bizden once gelenlerin kalintilari goz korkutucu ama ayni zamanda ilham verici."
  antique_threat_modifier: "Antik Tehdit Arastirmacisi"
@@ -1909,14 +1909,14 @@
  enclave_progress: "§HEnclave Sistemlerini§! kesfedin"
 
  MESSAGE_NOMAD_EXPLORATION_TITLE: "Gocebe Kesfi"
- NOMAD_EXPLORATION_WONDERS_DESC: "$SYSTEM|Y$ sistemi dikkat cekici bir §YAntik Mucize§!.\nIlham verici bir manzara iceriyor.\n\n§Gsmall§! §YUnity§! odulunu kazandi."
- NOMAD_EXPLORATION_THREAT_DESC: "$SYSTEM|Y$ sistemi tehlikeli bir §YAntik Tehdit§!.\nBurda dikkatli olsak iyi olur.\n\n§YUnity§! §Gsmall§! odulu kazandik."
- NOMAD_EXPLORATION_ENCLAVE_DESC: "$SYSTEM|Y$ sistemi dikkate deger bir §YEnclave§!.\nIletisim kurmaya istekli olabilirler.\n\n§Gsmall§! §YUnity§! odulunu kazandilar."
- NOMAD_EXPLORATION_LANDMARK_DESC: "$SYSTEM|Y$ sistemi dikkat cekici bir §YGalaktik Donum Noktasi§!.\nBu harika bir manzarayi barindiriyor.\n\n§Gsmall§! §YUnity§! odulunu kazandi."
- NOMAD_EXPLORATION_MARAUDERS_DESC: "$SYSTEM|Y$ sistemi gururlu §YMarauder§!.\n'ye aittir. Dikkatli davranmaliyiz.\n\n§Gsmall§! §YUnity§! odulunu kazandik."
- NOMAD_EXPLORATION_SPECTACLE_DESC: "$SYSTEM|Y$ sistemi olaganustu bir §YDogal Gosteri§!.\nGuzelligi essizdir.\n\n§Gsmall§! §YUnity§! odulunu kazandi."
- NOMAD_EXPLORATION_PRECURSOR_DESC: "$SYSTEM|Y$ sistemi eski bir §YForerunner§!.\n'nin izlerini barindiriyor. Bu saygideger kalintilar hayranlik uyandiriyor.\n\n§Gsmall§! §YUnity§! odulunu kazandi."
- NOMAD_EXPLORATION_ECOLOGY_DESC: "$SYSTEM|Y$ sistemi §YUzay Ekolojisi§!.\nBu yerden ogrenecek cok seyimiz var.\n\n§Gsmall§! §YUnity§! odulunu kazandik."
+ NOMAD_EXPLORATION_WONDERS_DESC: "$SYSTEM|Y$ sistemi dikkat cekici bir §YAntik Mucize§!.\nIlham verici bir manzara iceriyor.\n\n§Gsmall§! §YBirlik§! odulunu kazandi."
+ NOMAD_EXPLORATION_THREAT_DESC: "$SYSTEM|Y$ sistemi tehlikeli bir §YAntik Tehdit§!.\nBurda dikkatli olsak iyi olur.\n\n§YBirlik§! §Gsmall§! odulu kazandik."
+ NOMAD_EXPLORATION_ENCLAVE_DESC: "$SYSTEM|Y$ sistemi dikkate deger bir §YEnclave§!.\nIletisim kurmaya istekli olabilirler.\n\n§Gsmall§! §YBirlik§! odulunu kazandilar."
+ NOMAD_EXPLORATION_LANDMARK_DESC: "$SYSTEM|Y$ sistemi dikkat cekici bir §YGalaktik Donum Noktasi§!.\nBu harika bir manzarayi barindiriyor.\n\n§Gsmall§! §YBirlik§! odulunu kazandi."
+ NOMAD_EXPLORATION_MARAUDERS_DESC: "$SYSTEM|Y$ sistemi gururlu §YMarauder§!.\n'ye aittir. Dikkatli davranmaliyiz.\n\n§Gsmall§! §YBirlik§! odulunu kazandik."
+ NOMAD_EXPLORATION_SPECTACLE_DESC: "$SYSTEM|Y$ sistemi olaganustu bir §YDogal Gosteri§!.\nGuzelligi essizdir.\n\n§Gsmall§! §YBirlik§! odulunu kazandi."
+ NOMAD_EXPLORATION_PRECURSOR_DESC: "$SYSTEM|Y$ sistemi eski bir §YForerunner§!.\n'nin izlerini barindiriyor. Bu saygideger kalintilar hayranlik uyandiriyor.\n\n§Gsmall§! §YBirlik§! odulunu kazandi."
+ NOMAD_EXPLORATION_ECOLOGY_DESC: "$SYSTEM|Y$ sistemi §YUzay Ekolojisi§!.\nBu yerden ogrenecek cok seyimiz var.\n\n§Gsmall§! §YBirlik§! odulunu kazandik."
 
  nomads.4715.name: "Gorulmesi Gereken Bir Manzara"
  nomads.4715.desc: "Gocebeligin ve durmadan dolasmanin en buyuk odullerinden biri yeni yerler kesfetmektir. Uzun bir yolculuktan sonra bile, gorulmeyen, guzel ya da utanc verici manzaralar kalir. Merakimizin kesfetmeyi arzuladigi manzaralar.\n\nAncak gemilerimizin gormesi gereken tuhaf seylerin otesinde, her yeni manzara yeni bir seyler ogrenmek, dusunmek ve gelismek icin bir firsattir."
@@ -2550,13 +2550,13 @@
  arkship_ruined_DESC: "Bir zamanlarin muhtesem gemisinin enkazi, basibos ve sessiz. Kader ne iddia ettiyse, arkasinda cok az sey birakti."
  arkship_ruined_MEGASTRUCTURE_DETAILS: "Harap olmus bir Arkship. Sistemleri karanlik ama arastirmaya istekli olanlar icin kurtarilacak seyler kalabilir."
 
- arkship: "gemi gemisi"
+ arkship: "goc gemisi"
  arkship_plural: "gemiler"
- arkship_cap: "gemi gemisi"
+ arkship_cap: "goc gemisi"
  arkship_cap_plural: "Gemiler"
 
  sarkship: "$arkship_cap$"
- sarkship_capital: "Sermaye $arkship_cap$"
+ sarkship_capital: "Baskent $arkship_cap$"
  sarkship_civilian: "$civilian_arkship_class$ $arkship_cap$"
  sarkship_military: "$military_arkship_class$ $arkship_cap$"
  sarkship_scientific: "$science_arkship_class$ $arkship_cap$"
@@ -2633,7 +2633,7 @@
 
  COMBAT_COMPUTER_ARKSHIP: "Arkship Kontrol Bilgisayari"
 
- COLONY_CARRIER: "gemi gemisi"
+ COLONY_CARRIER: "goc gemisi"
 
  #######################
 # Arkship Actions
@@ -2642,9 +2642,9 @@
  REQUIREMENTS_HEADER: "§EGereksinimler:§!"
  ARKSHIP_EFFECTS_HEADER: "§E£military_ship£ §YArkship§! Etkiler:§!"
  FLEET_EFFECTS_HEADER: "§E£military_ship£ §YFilo§! Etkiler:§!"
- SYSTEM_EFFECTS_HEADER: "§E£system£ §YSystem§! Etkiler:§!"
- PLANET_EFFECTS_HEADER: "§E£planet£ §YPlanet§! Etkiler:§!"
- STAR_EFFECTS_HEADER: "§E£star£ §YStar§! Etkiler:§!"
+ SYSTEM_EFFECTS_HEADER: "§E£system£ §YSistem§! Etkiler:§!"
+ PLANET_EFFECTS_HEADER: "§E£planet£ §YGezegen§! Etkiler:§!"
+ STAR_EFFECTS_HEADER: "§E£star£ §YYildiz§! Etkiler:§!"
  EMPIRE_EFFECTS_HEADER: "§E£empire£ §YEmpire§! Etkiler:§!"
  RESOURCES_EFFECTS_HEADER: "§E£basic_resources_alloys£ §YKaynak Toplama§! Etkileri:§!"
 
@@ -2658,11 +2658,11 @@
  arkship_target_moon_is_pre_ftl_colony_fail_tt: "$TRIGGER_FAIL$FTL oncesi hedefi §Hhostile§! alaninda degil"
  arkship_target_pre_ftl_planet_interference_fail_tt: "$TRIGGER_FAIL$$cannot_crack_pre_ftl_planet_interference$"
  arkship_target_contract_target_fail_tt: "$TRIGGER_FAIL$Target, §HSozlesme Hedefi§! degil"
- arkship_target_not_gas_giant_or_star_fail_tt: "$TRIGGER_FAIL$Target bir §H$pc_gas_giant$§! veya §HStar§! degil"
+ arkship_target_not_gas_giant_or_star_fail_tt: "$TRIGGER_FAIL$Target bir §H$pc_gas_giant$§! veya §HYildiz§! degil"
  arkship_target_has_owner_fail_tt: "$TRIGGER_FAIL$Target'in bir §YOwner§! var, onu yerinden etmemiz gerekiyor."
  arkship_target_colonizable_world_fail_tt: "$TRIGGER_FAIL$Hedef §YSomurgelestirilebilir Bir Dunya DEGILDIR§!"
  arkship_target_has_anomaly_fail_tt: "$TRIGGER_FAIL$Target'ta £anomaly£ Anormalligi var"
- arkship_owner_is_subject_tt: "$TRIGGER_FAIL$Biz §YSubject§! OLAMAZIZ"
+ arkship_owner_is_subject_tt: "$TRIGGER_FAIL$Biz §YTabiyet§! OLAMAZIZ"
 
  arkship_galaxy_target_all_system_target_single: "§GGalaxy Haritasi: Bir Sistemdeki tum gecerli Goksel Nesneleri hedeflemek icin tiklayin.\nSistem Gorunumu: Bir Goksel Nesneyi hedeflemek icin tiklayin.§!"
  arkship_system_target: "§GSistem Gorunumu: Bir Goksel Nesneyi hedeflemek icin tiklayin.§!"
@@ -2721,7 +2721,7 @@
  physics_research_icon: "£physics_research£"
  society_research_icon: "£society_research£"
  engineering_research_icon: "£engineering_research£"
- MESSAGE_DISCOVERED_RESOURCE_CACHE_TITLE: "Kaynak Onbellegi Kesfedildi"
+ MESSAGE_DISCOVERED_RESOURCE_CACHE_TITLE: "Kaynak Zulasi Kesfedildi"
  MESSAGE_DISCOVERED_RESOURCE_CACHE: "§Y$AMOUNT$§! $RESOURCE_ICON$ $RESOURCE_NAME$ sirasinda §YDerin Tarama§! kurtardik."
 
  has_arkship_mining_array_tt: "§Y$sm_arkship_mining_array$§! var"
@@ -2796,7 +2796,7 @@
  concept_arkship_harvest_resources_planet_resources_desc: "Hasat, hedefe bagli olarak ek kaynaklar saglar £planet£ §HGezegen Sinifi§!, tum ['concept_arkship_harvestable_resources', Hasat Edilebilir Mevduatlarin] toplam boyutuna gore olceklendirme.\n\nArastirilmamis hedefler veya herhangi bir mevduati olmayanlar yalnizca minimum getiriyi saglar. $DOUBLE_NEW_LINE$$pc_ice_asteroid$:$TABBED_NEW_LINE$- $energy_with_icon$, $exotic_gases_with_icon$ $NEW_LINE$$pc_gas_giant$, $pc_toxic$:$TABBED_NEW_LINE$- $exotic_gases_with_icon$ $NEW_LINE$$pc_broken$, $pc_shattered$:$TABBED_NEW_LINE$- $minerals_with_icon$, $alloys_with_icon$ $NEW_LINE$$pc_barren$:$TABBED_NEW_LINE$- $minerals_with_icon$ $NEW_LINE$$pc_asteroid$:$TABBED_NEW_LINE$- $minerals_with_icon$, $volatile_motes_with_icon$ $NEW_LINE$$pc_rare_crystal_asteroid$, $pc_frozen$:$TABBED_NEW_LINE$- $rare_crystals_with_icon$ $NEW_LINE$$pc_molten$:$TABBED_NEW_LINE$- $volatile_motes_with_icon$"
 
  concept_arkship_lithoid_consume_world: "Arkship: Dunyayi Tuket"
- concept_arkship_lithoid_consume_world_desc: "Terravore Arkships'e bir gezegenin yorungesine girmesi ve surusunu yaymasi ve onu tuketmesi emredilebilir.$NEW_LINE$Bir kez baslatildiginda, bir §HDurum§! tuketimin ilerleyisini izler ve Arkship, surec tamamlanana kadar yorungede kilitlenir. $NEW_LINE$Arkship yorungeden ayrilirsa, §Y180 gunluk§! ek sure onun geri donmesine izin verir. Zamaninda donmezse tuketimden vazgecilir. $DOUBLE_NEW_LINE$Yorungedeyken:$TABBED_NEW_LINE$- £minerals£ §YMineraller§!, £food£ §YYiyecek§! ve £pop£ §YPops§! periyodik olarak cikarilir $NEW_LINE$Tamamlandiginda: $TABBED_NEW_LINE$- Dunya bir §YParcalanmis Dunya§!'ye donusturulur"
+ concept_arkship_lithoid_consume_world_desc: "Terravore Arkships'e bir gezegenin yorungesine girmesi ve surusunu yaymasi ve onu tuketmesi emredilebilir.$NEW_LINE$Bir kez baslatildiginda, bir §HDurum§! tuketimin ilerleyisini izler ve Arkship, surec tamamlanana kadar yorungede kilitlenir. $NEW_LINE$Arkship yorungeden ayrilirsa, §Y180 gunluk§! ek sure onun geri donmesine izin verir. Zamaninda donmezse tuketimden vazgecilir. $DOUBLE_NEW_LINE$Yorungedeyken:$TABBED_NEW_LINE$- £minerals£ §YMineraller§!, £food£ §YYiyecek§! ve £pop£ §YPoplar§! periyodik olarak cikarilir $NEW_LINE$Tamamlandiginda: $TABBED_NEW_LINE$- Dunya bir §YParcalanmis Dunya§!'ye donusturulur"
 
  concept_arkship_nanotech_consume_world: "Arkship: Dunyayi Asimile Et"
  concept_arkship_nanotech_consume_world_desc: "Nanite Arkships'e bir gezegenin yorungesinde donmesi ve onu nanitlerle asimile etmesi emredilebilir.$NEW_LINE$Bir kez baslatildiginda, bir §HDurum§! asimilasyonun ilerleyisini izler ve Arkship surec tamamlanana kadar yorungede kilitlenir.$NEW_LINE$Arkship yorungeden ayrilirsa, §Y180 gunluk§! ek sure onun geri donmesine izin verir. Zamaninda geri donulmemesi durumunda islemden vazgecilir. $DOUBLE_NEW_LINE$Yorungedeyken:$TABBED_NEW_LINE$- £nanites£ §YNanitler§! periyodik olarak cikarilir $NEW_LINE$Tamamlandiginda:$TABBED_NEW_LINE$- Dunya Yasanmaz Nanit Dunyasina donusturulur"
@@ -2932,7 +2932,7 @@
  has_arkship_exodus_jump_pass_tt: "$TRIGGER_PASS$$has_arkship_exodus_jump_tt$"
  arkship_exodus_jump: "Cikis Atlamasi"
  arkship_exodus_jump_desc: "§LArkship'i genis galaktik mesafelere itebilecek tek bir sicrama. Ortaya cikan sok dalgasi ayrim yapmaz, hem baslangic hem de varis sistemlerinde iz birakir.§!"
- arkship_exodus_jump_system_effect: "$SYSTEM_EFFECTS_HEADER$$TABBED_NEW_LINE$- Tum §HFleets§!, §HStations§! ve §HStarbases§! $@arkship_exodus_jump_cost|0R$ §HHasar§! alir. $TABBED_NEW_LINE$- Tum §HKoloniler§!, §R33%§! §HDevastation§! alir. $TABBED_NEW_LINE$- Bu, hem §HDestination§! hem de §HOrigin§! Sistemleri icin gecerlidir."
+ arkship_exodus_jump_system_effect: "$SYSTEM_EFFECTS_HEADER$$TABBED_NEW_LINE$- Tum §HFilolar§!, §HStations§! ve §HStarbases§! $@arkship_exodus_jump_cost|0R$ §HHasar§! alir. $TABBED_NEW_LINE$- Tum §HKoloniler§!, §R33%§! §HDevastation§! alir. $TABBED_NEW_LINE$- Bu, hem §HDestination§! hem de §HOrigin§! Sistemleri icin gecerlidir."
  arkship_exodus_jump_fleet_effect: "$FLEET_EFFECTS_HEADER$$TABBED_NEW_LINE$- Kontrol edilen tum filolar, belirtilen dagilim yaricapi icindeki rastgele bir sisteme firlatilir. $TABBED_NEW_LINE$- Bu sekilde firlatilan filolar, £time£ §H120 Gun§! boyunca §G+%33§! §HYangin Orani§! artisi alir."
  arkship_exodus_jump_ship_button: "$arkship_exodus_jump_fleet_effect$ $DOUBLE_NEW_LINE$$arkship_exodus_jump_system_effect$ $DOUBLE_NEW_LINE$$arkship_exodus_jump_desc$"
  arkship_exodus_jump_activity_key: "$NAME$ (§Y$PROGRESS$%§!)'e gecis hesaplaniyor"
@@ -2995,7 +2995,7 @@
  arkship_settle_effect: "$arkship_settle_empire_effects$ $DOUBLE_NEW_LINE$ $arkship_settle_arkship_effects$ $DOUBLE_NEW_LINE$ $arkship_settle_planet_effects$"
  arkship_settle_arkship_effects: "$ARKSHIP_EFFECTS_HEADER$ $TABBED_NEW_LINE$- §Y£colony£ Koloni§! hedef gezegene aktarilir. $TABBED_NEW_LINE$- §YArkship§! terk edilecek ve parcalanacak."
  arkship_settle_planet_effects: "$PLANET_EFFECTS_HEADER$ $TABBED_NEW_LINE$- §Y$arkship_parts$§! degistiricisini ekler $TABBED_NEW_LINE$$t$- $MOD_POP_ENVIRONMENT_TOLERANCE$: §G+60%§! $TABBED_NEW_LINE$$t$- $MOD_PLANET_MAX_DISTRICTS_ADD$: §G+2§!"
- arkship_settle_empire_effects: "$EMPIRE_EFFECTS_HEADER$ $TABBED_NEW_LINE$- §PGocebe imparatorluk olmaktan cikacak!§! $TABBED_NEW_LINE$- §YSahip Olmayan Sistemlerdeki Yol Istasyonlari§!, §YYildizuslerine§! donusturulecek. $TABBED_NEW_LINE$- Kalan §YArkships§!, §YSubject§! olarak yayinlanacak."
+ arkship_settle_empire_effects: "$EMPIRE_EFFECTS_HEADER$ $TABBED_NEW_LINE$- §PGocebe imparatorluk olmaktan cikacak!§! $TABBED_NEW_LINE$- §YSahip Olmayan Sistemlerdeki Yol Istasyonlari§!, §YYildizuslerine§! donusturulecek. $TABBED_NEW_LINE$- Kalan §YArkships§!, §YTabiyet§! olarak yayinlanacak."
  arkship_settle_ship_button: "$arkship_settle_effect$ $DOUBLE_NEW_LINE$$arkship_settle_desc$"
  arkship_settle_activity_key: "Yerlesime Hazirlanma (§Y$PROGRESS$%§!)"
  arkship_settle_progress_activity_key: "Yerlestirme (§Y$PROGRESS$%§!)"
@@ -4498,7 +4498,7 @@
  nomads.1505.name: "$NAME_nomadic_revenant$"
  nomads.1505.desc: "§HFigur bir askerin durusuyla gemiye adim atiyor, yuz hatlari aci ve uzun yillar suren surgun nedeniyle sertlesmis. Sesleri alcak, olculu ve keskin.§!\n\n"Benim dunyam temizlendi, halkim, ailem... Bir tek ben hayatta kaldim. Dayaniyorum. Ve yok olusun mimarlari benim ellerimle olecekler.""
  nomads.1505.a: "Sen kimsin?"
- nomads.1505.a.response: "§HDuruyorlar, sanki kendi adlarini soylerken eski bir yarayi aglatiyorlar.§!\n\n"Bir isim kalir ama anlami kuldur. Bir zamanlar askerdim, saygili ve itaatkar. Simdi yok edilmis bir halkin golgesiyim.\n\n"Gerekiyorsa beni $NAME_nomadic_revenant$ deyin. Artik gecmisimin hicbir onemi yok. Yalnizca odenmemis kan borcu.""
+ nomads.1505.a.response: "§HDuruyorlar, sanki kendi adlarini soylerken eski bir yarayi aglatiyorlar.§!\n\n\"Bir isim kalir ama anlami kuldur. Bir zamanlar askerdim, saygili ve itaatkar. Simdi yok edilmis bir halkin golgesiyim.\n\n\"Gerekiyorsa beni $NAME_nomadic_revenant$ deyin. Artik gecmisimin hicbir onemi yok. Yalnizca odenmemis kan borcu."\""
 
  nomads.1505.b: "Neden bize geldin?"
  nomads.1505.b.response: ""Ark Geminiz zorbaligin bayragini tasimiyor. Bu yuzden karsinizda duruyorum. Uzun zaman once gezegenin bir kafes oldugunu ogrendim. Katliam basladiktan sonra kacis yoktur. Ama hareket edersin ve boylece katlanirsin.\n\n"Seninle bu tur dehsetlere meydan okunabilir ve kilicim bunlari yapan kasaplara karsi cevrilebilir.""
@@ -4542,7 +4542,7 @@
  nomads.1515.c.response: "§HUzayli, sanki sessizliginin yanit vermesine izin vermekten memnunmus gibi uzun bir sure duraklar. Belki sozlerinizi degil, soran kisinin degerini tartiyor.§!\n\n"Golgenizde oturmak, sessizlik coktugunde konusmak, yildizlarin bile dolastigini size hatirlatmak.""
 
  nomads.1515.d: "Bilgeliginiz gercekten bu kadar buyuk mu?"
- nomads.1515.d.response: "§HBir kalp atisi icin bakislari delici bir hal aliyor ve icindeki bir seyler aciga cikiyor.§!\n\n"Oyle olsaydi konusmaya gerek duymazdim. Bilgelik kelimelerin agirligi degil, dinlemenin yankisidir.\n\n"Eger duyuyorsan bilgelik zaten senindir.""
+ nomads.1515.d.response: "§HBir kalp atisi icin bakislari delici bir hal aliyor ve icindeki bir seyler aciga cikiyor.§!\n\n\"Oyle olsaydi konusmaya gerek duymazdim. Bilgelik kelimelerin agirligi degil, dinlemenin yankisidir.\n\n\"Eger duyuyorsan bilgelik zaten senindir."\""
 
  nomads.1515.e: "Acikca konusun!"
  nomads.1515.e.response: "§H$NAME_nomadic_sage$, yildizlarin arasinda bir golge gibi ucup giden bir ofke pariltisini ele veriyor.§!\n\n"O halde acikca: tahtlar curuyor, sinirlar uzaniyor ve yalnizca bosluk varligini surduruyor. Eger bu cok sadeyse, belki de yeterince acik degildir.""
@@ -4564,13 +4564,13 @@
  nomads.1520.a.response: ""Gectigimiz bircok dongude $grand_archive$'da gorev yaptim. Ama olu seylerden biktim. Fosiller, tohumlar, ornekler... hepsi nefesimin ortasinda donmus. Hayati oldugu gibi gormek istedim.\n\n"Insanlariniz hareket ediyor ve derinlikleri taradiginizda derinlikler yanit veriyor. Eger beni kabul edersen, yasayanlar arasinda ogrenmeyi tercih ederim. Yeni dunyalar kesfetmek, tuhaf yasam formlariyla tanismak... Birlikte bunlarin bize neler ogretebilecegini ogrenecegiz.""
 
  nomads.1520.b: "$grand_archive$ biraktin mi?"
- nomads.1520.b.response: "§HSero'nun alt cenesinden kuru, sik bir torpu cikiyor. Bir an sonra bunun kahkaha oldugunu anlarsiniz.§!\n\n"O genis salonlarda an disinda her seyi muhafaza ediyorlar. Uzun yillar hizmet verdikten sonra, Arsiv'in en buyuk ihmalinin hayatin kendisi oldugunu fark ettim.\n\n"Aslinda yakin zamanda olaganustu bir on-sapient turuyle karsilastim. Esaret altinda yasamlarina sessiz bir zarafetle katlandilar, ancak bu tur varliklar kafesler icin yaratilmamis. Sizinki gibi bir gemi onlara gelismek icin ihtiyac duyduklari alani verecektir.""
+ nomads.1520.b.response: "§HSero'nun alt cenesinden kuru, sik bir torpu cikiyor. Bir an sonra bunun kahkaha oldugunu anlarsiniz.§!\n\n\"O genis salonlarda an disinda her seyi muhafaza ediyorlar. Uzun yillar hizmet verdikten sonra, Arsiv'in en buyuk ihmalinin hayatin kendisi oldugunu fark ettim.\n\n\"Aslinda yakin zamanda olaganustu bir on-sapient turuyle karsilastim. Esaret altinda yasamlarina sessiz bir zarafetle katlandilar, ancak bu tur varliklar kafesler icin yaratilmamis. Sizinki gibi bir gemi onlara gelismek icin ihtiyac duyduklari alani verecektir."\""
 
  nomads.1520.c: "Bizimle ne bulmayi umuyorsunuz?"
  nomads.1520.c.response: ""Nefes alan desenler. Verilerini soyleyen dunyalar..."\n\n§HUzantilari, sanki cevabi havadan almak istercesine kavrar ve gerilir.§!\n\n"Galaksinin florasini ve faunasini ayiran cizgi, Arsivdeki eski meslektaslarimin inandigindan daha incedir. Hayat, kategorileri bulaniklastirmanin bir yolunu bulur. Belki de onun tek kurali budur.""
 
  nomads.1520.d: "Bize ne sunuyorsunuz?"
- nomads.1520.d.response: "§HUzayli bakis acisina ve sonsuz yildiz denizine dogru bakiyor.§!\n\n"Tecrube. Sabir. Yuzeyin altinda yatan kaliplari gormenin bir yolu.\n\n"Yolculugunuzda bana yer verin, ben de daha derinlemesine gormenize ve kesfettiginiz dunyalardan daha kapsamli bir sekilde ogrenmenize yardimci olacagim.""
+ nomads.1520.d.response: "§HUzayli bakis acisina ve sonsuz yildiz denizine dogru bakiyor.§!\n\n\"Tecrube. Sabir. Yuzeyin altinda yatan kaliplari gormenin bir yolu.\n\n\"Yolculugunuzda bana yer verin, ben de daha derinlemesine gormenize ve kesfettiginiz dunyalardan daha kapsamli bir sekilde ogrenmenize yardimci olacagim."\""
 
  nomads.1520.e: "Bizim turumuze benziyorsun."
  nomads.1520.e.response: ""Evet! Evet, fark edeceginizi umuyordum."\n\n§HGerekenden fazla yaklasiyor, alt ceneleri zorlukla bastirilan heyecanla esniyor.§!\n\n"Bolunmus yapi, yuk tasiyan eklemler, duyu lifleri... Benzerlikler tesaduf olamayacak kadar kesin."\n\n§HBir ugultu patlamasi yapiyor kahkahalar.§!\n\n"Ortak bir ata varsa, yakinsak bir evrim varsa veya daha da tuhaf bir sey varsa, onu iyice incelemeliyim... Ah! Birbirimizden cok sey ogrenecegiz!""
@@ -4658,7 +4658,7 @@
  d_trophy_hall_desc: ""§G$NAME_nomadic_champion$§! kupalarinin asili oldugu tonozlu bir oda. Yarali her kalinti meydan okuma ve zaferden soz ediyor ve bu yolda yuruyen herkesin kalbini karistiriyor."
 
  nomads.1565.name: "Saklamaya Deger Bir Kupa"
- nomads.1565.desc: "§H$NAME_nomadic_champion$ sasirtici bir ozenle bir nesneyi yere birakirken siritiyor. Seklini okumak zor: bir kismi metal, bir kismi kemik, bir kismi tamamen baska bir sey. Her ne ise, savasin sasmaz izlerini tasiyor.§!\n\n"Her iyi dovus arkasinda bir seyler birakir, ama yalnizca bazilari saklanmaya degerdir. Bunu duzgun bir sekilde sergilememize ne dersiniz? Yerimiz tukenmiyor gibi degil!\n\n§HSanki kupa yildizlarla paylasilan bir iceriden sakaymis gibi kustahca, gumburdeyen bir kahkaha atti.§!"
+ nomads.1565.desc: "§H$NAME_nomadic_champion$ sasirtici bir ozenle bir nesneyi yere birakirken siritiyor. Seklini okumak zor: bir kismi metal, bir kismi kemik, bir kismi tamamen baska bir sey. Her ne ise, savasin sasmaz izlerini tasiyor.§!\n\n\"Her iyi dovus arkasinda bir seyler birakir, ama yalnizca bazilari saklanmaya degerdir. Bunu duzgun bir sekilde sergilememize ne dersiniz? Yerimiz tukenmiyor gibi degil!\n\n§HSanki kupa yildizlarla paylasilan bir iceriden sakaymis gibi kustahca, gumburdeyen bir kahkaha atti.§!\""
  nomads.1565.a.tt: "§Y$col_capital$§! urunumuz asagidaki etkilerle yeni bir §H$d_trophy_hall$§! kazanacak:\n- $mod_job_soldier_add$: §G+50§!\n- $MOD_ARMY_BUILD_SPEED_MULT$: §G+10%§!\n- $MOD_PLANET_ARMY_BUILD_COST_MULT$: §G-5%§!\n- Toplanan Kupalar: §G+1§!\n- Etkiler toplanan §HKupa§! sayisiyla carpilir (Maks. 8)"
  MESSAGE_NOMADIC_CHAMPION_TITLE: "Kupa Alindi"
  MESSAGE_NOMADIC_CHAMPION_DESC: "§HCommander§! §Y$NAME_nomadic_champion$§! baska bir Kupa aldi!"
@@ -5648,12 +5648,12 @@
  trait_recursive_learners: "Ozyinelemeli Ogrenenler"
  trait_recursive_learners_desc: "$arkship_cap$'da dogmus olan bu tur, bilgilerini nesiller boyunca gelistirir ve her bir grup, kendi gemisinin benzersiz taleplerini karsilamak icin bir oncekini gelistirir."
  trait_structural_awareness: "Yapisal Farkindalik"
- trait_structural_awareness_desc: "$arkship_cap$ icinde yasamak uzere tasarlanan bu makineler surekli olarak ic gerilimlerin, akislarin ve rutinlerin haritasini cikarir. Farkli gemi gemisi tasarimlari farkli modeller uretir ve davranislarini icinde bulunduklari gemiye uyacak sekilde yinelemeli olarak optimize ederler."
+ trait_structural_awareness_desc: "$arkship_cap$ icinde yasamak uzere tasarlanan bu makineler surekli olarak ic gerilimlerin, akislarin ve rutinlerin haritasini cikarir. Farkli goc gemisi tasarimlari farkli modeller uretir ve davranislarini icinde bulunduklari gemiye uyacak sekilde yinelemeli olarak optimize ederler."
  trait_recursive_learners_effects: "$arkship_cap$ Sinifina bagli olarak §G+%1,25§! $MOD_POP_BONUS_WORKFORCE_MULT$ £district£ §Y$DISTRICT$§! (en fazla §G+%25§!) verir. $TABBED_NEW_LINE$- §Y$civilian_arkship_name_plural$:§! $BONUS_WORKFORCE_FOR$ ['concept_planet_metallurgists'], ['concept_planet_artisans'] ve $job_ark_harvester_plural$ $TABBED_NEW_LINE$- uzerinde §Y$science_arkship_name_plural$:§! $BONUS_WORKFORCE_FOR$ ['concept_planet_researchers'] $TABBED_NEW_LINE$- §Y$military_arkship_name_plural$:§! $BONUS_WORKFORCE_FOR$ ['concept_planet_engineers'] ve ['concept_planet_soldiers'] uzerinde"
 
  trait_interconnected: "Birbirine bagli"
  trait_interconnected_desc: "Nesiller boyunca, $arkship_cap$ ile sakini arasindaki sinir ortadan kalkti. Kap onlarin duyularinin ve uzuvlarinin bir uzantisi haline geldi; onlar da tasariminin islevsel bir bileseni haline geldi."
- trait_interconnected_effects: "Acik $arkship_cap_plural$: $TABBED_NEW_LINE$$t$- $mod_planet_pops_robotics_upkeep_mult$: Min: §G-15%§!, Maks: §R+5%§! $TABBED_NEW_LINE$$t$- $MOD_POP_AMENITIES_USAGE_MULT$: Min: §G-10%§!, Maks: §Y0%§! $TABBED_NEW_LINE$- Bu etkiler sayiyla orantilidir Kolonideki bu ozellige sahip £pop£ §HPops§!'nin."
+ trait_interconnected_effects: "Acik $arkship_cap_plural$: $TABBED_NEW_LINE$$t$- $mod_planet_pops_robotics_upkeep_mult$: Min: §G-15%§!, Maks: §R+5%§! $TABBED_NEW_LINE$$t$- $MOD_POP_AMENITIES_USAGE_MULT$: Min: §G-10%§!, Maks: §Y0%§! $TABBED_NEW_LINE$- Bu etkiler sayiyla orantilidir Kolonideki bu ozellige sahip £pop£ §HPoplar§!'nin."
 
  trait_reavers: "yagmaci"
  trait_reavers_desc: "Bu turun evrimini arkadaslik degil kurnazlik sekillendirdi. Her etkilesim bir irade mucadelesidir ve hayatta kalmak en acimasiz olanlara aittir."
@@ -5667,7 +5667,7 @@
 
  trait_defence_drones: "Savas Senkronize Edilmis"
  trait_defence_drones_desc: "Her birim hem muhendis hem de savascidir. Savas zamaninda, senkronize protokolleri butunu stabilize eder ve kritik sistemlerin onarilmasini ve optimize edilmesini saglar."
- trait_defence_drones_effects: "Savas veya Kriz Sirasinda: Bu ozellige sahip her $pop_group_unit$ £pop£ §HPops§! Koloniye §G+$@defence_drones_stability$§! £stability£ $PLANET_STABILITY_TITLE$ ekler, en fazla §G+15§! $TABBED_NEW_LINE$- Bu etkiler yalnizca ['concept_artificial_colonies'] uzerinde gecerlidir"
+ trait_defence_drones_effects: "Savas veya Kriz Sirasinda: Bu ozellige sahip her $pop_group_unit$ £pop£ §HPoplar§! Koloniye §G+$@defence_drones_stability$§! £stability£ $PLANET_STABILITY_TITLE$ ekler, en fazla §G+15§! $TABBED_NEW_LINE$- Bu etkiler yalnizca ['concept_artificial_colonies'] uzerinde gecerlidir"
 
  trait_terraphobic: "Terrafobik"
  trait_terraphobic_desc: "Yapay ortamlarda yasama uyum saglayan bu tur, gezegensel ortamlari baskici buluyor. Yercekimi, atmosfer ve arazi, zayif fizyolojileri icin surekli zorluklar olusturur."

@@ -72,7 +72,7 @@
 
 # Syncretic Evolution
  concept_syncretic_proles: "$trait_syncretic_proles$"
- concept_syncretic_proles_desc: "- $MOD_POP_HAPPINESS$: §G+10%§!\n- $worker_and_simple_drone_cat_bonus_workforce_mult$: §G+10%§!\n- §YLeaders§!\n- olusturulamiyor- §Y$pop_cat_ruler$§! veya §Y$pop_cat_specialist$§! icinde kullanilamaz Isler\n\n§L$trait_syncretic_proles_desc$§!"
+ concept_syncretic_proles_desc: "- $MOD_POP_HAPPINESS$: §G+10%§!\n- $worker_and_simple_drone_cat_bonus_workforce_mult$: §G+10%§!\n- §YLiderler§!\n- olusturulamiyor- §Y$pop_cat_ruler$§! veya §Y$pop_cat_specialist$§! icinde kullanilamaz Isler\n\n§L$trait_syncretic_proles_desc$§!"
 
 # Life-Seeded
  concept_pc_gaia: "$pc_gaia$"
@@ -555,7 +555,7 @@
  concept_sm_feeder_desc: "- Uretir: £food£ 5 $NEW_LINE$- Uzay Faunasini Yildizussu'nde otlamaya ceker, dagitmak icin §ITohum Kapsulleri§! toplar\n\n§L$sm_feeder_desc$§!"
 
  concept_seed_bombing: "$bombardment_seed_bombing$"
- concept_seed_bombing_desc: "\n- §IArmies§!\n- §IPlanets§!\n-'ya agir hasar yok §IPops§!\n- Savunmasiz gezegenleri bombalayacak\n- Gezegende engelleyiciler uretir\n\n§L$bombardment_seed_bombing$ gezegeni hiper-gubrelenmis bir haliyla kaplar tohum kabuklari buyume patlamasina neden oluyor.§!"
+ concept_seed_bombing_desc: "\n- §IOrdular§!\n- §IGezegenler§!\n-'ya agir hasar yok §IPoplar§!\n- Savunmasiz gezegenleri bombalayacak\n- Gezegende engelleyiciler uretir\n\n§L$bombardment_seed_bombing$ gezegeni hiper-gubrelenmis bir haliyla kaplar tohum kabuklari buyume patlamasina neden oluyor.§!"
 
  concept_tiyanki: "Tiyanki"
  concept_tiyanki_desc: "§LTiyankiler, otlanacak gaz devlerini bulmak icin ust seritler boyunca seyahat edebilen bariscil Uzay Faunasidir.§!"

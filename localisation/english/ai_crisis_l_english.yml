@@ -111,7 +111,7 @@
  crisis.2091.d.desc:0 "§H[Root.GetName]§! gezegenindeki guvenlik guclerindeki cok sayida yuksek rutbeli memurun yakin zamanda Sentetik casuslar oldugu ortaya cikti. Ne yazik ki, taktiksel kontrol ekiplerimiz hepsini etkisiz hale getiremeden, Synth'lerden birkaci [Root.GetPlanetMoon]'nin buyuk nufus merkezlerinden birinin altinda gizlice biriktirdikleri buyuk bir silah deposunu patlatmayi basardi.\n\nSivil kayiplar cok buyuktu ve agir maddi hasar meydana geldi."
  crisis.2091.a:0 "Bu casuslarin durdurulmasi gerekiyor!"
  synth_bombing_tooltip:0 "[Root.GetName]'da cok sayida can ve bina kaybedildi."
- crisis.2092.name:1 "Synths Scuttle Yildiz Ussu"
+ crisis.2092.name:1 "Sentetikler Yildiz Ussunu Imha Etti"
  crisis.2092.desc:2 "§H[Root.GetStarName]§! yorungesindeki yildiz ussu batirildi! Hala tam olarak ne oldugunu anlamaya calisiyoruz, ancak bas muhendis de dahil olmak uzere komuta personelinin birkac uyesinin yerini Sentetik casuslar almis gibi gorunuyor.\n\nOnlarin arasinda Synth'ler yildiz ussunun kendi kendini yok etme kodlarini ele gecirmeyi basarmis olmali. Istasyon murettebatinin cogu yok edilmeden once [Root.GetName] yuzeyine kacti, ancak malzeme ve mal kaybimiz oldukca fazlaydi."
  crisis.2092.a:0 "Bu bir felaket."
  synths_destroy_spaceport:1 "Sentetik sabotajcilar [Root.GetName] uzerinden Yildizussu'nu yok ettiler."

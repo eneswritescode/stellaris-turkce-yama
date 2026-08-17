@@ -38,7 +38,7 @@
  preftl.10055.desc:0 "§H[pre_ftl_country.GetName]§!'ye uyguladigimiz muamele nedeniyle §Y$resolution_pre_ftl_stances_equal_standing$§!'yi ihlal etmemizin ardindan, gerekli evraklari [global_event_country.GetGalCommunityOrGalImperium] yetkililerine teslim ettik. Umarim eylemlerimizi kabul ederek daha hosgorulu olurlar.\n\n$preftl.10055.outro$"
  preftl.10055.outro:0 "[Root.GetName] onumuzdeki bes yil boyunca §RGalaktik Yasanin Ihlali§! kapsaminda degerlendirilecek. Ayrica bize agir bir para cezasi da verildi."
 
- preftl.10100.desc:0 "[global_event_country.GetGalCommunityOrGalImperium], imparatorluklarin §Y$interference_not_allowed$§!.\n\n disinda herhangi bir §Y$policy_interference$§! politikasina sahip olmasini yasaklayan §Y$resolution_pre_ftl_stances_non_interference$§! kararini gecti. Imparatorlugumuz su anda bu karari ihlal ediyor. Politikalarimizi uyumlu olacak sekilde degistirelim mi?"
+ preftl.10100.desc:0 "[global_event_country.GetGalCommunityOrGalImperium], imparatorluklarin §Y$interference_not_allowed$§! disinda herhangi bir §Y$policy_interference$§! politikasina sahip olmasini yasaklayan §Y$resolution_pre_ftl_stances_non_interference$§! kararini gecti. Imparatorlugumuz su anda bu karari ihlal ediyor. Politikalarimizi uyumlu olacak sekilde degistirelim mi?"
  preftl.10150.name:0 "$resolution_pre_ftl_stances_non_interference$ ihlali"
  preftl.10150.desc:0 "[global_event_country.GetGalCommunityOrGalImperium] yetkilileri, §H[pre_ftl_country.GetName]§!'nin dogal gelisimine mudahale ettigimiz haberini aldi. Niyetimiz ne olursa olsun, bunun §Y$resolution_pre_ftl_stances_non_interference$§!'nin acik bir ihlali oldugunu bize bildirdiler.\n\n$preftl.10050.outro$"
 

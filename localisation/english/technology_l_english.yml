@@ -707,7 +707,7 @@
  tech_engos_vapor_desc:3 "Tum yasam formlarinin uyum saglamasina ve gelismesine yardimci olan, dogal olarak olusan bir uyarici. Ayni zamanda enerji silahlari icin cok guclu bir iletken olarak da kullanilabilir."
  tech_pitharan_dust:0 "Pitharan Toz Aritma"
  tech_pitharan_dust_desc:3 "Bu ince toz, bazi dunyalarda bulunan dogal olarak olusan bir uyaricidir. Cogu varlik uzerinde sakinlestirici bir etkisi vardir ve dusman bireyleri sakinlestirmenin siddet icermeyen bir yolu olarak kullanilabilir."
- tech_mine_zro:0 "Sifir Distilasyon"
+ tech_mine_zro:0 "Zro Damitimi"
  tech_mine_zro_desc:3 "$tech_mine_zro_desc.1$ $ORGANIC_INGESTED$ $tech_mine_zro_desc.2$ $individuals_key$$tech_mine_zro_desc.3$ $ORGANIC_DRUG$ $tech_mine_zro_desc.4$"
  tech_mine_zro_desc.1: "Egzotik parcaciklardan olusan son derece nadir bir aerosol. Meteor carpmasi sonucu bircok dunyaya birikmistir ancak gercek kokeni bir sirdir. Eger"
  tech_mine_zro_desc.2: "psionik olarak yetenekli olan tarafindan"
@@ -1212,7 +1212,7 @@
  #####################################
  # Gateways
  #####################################
- gateway_capital:1 "§HYonetim Yolu§!\n§EBu teknoloji, sermaye binalarinda daha fazla ilerlemeye ve £unity£ §HUnity§! kazancina yol acacaktir. §Hyuksek seviyeli binalar§!.§! icin yukseltilmis gezegen basliklari gereklidir"
+ gateway_capital:1 "§HYonetim Yolu§!\n§EBu teknoloji, sermaye binalarinda daha fazla ilerlemeye ve £unity£ §HBirlik§! kazancina yol acacaktir. §Hyuksek seviyeli binalar§!.§! icin yukseltilmis gezegen basliklari gereklidir"
  gateway_biological:0 "§HBiyolojik Yol§!\n§EBu teknoloji biyolojik iyilestirme ve adaptasyonda daha fazla ilerlemeye yol acacak.§!"
  gateway_ship:0 "§HGemi Yolu§!\n§EBu teknoloji, daha buyuk Uzay Limanlarinin ve daha guclu savas gemilerinin yapiminda daha fazla ilerlemeye yol acacak.§!"
  gateway_psionics:0 "§HPsionic Path§!\n§EBu teknoloji, psionik alaninda daha fazla ilerlemeye yol acacak.§!"

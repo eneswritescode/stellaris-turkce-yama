@@ -97,7 +97,7 @@
  unique.80.a:0 "O zaman yap. [Root.GetName] sarsilmayacak."
  unique.80.b:0 "$unique.70.c$"
  unique.80.worthy:0 "§HDeemed Worthy§!.\nBiz §Y[zero_one_planet.GetName]§!\n$t$§Y[zero_one_planet.GetName]§! gezegen sinifini §YGaia World§! olarak degistirecegiz."
- unique.80.unworthy:0 "§HAranan Bulundu§!.\nBiz §Y[zero_one_planet.System.GetName]§!\n'nin sahipligini kaybedecegiz__Her koloni kaybedecek §R100-1K§! £pop£ §HPops§!"
+ unique.80.unworthy:0 "§HAranan Bulundu§!.\nBiz §Y[zero_one_planet.System.GetName]§!\n'nin sahipligini kaybedecegiz__Her koloni kaybedecek §R100-1K§! £pop£ §HPoplar§!"
 
  unique.85.desc:0 "§P Bulundunuz... layiksiniz.\nGorunuse gore altinizdakiler kendi baslarina calismak yerine ekibinizin bir parcasi olmayi tercih ediyor.\n\nSasirdim ama memnun oldum.\nBelki tekrar bulusuruz.\n\nIzleyecegim.§!"
  unique.85.a:0 "Beklendigi gibi."

@@ -134,7 +134,7 @@
  # Astral Thread #
  #################
 
- astral_threads: "Astral Konular"
+ astral_threads: "Astral Iplikler"
  astral_threads_custom_tooltip: "$ASTRAL_ACTIONS_RIFTS_COMPLETED_TT$"
  astral_threads_desc: "£astral_threads£ $astral_threads$ yogunlastirilmis uzay-zamanin filamentleridir: boyutsal duzlemlerin birbiriyle carpismasinin sonucudur. Imparatorluk capinda cesitli etkileri harekete gecirmek icin harcanabilirler."
 
@@ -436,7 +436,7 @@
 
  trait_exd: "Ekstra boyutlu"
  trait_exd_desc: "Bu tur baska bir boyuttan geliyor ve evrenimizde hayatta kalabilmek icin buyuk miktarda enerjiye ihtiyac duyuyor."
- TRAIT_EXD_EFFECT: "- $energy_with_icon$ $pop_group_unit$ £pop£ Pops basina bakim: §R+$@living_standard_energy_normal|*0$§!\n$t$- Kole veya daha iyisi olarak calisan her $pop_group_unit$ £pop£ §HPops§! ayda 0,5 £physics_research£ §YFizik Arastirmasi§! uretir"
+ TRAIT_EXD_EFFECT: "- $energy_with_icon$ $pop_group_unit$ £pop£ Pops basina bakim: §R+$@living_standard_energy_normal|*0$§!\n$t$- Kole veya daha iyisi olarak calisan her $pop_group_unit$ £pop£ §HPoplar§! ayda 0,5 £physics_research£ §YFizik Arastirmasi§! uretir"
 
  ######################
  # Origin - Riftworld #
@@ -569,7 +569,7 @@
  civic_corporate_sovereign_guardianship: "Kurumsal Koruma"
  civic_corporate_sovereign_guardianship_desc: "Rekabet halindeki endustrilerden olusan bu toplum, yatirimlari icin en iyi korumanin guclu bir savunma durusu oldugunu ogrendi. Artik birlesmis olarak, sinirlarini saglam ve gerilimleri dusuk tutmayi hedefleyerek bu felsefeyi yildizlara tasimaya hazirlaniyorlar."
  civic_corporate_sovereign_guardianship_effects: "$civic_sovereign_guardianship_effects$"
- civic_sovereign_guardianship_effects_common: "Yildiztabanlarinda §Y$sm_reloading_bay$§! olusturulmasina izin verir.\n§Y$edict_inner_focus$§! §HEdict§! etkinlestirilir, £influence£ §YInfluence§! £unity£ §YUnity§! bicimine donusturulur."
+ civic_sovereign_guardianship_effects_common: "Yildiztabanlarinda §Y$sm_reloading_bay$§! olusturulmasina izin verir.\n§Y$edict_inner_focus$§! §HFerman§! etkinlestirilir, £influence£ §YEtki§! £unity£ §YBirlik§! bicimine donusturulur."
 
  civic_tooltip_not_guardian: "['concept_guardian_civics'] Civic'e sahip DEGILDIR"
  concept_guardian_civics: "Egemen Velayet"
@@ -757,13 +757,13 @@
 
  astral_planes.15.name: "Kristal Kure"
  astral_planes.15.desc.default: "Garip bir nesne [Root.Capital.GetName].\n\nBizim §Y$tech_rift_sphere$§! teknolojimizi animsatan kristal bir kurenin yorungesine ulasti, bilinen hicbir yorungede hicbir uyari olmadan ortaya cikti.\n\n[Root.Capital.GetName]'e bu kadar yakin olan kure, insanlarimiz icin onemli bir tehlike olusturabilir.\n\nOte yandan, dogaya dair degerli bilgiler icermesi de oldukca muhtemeldir. boyutsal yolculuk."
- astral_planes.15.desc.win: "[crystal_sphere_system.GetName].\n\nyorungesindeki garip bir nesnenin kontrolunu ele gecirdik. Bu, gelistirdigimiz ve diger boyutlari kesfetmemize olanak taniyan §Y$tech_rift_sphere$§! teknolojisine en cok benzeyen kristal kuresel bir nesnedir.\n\nImparatorlugumuz icin bilinmeyen onemli bir tehlike olusturabilir.\n\nDiger yandan, boyut yolculuguna iliskin bazi degerli bilgiler icerebilecegine inaniyoruz."
+ astral_planes.15.desc.win: "[crystal_sphere_system.GetName] yorungesindeki garip bir nesnenin kontrolunu ele gecirdik. Bu, gelistirdigimiz ve diger boyutlari kesfetmemize olanak taniyan §Y$tech_rift_sphere$§! teknolojisine en cok benzeyen kristal kuresel bir nesnedir.\n\nImparatorlugumuz icin bilinmeyen onemli bir tehlike olusturabilir.\n\nDiger yandan, boyut yolculuguna iliskin bazi degerli bilgiler icerebilecegine inaniyoruz."
  astral_planes.15.desc.win_delayed: "Astral Riftler uzerine yaptigimiz son arastirmalarin isiginda, [crystal_sphere_system.GetName]'deki kristalin kuresel nesnenin gelistirdigimiz §Y$tech_rift_sphere$§! teknolojisiyle pek cok benzerlik tasidigini kesfettik.\n\nImparatorlugumuz icin bilinmeyen onemli bir tehlike olusturabilir.\n\nDiger yandan, bunun boyut yolculuguna dair bazi degerli bilgiler icerebilecegine inaniyoruz."
  astral_planes.15.a: "Calisin."
  astral_planes.15.b: "Onu yok et."
 
  astral_planes.30.name: "Garip Bir Kure"
- astral_planes.30.desc: "[crystal_sphere_system.GetName].\n\nyorungesindeki garip bir nesnenin kontrolunu ele gecirdik. Amacindan veya kokeninden emin degiliz. Belki gelecekteki bazi arastirmalarla buna nasil yaklasacagimiz konusunda fikir sahibi olabiliriz."
+ astral_planes.30.desc: "[crystal_sphere_system.GetName] yorungesindeki garip bir nesnenin kontrolunu ele gecirdik. Amacindan veya kokeninden emin degiliz. Belki gelecekteki bazi arastirmalarla buna nasil yaklasacagimiz konusunda fikir sahibi olabiliriz."
  astral_planes.30.a: "Biz buna dikkat edecegiz."
 
 ###########
@@ -944,7 +944,7 @@
 
  pm_formless_haven: "Bicimsiz Cennet"
  pm_formless_haven_desc: "Bicimsiz olarak bilinen varliklarin son kalesi. Diger boyutlu turler zaman zaman onlarin korumasi altinda buraya yerlesecek."
- pm_formless_haven_tt: "Bu gezegendeki baska bir turden §Y500§! £pop£ §HPops§! dogar"
+ pm_formless_haven_tt: "Bu gezegendeki baska bir turden §Y500§! £pop£ §HPoplar§! dogar"
 
  preset_luminarium: "Aydinlatma"
  preset_luminarium_desc: "Luminarium, Ebedi Taht'in sahibi tarafindan olusturulan bir konu turudur. Bu koltuga sahip cikanlar, boyutlara yayilan imparatorlugu o zamandan beri harabeye donen Formsuzlar uzerinde nufuz sahibidir."
@@ -1131,7 +1131,7 @@
  astral_planes.6076.a: "Cok iyi."
 
  astral_planes.6080.name: "Tekleme"
- astral_planes.6080.desc.common_1: "[from.GetName] uzerinde terk edilmis silahlar icin bir cikarma boru hatti olusturmaya calisirken, [this.GetName] arizali bir patlayici tarafindan yok edildi. [leader.GetName].\n\n dahil olmak uzere gemideki herkes kayboldu. Geminin patlamasi, silah depolari aginda degisken bir zincirleme reaksiyonu daha da tetikledi."
+ astral_planes.6080.desc.common_1: "[from.GetName] uzerinde terk edilmis silahlar icin bir cikarma boru hatti olusturmaya calisirken, [this.GetName] arizali bir patlayici tarafindan yok edildi. [leader.GetName] dahil olmak uzere gemideki herkes kayboldu. Geminin patlamasi, silah depolari aginda degisken bir zincirleme reaksiyonu daha da tetikledi."
  astral_planes.6080.desc.common_2: "$astral_planes.6070.desc.common_2$"
  astral_planes.6080.desc.no_rift: "$astral_planes.6070.desc.common_1$\n\nSonucta ortaya cikan caglayan o kadar siddetliydi ki sadece gezegeni yok etmekle kalmadi, ayni zamanda uzay-zaman dokusundaki bir butunu parcalayarak §Y$astral_rift$§!.\n\n$astral_planes.6070.desc.common_2$ dedigimiz seyin olusmasina neden oldu."
  astral_planes.6080.desc.rift: "$astral_planes.6070.desc.common_1$\n\nSonucta ortaya cikan caglayan o kadar siddetliydi ki yalnizca dunyayi yok etmekle kalmadi, ayni zamanda yeni bir §Y$astral_rift$§!.\n\n$astral_planes.6070.desc.common_2$ olusumuyla sonuclandi."

@@ -166,7 +166,7 @@
  utopia.105.c:0 "Barisi korumakla hicbir ilgimiz yok..."
  utopia.105.c.tooltip:0 "Isteklerini gormezden gelir."
  utopia.106.name:0 "Adaletin Ozu"
- utopia.106.desc:0 "Iyi bir mucadele verdik ve kazandik!\n\nHer ne kadar [fountain_of_youth_country.GetName] "[ointment_name.GetName] Ozu"nun ugursuz kokenlerini hic bilmediklerini iddia etse de, ki bu acikca bir yalan, en azindan vatandaslarimizi [missing_pops_planet.GetName].\n\n tarihinde evlerine geri dondurme nezaketini gosterdiler. ekibinin geri kalani adalete teslim ediliyor."
+ utopia.106.desc:0 "Iyi bir mucadele verdik ve kazandik!\n\nHer ne kadar [fountain_of_youth_country.GetName] "[ointment_name.GetName] Ozu"nun ugursuz kokenlerini hic bilmediklerini iddia etse de, ki bu acikca bir yalan, en azindan vatandaslarimizi [missing_pops_planet.GetName] tarihinde evlerine geri dondurme nezaketini gosterdiler. ekibinin geri kalani adalete teslim ediliyor."
  utopia.106.a:0 "Hic yoktan iyidir."
  utopia.107.name:0 "Evrenin pisligi"
  utopia.107.desc.a:0 "[fountain_of_youth_country.GetName]'dan, "Yaslanmayan" yaslanma karsiti kremin uretimine dahil olduklarini siddetle reddeden ve bizi "ustun olan [fountain_of_youth_country.GetSpeciesNamePlural]'ye yonelik gorunurdeki asagilik kompleksimiz icin dissiz suclamalar uydurmaktan daha yapici bir cikis noktasi" bulmaya tesvik eden resmi bir yanit aldik."
@@ -262,7 +262,7 @@
 
  # Neighbor's First Dyson Sphere
  utopia.4002.name:0 "Uzayli Megayapisi"
- utopia.4002.desc.a:0 "[dyson_system.GetName] sistemindeki cilgin aktivite, [From.GetName].\n\n tarafindan bir §HDyson Kuresi§! insasina ihanet ediyor. Hala erken asamalarinda olan tamamlanmis kure, sonunda [dyson_system.GetName]'nin isigini engelleyecek ve parlakligi [From.GetAdj] enerji depolarina yonlendirilecek."
+ utopia.4002.desc.a:0 "[dyson_system.GetName] sistemindeki cilgin aktivite, [From.GetName] tarafindan bir §HDyson Kuresi§! insasina ihanet ediyor. Hala erken asamalarinda olan tamamlanmis kure, sonunda [dyson_system.GetName]'nin isigini engelleyecek ve parlakligi [From.GetAdj] enerji depolarina yonlendirilecek."
  # Neighbor's Second Dyson Sphere
  utopia.4002.desc.b:0 "Her acidan bakildiginda, [dyson_system.GetName] yakinda [From.GetName] tarafindan isletilen baska bir Dyson Sphere'e ev sahipligi yapacak. Biraz zaman alacak olsa da mega yapi tamamlandiginda sistemin ana yildizini tamamen kaplayacak."
  utopia.4002.a:0 "Tum yildiz guclerinin eninde sonunda yildizlari evcillestirmesi gerekir."

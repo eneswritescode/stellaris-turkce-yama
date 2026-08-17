@@ -72,7 +72,7 @@
  INTEL_INFO_intel_tech_relative_power:0 "Goreceli Teknolojik Guc"
  INTEL_INFO_relics:1 "Sahip Olunan Kalinti Sayisi"
  INTEL_INFO_rivalries:0 "Rekabetler"
- INTEL_INFO_ruler:0 "Cetvel"
+ INTEL_INFO_ruler:0 "Hukumdar"
  INTEL_INFO_system_full_intel:0 "Sistemlerde Tam Intel"
  INTEL_INFO_intel_economy_systems_high:0 "Sistemlerde Yuksek Intel"
  INTEL_INFO_intel_economy_systems_low:0 "Sistemlerde Dusuk Intel"
@@ -170,7 +170,7 @@
  PACT_waystation_pact: "$wayline_pact$"
 
  # System and UI stuff
- FIRST_CONTACT_ROLL_CHANCE_TT:0 "Mevcut asamanin §Gsuccess§!.\n\n ile bitme sansi §Y$CHANCE|0$%§! var. Asamanin $INSIGHT_CHANCE|%0Y$ §YInsights§! verme sansi var, bu da gelecekteki asamalarin basarili olma sansini artiriyor."
+ FIRST_CONTACT_ROLL_CHANCE_TT:0 "Mevcut asamanin §Gsuccess§! ile bitme sansi §Y$CHANCE|0$%§! var. Asamanin $INSIGHT_CHANCE|%0Y$ §YInsights§! verme sansi var, bu da gelecekteki asamalarin basarili olma sansini artiriyor."
  FIRST_CONTACT_INSIGHTS_NEEDED_TT:1 "Sorusturmanin bu asamasini basariyla tamamlama sansina sahip olabilmemiz icin $INSIGHTS|0Y$'a daha §YInsights§! ihtiyacimiz var."
  FIRST_CONTACT_CURRENT_SCORE_AND_HEADER:0 "Zar atilmadan onceki mevcut puan $SCORE|0Y$.\n\n§EAtlama Sonuclari:§!"
  FIRST_CONTACT_ON_ROLL_FAILED_RANGE:0 "($CHANCE|%0Y$) Sonuc $MIN|0Y$ ile $MAX|0Y$ arasindadir. $CLUES|0Y$ bilgi(ler) ekler."
@@ -869,7 +869,7 @@
  first_contact.5015.desc.gestalt.homicidal:0 "Rahatsiz edici bir gelisme olarak, §H[This.ContactCountry.GetName]§!'ye ait bir geminin §H[This.Owner.Capital.GetName]§!'yi taradigi goruluyor. Donanmamizin boyutunu buyutmeliyiz ki, bu uzaylilari onlarin yerine koyabilelim."
  first_contact.5015.A:0 "Hazir olmaliyiz."
  first_contact.5015.B:0 "...arkadaslik icin."
- first_contact.5020.name:0 "[This.ContactCountry.GetName] Sermaye Kesfedildi"
+ first_contact.5020.name:0 "[This.ContactCountry.GetName] Baskenti Kesfedildi"
  first_contact.5020.desc:0 "Yakin zamanda §H[This.ContactCountry.Capital.System.GetName]§! sisteminde taradigimiz koloniyi §H[This.ContactCountry.GetName]§!'nin baskenti olarak belirledik. [This.Owner.GetResearchers]'miz, taramadan topladigimiz verileri inceleyerek onlar hakkinda bircok degerli ipucu buldu."
  first_contact.5025.name:0 "Yol Soguyor"
  first_contact.5025.desc:0 "Bir suredir §H[This.ContactCountry.GetName]§!'nin ne goruntusunu ne de sesini duyabiliyoruz. Bizim [This.Owner.GetResearchers], ellerinde cok az bilgi oldugunu fark ediyor ve yolun sogumus olabileceginden endiseleniyor."

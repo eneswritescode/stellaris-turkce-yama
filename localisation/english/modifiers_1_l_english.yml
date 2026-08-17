@@ -133,7 +133,7 @@
  MOD_COUNTRY_NAVAL_CAPACITY_CONTRIBUTION_TO_OVERLORD_MULT:0 "Overlord'a Donanma Kapasitesi Katkisi"
  MOD_COUNTRY_SUBJECT_TRIBUTE_MULT:0 "Konu Vergisi"
  MOD_COUNTRY_SUBJECT_TECHNOLOGY_SHARING_MULT:0 "Teknoloji Paylasimi"
- mod_divided_patrongage_max_subjects: "Bolunmus Patronajdan Muaf Olan Konular"
+ mod_divided_patrongage_max_subjects: "Bolunmus Patronajdan Muaf Olan Tabiyetler"
  MOD_COUNTRY_EXPANSION_DISTANCE_MULT:0 "Genisleme Mesafesi"
  MOD_COUNTRY_CLAIM_DISTANCE_MULT:0 "Talep Mesafesi"
  MOD_COUNTRY_GOVERNMENT_CIVIC_POINTS_ADD:0 "Sivil Slotlar"
@@ -571,15 +571,15 @@
  MOD_COUNTRY_NAVAL_COVERAGE_MULT:0 "$navy_coverage$"
 
  #Leader
- MOD_LEADER_RULER_SKILL_LEVELS:0 "Cetvel Seviyesi Siniri"
+ MOD_LEADER_RULER_SKILL_LEVELS:0 "Hukumdar Seviye Siniri"
  MOD_LEADER_SKILL_LEVELS:0 "Lider Seviye Siniri"
  MOD_LEADER_LIFESPAN_ADD: "Liderin Omru"
  MOD_LEADER_LIFESPAN_MULT: "$MOD_LEADER_LIFESPAN_ADD$"
 
  MOD_LEADER_STARTING_AGE_ADD: "Lider Baslangic Yasi"
  MOD_LEADER_STARTING_AGE_MULT: "Lider Baslangic Yasi"
- MOD_RULER_STARTING_AGE_ADD: "Cetvel Baslangic Yasi"
- MOD_RULER_STARTING_AGE_MULT: "Cetvel Baslangic Yasi"
+ MOD_RULER_STARTING_AGE_ADD: "Hukumdar Baslangic Yasi"
+ MOD_RULER_STARTING_AGE_MULT: "Hukumdar Baslangic Yasi"
  MOD_HEIR_STARTING_AGE_ADD: "Varisin Baslangic Yasi"
  MOD_HEIR_STARTING_AGE_MULT: "Varisin Baslangic Yasi"
 
@@ -696,7 +696,7 @@
  mod_country_max_influence_add:0 "Maksimum Etki"
  mod_country_resource_max_alloys_add: "Alasim Depolama Kapasitesi"
  mod_country_resource_max_minor_artifacts_add:0 "Kucuk Artefakt Kapasitesi"
- mod_country_resource_max_astral_threads_add: "Astral Konu Kapasitesi"
+ mod_country_resource_max_astral_threads_add: "Astral Iplik Kapasitesi"
  mod_country_resource_max_consumer_goods_add: "Tuketim Mallari Kapasitesi"
  mod_country_base_energy_produces_add:2 "Aylik £energy£ Enerji Kredileri"
  mod_country_base_minerals_produces_add:2 "Aylik £minerals£ Mineraller"
@@ -744,8 +744,8 @@
 
  mod_country_base_sr_living_metal_produces_add:0 "Aylik £sr_living_metal£ Yasayan Metal"
  mod_country_base_sr_dark_matter_produces_add:0 "Aylik £sr_dark_matter£ Karanlik Madde"
- mod_country_base_sr_zro_produces_add:0 "Aylik £sr_zro£ Sifir"
- mod_country_sr_zro_produces_mult: "£sr_zro£ Sifir"
+ mod_country_base_sr_zro_produces_add:0 "Aylik £sr_zro£ Zro"
+ mod_country_sr_zro_produces_mult: "£sr_zro£ Zro"
 
  mod_country_monuments_influence_produces_add:0 "$MOD_COUNTRY_INFLUENCE_GAIN_ADD$"
  mod_country_suppression_influence_upkeep_add:0 "Etki Bakimi"
@@ -1248,8 +1248,8 @@
  ####################################
 
  ## SPECIES
- opinion_repugnant_species:1 "Igrenc Cetvel"
- opinion_charismatic_species:1 "Karizmatik Cetvel"
+ opinion_repugnant_species:1 "Igrenc Hukumdar"
+ opinion_charismatic_species:1 "Karizmatik Hukumdar"
  triggered_opinion_robot_emotion_emulators:0 "Duygu Emulatorleri"
  triggered_opinion_robot_uncanny:0 "esrarengiz"
  triggered_opinion_robot_a_little_uncanny:0 "$triggered_opinion_robot_uncanny$"
@@ -1464,7 +1464,7 @@
  ####################################
  # Planet Modifiers
  ####################################
- capital:0 "Sermaye Dunyasi"
+ capital:0 "Baskent Dunyasi"
  capital_desc:0 "Yildizlararasi bir imparatorlugun Baskent gezegeni, hukumet binalari, burolar ve ajans merkezlerinden olusan genis bir komplekstir."
  distance_from_capital:0 "Sermayeye Uzaklik"
  managed_by_sector:0 "Sektor tarafindan yonetilmektedir"
@@ -1670,7 +1670,7 @@
  planet_num_pops:0 "Nufus Buyuklugunden"
  disconnected_from_sector:0 ""
  leader_skills_spawn:0 ""
- skill_ruler:1 "Cetvel Becerisi"
+ skill_ruler:1 "Hukumdar Becerisi"
  skill_admiral:1 "Amiral Becerisi" # Unused
  skill_general:1 "Genel Beceri" # Unused
  skill_commander: "Komutan Becerisi"

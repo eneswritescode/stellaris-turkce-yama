@@ -128,13 +128,13 @@
  starbase_view_tab_defenses: "§H$STARBASE_DEFENSES_TAB$§!"
  starbase_view_tab_armies: "§H$MACRO_BUILDER_TAB$§!"
  starbase_view_tab_shipyard: "§H$STARBASE_SHIPYARD_TAB$§!"
- concept_starbase_view_tabs: "- $starbase_view_tab_command$: yildiz ussunun §HModules§! ve §HBuildings§! genel gorunumunu gosterir. Ayrica gerekli ['kavram_teknolojisi'] arastirildiginda yildiz tabaninin bir sonraki asamaya yukseltilmesine de olanak tanir\n- $starbase_view_tab_defenses$: herhangi bir ['kavram_savunma_platformu'] gosterir ve bir tasarima tiklamak bunlardan daha fazlasini olusturur\n- $starbase_view_tab_armies$: cok sayida §H$assault_army_plural$§! birlestirmenin bir yolunu saglar. Ordular, £sector£ ['concept_sector']'daki mevcut £colony£ ['concept_colonies'] uzerinde toplanir ve ya yildiz ussunde ya da §HRally Troops§! etkinlestirilmis\n- $starbase_view_tab_shipyard$ ile bir §HArmy§! ile toplanir\n- $starbase_view_tab_shipyard$: hem ['concept_sivil_ships'] hem de gemilerin insasina izin verir ['concept_military_ships']"
+ concept_starbase_view_tabs: "- $starbase_view_tab_command$: yildiz ussunun §HModuller§! ve §HBinalar§! genel gorunumunu gosterir. Ayrica gerekli ['kavram_teknolojisi'] arastirildiginda yildiz tabaninin bir sonraki asamaya yukseltilmesine de olanak tanir\n- $starbase_view_tab_defenses$: herhangi bir ['kavram_savunma_platformu'] gosterir ve bir tasarima tiklamak bunlardan daha fazlasini olusturur\n- $starbase_view_tab_armies$: cok sayida §H$assault_army_plural$§! birlestirmenin bir yolunu saglar. Ordular, £sector£ ['concept_sector']'daki mevcut £colony£ ['concept_colonies'] uzerinde toplanir ve ya yildiz ussunde ya da §HRally Troops§! etkinlestirilmis\n- $starbase_view_tab_shipyard$ ile bir §HOrdu§! ile toplanir\n- $starbase_view_tab_shipyard$: hem ['concept_sivil_ships'] hem de gemilerin insasina izin verir ['concept_military_ships']"
 
  # View: £interface£ ['concept_waystation_view'] or £interface£ §H$concept_waystation_view$§!
  concept_waystation_view: "Yol Istasyonu Gorunumu"
  concept_waystation_view_desc: "£interface£ §H$concept_waystation_view$§!, £waystation£ ['concept_waystation'].$ui_available_tabs$$concept_waystation_view_tabs$ yonetimine izin verir"
  waystation_view_tab_waystation: "§H$waystation_starbase_tab$§!"
- concept_waystation_view_tabs: "- $waystation_view_tab_waystation$: yol istasyonunun §HModules§! ve §HStockpile§! genel gorunumunu gosterir. Ayrica gerekli ['kavram_teknolojisi'] arastirildiginda yol istasyonunun bir sonraki seviyeye yukseltilmesine de olanak tanir."
+ concept_waystation_view_tabs: "- $waystation_view_tab_waystation$: yol istasyonunun §HModuller§! ve §HStockpile§! genel gorunumunu gosterir. Ayrica gerekli ['kavram_teknolojisi'] arastirildiginda yol istasyonunun bir sonraki seviyeye yukseltilmesine de olanak tanir."
 
  # View: £interface£ ['concept_system_map'] or £interface£ §H$concept_system_map$§!
  concept_system_map: "Sistem Haritasi"

@@ -25,7 +25,7 @@
  district_ark_military_desc: "Arkship'in silahlarini, savunma sistemlerini ve govde butunlugunu koruyan uzmanlari barindiran zirhli muhendislik bolumleri."
  district_ark_military_name: "Muhendislik Cekirdegi"
  district_ark_military_flavor_desc: "$district_ark_military_desc$"
- pc_ark: "gemi gemisi"
+ pc_ark: "goc gemisi"
  mod_pc_ark_habitability: "Gemi Yasanabilirligi"
  job_ark_waystation_trader: "Yol Istasyonu Denetleyicisi"
  job_ark_waystation_trader_plural: "$job_ark_waystation_trader$s"
@@ -186,7 +186,7 @@
  col_nomad_hive: "Kovan Gemisi"
  col_nomad_hive_desc: "$col_hive_desc$"
  col_nomad_hive_tt: "Kalabalik koridorlar ve ortak odalar bu Arkship'in her katini kolektif bir amac ile dolduruyor."
- col_nomad_bureau_spiritualist: "Dini Gemi Gemisi"
+ col_nomad_bureau_spiritualist: "Dini goc gemisi"
  col_nomad_bureau_spiritualist_desc: "$col_bureau_spiritualist_desc$"
  col_nomad_bureau_spiritualist_tt: "$col_bureau_spiritualist_tt$"
  col_nomad_bureau_hive: "$col_nomad_bureau$"
@@ -385,7 +385,7 @@
  # Plural: £arkship£ ['concept_arkships'] or £arkship£ §H$concept_arkships$§!
  concept_arkship: "$arkship_cap$"
  concept_arkships: "$arkship_cap_plural$"
- concept_arkship_desc: "£arkship£ §H$concept_arkships$§!, uzay boslugunda £nomad£ ['concept_nomadic_empires'] tasiyan devasa gemilerdir ve ayni anda £colony£ ['concept_colony'], ['concept_starbase'] ve ['concept_military_ship'] olarak islev gorur. $DOUBLE_NEW_LINE$- §HColonies§! olarak, £district£ ['concept_districts'], £zone£ ['concept_district_specializations'], £building£ ['concept_buildings'] ve £pop£ ['concept_pops'] icerirler. $NEW_LINE$- §HYildizusleri§! olarak, ['konsept_tersaneler'] gorevi gorurler ve §HArkship Modulleri§! ve §HSystems§! ile ozellestirilebilirler. $NEW_LINE$- §H$concept_arkships$§!, tum §HColony§! ve §HStarbase§! yapilari icin paylasilan bir derleme kuyruguna sahiptir. $NEW_LINE$- §HAskeri Gemiler§! gibi, §H$concept_arkships$§! birden fazla hangar bolmesine ve nokta savunmasina ve onemli zirh ve kalkanlara sahiptir. $NEW_LINE$- §H$concept_arkships$§!, £construction_ship£ ['concept_logistic_ships'] ve £waystation£ ['concept_waystations']'dan stoklanmis kaynaklari toplayabilir. $NEW_LINE$- §H$concept_arkships$§! asagidakiler dahil ek stratejik eylemler gerceklestirebilir: $TABBED_NEW_LINE$- ['concept_survey'] $TABBED_NEW_LINE$- ['concept_build_megastructure'] $TABBED_NEW_LINE$- ['scripted_action:arkship_harvest_resources'] $TABBED_NEW_LINE$- §HArkship Modulleri§! daha gelismis kilidin kilidini ac eylemler. $NEW_LINE$- Yeni §H$concept_arkships$§!, £engineering_research£ §Y$tech_arkship_construction$§! arastirildiktan sonra diger §H$concept_arkships$§! tarafindan ['kavram_megayapilar'] olarak olusturulabilir. $NEW_LINE$- §H$concept_arkships$§!, £engineering_research£ §Y$tech_arkship_tier_2$§! ve £engineering_research£ §Y$tech_arkship_tier_3$§! arastirildiktan sonra yukseltilebilir."
+ concept_arkship_desc: "£arkship£ §H$concept_arkships$§!, uzay boslugunda £nomad£ ['concept_nomadic_empires'] tasiyan devasa gemilerdir ve ayni anda £colony£ ['concept_colony'], ['concept_starbase'] ve ['concept_military_ship'] olarak islev gorur. $DOUBLE_NEW_LINE$- §HColonies§! olarak, £district£ ['concept_districts'], £zone£ ['concept_district_specializations'], £building£ ['concept_buildings'] ve £pop£ ['concept_pops'] icerirler. $NEW_LINE$- §HYildizusleri§! olarak, ['konsept_tersaneler'] gorevi gorurler ve §HArkship Modulleri§! ve §HSistemler§! ile ozellestirilebilirler. $NEW_LINE$- §H$concept_arkships$§!, tum §HColony§! ve §HStarbase§! yapilari icin paylasilan bir derleme kuyruguna sahiptir. $NEW_LINE$- §HAskeri Gemiler§! gibi, §H$concept_arkships$§! birden fazla hangar bolmesine ve nokta savunmasina ve onemli zirh ve kalkanlara sahiptir. $NEW_LINE$- §H$concept_arkships$§!, £construction_ship£ ['concept_logistic_ships'] ve £waystation£ ['concept_waystations']'dan stoklanmis kaynaklari toplayabilir. $NEW_LINE$- §H$concept_arkships$§! asagidakiler dahil ek stratejik eylemler gerceklestirebilir: $TABBED_NEW_LINE$- ['concept_survey'] $TABBED_NEW_LINE$- ['concept_build_megastructure'] $TABBED_NEW_LINE$- ['scripted_action:arkship_harvest_resources'] $TABBED_NEW_LINE$- §HArkship Modulleri§! daha gelismis kilidin kilidini ac eylemler. $NEW_LINE$- Yeni §H$concept_arkships$§!, £engineering_research£ §Y$tech_arkship_construction$§! arastirildiktan sonra diger §H$concept_arkships$§! tarafindan ['kavram_megayapilar'] olarak olusturulabilir. $NEW_LINE$- §H$concept_arkships$§!, £engineering_research£ §Y$tech_arkship_tier_2$§! ve £engineering_research£ §Y$tech_arkship_tier_3$§! arastirildiktan sonra yukseltilebilir."
 
  # Verb (action): £settle£ ['concept_arkship_settle'] or £settle£ §H$concept_arkship_settle$§!
  # Verb (ongoing): £settle£ ['concept_arkship_settling'] or £settle£ §H$concept_arkship_settling$§!
@@ -401,7 +401,7 @@
  concept_arkship_embark: "Gemiye binin"
  concept_arkship_embarking: "Gemiye binis"
  concept_arkship_embarkation: "$decision_nomad_embarkation$"
- concept_arkship_embark_desc: "£embark£ §H$concept_arkship_embark$§!, bir £planet£ ['concept_settled_empire']'in ['concept_habitable_world']'den ayrilmasi ve bir £arkship£ ['concept_arkship']'e binerek £nomad£ ['concept_nomadic_empire'] olmasi anlamina gelir.\n\nBu, ya ['tradition_category:tradition_adaptability'] veya ['tradition_category:tradition_versatility'] gelenek agaci tamamlandi.\n\n§HEmbark§! icin, £colony£ ['concept_colony'] uzerindeki ['concept_decisions'] panelini acin ve §H$decision_nomad_embarkation$§!.\n\nEger bir imparatorlugun birden fazla ['concept_colonies']'i varsa, onlari bir ['concept_subject'] olarak geride birakmayi secebilir veya bunun yerine yeni §HNomadic Empire§!'yi §H$concept_subject$§!.\n\n olarak serbest birakmayi secebilir. ['concept_starbases'], £waystation£ ['concept_waystations']'a donusturulur ve gemiye binilen gezegen, §H$stripped_planet$§! olur."
+ concept_arkship_embark_desc: "£embark£ §H$concept_arkship_embark$§!, bir £planet£ ['concept_settled_empire']'in ['concept_habitable_world']'den ayrilmasi ve bir £arkship£ ['concept_arkship']'e binerek £nomad£ ['concept_nomadic_empire'] olmasi anlamina gelir.\n\nBu, ya ['tradition_category:tradition_adaptability'] veya ['tradition_category:tradition_versatility'] gelenek agaci tamamlandi.\n\n§HEmbark§! icin, £colony£ ['concept_colony'] uzerindeki ['concept_decisions'] panelini acin ve §H$decision_nomad_embarkation$§!.\n\nEger bir imparatorlugun birden fazla ['concept_colonies']'i varsa, onlari bir ['concept_subject'] olarak geride birakmayi secebilir veya bunun yerine yeni §HNomadic Empire§!'yi §H$concept_subject$§! olarak serbest birakmayi secebilir. ['concept_starbases'], £waystation£ ['concept_waystations']'a donusturulur ve gemiye binilen gezegen, §H$stripped_planet$§! olur."
 
 # Colony UI
 
@@ -587,7 +587,7 @@
  wayline_pact_plural: "Yol Hatti Anlasmalari"
  # Economy
  waystation_pacts: "$wayline_pact_plural$"
- free_waystation_pacts: "§Y$wayline_pact_plural$§!'nin bakiminin artik £influence£ §YInfluence§! maliyeti yok"
+ free_waystation_pacts: "§Y$wayline_pact_plural$§!'nin bakiminin artik £influence£ §YEtki§! maliyeti yok"
  # Trigger tooltips
  HAS_WAYSTATION_PACT_TRIGGER: "$COUNTRY|Y$ ile $wayline_pact$ var"
  HAS_WAYSTATION_PACT_NOT_TRIGGER: "$COUNTRY|Y$ ile $wayline_pact$ yok"
@@ -759,8 +759,8 @@
  nomads.8030.stolen.desc: "$nomads.8030.intro$ Bu operasyonun arkasinda §Y[From.GetName]§!'nin oldugu artik acik, cunku artik ara istasyonun dogrudan kontrolunu ustlenmisler ve onu ara hat agimizdan etkili bir sekilde ayirmislar."
 
 # Arkship / Waystation module and building slot tooltips
- OUTLINER_ARKSHIP_CONSTRUCTION_AVAILABLE_DESC: "Bu Arkship, ek §YModules§! ve/veya §YSystems§! yapimini destekleyebilir."
- OUTLINER_WAYSTATION_CONSTRUCTION_AVAILABLE_DESC: "Bu Waystation ek §YModules§! olusturulmasini destekleyebilir."
+ OUTLINER_ARKSHIP_CONSTRUCTION_AVAILABLE_DESC: "Bu Arkship, ek §YModuller§! ve/veya §YSistemler§! yapimini destekleyebilir."
+ OUTLINER_WAYSTATION_CONSTRUCTION_AVAILABLE_DESC: "Bu Waystation ek §YModuller§! olusturulmasini destekleyebilir."
  OUTLINER_ARKSHIP_UPGRADE_AVAILABLE_DESC: "Bu §YArkship§! yukseltilebilir."
  OUTLINER_WAYSTATION_UPGRADE_AVAILABLE_DESC: "Bu §YWaystation§! yukseltilebilir."
  ARKSHIP_SYSTEMS: "Sistemler"

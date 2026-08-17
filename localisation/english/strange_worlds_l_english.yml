@@ -380,7 +380,7 @@
  strange_worlds.3075.desc_homicidal: "\nYaklasan kaos mukemmel bir arastirma firsati yaratmalidir."
  strange_worlds.3075.a: "Varligimizin itibarsiz kaniti."
  strange_worlds.3075.b: "Gozlemlere devam edin."
- strange_worlds.3075.b_ct: "£society£ §YSociety§! Gozlem noktasindan elde edilen arastirma ciktisi ikiye katlanir"
+ strange_worlds.3075.b_ct: "£society£ §YSosyal§! Gozlem noktasindan elde edilen arastirma ciktisi ikiye katlanir"
 
  strange_worlds.3080.name: "Gercek Orada"
  strange_worlds.3080.desc: "Operatorlerimiz, §Y[event_target:pre_ftl_planet.GetName]§!.\n\n'deki varligimiza dair kanitlari basarili bir sekilde gecersiz kildi. Goruntulerin curutulmesi ve gorgu taniklarinin guvenilirliginin yok edilmesiyle, "cennete giden merdivenler"in insasi durduruldu. Algilanan aptalliklarindan utanan bir zamanlar bolunmus olan uluslar, rasyonel arastirma ve bilimsel yontem arayisina yoneldiler.\n\nYeni bir bilim adami dalgasi "Gokyuzu Kalesi" mitlerini curutmek icin bir araya gelirken, merdivenlerin insaat alanlari yuksek ogrenim merkezleri olarak yeniden tasarlandi."
@@ -390,7 +390,7 @@
  strange_worlds.3085.name: "Buyuk Merdiven Savaslari"
  strange_worlds.3085.desc: ""Cennete giden merdivenler" insa etme cabalari sirasinda, §Y[event_target:pre_ftl_planet.GetName]§! [Root.GetPreFTLLower] ulkeleri arasindaki gerilimler, topyekun kuresel bir catismaya yol acti. Her gecen gun azalan kaynaklar icin savasan ve "Buyuk Merdiven Savaslari" olarak bilinen son iki yillik katliam nihayet sona erdi.\n\nBaris anlasmasinin temel sartlari, ortak dusmanlari "Gokyuzu Kalesi"ne karsi birlesik bir cephe olusturmaktir. [event_target:pre_ftl_planet.Owner.GetSpeciesNamePlural] savasin harap ettigi dunyalarini yeniden insa ederken, artan paranoyalari ve bilinmeyene karsi nefretleri, onlarla gelecekteki etkilesimlerini daha zorlu hale getirecek."
  strange_worlds.3085.a: "Sonrasi icin sorunlar."
- strange_worlds.3085.a_ct: "Gozlem noktasindan gelen £society£ §YSociety§! Arastirma ciktisi normale donuyor"
+ strange_worlds.3085.a_ct: "Gozlem noktasindan gelen £society£ §YSosyal§! Arastirma ciktisi normale donuyor"
 
  create_hibernators_pops_ct: "§Y$trait_seasonal_dormancy$§! ozelligi ile $@hibernators_pops_created|*0$ £job_pre_sapient£ Pre-Sapient Pop'lar olusturun"
 

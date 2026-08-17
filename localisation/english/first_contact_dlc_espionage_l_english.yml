@@ -327,7 +327,7 @@
 
  preftl_operation.1105.name:0 "Bitmeyen Tartisma"
  preftl_operation.3045.desc:0 "[from.target.capital_scope.GetName] uzerindeki bitmek bilmeyen akademik cekismelerin bir firsattan ziyade bir engel oldugu kanitlandi. Operatorlerimiz [from.target.capital_scope.GetPlanetHabitat]'nin ana kultur kurumlarinin hicbirinde yer edinmeyi basaramadi. Belki de tanitmaya calistigimiz fikirler su anda cok tartismaliydi."
- preftl_operation.3046.desc:0 "Ideal bir firsat onumuze cikti! [from.target.GetName]'daki ajanlarimiz yerel dusunurlerle tartisirken kendilerini en siddetli rakiplerinden bazilari tarafindan son derece prestijli bir sahneye itilmis halde buldular. Sonuc olarak, fikirlerimiz artik [from.target.capital_scope.GetName].\n\n adresindeki en saygin akademik kurumlarin temsilcilerinin onune sunuldu. Bu organlar yalnizca fikirlerimizi anlamakla kalmadi, ayni zamanda onlari gelistirmeye ve oldukca beklenmedik bir seye donusturmeye basladi: kaotik fikir alisverisi yoluyla mumkun olan yeni icgoruler."
+ preftl_operation.3046.desc:0 "Ideal bir firsat onumuze cikti! [from.target.GetName]'daki ajanlarimiz yerel dusunurlerle tartisirken kendilerini en siddetli rakiplerinden bazilari tarafindan son derece prestijli bir sahneye itilmis halde buldular. Sonuc olarak, fikirlerimiz artik [from.target.capital_scope.GetName] adresindeki en saygin akademik kurumlarin temsilcilerinin onune sunuldu. Bu organlar yalnizca fikirlerimizi anlamakla kalmadi, ayni zamanda onlari gelistirmeye ve oldukca beklenmedik bir seye donusturmeye basladi: kaotik fikir alisverisi yoluyla mumkun olan yeni icgoruler."
 
 ## Spymaster Exposed / Blackmail
  preftl_operation.3050.name:0 "[from.spynetwork.leader.GetName] Acikta"

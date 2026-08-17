@@ -467,7 +467,7 @@
  TOTALITARIAN_STRATIFICATION_DESC:1 "Tabakali bir toplumun saglanmasi - ister tabakali bir ekonomi, ister kolelik, hatta tasfiye yoluyla olsun - [Root.GetName]'yi memnun edecektir."
  TOTALITARIAN_NO_STRATIFICATION:0 "$TOTALITARIAN_STRATIFICATION$"
  TOTALITARIAN_SLAVERY:0 "Temel Kolelik"
- TOTALITARIAN_SLAVERY_DESC:0 "En azindan §Y12§! £pop£ §HPops§!'yi kole olarak tutmak [Root.GetName]'yi memnun edecektir."
+ TOTALITARIAN_SLAVERY_DESC:0 "En azindan §Y12§! £pop£ §HPoplar§!'yi kole olarak tutmak [Root.GetName]'yi memnun edecektir."
  TOTALITARIAN_NO_SLAVERY:0 "$TOTALITARIAN_SLAVERY$"
  TOTALITARIAN_ELITISM:0 "elitizm"
  TOTALITARIAN_ELITISM_DESC:0 "Liderlerimizin gelistirilmesine olanak taniyan politikalar [Root.GetName]'yi memnun edecektir."
@@ -693,10 +693,10 @@
  FACTION_ACTION_SLAVE_EMANCIPATE_ALL_DESC:1 "Kolelestirilmis her Pop'u ozgurlestirin."
 
  # Slave Actions
- FACTION_ACTION_MALCONTENT_SLAVES_INTERSTELLAR_RAILROAD_TOOLTIP_1:0 "Fraksiyonda en az §R400§! £pop£ §HPops§! var."
- FACTION_ACTION_MALCONTENT_SLAVES_INTERSTELLAR_RAILROAD_TOOLTIP_2:1 "Fraksiyonda en az §R600§! £pop£ §HPops§! var."
- FACTION_ACTION_MALCONTENT_SLAVES_INTERSTELLAR_RAILROAD_TOOLTIP_3:1 "Fraksiyonda en az §R800§! £pop£ §HPops§! var."
- FACTION_ACTION_MALCONTENT_SLAVES_INTERSTELLAR_RAILROAD_TOOLTIP_4:1 "Fraksiyonda §R1K§! £pop£ §HPops§!'den fazla kisi var."
+ FACTION_ACTION_MALCONTENT_SLAVES_INTERSTELLAR_RAILROAD_TOOLTIP_1:0 "Fraksiyonda en az §R400§! £pop£ §HPoplar§! var."
+ FACTION_ACTION_MALCONTENT_SLAVES_INTERSTELLAR_RAILROAD_TOOLTIP_2:1 "Fraksiyonda en az §R600§! £pop£ §HPoplar§! var."
+ FACTION_ACTION_MALCONTENT_SLAVES_INTERSTELLAR_RAILROAD_TOOLTIP_3:1 "Fraksiyonda en az §R800§! £pop£ §HPoplar§! var."
+ FACTION_ACTION_MALCONTENT_SLAVES_INTERSTELLAR_RAILROAD_TOOLTIP_4:1 "Fraksiyonda §R1K§! £pop£ §HPoplar§!'den fazla kisi var."
 
 
  FACTION_ACTION_SLAVE_HARSH_TREATMENT:0 "Sert Muamele"
@@ -774,7 +774,7 @@
 
  # Demands
  POP_FACTION_XENOSLAVER_DEMAND_TITLE_1:0 "Xenos'u kolelestir"
- POP_FACTION_XENOSLAVER_DEMAND_DESC_1:0 "Tum §H[parameter:xeno.GetSpeciesAdj]§! §YPops§!'yi kolelestirin."
+ POP_FACTION_XENOSLAVER_DEMAND_DESC_1:0 "Tum §H[parameter:xeno.GetSpeciesAdj]§! §YPoplar§!'yi kolelestirin."
 
  # Actions
 
@@ -814,7 +814,7 @@
  POP_FACTION_PRETENDER_DEMAND_TITLE:0 "Tahti §Y[parameter:pretender.GetName]§!'e teslim edin"
  POP_FACTION_PRETENDER_DEMAND_DESC:0 "[Root.Owner.GetRulerTitle] §Y[Root.Owner.GetRulerName]§! surgune gonderilecek ve §Y[parameter:pretender.GetName]§! tahta gececek."
  POP_FACTION_PRETENDER_INSTALL_TITLE:0 "Pretender'i yukleyin"
- POP_FACTION_PRETENDER_INSTALL_DESC:0 "Yeni Cetvel olarak §Y[parameter:pretender.GetName]§! ogesini yukleyin"
+ POP_FACTION_PRETENDER_INSTALL_DESC:0 "Yeni Hukumdar olarak §Y[parameter:pretender.GetName]§! ogesini yukleyin"
 
  ########################################
  # FACTION EVENTS
@@ -936,7 +936,7 @@
 
  faction.15.title:0 "Kole Siddeti!"
  faction.15.desc:0 "Sahipsiz kolelerden olusan basibos ceteler, [roving_gangs_planet.GetName] tarihinde halkin diger uyeleriyle siddetli catismalara girdiler ve bunun sonucunda 100 Pop'un zamansiz olumu gerceklesti.\n\nMerhumun arkadaslarinin bu olaya nasil tepki verecegi henuz bilinmiyor."
- faction.15.a.tooltip:0 "[roving_gangs_planet]:\n§R100§! £pop£ §HPops§! olur."
+ faction.15.a.tooltip:0 "[roving_gangs_planet]:\n§R100§! £pop£ §HPoplar§! olur."
 
  faction.50.title:0 "Yildizlararasi Demiryolu!"
  faction.50.desc:0 "Gorunuse gore kole nufusumuzdaki bazi daha radikal unsurlar, koleleri [Root.Owner.GetAdj] bolgelerinden cikarmak icin bir araya gelmisler.\n\nBu olcekte bir sucun nasil islendigini bilmiyoruz, ancak kolelerin artik [Root.Owner.GetAdj] alaninin disinda bir yerde ozgur olduklarindan oldukca eminiz."
@@ -995,12 +995,12 @@
 
  holy_war_title:0 "Kutsal Savas"
  holy_war_desc:0 "[parameter:putenler.GetName]'e karsi bir hacli seferi duzenleyin."
- holy_war_1_poi:0 "Sermaye Sistemi"
+ holy_war_1_poi:0 "Baskent Sistemi"
  holy_war_1_poi_desc:0 "Kâfirlerin gezegeni."
  profane_planets_seized:0 "Kufur Gezegenler Temizlendi"
 
  # Capital conquered
- faction.201.title:0 "Kâfir Sermaye Fethedildi!"
+ faction.201.title:0 "Kafir Baskent Fethedildi!"
  faction.201.desc:0 "Tapinaklari tahrif edildi, tanrilari onlari terk etti."
 
  faction.202.title:0 "[parametre:kafirler.GetName] Hakarete ugradi"
@@ -1070,7 +1070,7 @@
  faction.700.title:0 "Koleler Alindi!"
  faction.700.desc:0 "Kuduz [Root.GetName]'nin, [Root.Owner.GetName] olmayan [Root.Owner.GetSpeciesAdj] olmayan populasyonlardan bazilarini sozlesmeli kolelige zorladigi iddia ediliyor."
  faction.700.a:0 "Bu bir rezalet."
- faction.700.a.tooltip:0 "Koleler:\n§Y+200§! £pop£ §HPops§!"
+ faction.700.a.tooltip:0 "Koleler:\n§Y+200§! £pop£ §HPoplar§!"
 
  faction.701.title:0 "[parameter:rebelling_faction.GetName] Asi!"
  faction.701.desc:0 "[Root.Owner.GetName]'nin aramizdaki vahsi uzaylilara karsi yumusak durusundan biktigi varsayilan [parameter:planet.GetName] kole sahipleri, bir topluluklar konfederasyonu olarak bagimsizliklarini ilan etmek icin bir araya geldiler."

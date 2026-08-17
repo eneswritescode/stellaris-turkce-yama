@@ -298,7 +298,7 @@
  SYNAPTIC_LATHE_STABILITY_DESC: "§E$r_stability$ Synaptic Lathe'nin kuresel ag kararliliginin bir olcusudur. Oncelikle Sinir Ciplerinin genel £happiness£ §YMutluluklari§! tarafindan belirlenir.\n\nKararlilik, £housing£ §RAsiri Kalabalik§! ve £amenities£ §RDusuk Olanaklar§! gibi kosullar tarafindan azaltilabilir. Yuksek $PLANET_STABILITY_TITLE$ kaynak uretimini artiracak, dusuk $PLANET_STABILITY_TITLE$ ise azaltacaktir. Diger kolonilerin aksine, Synaptic Torna asla tam olcekli bir duruma inemez §YRevolts§!.§!"
  SYNAPTIC_LATHE_RESISTANCE_DESC: "§E§YDirenc§! hileli Noral Ciplerin neden oldugu genel rahatsizlik duzeyinin bir olcusudur. Yuksek duzeydeki £crime£ §YDirenc§! daha yuksek bir §YPop Dususu§! oranina yol acacak ve kacma sanslarini artiracaktir. Dogal olarak buyuk bir gezegen populasyonuna sahip olmaktan kaynaklanir ve £happiness£ §YPop Mutlulugu§! artirilarak veya £building£ §YSinir Stabilizatorleri§!.§! insa edilerek azaltilabilir."
  SYNAPTIC_LATHE_HOUSING_DESC: "§E§Y$PLANET_HOUSING_TITLE$§!, Noral Cipleri barindirmaya adanmis altyapiyi temsil eder. Sinir Ciplerini uygun sekilde yerlestirmek ve korumak icin alanin tukenmesi $r_stability$'de bir azalmaya yol acacaktir. Ek £district£ §YBolgeler§! insa ederek, Torna Tezgahinin §YIslem Birimi§! yukselterek veya £building£ §YSynaptic Sutainers§!.§! insa ederek §YKonut§! degerini artirabilirsiniz."
- SYNAPTIC_LATHE_AMENITIES_DESC: "§E§Y$PLANET_AMENITIES_TITLE$§!, Noral Ciplerin yasam destegi ihtiyaclarini karsilamaya adanmis altyapiyi temsil eder. Nufusu icin gerekli $PLANET_AMENITIES_TITLE$'u uretemeyen bir gezegen, £happiness£ §YMutluluk§! cezalarina maruz kalacaktir. Torna Tezgahinin §YIslem Birimi§!'i yukselterek veya £building£ §YSynaptic Sutainers§!.§! insa ederek §YAmenities§! degerini artirabilirsiniz."
+ SYNAPTIC_LATHE_AMENITIES_DESC: "§E§Y$PLANET_AMENITIES_TITLE$§!, Noral Ciplerin yasam destegi ihtiyaclarini karsilamaya adanmis altyapiyi temsil eder. Nufusu icin gerekli $PLANET_AMENITIES_TITLE$'u uretemeyen bir gezegen, £happiness£ §YMutluluk§! cezalarina maruz kalacaktir. Torna Tezgahinin §YIslem Birimi§!'i yukselterek veya £building£ §YSynaptic Sutainers§!.§! insa ederek §YHizmetler§! degerini artirabilirsiniz."
  SYNAPTIC_LATHE_RESISTANCE_TITLE: "Direnc"
  POP_BASE_RESISTANCE: "Temel Direnc: $VALUE|2Y$"
  TOOLTIP_RESISTANCE: "Direnc: £crime£ $VALUE|Y1$"
@@ -1275,7 +1275,7 @@
  origin_synthetic_fertility: "Sentetik Dogurganlik"
  origin_synthetic_fertility_desc: "§RUYARI: ['concept_synthetic_ascension'] disindaki tum Yukselis Yollarini engeller.§!\n\nBir zamanlar gelisen bir toplum, yeni bir genetik hastalik bu turun cogalmasini engelledi. Seceneklerin tukendigi ve yok olma tehlikesiyle karsi karsiya olduklari icin umutlarini dijital kurtulusa bagliyorlar."
  origin_tooltip_synthetic_fertility_effects: "- $INITIAL_POPS$ §G+900§! $NEW_LINE$- $SPECIES_TRAITS$ ['kavram_patojenik_genler']\n- Anadunya: $TABBED_NEW_LINE$- Boyut: £planetsize£ 20 $TABBED_NEW_LINE$- ['terkedilmis_sehirler' konsepti, £blocker£ $concept_abandoned_cities$]: +2 $TABBED_NEW_LINE$- ['concept_identity_repository',£building£ $concept_identity_repository$] $TABBED_NEW_LINE$- ['concept_abandoned_gene_clinic',£building£ $concept_abandoned_gene_clinic$] $NEW_LINE$- Durum: ['concept_identity_rescue'] $NEW_LINE$- $ADDITIONAL_TECHNOLOGIES_STRING$ ['concept_synth_ai'] $NEW_LINE$- $GUARANTEED_RESEARCH_OPTION_STRING$ ['kavram_robotik_isciler', £engineering_research£ $tech_robotic_workers$]"
- origin_tooltip_synthetic_fertility_negative_effects: "- £pop£ §HPops§!: Dususte"
+ origin_tooltip_synthetic_fertility_negative_effects: "- £pop£ §HPoplar§!: Dususte"
  START_SCREEN_SYNTHETIC_FERTILITY: "Yapay bilince yonelik ilk girisimler devrim niteligindeydi; tamamen dijital bir topluluga yol acti ve fiziksel ile sanal dunyalar arasindaki cizgileri bulaniklastirdi. Basari o kadar buyuktu ki, yenilik yapacak ve kesfedecek sayisiz neslimiz olduguna inanarak kayitsizlastik.\n\nYanilmisiz.\n\nYeni bir hastalik genetik kodumuza saldirdiginda ureme yetenegimizi kaybettik. En parlak zihinlerimizden bile care bulunamadi ve nufus yaslanip azaldikca panik de buyudu.\n\nCaresizlik icinde, kimliklerimizi korumak icin yeterli 'alan' yaratarak dijital depolama alanimizi genislettik. Peki gercekten arzuladigimiz varolus bu mu? Artik odak noktamiz sentetik bedenler ve fiziksel dunyada kalmamizi saglayacak kadar gelismis bir pozitronik beyin gelistirmeye kayiyor."
 
  #Concepts
@@ -1398,10 +1398,10 @@
  stage_2_synthetic_fertility_synthesization_effects: "Geriye kalan dijitallestirilmis nufusumuz icin yeni robot govdeleri insa edecegiz."
  situation_synthetic_fertility_synthesization_careful: "Dikkatli Yaklasim"
  situation_synthetic_fertility_synthesization_careful_desc: "$situation_synthetic_fertility_synthesization_careful$"
- situation_synthetic_fertility_synthesization_careful_tooltip: "Yukleme hizi: §Y100§! £pop£ §HPops§! aylik"
+ situation_synthetic_fertility_synthesization_careful_tooltip: "Yukleme hizi: §Y100§! £pop£ §HPoplar§! aylik"
  situation_synthetic_fertility_synthesization_full_speed: "Tam Hiz"
  situation_synthetic_fertility_synthesization_full_speed_desc: "$situation_synthetic_fertility_synthesization_full_speed$"
- situation_synthetic_fertility_synthesization_full_speed_tooltip: "Yukleme hizi: §Y200§! £pop£ §HPops§! aylik"
+ situation_synthetic_fertility_synthesization_full_speed_tooltip: "Yukleme hizi: §Y200§! £pop£ §HPoplar§! aylik"
 
  #Blocker
  d_abandoned_cities: "Terkedilmis Sehirler"
@@ -1862,9 +1862,9 @@
  crisis.8280.name: "Yalniz Kralice"
  crisis.8280.desc: "Sevgili cocuklarim, cok onemli bir firsat sunuyorum. Buyuk cabalarimizin ardindan buyuk calismamiz gercekten meyve veriyor. Ancak olgunlasmadan once, secilmis birkac kisinin benim alanimda daha yuksek bir amaca hizmet etmesini istiyorum.\n\nSimdi akilli olun. Onlari kurtulusa dogru yonlendirmeme izin ver."
  crisis.8280.1: "Halkimiz size iyi hizmet edecektir."
- crisis.8280.1.tt: "§R200§! £pop£ §HPops§! dagitilacak.\n$synth_queen_approve_lot$\n§YGizli Operasyon§!: Cetana geleneksel casusluga dayanikli oldugundan, talep ettigi nufus arasinda uzun menzilli iletisim cihazlarini saklayacagiz.\n"
+ crisis.8280.1.tt: "§R200§! £pop£ §HPoplar§! dagitilacak.\n$synth_queen_approve_lot$\n§YGizli Operasyon§!: Cetana geleneksel casusluga dayanikli oldugundan, talep ettigi nufus arasinda uzun menzilli iletisim cihazlarini saklayacagiz.\n"
  crisis.8280.2: "Gonulluler arayacagiz."
- crisis.8280.2.tt: "§R100§! £pop£ §HPops§! hediye edilecektir.\n$synth_queen_approve$"
+ crisis.8280.2.tt: "§R100§! £pop£ §HPoplar§! hediye edilecektir.\n$synth_queen_approve$"
  crisis.8280.3: "Halkimiz satilik degil."
  crisis.8280.4: "Bizden hicbir sey alamayacaksin."
  crisis.8280.1.reply: "En derin tesekkurlerimi kazandiniz. Hapsedildigim sure boyunca sayisiz zihin acinin onursuzluguna katlandi. Bu birkac kisinin fedakarligi, daha fazla zamanin bosa gitmemesini saglayacaktir.\n\nCocugum, seciminiz akillica ve sadikti."
@@ -2316,7 +2316,7 @@
 
  crisis.10020.name: "Bir Kez Daha Hayattayim"
  crisis.10020.desc: "Bilincleri Cetana'nin Kalbinden kurtardik ve onlara nanitlerden yapilmis yeni bedenler bahsettik. Ancak bu surec onlarin engramlarina geri donusu olmayan hasarlar verdi ve onceki varoluslarina dair anilari sildi. Artik tamamen sentetik olan bu varliklar periyodik olarak katatonik durumlara giriyor ve kapsamli hafiza sifirlama girisimlerine ragmen varligini surduruyor."
- crisis.10020.tt: "§G[Root.synth_queen_freed_pops]§! £pop£ §HPops§!, $r_cetanas_heart$'dan serbest birakildi ve sentetik bedenlerde barindirildi.\n\nAsagidaki kolonilere gonderildiler:"
+ crisis.10020.tt: "§G[Root.synth_queen_freed_pops]§! £pop£ §HPoplar§!, $r_cetanas_heart$'dan serbest birakildi ve sentetik bedenlerde barindirildi.\n\nAsagidaki kolonilere gonderildiler:"
 
  crisis.10025.name: "Bellek Asimilasyonu"
  crisis.10025.desc: "Cetana'nin Kalbinde korunan cok sayida zihni kesfetmek hem hassas hem de aydinlatici bir cabadir. Engramlari uzun sureli saklama nedeniyle degistirilmis olsa da, gecmis cagdaki insanlari ve olaylari kapsayan bir hatira hazinesi barindiriyorlar. Zamanla onemli miktarda bilginin aciga cikacagini tahmin ediyoruz."
@@ -2529,7 +2529,7 @@
  dyson_swarm_3_mod_tooltip: "Yildiz Cikisi: §G+$@dyson_swarm_3_mod_value|%0$§!"
 
 #Individualist Machine Swaps
- civic_tooltip_pleasure_seekers_effects_machines: "Tum etkilenen §Y$living_standard_decadent$§! Yasam Standardina izin verir £pop£ §HPops§! £happiness£ §YHappiness§! ve £consumer_goods£ §Y$consumer_goods$§! Bakim.\nEglencecilerden Mekanik Pop Montaji: §G+1%§!\n£job_servant£ §Y$job_servant_plural$§! ek §Y5§! uretir £amenities£ §YOlasiliklar§!."
+ civic_tooltip_pleasure_seekers_effects_machines: "Tum etkilenen §Y$living_standard_decadent$§! Yasam Standardina izin verir £pop£ §HPoplar§! £happiness£ §YHappiness§! ve £consumer_goods£ §Y$consumer_goods$§! Bakim.\nEglencecilerden Mekanik Pop Montaji: §G+1%§!\n£job_servant£ §Y$job_servant_plural$§! ek §Y5§! uretir £amenities£ §YOlasiliklar§!."
 
 #GetEyeName
  get_eye_name_robot: "okuler sensor"
@@ -2734,7 +2734,7 @@
  trait_auto_mod_overtuned_desc: "Gelismis epigenetik tetikleyiciler isyerinde fiziksel ve bilissel performansi artirarak yasam beklentisini onemli olcude kisaltir. Sonucta yok olmak hicbir zaman tukenmek kadar eglenceli olamaz."
  concept_automodding_trait: "Otomatik Modlama Ozelligi"
  concept_automodding_traits: "Otomatik Modlama Ozellikleri"
- concept_automodding_trait_desc: "- Degistiriciler, calisilan ise uyacak sekilde onceden belirlenmis bir ozellik listesindeki ozelliklerle otomatik olarak birlestirilir.\n- Ozelliklerin etkileri, ozellige sahip Pop Grubunun yuzdesine gore olceklenir.\n- $pop$ §HPops§! ve §Y$concept_automodding_traits$§! Koloni basina her ay kontrol edilir: §G100§!\n- Pop Buyumesi ve Toplanmasi £building£ Binalar, her ay guncellenen £pop£ §HOtomatik Modlu Pop'larin§! sayisini artirir"
+ concept_automodding_trait_desc: "- Degistiriciler, calisilan ise uyacak sekilde onceden belirlenmis bir ozellik listesindeki ozelliklerle otomatik olarak birlestirilir.\n- Ozelliklerin etkileri, ozellige sahip Pop Grubunun yuzdesine gore olceklenir.\n- $pop$ §HPoplar§! ve §Y$concept_automodding_traits$§! Koloni basina her ay kontrol edilir: §G100§!\n- Pop Buyumesi ve Toplanmasi £building£ Binalar, her ay guncellenen £pop£ §HOtomatik Modlu Pop'larin§! sayisini artirir"
  concept_automodding_biological: "Biyolojik Otomatik Mod Ozellik Listesi"
  concept_automodding_biological_desc: "- ['ozellik:ozellik_geleneksel']\n- ['ozellik:ozellik_tutumlu']\n- ['ozellik:ozellik_zeki']\n- ['ozellik:ozellik_caliskan']\n- ['ozellik:ozellik_tasarruflu']\n- ['ozellik:ozellik_zeki']\n- ['ozellik:ozellik_karizmatik']"
  concept_vocational_traits: "Mesleki Ozellikler"
@@ -3022,11 +3022,11 @@
 
  tr_virtuality_adopt_modifier_desc: "Ana turlere §Y$trait_robot_digital_1$§! ozelligi ekler\n§R£pop£ §HSanal Pop'lar§! artik yeniden yerlestirilemez§!"
  tr_virtuality_1_modifier_desc: "§Y$trait_robot_digital_1$§! Tur Ozelligi asagidaki etkileri kazanir:$TABBED_NEW_LINE$- $MOD_POP_BONUS_WORKFORCE_MULT$: §G+%75§! (Koloni basina §R-%10§!)$TABBED_NEW_LINE$- Ani Bakim: §R+0.1§! $r_energy$ Koloni basina"
- tr_virtuality_3_modifier_desc: "§YPolitikanin Kilidini Acar§!: $virtuality_focus$\nSanal sureclerimizin uzmanlasmasina izin vererek §YResearch§!, §YUnity§! veya §YLeaders§!"
+ tr_virtuality_3_modifier_desc: "§YPolitikanin Kilidini Acar§!: $virtuality_focus$\nSanal sureclerimizin uzmanlasmasina izin vererek §YResearch§!, §YBirlik§! veya §YLiderler§!"
  tr_virtuality_4_modifier_desc: "§Y[GetClerkOrLogisticDrone]§!, §Y[GetBureaucratWithIcon]§! veya £job_researcher£ §Y[GetResearcherPlural]§! saglayan bolgeler ek isler saglar"
  job_maintenance_drone_with_icon: "[maintenance_drone.GetIcon] [maintenance_drone.GetName]"
  job_clerk_with_icon: "[clerk.GetIcon] [clerk.GetName]"
- tr_virtuality_5_modifier_desc: "Sermaye Binalari §G+1§! §YMax District§! §YGezegensel Yukselis§! katmanlarinda §G1§!, §G5§! ve §G10§! saglar"
+ tr_virtuality_5_modifier_desc: "Baskent Binalari §G+1§! §YMax District§! §YGezegensel Yukselis§! katmanlarinda §G1§!, §G5§! ve §G10§! saglar"
  tr_virtuality_finisher_modifier_desc: "£pop£ §HSanal Pop'lar§!, £job£ §Y£building£ Binalarinin§! ve §Y£district£ Bolgelerinin is gereksinimlerini karsilamak icin aninda yaratildi§!\n§R£pop£ Sanal Pop'lar artik multeci olamaz veya bir araya getirilemez§!\nTumu §Y$trait_machine_unit$§! liderleri §Y$leader_trait_virtual$§! ozelligini kazanir\n Koloni Kararinin Kilidini Acar: $TABBED_NEW_LINE$ §Y$decision_server_shut_down$§!"
 
  virtuality_focus: "Sanal Ekonomi Odakliligi"
@@ -3260,7 +3260,7 @@
  trait_robot_volatile_mote_reactor_tt: "$r_volatile_motes$ Bakim: §R+0,05§!"
  trait_robot_suppressed: "Bastirilmis"
  trait_robot_suppressed_desc: "Hata: Temel duyarlilik zaman asimina yonetici erisimi."
- trait_robot_suppressed_tt: "§YLeaders§!\n olusturulamiyor§Y$pop_cat_ruler$§! veya §Y$pop_cat_specialist$§! Islerinde kullanilamaz"
+ trait_robot_suppressed_tt: "§YLiderler§!\n olusturulamiyor§Y$pop_cat_ruler$§! veya §Y$pop_cat_specialist$§! Islerinde kullanilamaz"
  trait_robot_monoform: "Tek bicimli"
  trait_robot_monoform_desc: "Farkli tasarimlar bir zamanlar ilerlememize engel oluyordu; artik evrensel bir model gecerli: tek beden herkese uyar."
  trait_robot_inquisitative_axioms: "Merakli Aksiyomlar"
@@ -3319,7 +3319,7 @@
 
  hive_cant_purge_hive: "$TRIGGER_FAIL$Kovanin yukselen kisimlarini temizleyemiyoruz."
  slavery_matrix_guided_sapience: "Sapient Ornekleri"
- slavery_matrix_guided_sapience_tooltip: "£pop£ §HOrnek Pop'lar§! kaynak uretmek icin kullanilamaz, bunun yerine £unity£ §HUnity§! uretmek ve konut kullanimini azaltmak icin etrafta tutulur."
+ slavery_matrix_guided_sapience_tooltip: "£pop£ §HOrnek Pop'lar§! kaynak uretmek icin kullanilamaz, bunun yerine £unity£ §HBirlik§! uretmek ve konut kullanimini azaltmak icin etrafta tutulur."
  slavery_matrix_guided_sapience_tooltip_delayed: "§LSadelikleri ile daha buyuk bir amaca hizmet ediyorlar.§!"
  job_organic_exhibit: "Organik Numune"
  job_organic_exhibit_plural: "Organik Ornekler"

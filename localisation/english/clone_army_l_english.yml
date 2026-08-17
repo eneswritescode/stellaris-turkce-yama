@@ -41,7 +41,7 @@
  START_SCREEN_CLONE_ARMY_NOMADS: "Biz savas icin yaratildik. Ark Gemimizdeki Kadim Klon Ficilarindan dogup yeniden dogan ozel tasarlanmis askerler, coktan gitmis Yaraticilarin kalibina sonsuza kadar dokulmuslerdir. Hicbir dunya bizim olmadi. Yildizlar arasindaki bosluk her zaman bizim kislamiz olmustur.\n\nEfendilerimizin bizi ne zaman ve neden derinlere terk ettigini bilmiyoruz. Kayitlar, son askeri protokole sadik kalarak rutin olarak temizlendi. Yine de yanlis ateslenen bir hayatta kalma icgudusu bizi cevaplar aramaya ve onlarla birlikte yeni amaclar aramaya itti.\n\nO zamandan beri cabalarimiz araliksiz devam etti. Ard arda yildiz haritalari cizildi, Arkship tek sabit ufkumuz. Bu ufuk genisledikce biz de bilgimizi, secimlerimizi, ozgurlesme sansimizi genisletmeliyiz.\n\nAtalarimizin bize biraktigi seyleri israf etmeyecegiz. Bunu aktarmak icin savasacagiz, baska birinin savasinin zincirlerini kirmak icin savasacagiz.\n"
 
  alert_declining_pops_title:0 "Pop Sayisi Dusuyor"
- alert_declining_pops_instant:0 "£pop£ §HPops§! asagidaki kolonilerde azalmaktadir:"
+ alert_declining_pops_instant:0 "£pop£ §HPoplar§! asagidaki kolonilerde azalmaktadir:"
  CLONE_ARMY_FORCE_DECLINE:0 "§RYetersiz §YKlon Vats§! §YKlon Asker§! populasyonunu surdurmek icin§!"
  OVERPOPULATION_DECLINE:0 "§RAsiri Asiri Kalabalik§!"
 

@@ -220,7 +220,7 @@
  MESSAGE_FORM_PRE_FTL_TRADE_PACT_TITLE:0 "Ticari Anlasma"
  MESSAGE_BREAK_PRE_FTL_TRADE_PACT_TITLE:0 "Ticari Anlasma Sona Erdi"
 
- ACTION_MAKE_RIVAL_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!'yi §H$RIVAL$§!.\n\n ilan etti. Bu, diplomatik iliskilerini onemli olcude kotulestirecek."
+ ACTION_MAKE_RIVAL_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!'yi §H$RIVAL$§! ilan etti. Bu, diplomatik iliskilerini onemli olcude kotulestirecek."
  ACTION_END_RIVALRY_NOTIFICATION:2 "§H[From.GetName]§! $RIVALRY$'lerini §H[Root.GetName]§!.\n\n ile sonlandirdi. Uzlasma yolunda olabilirler."
  ACTION_EMBASSY_NOTIFICATION:1 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n adresine bir elcilik gonderdi. Bu, zamanla iliskilerini gelistirecektir."
  ACTION_RECALL_EMBASSY_NOTIFICATION:2 "§H[From.GetName]§!, §H[Root.GetName]§!.\n\n'den buyukelciligini geri cagirdi.\n\nBu, yaklasan dusmanliklarin bir isareti mi?"
@@ -268,7 +268,7 @@
  ACTION_REVOKE_FEDERATION_ASSOCIATION_NOTIFICATION:2 "§H[Root.GetName]§!'nin Ortaklik Durumu §H[From.GetAllianceName]§!.\n\n tarafindan iptal edildi. Bu, yaklasan dusmanliklarin bir isareti mi?"
  MESSAGE_END_FEDERATION_ASSOCIATION_TITLE:0 "Federasyon Birligi Sona Erdi"
  ACTION_END_FEDERATION_ASSOCIATION_NOTIFICATION:2 "§H[From.GetName]§!, Ortaklik Statulerini §H[Root.GetAllianceName]§!.\n\n ile sonlandirmaya karar verdi. Bu, yaklasan dusmanliklarin bir isareti mi?"
- DIPLO_ACTION_END_FEDERATION_ASSOCIATION_DESC:0 "§H$COUNTRY$§!, Ortaklik Statulerini §H$ALLIANCE$§!.\n\n ile sonlandirmaya karar verdi. Bu, yaklasan dusmanliklarin bir isareti mi?"
+ DIPLO_ACTION_END_FEDERATION_ASSOCIATION_DESC:0 "§H$COUNTRY$§!, Ortaklik Statulerini §H$ALLIANCE$§! ile sonlandirmaya karar verdi. Bu, yaklasan dusmanliklarin bir isareti mi?"
 
 
  MESSAGE_DIPLOMACY_TITLE:0 "Diplomasi"

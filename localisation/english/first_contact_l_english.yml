@@ -21,7 +21,7 @@
 
  origin_slavers:0 "Gokyuzune Giden Merdiveniniz"
  origin_slavers_desc:0 "$NAME_MSI_country$ Yonetim Kurulu'nun uygarligimizi yildizlara ilk teslim ettigi andan itibaren galaksinin paylasilmayacak kadar guzel oldugunu anladik. O zamandan bu yana, daha az gelismis medeniyetlerin FTL seyahatini gerceklestirmesine yardimci olmak icin yorulmadan calistik.\n\nAydinlanma ozgur olmayabilir. Ancak $NAME_MSI_country_initials$'de her zaman maliyete deger."
- origin_tooltip_slavers_effects:0 "- Bir §HGelismis Imparatorluk§!\n- olarak baslar. Galaksi capinda §HFTL Oncesi Medeniyetler§!'den kacirilan bir dizi kolelestirilmis £pop£ §HPops§! ile baslar.\n- Kacirilan §H$bombardment_raiding$§! bombardiman durusuna izin verir £pop£ §HPops§! gezegenlerden alir ve onlari kolonilerinize yerlestirir."
+ origin_tooltip_slavers_effects:0 "- Bir §HGelismis Imparatorluk§!\n- olarak baslar. Galaksi capinda §HFTL Oncesi Medeniyetler§!'den kacirilan bir dizi kolelestirilmis £pop£ §HPoplar§! ile baslar.\n- Kacirilan §H$bombardment_raiding$§! bombardiman durusuna izin verir £pop£ §HPoplar§! gezegenlerden alir ve onlari kolonilerinize yerlestirir."
 
  opinion_former_slaves:0 "Eski Koleler"
  opinion_slavers:0 "Eski Ustalar"
@@ -277,7 +277,7 @@
  payback_debt_collectors_chain_energy:3 "Her 15 yilda bir §R5000§! £energy£ §H$energy$§! odemeyi kabul ettik."
  payback_debt_collectors_chain_consumer_goods:1 "Her 15 yilda bir §R2500§! £consumer_goods£ §H$consumer_goods$§! odemeyi kabul ettik."
  payback_debt_collectors_chain_alloys:1 "Her 15 yilda bir §R1250§! £alloys£ §H$alloys$§! odemeyi kabul ettik."
- payback_debt_collectors_chain_pops:3 "Borc tahsildarlarina her 15 yilda bir §R200§! £pop£ §HPops§! vermeyi kabul ettik."
+ payback_debt_collectors_chain_pops:3 "Borc tahsildarlarina her 15 yilda bir §R200§! £pop£ §HPoplar§! vermeyi kabul ettik."
  payback_debt_collectors_chain_refused_won:0 "Anlasma yapmayi reddettik, borc tahsildarlariyla savastik ve kazandik. Ama geri donecekler."
  payback_debt_collectors_chain_refused_lost:0 ""Anlasmayi reddettik, borc tahsildarlariyla savastik ve kaybettik. Geri donecekler."
  payback_debt_collectors_chain_empty:0 ""
@@ -383,7 +383,7 @@
  origin.4018.desc:0 "Enerji maliyetini karsilayamiyorsaniz veya karsilamak istemiyorsaniz, isgucu havuzunuzun belirli bir yuzdesini §H$NAME_MSI_country$§!'ye rehin vererek borcunuzu odeyebilirsiniz. Iscileriniz belirlenen is sahalarina nakledilecek ve borcunu basarili bir sekilde odeyene kadar temel konaklama imkanlari saglanacak.\n\nSoz konusu iscilerin tam vatandas olmalarina gerek olmadigini belirtmekte fayda var. Yetenekli herhangi bir kurum bunu yapacaktir."
  origin.4018.a:0 "Aslinda enerji kullanarak odeme yapmayi tercih ederiz."
  origin.4018.b:0 "Yapacagiz."
- origin.4018.b.tooltip:1 "Borc tahsildarlarina geri donduklerinde §R200§! £pop£ §HPops§! verme sozu verin."
+ origin.4018.b.tooltip:1 "Borc tahsildarlarina geri donduklerinde §R200§! £pop£ §HPoplar§! verme sozu verin."
  origin.4018.c:0 "Yani kole mi istiyorsun?"
  origin.4018.c.response:0 "Dogru terim "sozlesmeli hizmetciler"dir. Kolelik, onceden var olan guc yapilarinin somurulmesine dayanan adil olmayan bir uygulamadir. Degisimlerimiz yalnizca sozlesme sartlarina dayanmaktadir."
  origin.4018.d:0 "Odemeyi reddediyoruz."
@@ -408,7 +408,7 @@
  origin.4025.name:0 "Varliklara el konulmasi"
  origin.4025.desc:1 "Filomuz yenildikten sonra borc tahsildarlari [PLANET.GetName]'a baskin duzenleyerek bircok insanimizi kacirdilar. Yenilgiden daha da sinir bozucu, geride biraktiklari, ele gecirilen halkin 'borcumuzu' odemek icin calistirilacagini bize bildiren 'fatura'ydi. Tahsilatcilar, borc odendikten sonra halkimizin geri donecegi icin minnettar olmamiz gerektigini soyluyor. Bu sadece 29.637 yil kadar surecektir."
  origin.4025.a:0 "Bir dahaki sefere hazir olacagiz."
- origin.4025.a.tooltip:0 "§R500§! £pop£ §HPops§! Borc Tahsildarlarina kayboldu.\n\nBorc tahsildarlari §Y[root.owner.payback_debt_collectors_timer]§! tarihinde geri donecek."
+ origin.4025.a.tooltip:0 "§R500§! £pop£ §HPoplar§! Borc Tahsildarlarina kayboldu.\n\nBorc tahsildarlari §Y[root.owner.payback_debt_collectors_timer]§! tarihinde geri donecek."
 
  # Hub - subsequent encounters
  origin.4030.name:0 "Borc Tahsildarlari"
@@ -416,13 +416,13 @@
  origin.4030.desc.energy:1 "$origin.4030.desc.base$\n\nAnlasmamiz geregi, borcunuzun geri odenmesi icin §R5000§! £energy£ §H$energy$§! tutarinda bir meblagi tahsil etmek icin buradayiz."
  origin.4030.desc.consumer_goods:0 "$origin.4030.desc.base$\n\nAnlasmamiz geregi, borcunuzun geri odenmesi icin §R2500§! £consumer_goods£ §H$consumer_goods$§! tutarinda bir meblagi tahsil etmek icin buradayiz."
  origin.4030.desc.alloys:0 "$origin.4030.desc.base$\n\nAnlasmamiz geregi, borcunuzun geri odenmesi icin §R1250§! £alloys£ §H$alloys$§! tutarinda bir meblagi tahsil etmek icin buradayiz."
- origin.4030.desc.pops:1 "$origin.4030.desc.base$\n\nAnlasmamiz uyarinca, borcunuzun geri odenmesi icin emeklerini adamaya hazir olan §R200§! £pop£ §HPops§! tahsilatini yapmak icin buradayiz."
+ origin.4030.desc.pops:1 "$origin.4030.desc.base$\n\nAnlasmamiz uyarinca, borcunuzun geri odenmesi icin emeklerini adamaya hazir olan §R200§! £pop£ §HPoplar§! tahsilatini yapmak icin buradayiz."
  origin.4030.desc.defeated:0 "Sayin [owner.GetName],\n\nBir kez daha, odenmemis bir borcla ilgili olarak §H$NAME_MSI_country$§! adina sizinle iletisime geciyoruz. Biz sadece bu meseleyi bariscil bir sekilde cozmek istiyoruz ve yapici bir diyaloga katilma konusunda daha istekli oldugunuzu umuyoruz."
  origin.4030.desc.furious:0 "Sevgili [owner.GetName],\n\nBu son uyarimiz: §H$NAME_MSI_country$§!'ye olan borcunuzun acilen odenmesi gerekiyor. Bu meseleyi bariscil bir sekilde cozmeye yonelik bircok girisimde bulunmaniza ragmen, isbirligi yapma konusunda surekli olarak basarisiz oldunuz. Bir geri odeme plani uzerinde anlasmayi bir kez daha reddederseniz, varliklariniza her ne sekilde olursa olsun el koymaktan baska secenegimiz kalmayacak."
  origin.4030.a:0 "Biz uzlasmaya haziriz."
  origin.4030.b:1 "Iste talep ettiginiz odeme."
  origin.4030.c:0 "Halkimiza iyi davranin."
- origin.4030.c.tooltip:0 "Kaybetmek §R200§! £pop£ §HPops§!"
+ origin.4030.c.tooltip:0 "Kaybetmek §R200§! £pop£ §HPoplar§!"
  origin.4030.d:0 "Iste bazi... isciler."
  origin.4030.d.tooltip:0 "Kaybetmek §R200§! £pop£ §HKoleler§!"
  origin.4030.e:0 "Odeme yapamiyoruz."
@@ -789,7 +789,7 @@
  broken_shackles_MSI_contact_02:1 "Egilmemis"
 
  origin.5080.name:0 "Galaktik Toplulukta Karsilasma"
- origin.5080.desc:0 "Galaktik Topluluktaki temsilcilerimizin haberi: [MSI_country.GetName].\n\n ile temas kuruldu. Sirket, dunyalarimiza ilk olarak daha iyi bir yasam vaatleriyle geldi. Tatli sozlerle ve comert hediyelerle liderlerimizi yumusattilar. Krediler saglandi; sozlesmeler imzalandi. Ne oldugunu gercekten anlamadan once, bu coktan yapilmisti: Biz degerli bir varlik haline gelmistik, onlar da bizim efendilerimiz. Galaktik Toplulugun uyeleri uyarilmalidir. $NAME_MSI_country_initials$ guvenilmez."
+ origin.5080.desc:0 "Galaktik Topluluktaki temsilcilerimizin haberi: [MSI_country.GetName] ile temas kuruldu. Sirket, dunyalarimiza ilk olarak daha iyi bir yasam vaatleriyle geldi. Tatli sozlerle ve comert hediyelerle liderlerimizi yumusattilar. Krediler saglandi; sozlesmeler imzalandi. Ne oldugunu gercekten anlamadan once, bu coktan yapilmisti: Biz degerli bir varlik haline gelmistik, onlar da bizim efendilerimiz. Galaktik Toplulugun uyeleri uyarilmalidir. $NAME_MSI_country_initials$ guvenilmez."
 
  MSI_war_outro:0 "Biz bu savasi aramadik. Ama buna son verecegiz."
  origin.5135.name:0 "Zincirsiz"
@@ -821,7 +821,7 @@
  origin.5147.a:0 "Savasa."
 
  origin.5150.name:0 "Garip Yatak Arkadaslari"
- origin.5150.desc:0 "Bugun §Y$NAME_MSI_country$§!.\n\n ile bir federasyona giriyoruz. Ozgurlugumuze ilk sahip ciktigimizda boyle bir gelisme dusunulemezdi. Artik bizi esir alanlarla bariscil bir diplomasi yurutebiliyor olmamiz, ulusumuzun giderek olgunlastigini gosteriyor.\n\nAramizda bu karardan memnun olmayacak olanlar var. Ancak bu durumda, amaclar araclari gercekten hakli cikariyor."
+ origin.5150.desc:0 "Bugun §Y$NAME_MSI_country$§! ile bir federasyona giriyoruz. Ozgurlugumuze ilk sahip ciktigimizda boyle bir gelisme dusunulemezdi. Artik bizi esir alanlarla bariscil bir diplomasi yurutebiliyor olmamiz, ulusumuzun giderek olgunlastigini gosteriyor.\n\nAramizda bu karardan memnun olmayacak olanlar var. Ancak bu durumda, amaclar araclari gercekten hakli cikariyor."
  origin.5150.a:0 "Gerekli bir kotuluk."
 
  origin.5151.name:0 "Huzursuz Bir Koalisyon"
@@ -1211,7 +1211,7 @@
  origin.6060.name:0 "Apex Yirticisi"
  origin.6060.desc:0 "[FromFrom.solar_system.GetName] sisteminden gelen haberler ana dunyamizi derinden sarsti. Eger boyle canavarlar var olabiliyorsa, uzayin derinliklerinde baska hangi tehditler gizleniyor olabilir? Zaten halkimiz arasinda [fotd_seperatist_planet.GetName]'ye goc basvurulari hizla artti. Su anda onlari suclamak zor."
  origin.6060.a:0 "Yanilmis miydik?"
- origin.6060.a.tt:1 "§R200§! £pop£ §HPops§! [fotd_seperatist_planet.GetName]'ye goc edecek"
+ origin.6060.a.tt:1 "§R200§! £pop£ §HPoplar§! [fotd_seperatist_planet.GetName]'ye goc edecek"
  origin.6060.b:0 "Hayir! [fotd_seperatist_planet.GetName] yanlis! Bununla birlikte yuzlesecegiz."
 
  origin.6065.name:0 "Kendi Eylemlerimizin Sonuclari"
@@ -1868,7 +1868,7 @@
  fircon.1450.b:0 "Bu kabul edilemez."
  fircon.1451.name:0 "Savas Bitti!"
  fircon.1451.desc:1 "Kendimizi [GetPreFTLLower] siyasetine dahil etmemeyi sectikten sonra §Y[FromFrom.Owner.Capital.GetName]§! uzerindeki savas kendiliginden sona erdi. Baskici gucler devrimcileri kolaylikla ezdi.\n\nStatuko yeniden saglandi. Devrim oldu."
- fircon.1452.name:0 "Sermaye Zaferi"
+ fircon.1452.name:0 "Baskent Zaferi"
  fircon.1452.desc:0 "§Y[FromFrom.Owner.Capital.GetName]§!'deki suclu calisanlar kendilerini yormuslar ve kibirli isyanlari basarisizlikla sonuclanmistir. Yoneticiler, dikkatli kurumsal yeniden yapilandirma ve performans yonetimi yoluyla durumun kontrolunu yeniden ele gecirdiler.\n\nStatuko yeniden saglandi. Herkes belirlenen calisma alanlarina donuyor."
  fircon.1453.name:0 "Ekonomik Guvensizlik"
  fircon.1453.desc:0 "Tahmin modellerine meydan okuyan §Y[FromFrom.Owner.Capital.GetName]§!'deki hatali calisanlar, dusmanca bir devralmayla yonetici kademelerini devirdiler.\n\nBu bir felaket, cunku kendi calisanlarimiz ilham aldi ve simdi kendi konumlarinin otesinde fikirler aliyorlar. Yatirimlarimiz artik daha once hic olmadigi kadar risk altinda. Durum tespiti konusunda daha titiz davranmaliydik."
@@ -2271,10 +2271,10 @@
  fircon.7510.desc.gestalt:0 "[Root.GetScientistPlural]'miz §Y[pre_ftl_planet.GetName]§!'deki gorevinde basarili oldu. $fircon.7510.desc.base$"
  fircon.7510.desc.regular:0 "Bilim adamlarimiz bugun sarsilmis bir halde §Y[pre_ftl_planet.GetName]§!'den ayrildi. $fircon.7510.desc.base$"
  fircon.7510.a:0 "Durdur sunu!"
- fircon.7510.a.tt:1 "§R200§! £pop£ §HPops§! [pre_ftl_planet.GetName] tarihinde olur."
+ fircon.7510.a.tt:1 "§R200§! £pop£ §HPoplar§! [pre_ftl_planet.GetName] tarihinde olur."
  fircon.7510.b.regular:0 "Ilerlemenin dogasi budur."
  fircon.7510.b.gestalt:0 "Tahmin edildigi gibi."
- fircon.7510.b.tt:1 "§R500§! £pop£ §HPops§! [pre_ftl_planet.GetName] tarihinde olur."
+ fircon.7510.b.tt:1 "§R500§! £pop£ §HPoplar§! [pre_ftl_planet.GetName] tarihinde olur."
  #Modifiers
  stuffed_toy:0 "Doldurulmus Oyuncak"
  stuffed_toy_desc:0 "Bizim gibi yapilmis bir pelus oyuncak. Bizi kararlilikla dolduruyor."
@@ -2537,7 +2537,7 @@
  arcsite.3010.desc:0 ""Simdi her seyin nerede ters gittigini anlatacagim - kibir gunahina ilk dustugumuz yeri" diyor Ithikarios.\n\nIkinci kristal, $NAME_Charynoi$'nin uzay ucusunun gizemlerini, gorunuse gore [Root.Owner.GetName]'den yaklasik yuz yil once nasil yavas yavas ortaya cikardigini anlatiyor. Kendi sistemlerinde iki guzel gezegen buldular ve bunlarin Tanrilar tarafindan dogustan haklari olarak kendilerine miras birakildigi sonucuna vardilar ve simdi de bunu iddia ediyorlardi.\n\nDehsete dusmus bir tonla, Ithikarios bu ilk maceralarin karanlik tarafini anlatiyor: yeni kolonilerinde yeni olusan uygarliklar evlerini isteyerek teslim etmemislerdi. Dovulerek boyun egdirildiler, kolelestirildiler ve sonunda sayilari azaldi, $NAME_Charynoi$'nin tedavi etmeyi umursamadigi hastaliklara yakalandilar.\n\nBizim [Owner.GetLinguists]'umuz ucuncu ve son veri kristalini cevirmek icin yogun bir sekilde calisiyor."
 
  arcsite.3015.name:0 "Hainin Gambiti"
- arcsite.3015.desc:0 ""Sonunda, bize miras kalan alanin sinirlarini tukettik. Solucan deliginin varligini biliyorduk ama calismamiza meydan okudu. Diyarimiz o kadar bereketli, o kadar guzelliklerle doluydu ki, Secilmis oldugumuza kendimizi ikna etmek zor olmadi. Solucan deligi bir sinavdi ve bir kez buna layik oldugumuzda, turumuzu tum galaksiye yaymak Kutsal Amacimiz olacakti.\n\n"Bir zamanlar aralarinda seftim. Bu gorevi yerine getirmek isteyenler. Bana ilham geldiginde, Solucan Deliginin acilmasinin anahtarinin elimde oldugunu fark ettigimde, Atalarimin Tapinaginda gunlerce dua ettim. Ve sonunda: Vahiy. Biz layik degildik. Solucan deliginin otesine gecersek yalnizca aciyla karsilasiriz. $NAME_Aspharelle$ isledigimiz suclardan dolayi cezalandirilacakti. Arastirmami mahvetmeye ve farkli bir yol aramaya karar verdim.\n\n"Guvenebilecegim kisileri bulmak zordu. Eger kesfedilseydik, kesinlikle hizli bir olumun ozlemini cekerdik. Her ne kadar hakli oldugumuza her zamankinden daha fazla ikna olsam da, murted olarak gorulurduk. Sonunda curetkar bir plan baslattik: Solucan deligi koru korune ucmak icin aptalca bir girisim kisvesi altinda, bilinmeyene, uzak bir yildiza dogru yelken acmak icin bir gemi gemisi insa ettik. Yillarca yolculuk yaptik. Hedefimize ulasana kadar bos uzaydan gecerek, erdemli hayatlar yasamak icin huzur icinde kalmaktan baska bir sey istemiyoruz, boylece tum $NAME_Charynoi$'lerin kotu olmadigini kanitlayabiliriz."\n\nKardesleri tarafindan bize yapilan zararlardan dolayi bolca ozur dileyen Ithikarios, halkinin bir daha asla yildizlari arama cazibesine kapilmamasi icin [From.Planet.MoonOf.GetName]'nin etrafina asilmaz bir kalkan dikme girisimlerinden bahseder. Basarisiz oldu ama [Owner.GetResearchers]'muz nerede hata yaptigini bulmayi basardi. Eger istersek kalkani simdi dikebiliriz."
+ arcsite.3015.desc:0 ""Sonunda, bize miras kalan alanin sinirlarini tukettik. Solucan deliginin varligini biliyorduk ama calismamiza meydan okudu. Diyarimiz o kadar bereketli, o kadar guzelliklerle doluydu ki, Secilmis oldugumuza kendimizi ikna etmek zor olmadi. Solucan deligi bir sinavdi ve bir kez buna layik oldugumuzda, turumuzu tum galaksiye yaymak Kutsal Amacimiz olacakti.\n\n"Bir zamanlar aralarinda seftim. Bu gorevi yerine getirmek isteyenler. Bana ilham geldiginde, Solucan Deliginin acilmasinin anahtarinin elimde oldugunu fark ettigimde, Atalarimin Tapinaginda gunlerce dua ettim. Ve sonunda: Vahiy. Biz layik degildik. Solucan deliginin otesine gecersek yalnizca aciyla karsilasiriz. $NAME_Aspharelle$ isledigimiz suclardan dolayi cezalandirilacakti. Arastirmami mahvetmeye ve farkli bir yol aramaya karar verdim.\n\n"Guvenebilecegim kisileri bulmak zordu. Eger kesfedilseydik, kesinlikle hizli bir olumun ozlemini cekerdik. Her ne kadar hakli oldugumuza her zamankinden daha fazla ikna olsam da, murted olarak gorulurduk. Sonunda curetkar bir plan baslattik: Solucan deligi koru korune ucmak icin aptalca bir girisim kisvesi altinda, bilinmeyene, uzak bir yildiza dogru yelken acmak icin bir goc gemisi insa ettik. Yillarca yolculuk yaptik. Hedefimize ulasana kadar bos uzaydan gecerek, erdemli hayatlar yasamak icin huzur icinde kalmaktan baska bir sey istemiyoruz, boylece tum $NAME_Charynoi$'lerin kotu olmadigini kanitlayabiliriz."\n\nKardesleri tarafindan bize yapilan zararlardan dolayi bolca ozur dileyen Ithikarios, halkinin bir daha asla yildizlari arama cazibesine kapilmamasi icin [From.Planet.MoonOf.GetName]'nin etrafina asilmaz bir kalkan dikme girisimlerinden bahseder. Basarisiz oldu ama [Owner.GetResearchers]'muz nerede hata yaptigini bulmayi basardi. Eger istersek kalkani simdi dikebiliriz."
  arcsite.3015.A:0 "Onlarin isteklerini yerine getirecegiz."
  arcsite.3015.B:1 "Bunu istedigimiz gibi yapabiliriz."
  arcsite.3015.C:0 "Bunun icin bu kadar..."

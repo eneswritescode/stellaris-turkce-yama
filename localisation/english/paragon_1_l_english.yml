@@ -148,12 +148,12 @@
  cannot_deploy_during_psi_inoculation:1 "§RBu gezegenin nufusuna Psi asisi yapiliyor. Seyirci konuslandirilamaz veya zihinleri risk altinda olacaktir.§!"
 
  decision_psi_inoculate_pops:1 "Psi-Asilamaya Baslayin"
- decision_psi_inoculate_pops_custom_tooltip:2 "Mirildanan Monolith, £sr_zro£ §YZro§!.\n\n§RMirildanan Monolith uretmek yerine zaman icinde £pop£§HPops§!'ye §Y$trait_psionic$§! Ozelligini verecektir.§!"
+ decision_psi_inoculate_pops_custom_tooltip:2 "Mirildanan Monolith, £sr_zro£ §YZro§!.\n\n§RMirildanan Monolith uretmek yerine zaman icinde £pop£§HPoplar§!'ye §Y$trait_psionic$§! Ozelligini verecektir.§!"
  decision_psi_inoculate_pops_desc:3 "Seyirci zamanla Pop'lari asilayarak §Y$trait_psionic$§! haline gelir. Bu, pop'larin Sibernetik veya Kovan Dusunceli olarak temizlenmemesini gerektirir."
  no_organic_pops_on_planet:0 "§RBu gezegende asilanacak organik, sibernetik olmayan Pop'lar yok.§!"
 
  decision_cease_psi_inoculate_pops:0 "Psi-Asilamayi Durdurun"
- decision_cease_psi_inoculate_pops_custom_tooltip:0 "£pop£ §HPops§!, zamanla §Y$trait_psionic$§! Ozelligini kazanmak icin degistirilmeyi birakacaktir.\n$beholder_psi_pops_timer_tooltip$\nBu, Mirildanan Monolitin konuslandirilmasina ve £zro£ §YZro§! uretimini geri yuklemesine olanak taniyacaktir."
+ decision_cease_psi_inoculate_pops_custom_tooltip:0 "£pop£ §HPoplar§!, zamanla §Y$trait_psionic$§! Ozelligini kazanmak icin degistirilmeyi birakacaktir.\n$beholder_psi_pops_timer_tooltip$\nBu, Mirildanan Monolitin konuslandirilmasina ve £zro£ §YZro§! uretimini geri yuklemesine olanak taniyacaktir."
  decision_cease_psi_inoculate_pops_desc:0 "Seyirci zamanla Pop'lari asilayarak §Y$trait_psionic$§! haline gelir. Bu, pop'larin Sibernetik veya Kovan Dusunceli olarak temizlenmemesini gerektirir."
 
  beholder_psi_pops_timer_tooltip:0 "§Y[This.GetName]§! tarihindeki bir sonraki Psi Asilamasi §Y[This.beholder_psi_pops_timer]§! tarihinde tamamlanacak."
@@ -161,7 +161,7 @@
  beholder_psi_pops_cooldown_tooltip:0 "\n§RMirildanan Monolith yakin zamanda Psi-Asilamayi durdurdu ve §Y[This.beholder_psi_pops_cooldown_timer]§!§! tarihine kadar tekrar baslayamaz."
 
  MESSAGE_POPS_INOCULATED_TITLE:0 "Pop Asilama Tamamlandi"
- MESSAGE_POPS_INOCULATED_DESC:1 "$PLANET|$ uzerindeki §Y100§! £pop£ §HPops§!, §YBeholder§!'nin Psi Asilamasi nedeniyle §Y$trait_psionic$§! Ozelligini kazandi."
+ MESSAGE_POPS_INOCULATED_DESC:1 "$PLANET|$ uzerindeki §Y100§! £pop£ §HPoplar§!, §YBeholder§!'nin Psi Asilamasi nedeniyle §Y$trait_psionic$§! Ozelligini kazandi."
 
  MESSAGE_BEHOLDER_PLANETFALL_TITLE:0 "Seyirci Gezegen Dususu"
  MESSAGE_BEHOLDER_PLANETFALL_DESC:0 "Seyirci $PLANET|$ gezegenine indi. Mirildanan Monolith artik orada duruyor."
@@ -294,7 +294,7 @@
  paragon.3140.desc:1 "Yakin zamanda restore edilen kalinti uzerinde yapilan arastirmalar bazi ilgi cekici kesiflere yol acti.\n\nBunun §YKeides§! ile baglantisi dogrulandi. Vagrosian DNA'si ile temasa gectiginde kutsal emanetin parcaciklari yuksek frekanslarda rezonansa girmeye baslar. Bunun arkasindaki mekanizma henuz bilinmese de, etkiler uzay-zaman manipulasyonunun belirtileridir.\n\nBu sureci olcmek ve kontrol etmek icin yapilan birkac girisimden sonra, §YKeides§! baska bir goruntu deneyimledi."
  paragon.3140.a:1 "Rapor edin!"
  paragon.3141.name:0 "Anahtar"
- paragon.3141.desc:1 "§YKeides§! kutsal emaneti iceriden goruyormus gibi gormeyi anlatiyor. Etrafinda gunes buyuklugunde parcaciklar donuyordu. Aradaki boslukta bir guc dalgasi yasadi. Kurelerin hareketlerini tek basina elleriyle yonetiyordu.\n\nBu goruntuden donen §YKeides§! ellerini kutsal emanetin uzerine koydu. Artik onun kullanimini ve gucunun sasirtici boyutunu anlamisti. Duzgun bir sekilde kontrol edildiginde, uzaydaki iki noktayi cokerterek etkili bir sekilde kararli bir solucan deligi olusturma yetenegine sahiptir. Vagroslular bu cihaza §YKey§!.\n\n adini verdiler. Kesfiyle tesvik edilen §YKeides§!, ev sistemimizde bir solucan deligi acmak icin kendi inisiyatifiyle harekete gecti. Kendisi bile bunun nereye varacagini bilmiyor ama kararliligini koruyor ve buranin muhtemelen halkinin evi olduguna inaniyor."
+ paragon.3141.desc:1 "§YKeides§! kutsal emaneti iceriden goruyormus gibi gormeyi anlatiyor. Etrafinda gunes buyuklugunde parcaciklar donuyordu. Aradaki boslukta bir guc dalgasi yasadi. Kurelerin hareketlerini tek basina elleriyle yonetiyordu.\n\nBu goruntuden donen §YKeides§! ellerini kutsal emanetin uzerine koydu. Artik onun kullanimini ve gucunun sasirtici boyutunu anlamisti. Duzgun bir sekilde kontrol edildiginde, uzaydaki iki noktayi cokerterek etkili bir sekilde kararli bir solucan deligi olusturma yetenegine sahiptir. Vagroslular bu cihaza §YKey§! adini verdiler. Kesfiyle tesvik edilen §YKeides§!, ev sistemimizde bir solucan deligi acmak icin kendi inisiyatifiyle harekete gecti. Kendisi bile bunun nereye varacagini bilmiyor ama kararliligini koruyor ve buranin muhtemelen halkinin evi olduguna inaniyor."
  paragon.3141.a:0 "Er ya da gec ogrenelim."
 
  paragon.3144.name:0 "Dusman Filosu!"
@@ -878,7 +878,7 @@
  #########################
  ### COUNCILOR STRINGS ###
  #########################
- councilor_ruler:0 "Cetvel"
+ councilor_ruler:0 "Hukumdar"
  councilor_ruler_female:0 "$councilor_ruler$"
  councilor_ruler_democratic:0 "$councilor_ruler$"
  councilor_ruler_democratic_female:0 "$councilor_ruler_female$"
@@ -1404,7 +1404,7 @@
  council_agenda_agenda_leadership_conditioning_desc:0 "Tum liderlerimiz, isteyerek ya da istemeyerek, ic gozlem ve davranissal yeniden egitim icin onemli miktarda zaman ve caba harciyor."
  council_agenda_agenda_leadership_conditioning_desc_hive:1 "Liderlerimizin tum essiz ve hayirsever yonleri yuksek bilincimizde toplanmis ve birlestirilmistir."
  council_agenda_agenda_leadership_conditioning_desc_machine:0 "Lider birimlerin tum optimal standart disi prosedurleri analiz edilir, filtrelenir ve en sonunda merkezimizle birlestirilir."
- council_agenda_agenda_leadership_conditioning_effect: "§Y$@agenda_leadership_conditioning_exp_reward|0$§! Deneyim, §YBeceri Seviyesi 10§!'nin altindaki tum §YLeaders§! arasinda paylasilacaktir."
+ council_agenda_agenda_leadership_conditioning_effect: "§Y$@agenda_leadership_conditioning_exp_reward|0$§! Deneyim, §YBeceri Seviyesi 10§!'nin altindaki tum §YLiderler§! arasinda paylasilacaktir."
  agenda_leadership_conditioning_finish:0 "$council_agenda_agenda_leadership_conditioning_name$ $agenda_ref$"
  agenda_leadership_conditioning_finish_desc:0 "Sartlandirmanin uzun vadeli olumlu etkisi." # Description must work for Gestalts too.
  council_agenda_agenda_pioneer_politics_name:0 "Oncu Politika"

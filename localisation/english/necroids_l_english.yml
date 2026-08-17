@@ -50,7 +50,7 @@
  opinion_necrophage_our_species:0 "Turumuzu Nekrofajla Oldurduk"
  disables_necrophage_features:0 "§RBu Yukselis Avantajini secmek Necrophage mekaniklerini devre disi birakacaktir.§!"
  MESSAGE_NECROPHAGE_POPS_NECROPHAGED_TITLE:0 "Nekrofajlanmis Poplar"
- MESSAGE_NECROPHAGE_POPS_NECROPHAGED:1 "$VALUE|Y$ £pop£ §HPops§!'yi $PLANET|Y$ uzerindeki Yukseltme Toreni ile turumuze donusturduk."
+ MESSAGE_NECROPHAGE_POPS_NECROPHAGED:1 "$VALUE|Y$ £pop£ §HPoplar§!'yi $PLANET|Y$ uzerindeki Yukseltme Toreni ile turumuze donusturduk."
 
  START_SCREEN_NECROPHAGE_BASE:0 "Cok da uzak olmayan bir gecmiste, [GetHomeWorldName] oldukca siradan bir turun hakimiyetindeydi. Tum izleyicilere, ara sira hizli inovasyon donemlerinin arasina cok daha uzun, gorunuste asilmaz aksakliklarin serpistirildigi, standart, dolambacli bir gelisim sureci izliyormus gibi gorunurlerdi. Ancak, onlarin haberi olmadan, gezegenleri ikinci bir akilli ture ev sahipligi yapiyordu: biz.\n\nBinlerce yil boyunca, biz - [GetSpeciesNamePlural] - gezegenin sahipleri tarafindan fark edilmeden kaldik. Geceleri duyulan dehset soylentilerinden biraz daha fazlasi, yaramazlik yapan gencleri korkutmak icin anlatilan bir masaldik. Ama bizi dikkate almamakta hataliydilar.\n\nOnlarin teknolojik ilerleme hizi hizlandikca, bizim toplumlarina sizmamiz da hizlandi."
  START_SCREEN_NECROPHAGE:1 "$START_SCREEN_NECROPHAGE_BASE$ Dususleri geldiginde hizli ve kanliydi. Gezegenin kontrolunu acimasizca ele gecirdik - onculerimiz itaat etmeye ve [GetSpeciesName] irkina yavas yavas dahil olmaya indirgendi.\n\nArtik yakin zamanda kesfedilen FTL seyahatinin sirriyla silahlanmis olarak, yildizlara gitmeye ve galaksideki tum turleri kendi benzerligimizde yeniden yaratmaya haziriz!"
@@ -293,7 +293,7 @@
  mod_job_reassigner_add:0 "[reassigner.GetName] Isler"
  trait_zombie:0 "Zombi"
  trait_zombie_desc:0 "§LBir zamanlar gururlu, akilli bir varligin kalintilari olan bu kabuk, en basit gorevlerden cok daha fazlasi icin uygun degildir.§!"
- TRAIT_ZOMBIE_EFFECT:0 "$MOD_POP_BONUS_WORKFORCE_MULT$: §R-25%§!\n$t$- $civilian_and_maintenance_drone_cat_bonus_workforce_mult$: §R-50%§!\n$t$- Pop Bakim azaltildi: §G100%§!\n$t$- §YLeaders§!\n$t$- olusturulamiyor §Y$pop_cat_ruler$§! veya §Y$pop_cat_specialist$§! Islerinde calistirilamaz"
+ TRAIT_ZOMBIE_EFFECT:0 "$MOD_POP_BONUS_WORKFORCE_MULT$: §R-25%§!\n$t$- $civilian_and_maintenance_drone_cat_bonus_workforce_mult$: §R-50%§!\n$t$- Pop Bakim azaltildi: §G100%§!\n$t$- §YLiderler§!\n$t$- olusturulamiyor §Y$pop_cat_ruler$§! veya §Y$pop_cat_specialist$§! Islerinde calistirilamaz"
  building_posthumous_employment_center:0 "Olumunden Sonra Istihdam Merkezi"
  building_posthumous_employment_center_desc:0 "Olumunden Sonra Istihdam Merkezi'nde bilincini kaybetmis lesler, borclarini odemek icin yeni bir amac ve yeni bir firsat bulabilirler."
  edict_sacrifice_bounty_zombie:0 "$edict_sacrifice_bounty$"

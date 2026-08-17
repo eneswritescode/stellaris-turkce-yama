@@ -736,7 +736,7 @@
  utopia.3346.desc:0 "$the_composer_of_strands_color_article$'nin hayirsever armaganlari, populasyonlarimizin bir kisminin, on-sapiyenlerin durumuna gerileyen ciddi bir mutasyona ugradigi [devolved_species_planet.GetName]'ye dustu."
  utopia.3346.opt.a.non_gestalt:0 "Buyuleyici ama talihsiz."
  utopia.3346.opt.a.gestalt:0 "Talihsiz."
- utopia.3346.opt.a.tt:0 "§Y500§! £pop£ §HPops§! [devolved_species_planet.GetName] uzerinde §YPre-sapients§!.\n\nDogru teknoloji ile Turler Sekmesinden §YYukseltilebilir§! haline gelebilirler."
+ utopia.3346.opt.a.tt:0 "§Y500§! £pop£ §HPoplar§! [devolved_species_planet.GetName] uzerinde §YPre-sapients§!.\n\nDogru teknoloji ile Turler Sekmesinden §YYukseltilebilir§! haline gelebilirler."
  utopia.3347.name: "$name_cradle$: §RAskersizlestirme§!"
  utopia.3347.desc: "§HCradle§! her seyde denge arar; [GetTelepathPlural]'ye gore buna barisin ihtiyaclariyla orantili bir askeri guc de dahildir. §H[demilitarized_fleet.GetFleetName]§!'den gelen birkac gemi siddetli bir psiyonik enerji patlamasiyla aniden ortadan kayboldugundan, donanmamizin buyuklugu patronumuzun ofkesini harekete gecirmis olmali."
  utopia.3347.opt.a: "$UNFORTUNATE$"

@@ -197,8 +197,8 @@
 
  building_adakkaria_patriotic_institute: "Yurtsever Kutlama Enstitusu"
  building_adakkaria_patriotic_institute_desc: "$building_adakkaria_patriotic_institute$, duyarliliga iliskin gelismis icgorulerin bulundugu bir hazinedir. Burada insanlara, Sozlesme'nin zulmunun cezbedici sarkisindan kacinirken, iclerindeki firtinayi gelistirmeleri icin guc veriyoruz."
- building_adakkaria_patriotic_institute_effect_desc: "Eger kozmik bir firtina bu sistemden gecerse, £pop£ §HPops§!'nin $Name_Storm_Fused$ ozelligini kazanma sansi %10'dur."
- building_adakkaria_patriotic_institute_effect_upgrade_desc: "Eger kozmik bir firtina bu sistemden gecerse, £pop£ §HPops§!'nin $Name_Storm_Fused$ ozelligini kazanma sansi %40'tir. Ek olarak, her 10 yilda bir §Y100§! £pop£ §HPops§!'nin kozmik bir firtinaya donusme ihtimali %20'dir."
+ building_adakkaria_patriotic_institute_effect_desc: "Eger kozmik bir firtina bu sistemden gecerse, £pop£ §HPoplar§!'nin $Name_Storm_Fused$ ozelligini kazanma sansi %10'dur."
+ building_adakkaria_patriotic_institute_effect_upgrade_desc: "Eger kozmik bir firtina bu sistemden gecerse, £pop£ §HPoplar§!'nin $Name_Storm_Fused$ ozelligini kazanma sansi %40'tir. Ek olarak, her 10 yilda bir §Y100§! £pop£ §HPoplar§!'nin kozmik bir firtinaya donusme ihtimali %20'dir."
 
  building_astrometeorology_observation_center: "Astrometeoroloji Gozlemevi"
  building_astrometeorology_observation_center_desc: "Hassas sensorlere sahip bu gozlem merkezi, dogal evreni daha iyi anlamamizi saglamak icin cesitli cevresel kosullari inceliyor."
@@ -1074,7 +1074,7 @@
 
 # Event: A Site Barren and Bare
  cstorms.245.name: "Corak ve Ciplak Bir Site"
- cstorms.245.desc: "[planet_windswept_fates.System.GetName] sisteminde kozmik bir firtinanin gecmesi, [planet_windswept_fates.GetName].\n\n uzerinde olasi arkeolojik oneme sahip bir alani ortaya cikardi. §Y[planet_windswept_fates.GetName]§!'nin on taramalari, genis gezegen firtinalarinin manzaraya hakim oldugu, yikici derecede istikrarsiz bir atmosfere isaret ediyor. Bizim [Root.Owner.GetScientistPlural]'miz boyle bir dunyada bir medeniyetin kalintilarinin olmasini asla beklemezdi ve arastirmaktan cok sey ogrenebilecegimize inanirdi."
+ cstorms.245.desc: "[planet_windswept_fates.System.GetName] sisteminde kozmik bir firtinanin gecmesi, [planet_windswept_fates.GetName] uzerinde olasi arkeolojik oneme sahip bir alani ortaya cikardi. §Y[planet_windswept_fates.GetName]§!'nin on taramalari, genis gezegen firtinalarinin manzaraya hakim oldugu, yikici derecede istikrarsiz bir atmosfere isaret ediyor. Bizim [Root.Owner.GetScientistPlural]'miz boyle bir dunyada bir medeniyetin kalintilarinin olmasini asla beklemezdi ve arastirmaktan cok sey ogrenebilecegimize inanirdi."
  cstorms.245.a: "Bir cikarma partisi hazirlayin!"
 
 # Digsite: Windswept Fates
@@ -1274,7 +1274,7 @@
  cstorms.2355.a: "Fedakarliklar yapilmalidir."
 
  MESSAGE_INSTITUTE_SPAWNED_STORM_TITLE: "Firtina Baslatildi"
- MESSAGE_INSTITUTE_SPAWNED_STORM: "§Y100§! £pop£ §HPops§! kendilerini $PLANET$'de cagirdilar ve $SYSTEM$'de yeni bir $STORM$ oldular."
+ MESSAGE_INSTITUTE_SPAWNED_STORM: "§Y100§! £pop£ §HPoplar§! kendilerini $PLANET$'de cagirdilar ve $SYSTEM$'de yeni bir $STORM$ oldular."
 
  artifact_adakkaria_research: "AdAkkaria'nin Sirlari"
  artifact_adakkaria_research_desc: "AdAkkaria'nin sirlarini daha da derinlemesine arastirin."
@@ -1292,7 +1292,7 @@
  cstorms.2365.desc.gestalt: "$cstorms.2365.desc.start$\n\n$cstorms.2365.desc.end.gestalt$"
  cstorms.2365.a: "Bu yeni bilgiyle etkilesime gecin. Yavasca!"
  cstorms.2365.b: "Hayir, birakalim bu sirlar kalsin."
- cstorms.2365.a.tt: "- Bir firtina sirasinda §Y100§! £pop£ §HPops§!'un $Name_Storm_Fused$ ozelligini kazanma sansi dort katina cikti.\n - Her 20 yilda bir §Y100§! £pop£ §HPops§!'nin olme ve firtinaya donusme sansi kucuk bir ihtimaldir.\n - Yetistirme Potansiyeli: +%5 Mutluluk Imparatorlugu degistiricisi."
+ cstorms.2365.a.tt: "- Bir firtina sirasinda §Y100§! £pop£ §HPoplar§!'un $Name_Storm_Fused$ ozelligini kazanma sansi dort katina cikti.\n - Her 20 yilda bir §Y100§! £pop£ §HPoplar§!'nin olme ve firtinaya donusme sansi kucuk bir ihtimaldir.\n - Yetistirme Potansiyeli: +%5 Mutluluk Imparatorlugu degistiricisi."
 
  Name_Storm_Fused: "Firtinayla Erimis"
  Name_Storm_Fused_affix: "Firtinayla Erimis" # The trailing space is intentional, to give a space before the species name on the species screen
@@ -1381,7 +1381,7 @@
  cstorms.3105.name: "Tempest Bira Uretimi"
  cstorms.3105.desc: "[Root.Owner.GetScientistPlural]'imiz firtina manipulasyonunun sirlarini kesfetti. Firtina gucu tahminleri alisilmisin disinda ve hepimiz bunun icin buradayiz. Biz sinanacagiz ve en layik bulunacagiz.\n\nOzel binalar firtinalarin cikmasinda koordinasyon merkezleri olarak hizmet verebilir. §Y[owner.capital_scope.GetName]§! uzerinde firtinanin cekiciligini artiran bir bina, nihai firtinaya dogru ilerlememizi hizlandiracaktir."
  cstorms.3105.a: "Harika."
- cstorms.3105.a.tt: "Baskent gezegendeki bir §Yfirtina cazibe binasi§!:\n$situation_speed_tt$: §G+%10§!\n\nA Sermaye sistemi istasyonundaki §Y$sm_storm_attraction_computer$§!:\n$situation_speed_tt$: §G+%10§!\n\n"
+ cstorms.3105.a.tt: "Baskent gezegendeki bir §Yfirtina cazibe binasi§!:\n$situation_speed_tt$: §G+%10§!\n\nA baskent sistemi istasyonundaki §Y$sm_storm_attraction_computer$§!:\n$situation_speed_tt$: §G+%10§!\n\n"
 
  cstorms.3110.name: "Advent"
  cstorms.3110.desc.outro: "Dogal firtinalara enerji enjekte ederek, elektrikli firtinalarin kosullarini olusturabiliriz.\n\nGezegensel cekirdek manipulasyonu, [owner.capital_scope.GetName]'nin manyetik alanini manyetik firtinalara yol acacak sekilde yeniden yonlendirebilir.\n\nSon olarak, belirli gezegen bolgelerinde takyon polaritesini tersine cevirerek, alan degisiklikleri yercekimi firtinalari uretebilir."
@@ -1645,7 +1645,7 @@
  has_patriotic_institute: "$building_adakkaria_patriotic_institute$"
  has_patriotic_institut_desc: "Bu gezegen bir zamanlar AdAkkaria Konvansiyonu'nun temeliydi. $building_adakkaria_patriotic_institute$ bir zamanlarin kudretli uygarligindan geriye kalan tek sey."
  has_patriotic_institute_tt: "Bina var: $building_adakkaria_patriotic_institute$. Sahiplik kazanmak icin bu gezegeni kolonilestirin."
- adakkaria_patriotic_institute_desc.supercharged: "Her yil sistemde §Y100§! £pop£ §HPops§! pahasina bir Firtinanin tetiklenmesi ihtimali vardir."
+ adakkaria_patriotic_institute_desc.supercharged: "Her yil sistemde §Y100§! £pop£ §HPoplar§! pahasina bir Firtinanin tetiklenmesi ihtimali vardir."
 
 #Planet Modifiers
  crimson_crawlers_sashimi_style: "Crimson Crawlers: Ham Tuketim"
@@ -1984,7 +1984,7 @@
  volatile_motes_lower: "ucucu zerreler"
  alloys_lower: "alasimlar"
  minerals_lower: "mineraller"
- zro_lower: "sifir"
+ zro_lower: "zro"
  living_metal_lower: "yasayan metal"
  cstorms.1805.desc.charged_matter: "yuklu madde"
 
@@ -2094,7 +2094,7 @@
  approach_situation_locked_tt: "Baska bir yaklasim halihazirda devam etmektedir."
 
  cstorms.2000.name: "Firtina Hazirligi"
- cstorms.2000.desc_common_1: "Artik §H[target.solar_system.GetName]§! sistemindeyiz ve bir §Y$default_storm$§!.\n\n olusturmak icin gerekli hazirliklara baslamaya haziriz. [target.GetName]'yi gecici olarak asiri yukleyerek, istenen astrometeorolojik reaksiyonu tohumlamak icin ideal kosullari yaratabiliriz."
+ cstorms.2000.desc_common_1: "Artik §H[target.solar_system.GetName]§! sistemindeyiz ve bir §Y$default_storm$§! olusturmak icin gerekli hazirliklara baslamaya haziriz. [target.GetName]'yi gecici olarak asiri yukleyerek, istenen astrometeorolojik reaksiyonu tohumlamak icin ideal kosullari yaratabiliriz."
  cstorms.2000.desc_tech: "\nGelismis enerji manipulasyon yontemlerini kullanarak, yapisal olarak daha karmasik bir firtina olusturmak icin [target.GetName]'yi ham maddelerle asiri doyurabiliriz."
  cstorms.2000.desc_common_2: "\nBu zaman alici bir caba olacak, ancak sonuc [owner.GetName] icin buyuk bir basari olacak. Operasyon tamamlandiktan sonra yildizin kendisi tamamen bozulmadan kalacaktir."
  cstorms.2000.a: "Yildizi guclendirin."
@@ -2169,9 +2169,9 @@
  d_particle_storm_3_motes: "Kararsiz Duzlemler"
  d_particle_storm_3_motes_desc: "Kozmik Firtina bircok buyuk ucagi yuksek tektonik aktivite alanlarina donusturdu; tesadufen tehlikedeki artis, ucucu zerrelerdeki artisla da birlikte geldi."
 
- particle_storm_aftermath_1_tt: "Robot Montaj Hizi: §R-40%§!\n£minerals£ §YMinerals§! Jobs'tan: §R-10%§!\n£volatile_motes£ §YVolatile Motes§! Pops'tan: §G+0.02§!"
- particle_storm_aftermath_2_tt: "Robot Montaj Hizi: §R-50%§!\n£minerals£ §YMinerals§! Jobs'tan: §R-20%§!\n£volatile_motes£ §YVolatile Motes§! Pops'tan: §G+0.04§!"
- particle_storm_aftermath_3_tt: "Robot Montaj Hizi: §R-60%§!\n£minerals£ §YMinerals§! Jobs'tan: §R-30%§!\n£volatile_motes£ §YVolatile Motes§! Pops'tan: §G+0.06§!"
+ particle_storm_aftermath_1_tt: "Robot Montaj Hizi: §R-40%§!\n£minerals£ §YMineral§! Jobs'tan: §R-10%§!\n£volatile_motes£ §YVolatile Motes§! Pops'tan: §G+0.02§!"
+ particle_storm_aftermath_2_tt: "Robot Montaj Hizi: §R-50%§!\n£minerals£ §YMineral§! Jobs'tan: §R-20%§!\n£volatile_motes£ §YVolatile Motes§! Pops'tan: §G+0.04§!"
+ particle_storm_aftermath_3_tt: "Robot Montaj Hizi: §R-60%§!\n£minerals£ §YMineral§! Jobs'tan: §R-30%§!\n£volatile_motes£ §YVolatile Motes§! Pops'tan: §G+0.06§!"
 
  d_solar_storm_1_energy: "Bozulmus Ozon Tabakasi"
  d_solar_storm_1_energy_desc: "Kozmik Firtina, bu gezegenin atmosferinin ozon tabakasinda bir delik acti. Yasam kalitemiz ciddi anlamda ihlal edilirken, uretimin kalitesi de artti."
@@ -2187,9 +2187,9 @@
  d_celestial_storm_3_crystal: "Yildiz Tozu Kumullari"
  d_celestial_storm_3_crystal_desc: "Gecen bir kozmik firtina bu dunyayi buyuk bir dalga gibi silip supurdu. Ardindan, arkasinda isiltili, yildiz tozu kumullarindan olusan ruhani bir manzara birakti."
 
- celestial_storm_aftermath_1_tt: "Gezegen Sucu: §R+10%§!\n£food£ §YFood§! Jobs'tan: §R-10%§!\n£rare_crystals£ §YNadir Kristaller§! Pops'tan: §G+0.02§!"
- celestial_storm_aftermath_2_tt: "Gezegen Sucu: §R+%20§!\n£food£ §YFood§! Jobs'tan: §R-20%§!\n£rare_crystals£ §YNadir Kristaller§! Pops'tan: §G+0.04§!"
- celestial_storm_aftermath_3_tt: "Gezegen Sucu: §R+30%§!\n£food£ §YFood§! Jobs'tan: §R-30%§!\n£rare_crystals£ §YNadir Kristaller§! Pops'tan: §G+0.06§!"
+ celestial_storm_aftermath_1_tt: "Gezegen Sucu: §R+10%§!\n£food£ §YGida§! Jobs'tan: §R-10%§!\n£rare_crystals£ §YNadir Kristaller§! Pops'tan: §G+0.02§!"
+ celestial_storm_aftermath_2_tt: "Gezegen Sucu: §R+%20§!\n£food£ §YGida§! Jobs'tan: §R-20%§!\n£rare_crystals£ §YNadir Kristaller§! Pops'tan: §G+0.04§!"
+ celestial_storm_aftermath_3_tt: "Gezegen Sucu: §R+30%§!\n£food£ §YGida§! Jobs'tan: §R-30%§!\n£rare_crystals£ §YNadir Kristaller§! Pops'tan: §G+0.06§!"
 
  d_gravity_storm_1_districts: "Sikistirilmis Ovalar"
  d_gravity_storm_1_districts_desc: "Gecen bir kozmik firtinanin ezici yercekimi etkileri, daha once insaat icin fazla istikrarsiz oldugu dusunulen bircok alani sikistirdi ve bize fiilen bedava gayrimenkul kazandirdi."

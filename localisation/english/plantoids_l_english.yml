@@ -130,7 +130,7 @@
 
  ## Seed Bombing
  bombardment_seed_bombing: "Tohum Bombalamasi"
- bombardment_seed_bombing_desc: "$bombardment_seed_bombing$ gezegeni asiri dollenmis tohum toplariyla kaplayarak patlamaya neden olur.\n- §EHayir§! §YArmies§!\n- §HHeavy§! hasar §YPlanets§!\n- §ENo§! hasar §YPops§!\n- Savunmasiz gezegenleri bombalayacak\n- Gezegende engelleyiciler uretir"
+ bombardment_seed_bombing_desc: "$bombardment_seed_bombing$ gezegeni asiri dollenmis tohum toplariyla kaplayarak patlamaya neden olur.\n- §EHayir§! §YOrdular§!\n- §HHeavy§! hasar §YGezegenler§!\n- §ENo§! hasar §YPoplar§!\n- Savunmasiz gezegenleri bombalayacak\n- Gezegende engelleyiciler uretir"
 
  d_seed_bombing_plantoid_blocker: "£blocker£ Patlayici Sylvan Buyumesi"
  d_seed_bombing_plantoid_blocker_desc: "Gezegenin bu bolgesi, surekli buyuyen yabanci bitki ortusu ormaninin istilasina ugradi."
@@ -256,19 +256,19 @@
  trait_harvested_radiotrophic_desc:0 "$trait_plantoid_radiotrophic_desc$"
  trait_lithoid_radiotrophic:0 "$trait_plantoid_radiotrophic$"
  trait_lithoid_radiotrophic_desc:0 "$trait_plantoid_radiotrophic_desc$"
- TRAIT_LITHOID_RADIOTROPHIC_EFFECT:1 "Temel £minerals£ §YMinerals§! Bakimini £energy£ §YEnergy§! Bakim ile degistirir.\nThis £energy£ §YEnergy§! Bakim, §YTomb Worlds§!.\nPop Buyumesinde yasayan Nufuslar icin kaldirildi §YTomb Worlds§! §G+10%§!\nTomb World Yasanabilirlik: §G+10%§! Hizi"
+ TRAIT_LITHOID_RADIOTROPHIC_EFFECT:1 "Temel £minerals£ §YMineral§! Bakimini £energy£ §YEnerji§! Bakim ile degistirir.\nThis £energy£ §YEnerji§! Bakim, §YTomb Worlds§!.\nPop Buyumesinde yasayan Nufuslar icin kaldirildi §YTomb Worlds§! §G+10%§!\nTomb World Yasanabilirlik: §G+10%§! Hizi"
 
  trait_plantoid_budding:0 "tomurcuklanma"
  trait_plantoid_budding_desc:0 "§LBu tur, tohumlarin veya sporlarin daha yaygin olarak dollenmesine ek olarak tomurcuklanarak ureme yetenegine sahiptir.§!"
  trait_plantoid_budding_portrait_override_tt: "Veya bitkisel ureme yoluyla ureyen herhangi bir tur"
  trait_lithoid_budding:0 "Kristallesme"
  trait_lithoid_budding_desc:0 "§LKristal buyumelerle bu tur, daha alisilagelmis ureme yontemlerine ek olarak kendi kendini kopyalayan kafesler olusturma yetenegine sahiptir.§!"
- TRAIT_PLANTOID_BUDDING_EFFECT: "Kole veya daha iyisi olarak calisan her $pop_group_unit$ £pop£§HPops§! 0,02 uretir £mod_logistic_growth_mult£ §Y$MOD_BONUS_POP_GROWTH$§!.\n\nBu, £building£ §Y$building_clone_vats$§! veya gibi diger $MOD_BONUS_POP_GROWTH$ kaynaklariyla istiflenir £job_spawning_drone£ §Y$job_spawning_drone_plural$§!."
+ TRAIT_PLANTOID_BUDDING_EFFECT: "Kole veya daha iyisi olarak calisan her $pop_group_unit$ £pop£§HPoplar§! 0,02 uretir £mod_logistic_growth_mult£ §Y$MOD_BONUS_POP_GROWTH$§!.\n\nBu, £building£ §Y$building_clone_vats$§! veya gibi diger $MOD_BONUS_POP_GROWTH$ kaynaklariyla istiflenir £job_spawning_drone£ §Y$job_spawning_drone_plural$§!."
  TRAIT_LITHOID_BUDDING_EFFECT:0 "$TRAIT_PLANTOID_BUDDING_EFFECT$"
 
  trait_advanced_phototrophic:0 "$trait_plantoid_phototrophic$"
  trait_advanced_phototrophic_desc:0 "§LIleri genetik muhendisligi sayesinde, bu tur artik kismen gunes isigiyla varligini surduruyor.§!"
- TRAIT_ADVANCED_PHOTOTROPHIC_EFFECT:0 "Temel £food£ §YFood§! veya £minerals£ §YMineral§! Bakiminin §Y50%§! ogesini £energy£ §YEnergy§! Bakim ile degistirir."
+ TRAIT_ADVANCED_PHOTOTROPHIC_EFFECT:0 "Temel £food£ §YGida§! veya £minerals£ §YMineral§! Bakiminin §Y50%§! ogesini £energy£ §YEnerji§! Bakim ile degistirir."
 
  trait_advanced_radiotrophic:0 "$trait_plantoid_radiotrophic$"
  trait_advanced_radiotrophic_desc:0 "§LIleri genetik muhendisligi sayesinde, bu tur artik kismen dusuk enerjili radyasyonla ayakta tutuluyor ve bu nedenle en yasanmaz dunyalarda bile gelisebiliyor.§!"

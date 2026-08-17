@@ -1194,7 +1194,7 @@
  colony.9880.desc:0 "Devam eden sikintilari icinde, diger [Owner.GetGovernmentName] saldirdi ve cilginca [Target.GetName]'deki [Owner.GetSoldierPlural]'yi ele gecirdi! Ezilmeden once savunma dronlarimizi organize etmeliyiz."
  colony.9880.a.machine:0 "Acil Durum Protokolleri: Savunma [Target.GetName]"
  colony.9880.a.hive:0 "Farkliliklari yen, Beta Dunyasini bastir."
- colony.9880.a.tt:0 "§R100§! £pop£ §HPops§! pahasina §Y400§! savunma ordulari kazanin."
+ colony.9880.a.tt:0 "§R100§! £pop£ §HPoplar§! pahasina §Y400§! savunma ordulari kazanin."
  colony.9880.b:0 "Beta Evrenin neden boyle tepki verdigini analiz edin."
 
  colony.9885.desc.hive:0 "Son farkli drone da maglup edildi. Iletisim dronlarimiz bir kez daha diger Overmind'in varligini tespit ediyor, ancak bu sefer oldukca uysal davraniyor, iletisimi baslatmamizi bekliyor.\n\n"§BBu Zihin ozur diler - §RStatik§! yaklastikca icgudusel tepkileri bastirmak zorlasiyor. Gelecekte kendimizi dizginleyecegimizden emin olacagiz.§!""
@@ -1241,7 +1241,7 @@
  trait_notofthisworld_desc:0 "§BBu tur bu evrenden degil ve yavas yavas bozuluyor§!."
  trait_robot_notofthisworld:0 "Bu Dunyadan Degil"
  trait_robot_notofthisworld_desc:0 "§BBu makineler bu evrenden degil ve yavas yavas bozuluyor§!."
- TRAIT_NOTOFTHISWORLD_EFFECT:0 "Kole veya daha iyisi olarak calisan her $pop_group_unit$ £pop£ §HPops§! ayda 0,5 £physics_research£ §YFizik Arastirma§! uretir."
+ TRAIT_NOTOFTHISWORLD_EFFECT:0 "Kole veya daha iyisi olarak calisan her $pop_group_unit$ £pop£ §HPoplar§! ayda 0,5 £physics_research£ §YFizik Arastirma§! uretir."
 
  # Event Chain
  negative_mass_title: "Negatif Kutle"
@@ -1602,9 +1602,9 @@
  colony.9900.name: "Sabah Girisini Kacirdim"
  colony.9900.desc: "Son zamanlarda [Root.GetName] uzerinde cok sayida [Owner.GetColonistPlural] kayboldu. Goze carpan tek ornek, ortadan kaybolduklari sirada her birinin yalniz olmasiydi. Haberler yayilmaya basladikca, koloniyi refakatsiz kalma konusunda kolektif bir korku sardi. Bu huzursuzluk durumu gunluk operasyonlarimizda ciddi sorunlara neden oluyor."
  colony.9900.a: "Izleme prosedurlerini uygulayin."
- colony.9900.a.tooltip: "§Y100§! £pop£ §HPops§! [Root.GetName]'de kayboldu. Bu gizemi cozmemize yardimci olmak icin pahali bir takip sistemi kullanilacak."
+ colony.9900.a.tooltip: "§Y100§! £pop£ §HPoplar§! [Root.GetName]'de kayboldu. Bu gizemi cozmemize yardimci olmak icin pahali bir takip sistemi kullanilacak."
  colony.9900.b: "Panige gerek yok."
- colony.9900.b.tooltip: "§Y100§! £pop£ §HPops§! [Root.GetName]'de kayboldu."
+ colony.9900.b.tooltip: "§Y100§! £pop£ §HPoplar§! [Root.GetName]'de kayboldu."
  colony.9905.name: "Sansli Tarama"
  colony.9905.desc.a: "Izleme sisteminin [Root.GetName] tarihinde uygulanmasi sayesinde onemli bir farka sahibiz.\n\nEn yeni [Owner.GetColonistPlural]'miz ortadan kayboldugundan, son konum ping taramasini hizla takip ettik. Her ornekte yuklu parcaciklarin bozunan bir kalintisi bulundu.\n\nParcaciklarin gercek dogasini ve onlarin kayip [Owner.GetColonistPlural] ile olan iliskisini belirlemek icin ozel bir proje olusturduk."
  colony.9905.desc.b: "[Root.GetName]'da sansli bir mola verdik! En son kaybolan [Owner.GetColonistPlural]'in yerini ortaya cikardik. Alanin ayrintili bir taramasi, yuklu parcaciklarin bozunan bir kalintisini ortaya cikardi.\n\nParcaciklarin gercek dogasini ve onlarin kayip [Owner.GetColonistPlural] ile olan iliskisini belirlemek icin ozel bir proje olusturduk."

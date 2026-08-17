@@ -33,7 +33,7 @@
  RESOURCE_CONTRIBUTION_VALUE:0 "§Y$NAME$:§! $VALUE$"
  RESOURCE_CONTRIBUTION_ICON_AND_VALUE:0 "$ICON$ $VALUE|0Y$"
  MONTHLY_LOYALTY_CHANGE_DESC_HEADER:0 "§Y$MONTHLY_LOYALTY_CHANGE$§!: $VALUE|=+$"
- LOYALTY_ONLY_IF_RESOURCE_INCOME:0 "Bu Aylik Sadakat degisikligi yalnizca Konunun dahil edilen kaynaklardan herhangi birini urettigi surece gecerlidir."
+ LOYALTY_ONLY_IF_RESOURCE_INCOME:0 "Bu Aylik Sadakat degisikligi yalnizca Tabiyetin dahil edilen kaynaklardan herhangi birini urettigi surece gecerlidir."
  OVERLORD_COUNTRY_MODIFIER:0 "Derebeyi Imparatorlugu Degistirici"
  specialist_subject_conversion:0 "Uzman Konu Donusumu"
  TERMS_HEADER:0 "Sartlar:"
@@ -47,7 +47,7 @@
  MONTHLY_LOYALTY_TOOLTIP_TITLE:0 "§HAylik Sadakat Degisimi§!"
  LOYALTY_VALUE_DESC:0 "$OVERLORD|H$'a olan Sadakatleri $LOYALTY|+=0$"
  LOYALTY_VALUE_FOR_PLAYER_DESC:0 "$OVERLORD|H$'a Bagliligimiz $LOYALTY|+=0$'dir"
- LOYALTY_DESC:0 "§ESadakat, bir§! §HAnlasma§!§E icindeki iki taraf arasindaki iliskiye karar verir: The§! §HOverlord§! §Eand§! §HSubject§!"
+ LOYALTY_DESC:0 "§ESadakat, bir§! §HAnlasma§!§E icindeki iki taraf arasindaki iliskiye karar verir: The§! §HOverlord§! §Eand§! §HTabiyet§!"
  MONTHLY_LOYALTY_VALUE_FOR_PLAYER_DESC:0 "$OVERLORD|H$ olarak aylik Sadakat degisikligimiz $VAL|+=1$"
  MONTHLY_LOYALTY_VALUE_DESC:0 "$OVERLORD|H$ olarak aylik Sadakat degisimi $VAL|+=1$"
  TERM_EFFECT:0 "§YEfektler§!:"
@@ -179,7 +179,7 @@
  resource_subsidies:0 "Katki"
  resource_subsidies_desc:1 "Bu Sart, Konunun her ay Derebeyi'ne odemekle yukumlu oldugu kaynak miktarini belirler. Sayi, Denegin mevcut aylik uretiminin bir yuzdesidir.\n\nNegatif bir deger, Derebeyi'nin, bunun tersi yerine Denege odeme yapmak zorunda oldugu anlamina gelir, ancak yine de Denegin mevcut aylik uretiminin bir yuzdesine dayalidir."
  AGREEMENT_RESOURCE_TAX:2 "Konu, Derebeyi'ne aylik $RESOURCE|Y$ uretiminin $VALUE|Y$ vergisini odeyecek.\n\n$AGREEMENT_RESOURCE_BLOCKS_TRADE$"
- AGREEMENT_RESOURCE_SUBSIDIES:2 "Derebeyi, Konuya aylik $RESOURCE|Y$ uretiminin $VALUE|Y$ tutarindaki subvansiyonu saglayacak.\n\n$AGREEMENT_RESOURCE_BLOCKS_TRADE$"
+ AGREEMENT_RESOURCE_SUBSIDIES:2 "Derebeyi, Tabiye aylik $RESOURCE|Y$ uretiminin $VALUE|Y$ tutarindaki subvansiyonu saglayacak.\n\n$AGREEMENT_RESOURCE_BLOCKS_TRADE$"
  AGREEMENT_RESOURCE_CONTRIBUTION_NONE:1 "Bu tur katkilar icin ne bir subvansiyon ne de bir vergi mevcut."
  AGREEMENT_RESOURCE_EXISTING_TRADE_DEAL:1 "$TRIGGER_FAIL$A §H$OTHER|H$ ile §HTicaret Anlasmasi§! bu kaynaklardan biri icin zaten mevcut."
  TRADE_DEAL_RESOURCE_EXISTING_AGREEMENT:2 "$TRIGGER_FAIL$Su anda §HKonu Anlasmamiz§! kapsaminda $RESOURCE|H$'i $OTHER|H$ ile degistiriyoruz"
@@ -219,15 +219,15 @@
  joins_subject_wars_desc:1 "Bu Sart, Derebeyi'nin, Konunun dogrudan dahil oldugu savaslara katilmak zorunda olup olmadigini belirler."
  joins_subject_wars_tooltip:0 "$VALUE|Y$ Subject savaslarina katiliyor"
  joins_subject_wars_none_desc:1 "Derebeyi, Tebaa'nin hicbir savasina katilmak zorunda degildir."
- joins_subject_wars_defensive_desc:1 "Overlord, savunma savaslarinda Konuya katilacak."
- joins_subject_wars_offensive_desc:1 "Overlord, saldiri savaslarinda Konuya katilacak."
- joins_subject_wars_all_desc:1 "Derebeyi, tum savaslarinda Konuya katilacak."
+ joins_subject_wars_defensive_desc:1 "Derebeyi, savunma savaslarinda Tabiye katilacak."
+ joins_subject_wars_offensive_desc:1 "Derebeyi, saldiri savaslarinda Tabiye katilacak."
+ joins_subject_wars_all_desc:1 "Derebeyi, tum savaslarinda Tabiye katilacak."
 
  subject_integration_desc:1 "Bu Donem, Derebeyi'nin Konuyu kendi imparatorluguna entegre edip edemeyecegini belirler."
  subject_can_be_integrated:2 "Entegrasyona Izin Verildi"
- subject_can_be_integrated_desc:1 "Derebeyi, Konuyu kendi imparatorluguna entegre edebilir."
+ subject_can_be_integrated_desc:1 "Derebeyi, Tabiyeti kendi imparatorluguna entegre edebilir."
  subject_can_not_be_integrated:2 "Entegrasyon Yasak"
- subject_can_not_be_integrated_desc:1 "Derebeyi, Konuyu kendi imparatorluguna entegre edemez."
+ subject_can_not_be_integrated_desc:1 "Derebeyi, Tabiyeti kendi imparatorluguna entegre edemez."
 
  subject_holdings_limit:0 "Varlik Limiti"
  subject_holdings_limit_desc:1 "Bu Sart, Derebeyi'nin, Konu'nun kolonileri genelinde toplam kac tane Mulke sahip olabilecegini belirler."
@@ -248,7 +248,7 @@
  subject_can_do_diplomacy:1 "Bagimsiz Diplomasi"
  subject_can_do_diplomacy_desc:1 "Tebaa, diger Imparatorluklarla cogu diplomasiye katilmakta ve bagimsiz olarak oy kullanmakta ozgurdur."
  subject_can_do_diplomacy_but_not_vote:0 "Kisitli Oylama"
- subject_can_do_diplomacy_but_not_vote_desc:2 "Konu cogu diplomasiye katilmakta ozgurdur, ancak Federasyonlarda ve Galaktik Toplulukta Derebeyi'nin oylarini takip etmelidir.\n\nBu, Konuyu, Derebeyi'nin uyesi oldugu herhangi bir §YFederasyon§!'ye katilmaya zorlayacaktir.\n\nEger Derebeyi §YGalaktik Topluluga§! uye ise, Konu buna katilmaya zorlanacaktir."
+ subject_can_do_diplomacy_but_not_vote_desc:2 "Tabiyet cogu diplomasiye katilmakta ozgurdur, ancak Federasyonlarda ve Galaktik Toplulukta Derebeyi'nin oylarini takip etmelidir.\n\nBu, Konuyu, Derebeyi'nin uyesi oldugu herhangi bir §YFederasyon§!'ye katilmaya zorlayacaktir.\n\nEger Derebeyi §YGalaktik Topluluga§! uye ise, Konu buna katilmaya zorlanacaktir."
  subject_can_not_do_diplomacy:1 "Sinirli Diplomasi"
  subject_can_not_do_diplomacy_desc:0 "Tebaa diger Imparatorluklarla diplomasi yapamaz veya bagimsiz olarak oy kullanamaz."
 
@@ -285,7 +285,7 @@
 
  # Specialist types
  specialist_none:0 "Yok"
- specialist_none_desc:0 "Konunun herhangi bir Uzmanligi olmayacaktir."
+ specialist_none_desc:0 "Tabiyetin herhangi bir Uzmanligi olmayacaktir."
  specialist_bulwark:0 "Siper"
  specialist_bulwark_desc:0 "Denek, daha zayif kaynak uretimi karsiliginda savunma yeteneklerinde uzmanlasacak."
  specialist_bulwark_summary: "$text_icon_preset_bulwark$ Siperler, daha zayif kaynak uretimi karsiliginda savunma yeteneklerinde uzmanlasir."
@@ -478,7 +478,7 @@
  MESSAGE_BREAK_SECRET_FEALTY_TITLE:0 "Gizli Baglilik Bozuldu"
  DIPLO_ACTION_BREAK_SECRET_FEALTY_KEY: "Potansiyel Derebeyi'ne Gizli Bagliligi Bozun"
  MESSAGE_PROPOSE_TO_BREAK_SECRET_FEALTY_TITLE:0 "$ACTION_PROPOSE_TO_BREAK_SECRET_FEALTY_TITLE$"
- DIPLO_ACTION_PROPOSE_TO_BREAK_SECRET_FEALTY_KEY: "Potansiyel Konuyla Gizli Bagliliga Son Verin"
+ DIPLO_ACTION_PROPOSE_TO_BREAK_SECRET_FEALTY_KEY: "Potansiyel Tabiyle Gizli Bagliliga Son Verin"
 
  # Failure texts
  IN_FEDERATION_WITH_THEIR_OVERLORD:0 "Onlarin Efendileriyle bir Federasyon icerisindeyiz."
@@ -515,7 +515,7 @@
  HOLDINGS_EMPTY_subject_holding:0 "Overlord'un varligi yok"
  HOLDINGS_EMPTY:0 "Varlik yok"
  HOLDINGS_DESC_corporate:0 "§HCorporate Holdings§!'i etkinlestirmek icin ['authority:auth_corporate'] imparatorluklari tarafindan bir ['concept_branch_office'] kurulabilir."
- HOLDINGS_DESC_subject_holding:0 "['concept_overlord_holding'] yalnizca §HOverlords§! tarafindan §HSubject§! kolonileri uzerinde, eger ['concept_subject_agreement'] anlasmasinda kararlastirildiysa olusturulabilir."
+ HOLDINGS_DESC_subject_holding:0 "['concept_overlord_holding'] yalnizca §HOverlords§! tarafindan §HTabiyet§! kolonileri uzerinde, eger ['concept_subject_agreement'] anlasmasinda kararlastirildiysa olusturulabilir."
  CLICK_TO_OPEN_PLANET_VIEW_HOLDINGS:0 "§GKoloni Gorunumunu acmak icin tiklayin§!"
  AGREEMENTS_HOLDINGS_TITLE:0 "Varliklar §Y($CURRENT$/$MAXIMUM$)§!"
  BUILDING_SLOT_OPEN_AGREEMENTS_HOLDINGS_DESC:0 "§EDerebeyi tarafindan Denegin kolonilerinden birinde bir Holding insa edilebilir.§!"
@@ -715,7 +715,7 @@
  LOYALTY_RELATIVE_POWER:1 "§HGoreceli Guc§!: $VAL|+=0$"
  LOYALTY_AGREEMENT_TERMS_HEADER:0 "$TERMS_HEADER$"
  LOYALTY_RESOURCE_CONTRIBUTION_HEADER:0 "$RESOURCE_CONTRIBUTION$"
- LOYALTY_BREAKDOWN_FLAVOR:0 "§ESadakat, bir §HAnlasma§! icinde iki taraf arasindaki iliskiye karar verir: §HOverlord§! ve onlarin §HSubject§!.§!"
+ LOYALTY_BREAKDOWN_FLAVOR:0 "§ESadakat, bir §HAnlasma§! icinde iki taraf arasindaki iliskiye karar verir: §HOverlord§! ve onlarin §HTabiyet§!.§!"
  LOYALTY_MONTHLY_EXTRA_INFO:0 "§RSozlesme Sartlari disindaki diger faktorler nihai sonucu etkileyebilir.§!"
  LOYALTY_MONTHLY_BREAKDOWN_FLAVOR:0 "$LOYALTY_BREAKDOWN_FLAVOR$"
  LOYALTY_BREAKDOWN_HEADER_NEW:0 "§HYeni Sadakat§!"
@@ -908,7 +908,7 @@
  job_overlord_ranger_drone_plural:0 "$job_overlord_ranger$ Dronlar"
  mod_job_overlord_ranger_drone_add:0 "$job_overlord_ranger$ Isler"
  job_overlord_ranger_drone_desc:0 "$job_overlord_ranger_desc$"
- job_overlord_ranger_effect_desc:1 "£job_ranger£ $job_overlord_ranger_plural$, Derebeyi'ne £unity£ §YUnity§! saglarken £mod_consumer_goods_upkeep_add£ §YTuketici Mallari Bakim§! indirimi saglar."
+ job_overlord_ranger_effect_desc:1 "£job_ranger£ $job_overlord_ranger_plural$, Derebeyi'ne £unity£ §YBirlik§! saglarken £mod_consumer_goods_upkeep_add£ §YTuketici Mallari Bakim§! indirimi saglar."
 
 # Overlord Arborists
  job_overlord_arborist:0 "Derebeyi Agac Uzmani"
@@ -943,7 +943,7 @@
  job_overlord_mortal_initiate_drone_plural:1 "$job_overlord_mortal_initiate$ Dronlar"
  mod_job_overlord_mortal_initiate_drone_add:1 "$job_overlord_mortal_initiate$ Isler"
  job_overlord_mortal_initiate_drone_desc:0 "Efendimizin gelenekleri garip ve gizemli gorunebilir, ancak biz de onlarin bir parcasi olmaliyiz. Dronlarimizdan birkaci, Derebeyi'nin 'yasam calismasi' olarak adlandirdigi ve gonullu fedakarliklarla sonuclanan bir calismaya katilmak uzere gorevlendirildi."
- job_overlord_mortal_initiate_effect_desc:0 "[mortal_initiate.GetIcon] $job_overlord_mortal_initiate_plural$, Konu icin £unity£ §YUnity§!, £amenities£ §Y$amenity$§! ve £society£ §YResearch§! uretir. $job_overlord_mortal_initiate$ §YFedakarliklar§! icin kullanilabilir."
+ job_overlord_mortal_initiate_effect_desc:0 "[mortal_initiate.GetIcon] $job_overlord_mortal_initiate_plural$, Konu icin £unity£ §YBirlik§!, £amenities£ §Y$amenity$§! ve £society£ §YResearch§! uretir. $job_overlord_mortal_initiate$ §YFedakarliklar§! icin kullanilabilir."
 
 # Overlord Managers
  job_overlord_manager:0 "Derebeyi Yoneticisi"
@@ -951,7 +951,7 @@
  job_overlord_manager_plural:0 "Derebeyi Yoneticileri"
  mod_job_overlord_manager_add:0 "$job_overlord_manager$ Isler"
  job_overlord_manager_desc:0 "Overlord'un uzun vadeli kurumsal gidisatiyla sinerji olusturmak icin yerel beyaz yakali calisanlarin davranislarini optimize eden orta duzey yoneticiler."
- job_overlord_manager_effect_desc:0 "£job_manager£ $job_overlord_manager_plural$ £consumer_goods£ §Y$consumer_goods$§!'yi Konu icin £unity£ §YUnity§! ve $r_trade$'ye ve Derebeyi icin £unity£ §YUnity§!'ye cevirin."
+ job_overlord_manager_effect_desc:0 "£job_manager£ $job_overlord_manager_plural$ £consumer_goods£ §Y$consumer_goods$§!'yi Konu icin £unity£ §YBirlik§! ve $r_trade$'ye ve Derebeyi icin £unity£ §YBirlik§!'ye cevirin."
 
  planet_holdings:0 "Holdingler"
  planet_overlord_propagandists:0 "Derebeyi Propagandacilari"
@@ -1240,7 +1240,7 @@
  PROSPECTORIUM_RESOURCE_DISCOVERY_EXOTIC_GASES:0 "Kaynak Kesfi - Egzotik Gazlar"
  PROSPECTORIUM_RESOURCE_DISCOVERY_EXOTIC_GASES_DESC:0 "$prospectorium_resource_discovery_desc$"
 
- PROSPECTORIUM_RESOURCE_DISCOVERY_ZRO:0 "Kaynak Kesfi - Sifir"
+ PROSPECTORIUM_RESOURCE_DISCOVERY_ZRO:0 "Kaynak Kesfi - Zro"
  PROSPECTORIUM_RESOURCE_DISCOVERY_ZRO_DESC:0 "$prospectorium_resource_discovery_desc$"
 
  PROSPECTORIUM_RESOURCE_DISCOVERY_DARK_MATTER:0 "Kaynak Kesfi - Karanlik Madde"

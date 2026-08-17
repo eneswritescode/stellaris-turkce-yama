@@ -37,7 +37,7 @@
 # Buildings
  building_identity_complex: "Kimlik Kompleksi"
  building_identity_complex_desc: "Sentetik kimliklerin arastirilmasi ve gelistirilmesi icin son teknoloji urunu bir merkez."
- building_identity_complex_speed: "§G+100§! £pop£ §HPops§!"
+ building_identity_complex_speed: "§G+100§! £pop£ §HPoplar§!"
  building_identity_complex_effect_desc: "$building_identity_complex_speed$ aylik olarak yuklendi."
  building_ai_emporium: "Yapay Zeka Magazasi"
  building_ai_emporium_desc: "Tum Yapay Zeka ihtiyaclariniz icin tek durakli mega kompleks. Duyarli yapay zekalarin siradan nesneleri aileniz veya isiniz icin akilli yoldaslara donusturmesini saglayin. Yapay zeka kendi iyiligi icin biraz fazla mi bilincli? Onu buraya getirdiginizde yetenekli teknisyenlerimiz onu isik alti hizindan daha hizli bir sekilde sifirlayacaktir."
@@ -443,7 +443,7 @@
  concept_edict_optimized_identity_creation: "$edict_optimized_identity_creation$"
 
 ### EVENTS ###
- synth.social_consequences.tt: "Devam eden §YSentetik Toplum Degisimini§!.\n\n etkiliyor" # Standard tooltip to indicate that the Physical/Virtual focus variables has changed
+ synth.social_consequences.tt: "Devam eden §YSentetik Toplum Degisimini§! etkiliyor" # Standard tooltip to indicate that the Physical/Virtual focus variables has changed
 
 # FIRST EVENT #
 # DEMOCRATIC

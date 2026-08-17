@@ -545,7 +545,7 @@
  concept_auth_cyber_dictatorial_collectivist_vacant: "$auth_cyber_dictatorial_collectivist$"
 
 # IMPERIAL
- auth_cyber_imperial_tt: "£job_politician£ §Y$job_politician$§! Isler £job_noble£ §Y$job_noble$§! Isler\n§Y£building£ Sermaye Binalari§! ile degistirilir§! ek §Y£job_noble£ $job_noble$ Isler§!\nCekirdek Sektor Disinda Mutluluk saglar: §R-10%§!"
+ auth_cyber_imperial_tt: "£job_politician£ §Y$job_politician$§! Isler £job_noble£ §Y$job_noble$§! Isler\n§Y£building£ baskent binalari§! ile degistirilir§! ek §Y£job_noble£ $job_noble$ Isler§!\nCekirdek Sektor Disinda Mutluluk saglar: §R-10%§!"
 
 # Cyber Imperial Individualist
  auth_cyber_imperial_individualist: "Imparatorluk Yonga Seti"
@@ -555,19 +555,19 @@
  auth_cyber_imperial_individualist_tt: "$auth_cyber_imperial_tt$\n$create_relic_the_rulerchip$\n$unlock_edict_levied_experience$"
 
  concept_auth_cyber_imperial_individualist: "$auth_cyber_imperial_individualist$"
- r_the_rulerchip: "Cetvel Cipi"
+ r_the_rulerchip: "Hukumdar Cipi"
  r_the_rulerchip_desc: "Bu gelismis gelistirme, gecmis sahiplerinin deneyimlerini saklayarak yoneticilerin birden fazla nesil boyunca bilgi biriktirmesine olanak tanir."
  create_relic_the_rulerchip: "Kalinti olusturur: §Y$r_the_rulerchip$§!"
- rulerchip_passive_tooltip: "Ek Cetvel Ozellik Secenekleri: §G+1§!"
+ rulerchip_passive_tooltip: "Ek Hukumdar Ozellik Secenekleri: §G+1§!"
  rulerchip_intergenerational_knowledge: "Nesiller Arasi Bilgi"
  rulerchip_intergenerational_knowledge_desc: "Hukumdarimiz bilgi tabanini gelistirmek icin §Y$r_the_rulerchip$§! hafiza cekirdegine daliyor."
- rulerchip_intergenerational_knowledge_tooltip: "Cetvel Deneyimi Kazanimi: §G+50%§!"
+ rulerchip_intergenerational_knowledge_tooltip: "Hukumdar Deneyim Kazanimi: §G+50%§!"
  rulerchip_intergenerational_knowledge_science_tooltip: "\n§EOnceki her §Y$scientist_with_icon$§! Cetvel icin:$NEW_LINE$§Y$MOD_COUNTRY_ALL_TECH_RESEARCH_SPEED$:§! §G+%5§! (§G+%25§!’ye kadar)\nMevcut Etkiler:§!"
  rulerchip_intergenerational_knowledge_military_tooltip: "\n§EOnceki her §Y$commander_with_icon$§! Cetvel icin:$NEW_LINE$§Y$MOD_SHIP_WEAPON_DAMAGE$:§! §G+%5§! (§G+%25§!’ye kadar)\nMevcut Etkiler:§!"
  rulerchip_intergenerational_knowledge_admin_tooltip: "\n§EOnceki her §Y$official_with_icon$§! Cetvel icin:$NEW_LINE$§Y$mod_planet_jobs_produces_mult$:§! §G+%5§! (§G+%25§!’ye kadar)\nMevcut Etkiler:§!"
  MESSAGE_RULERCHIP_LEADER_DEATH_TITLE: "Korunan Bilgi"
  MESSAGE_RULERCHIP_LEADER_DEATH_DESC: "[From.GetName]'nin bilgisini §Y$r_the_rulerchip$§!'de koruduk."
- mod_councilor_ruler_imperial_exp_gain: "Cetvel Deneyim Kazanimi"
+ mod_councilor_ruler_imperial_exp_gain: "Hukumdar Deneyim Kazanimi"
  mod_councilor_ruler_imperial_cyber_exp_gain: "$mod_councilor_ruler_imperial_exp_gain$"
 
 # Cyber Imperial Collectivist
@@ -755,10 +755,10 @@
  cyber.655.d: "Siberlestirme cabalarimizi gelistirmek icin bu verileri kullanin."
  worse_parts: "Daha Kotu Parcalar"
  worse_parts_desc: "Vatandaslarimiza daha dusuk kalitede sibernetik bilesenler saglamayi bilincli olarak sectik, bu da onlarin daha sik yenilerini satin almalari gerektigi anlamina geliyor."
- worse_parts_effect_tt: "$r_trade$ $pop_group_unit$ £pop£ §HPops§! basina §Y$trait_auto_mod_cyborg$§! ozelligi ile: §G+0.5§!"
+ worse_parts_effect_tt: "$r_trade$ $pop_group_unit$ £pop£ §HPoplar§! basina §Y$trait_auto_mod_cyborg$§! ozelligi ile: §G+0.5§!"
  optimized_parts: "Optimize Edilmis Parcalar"
  optimized_parts_desc: "Sibernetik bilesenlerimizde yenilik yapmaya ve iyilestirmeye devam ederek daha hizli ve daha basit bir kurulum sureci sagladik."
- optimized_parts_effect_tt: "$r_energy$ £pop£ §HPops§! icin §Y$trait_auto_mod_cyborg$§! ozelligiyle bakim: §R+0.1§!"
+ optimized_parts_effect_tt: "$r_energy$ £pop£ §HPoplar§! icin §Y$trait_auto_mod_cyborg$§! ozelligiyle bakim: §R+0.1§!"
 
  cyber.660.name: "Ongorulemeyen Toplumsal Basarisizlik"
  cyber.660.desc: "Vatandaslarimiz eskime girisimimizi kesfetmis gibi gorunuyor.\n\nSokaklar, siber yazilim kalitesi ve maliyetinde yaptigimiz son degisikliklere ofkelenen [Owner.GetSpeciesNamePlural] ile dolu. Bu degisiklikleri geri almamiz icin yaygara kopariyorlar."

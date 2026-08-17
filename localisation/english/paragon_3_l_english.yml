@@ -80,7 +80,7 @@
  paragon.40100.c.response:0 "Bir alcagin sozu disinda hicbir nedeni yok. Bu yeterli degilse, hoscakalin. Bir anlasma teklif ediyorum, baska bir sey degil."
  paragon.40100.d:0 "Bize murettebatinizdan bahsedin."
  paragon.40100.d.response:1 "Kacak koleler, odul avcilari, parali askerler... Hatta garip ascilar bile. Galaksinin her kosesinden ozgurluk ve macera cagrisina yanit verdiler. Yillar gectikce bir cesit aileye donustuk. Emirlerime uyduklari ve baskalarini yemeye calismadiklari surece herkesi memnuniyetle karsilarim. Onlara liderlik etmenin bir onur oldugunu dusunuyorum."
- paragon.40100.hire_custom_tooltip:1 "§Y$NAME_xenophile1$§! imparatorlugumuza §HLeader§!.\n3 olarak katiliyor korsan gemileri imparatorlugumuza eklendi."
+ paragon.40100.hire_custom_tooltip:1 "§Y$NAME_xenophile1$§! imparatorlugumuza §HLider§!.\n3 olarak katiliyor korsan gemileri imparatorlugumuza eklendi."
 
  paragon.40200.name:0 "$NAME_xenophile2$"
  paragon.40200.desc:0 "§HKadin buyuleyici hediyeler tasiyor: bir kuyruklu yildizdan korunmus bir parca, bir Tiyanki kemik oymaciligi ve bir kavanozun icinde minik bir yumusakca.§!\n\nSelamlar, ben Nona, Colzyrion Hanesi'nin Ebedi Kutsanmisi. Bu hediyeleri sana saygimin bir simgesi olarak sunuyorum. Bircok dunyayi kesfettim ve sayisiz dersi yeniden ogrendim. Izninizle kulturunuzu incelemek ve karsiliginda yuz medeniyetin bilgeligini paylasmak isterim."
@@ -278,7 +278,7 @@
  paragon.40220.name:0 "Bir Blog Sizi Cagiriyor"
  paragon.40220.desc:1 "§Y[Root.GetName]'in§! eski ortagi, Blorg yetkilisi §Y$NONA_BLORG_EX_HUSBAND_NAME$§!, imparatorlugumuza katilmak istiyor. Yetkili zor gunler gecirdi ve yeni bir baslangic ​​ariyor. [Root.GetFirstName], $NONA_BLORG_EX_HUSBAND_NAME$'nin madencilik dunyalarinin yonetiminde engin deneyime sahip oldugunu ve nazik yetkilinin bir iyi niyet gostergesi olarak degerli minerallerden olusan bir zula getirdigini iddia ediyor."
  paragon.40220.a:0 "Muhtemelen ondan bir seyler bulabiliriz."
- paragon.40220.a.custom_tooltip:0 "Blog §Y$NONA_BLORG_EX_HUSBAND_NAME$§! imparatorlugumuza §HLeader§! olarak katiliyor."
+ paragon.40220.a.custom_tooltip:0 "Blog §Y$NONA_BLORG_EX_HUSBAND_NAME$§! imparatorlugumuza §HLider§! olarak katiliyor."
  paragon.40220.b:0 "Hayir tesekkurler. Cekip gitmek."
  NONA_BLORG_EX_HUSBAND_NAME:0 "Kerem"
  NONA_BLORG_EX_HUSBAND_DESC:0 "Sayisiz kisisel mucadelenin sekillendirdigi caliskan bir Blog."
@@ -754,7 +754,7 @@
  #UTILITY
  origin_legendary_leader:0 "Tek Kural Altinda"
  origin_legendary_leader_desc:1 "Siddetin ve zorluklarin ortasinda bu medeniyet tek bir lider tarafindan birlestirildi. Daha zayif gruplari bastirarak guclerini pekistiren bu gruplar, artik bilimin ve teknolojik ilerlemenin atesli bir savunucusu haline geldiler. Sonrasinda huzursuz bir baris coktu. Ancak baris nadiren kalici olur."
- origin_tooltip_legendary_leader_effects:2 "- $SPECIES_TRAITS$ ['concept_perfected_genes'] $NEW_LINE$- Cetvel Ozellikleri: ['concept_leader_trait_legendary_leader']"
+ origin_tooltip_legendary_leader_effects:2 "- $SPECIES_TRAITS$ ['concept_perfected_genes'] $NEW_LINE$- Hukumdar Ozellikleri: ['concept_leader_trait_legendary_leader']"
  START_SCREEN_LEGENDARY_LEADER:1 "Medeniyetimiz her zaman catismaya yatkin olmustur. Imparatorluklar ve kralliklar yukseldi ama hicbir zaman ayakta kalamadilar, her zaman ic cekismelerin baskisi altinda coktuler.\n\nBu kutuplasma kulturu, dunyamiz savas tarafindan tuketildiginde doruga ulasti. Kaosun ortasinda bir lider ortaya cikti. [owner.Ruler.GetTitle] [owner.Ruler.GetName], [owner.Ruler.GetHisHer] ozverisine, karizmasina ve otoritesine ilgi duyan takipcilerden olusan bir toplanti olusturmayi basardi. Sonunda birisi bizi birlestirmeye hazirdi.\n\nBirlesme uzun ve aci verici bir surecti, ancak savasan gruplar sonunda birbiri ardina teslim oldular ve [owner.Ruler.GetTitle]'nin yildizlar arasinda bir gelecek vaadiyle korkutarak siraya girdiler. Yuzyillardir ilk kez barisa kavustuk ama yuzeyin altinda eski sikintilarin izleri derinlere uzaniyor."
  origin_legendary_leader_imperial:0 "$origin_legendary_leader$"
  origin_legendary_leader_imperial_desc:0 "$origin_legendary_leader_desc$"
@@ -863,7 +863,7 @@
  paragon_origin_null_loc:0 " "
 
  #Ethic Traits
- leader_trait_legendary_origin_desc:1 "§GAydinlik Cetvel Ozelligi§!"
+ leader_trait_legendary_origin_desc:1 "§GAydinlik Hukumdar Ozelligi§!"
  leader_trait_legendary_military_knowledge:0 "Ilham Veren Komutan"
  leader_trait_legendary_military_knowledge_desc:0 "Birlikler tarafindan sevilen parlak bir askeri komutan."
  leader_trait_legendary_foe_hammer:1 "Sarsilmaz Saldirgan"
@@ -885,7 +885,7 @@
  leader_trait_legendary_scientific_diplomacy_3_tt:0 "§YGoc Paktlari§! uretir §G$@scientific_diplomacy_3_amt$§! £physics£ £society£ £engineering£ §YArastirma Noktalari§!\n$t$- $leader_trait_legendary_origin_desc$"
  leader_trait_legendary_autarky:0 "Otark"
  leader_trait_legendary_autarky_desc:1 "Bu lider milletin kendine yeterliligini saglamak icin cabalayacaktir."
- leader_trait_legendary_natural_ruler:0 "Aydinlanmis Cetvel"
+ leader_trait_legendary_natural_ruler:0 "Aydinlanmis Hukumdar"
  leader_trait_legendary_natural_ruler_desc:1 "Karizmatik, sefkatli ve ozverili bu lider, herkesin yasam kalitesini iyilestirmeyi amacliyor."
  leader_trait_legendary_industry_titan:0 "Endustrinin Titani"
  leader_trait_legendary_industry_titan_desc:0 "Bu lider, saglikli bir ekonomiyi buyuk bir ulusun temeli olarak goruyor."
@@ -917,7 +917,7 @@
  leader_trait_legendary_bad_meritocracy_desc:1 "Bu lider siradanliktan nefret eder ve cogu zaman yetenekli insanlari en ufak bir hata nedeniyle bile isten cikarir."
  leader_trait_legendary_delusional:0 "Paranoyak Zalim"
  leader_trait_legendary_delusional_desc:1 "Bu liderin paranoyak kuruntulari [Root.GetHimHer]'yi izolasyona dogru surukluyor."
- leader_trait_legendary_delusional_effect:1 "Bu liderin paranoyasi yogunlastikca, §YWorker§! & §YSpecialist§! ciktilarimiz uzerindeki kontrolleri kotulesecek ve §YUnity§! uretimimizi dusurecekler."
+ leader_trait_legendary_delusional_effect:1 "Bu liderin paranoyasi yogunlastikca, §YWorker§! & §YSpecialist§! ciktilarimiz uzerindeki kontrolleri kotulesecek ve §YBirlik§! uretimimizi dusurecekler."
 
 #REUSED LOCS
  paragon.leader.growth.positive:0 "§Y[owner.Ruler.GetTitle] [owner.Ruler.GetRegnalName]'s§! §YLuminary§! Ozellik §Giyilestirir§!."
@@ -1038,7 +1038,7 @@
 
 #EMPIRE PROBLEMS
  PARAGON_ORIGIN_SPIRITUALIST_PROJECT:0 "Haberlesme Rolesi"
- PARAGON_ORIGIN_SPIRITUALIST_PROJECT_DESC:1 "Sermaye sistemimizde role kurulmasi, uzun mesafeli iletisimde aksamalarin onune gececektir. En iyi muhendislerimiz calismaya hazir."
+ PARAGON_ORIGIN_SPIRITUALIST_PROJECT_DESC:1 "Baskent sistemimizde role kurulmasi, uzun mesafeli iletisimde aksamalarin onune gececektir. En iyi muhendislerimiz calismaya hazir."
  PARAGON_ORIGIN_AUTHORITARIAN_PROJECT:0 "Buyuk Gecit Toreni"
  PARAGON_ORIGIN_AUTHORITARIAN_PROJECT_DESC:1 "Buyuk bir gecit toreni ve resmi tatil, buyuk bir hazirlik gerektirecektir. Milletin gururunu yeniden canlandirmak istiyorsak her seyin mukemmel olmasi gerekiyor."
  PARAGON_ORIGIN_PACIFIST_PROJECT:0 "Muhalif subaylarin kokunu kazimak"

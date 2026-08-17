@@ -545,7 +545,7 @@
  d_microplanet_memorial_desc: "Bu korkunc anit, halka, muhalefet karsisinda zalimlik yapma kapasitemizin bir hatirlaticisidir."
 
  astral_rift.2800.name: "Burasi Kucuk Bir Dunya"
- astral_rift.2800.desc: "Tuhaf yercekimi ozelliklerine sahip bir yildiz sistemine ulastik. Bu uzayda seyahat eden bireysel cisimler, boyutlarina gore bizim boyutumuza gore cok daha guclu bir cekim kuvvetine sahiptir.\n\nSensorler, bu sistemde, biri [explorer.GetPreFTLLower] toplumu tarafindan doldurulan, son derece kucuk dort gok cismi tespit ediyor. Yari suda yasayan amfibi turlerinin yasadigi kitasal bir dunya, tum gezegenin kabaca bizim §Y$tech_rift_sphere$§!.\n\n boyutunda olmasi disinda tamamen tipik bir durum. Bu son derece kucuk zeki turler ve onlarin ana dunyalari, cesitli potansiyel arastirma firsatlari sunuyor."
+ astral_rift.2800.desc: "Tuhaf yercekimi ozelliklerine sahip bir yildiz sistemine ulastik. Bu uzayda seyahat eden bireysel cisimler, boyutlarina gore bizim boyutumuza gore cok daha guclu bir cekim kuvvetine sahiptir.\n\nSensorler, bu sistemde, biri [explorer.GetPreFTLLower] toplumu tarafindan doldurulan, son derece kucuk dort gok cismi tespit ediyor. Yari suda yasayan amfibi turlerinin yasadigi kitasal bir dunya, tum gezegenin kabaca bizim §Y$tech_rift_sphere$§! boyutunda olmasi disinda tamamen tipik bir durum. Bu son derece kucuk zeki turler ve onlarin ana dunyalari, cesitli potansiyel arastirma firsatlari sunuyor."
  astral_rift.2800.a: "Kucuk gezegene yaklasin."
 
  astral_rift.2805.name: "Ay Etkisi"

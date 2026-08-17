@@ -398,7 +398,7 @@
  concept_starbases: "$station_generic_01_plural$"
  concept_military_space_station: "Askeri Uzay Istasyonu"
  concept_military_space_stations: "Askeri Uzay Istasyonlari"
- concept_starbase_desc: "§H$concept_starbases$§!, yildiz sistemleri kuran ve sahipligini guvence altina alan yukseltilebilir askeri tesislerdir.\n\n['concept_outposts']'tan yukseltilen bu tesisler, cesitli rollerde uzmanlasmak icin §HModules§! ve §HBuildings§! ile donatilabilir, ornegin insa etmek icin bir ['concept_shipyard'] modulu ile ['concept_ships'].\n\n['concept_defense_platforms'] saldirganlara karsi savunma yeteneklerini guclendirir. Ayni zamanda ['kavram_ordulari'] yetistirmek icin merkezi merkezler olarak hizmet ederler.\n\nBir imparatorlugun destekleyebilecegi yukseltilmis §H$concept_starbases$§! veya £waystation£§H$concept_waystations$§! sayisi, imparatorlugun sinirlariyla sinirlidir. ['concept_starbase_capacity'].\n\n§H$concept_starbases$§!, £interface£['concept_starbase_view'] araciligiyla yonetilir."
+ concept_starbase_desc: "§H$concept_starbases$§!, yildiz sistemleri kuran ve sahipligini guvence altina alan yukseltilebilir askeri tesislerdir.\n\n['concept_outposts']'tan yukseltilen bu tesisler, cesitli rollerde uzmanlasmak icin §HModuller§! ve §HBinalar§! ile donatilabilir, ornegin insa etmek icin bir ['concept_shipyard'] modulu ile ['concept_ships'].\n\n['concept_defense_platforms'] saldirganlara karsi savunma yeteneklerini guclendirir. Ayni zamanda ['kavram_ordulari'] yetistirmek icin merkezi merkezler olarak hizmet ederler.\n\nBir imparatorlugun destekleyebilecegi yukseltilmis §H$concept_starbases$§! veya £waystation£§H$concept_waystations$§! sayisi, imparatorlugun sinirlariyla sinirlidir. ['concept_starbase_capacity'].\n\n§H$concept_starbases$§!, £interface£['concept_starbase_view'] araciligiyla yonetilir."
 
  # Singular: ['concept_technology'] or §H$concept_technology$§!
  # Plural: ['concept_technologies'] or §H$concept_technologies$§!
@@ -605,7 +605,7 @@
  # Singular: ['concept_starbase_upkeep'] or §H$concept_starbase_upkeep$§!
  # Plural: -
  concept_starbase_upkeep: "Istasyon Bakimi"
- concept_starbase_upkeep_desc: "§H$concept_starbase_upkeep$§! operasyonel istasyonlarin bakimi icin gereken surekli kaynak maliyetini temsil eder. Bu bakim esas olarak £energy£ ['concept_energy']'den olusur ve gelismis §HModules§! veya §HBuildings§! kuruldugunda ek maliyetlere sahiptir.\n\nDaha yuksek katmanlara yukseltme bakim taleplerini artirdigindan bakim maliyetleri istasyonun boyutuna ve rolune gore olceklenir."
+ concept_starbase_upkeep_desc: "§H$concept_starbase_upkeep$§! operasyonel istasyonlarin bakimi icin gereken surekli kaynak maliyetini temsil eder. Bu bakim esas olarak £energy£ ['concept_energy']'den olusur ve gelismis §HModuller§! veya §HBinalar§! kuruldugunda ek maliyetlere sahiptir.\n\nDaha yuksek katmanlara yukseltme bakim taleplerini artirdigindan bakim maliyetleri istasyonun boyutuna ve rolune gore olceklenir."
 
  # Singular: ['concept_owned_system'] or §H$concept_owned_system$§!
  # Plural: ['concept_owned_systems'] or §H$concept_owned_systems$§!
@@ -660,11 +660,11 @@
  # Plural: £anomaly£ ['concept_anomalies'] or £anomaly£ §H$concept_anomalies$§!
  concept_anomaly: "anormallik"
  concept_anomalies: "Anormallikler"
- concept_anomaly_desc: "£anomaly£ §H$concept_anomaly$§!, £science_ship£ ['concept_science_ships'] tarafindan £system£ ['concept_systems'] arastirmalari sirasinda bulunan gizemli bir kesiftir. Birini arastirmak oduller getirebilir veya tehlikeleri ortaya cikarabilir.\n\n§H$concept_anomalies$§!, onlara bir £scientist£ §H$concept_scientist$§! atanarak calisilir, arastirma suresi beceri duzeylerine ve §H$concept_anomaly$§!.\n\n zorluguna bagli olarak yapilir. £interface£ ['concept_galaxy_map'] §H$concept_science_ship$§! secildiginde ve £interface£['concept_situation_log_view'] ogesinin $situation_log_view_tab_situation_log$ sekmesinde listelendiginde."
+ concept_anomaly_desc: "£anomaly£ §H$concept_anomaly$§!, £science_ship£ ['concept_science_ships'] tarafindan £system£ ['concept_systems'] arastirmalari sirasinda bulunan gizemli bir kesiftir. Birini arastirmak oduller getirebilir veya tehlikeleri ortaya cikarabilir.\n\n§H$concept_anomalies$§!, onlara bir £scientist£ §H$concept_scientist$§! atanarak calisilir, arastirma suresi beceri duzeylerine ve §H$concept_anomaly$§! zorluguna bagli olarak yapilir. £interface£ ['concept_galaxy_map'] §H$concept_science_ship$§! secildiginde ve £interface£['concept_situation_log_view'] ogesinin $situation_log_view_tab_situation_log$ sekmesinde listelendiginde."
 
  # Singular: £archaeology£ ['concept_archaeology_site'] or £archaeology£ §H$concept_archaeology_site$§!
  # Plural: £archaeology£ ['concept_archaeology_site'] or £archaeology£ §H$concept_archaeology_site$§!
- concept_archaeology_site: "Arkeoloji Sitesi"
+ concept_archaeology_site: "Arkeoloji Alani"
  concept_archaeology_sites: "Arkeoloji Alanlari"
  concept_archaeology_site_desc: "£archaeology£ §H$concept_archaeology_site$§! eski uygarliklarin, savas enkazlarinin veya diger ilgi cekici noktalarin kalintilaridir. Murettebatli £science_ship£ ['concept_science_ships'] sirlarini ortaya cikarmak icin onlari kazabilir."
 
@@ -901,7 +901,7 @@
  # Singular: ['concept_subject'] or §H$concept_subject$§!
  # Plural: ['concept_subjects'] or §H$concept_subjects$§!
  concept_subject: "Konu"
- concept_subjects: "Konular"
+ concept_subjects: "Tabiyetler"
  concept_subject_desc: "§H$concept_subjects$§!, derebeyi bir imparatorlugun yetkisi altindaki vasal imparatorluklardir. Uyruklar kendi hukumetlerini ve filolarini korurken eylemleri, efendileriyle uzerinde anlasmaya varilan ['concept_subject_sozlesme'] ile sinirlidir."
 
  # Singular: ['concept_relic'] or §H$concept_relic$§!

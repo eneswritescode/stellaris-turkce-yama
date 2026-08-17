@@ -157,7 +157,7 @@
 
  auth_shroud_hive_transcendent: "Askin Ethermind"
  auth_shroud_hive_transcendent_desc: "Kefen'e tek vucut olarak giren bu kolektif, artik fiziksel formlarindan cok Kefen'in icinde kendini evinde hissediyor. Perdenin otesine yapilan her yolculuk, bu yeni ruhani aklin birlesik bilgeligini artirir."
- transcendent_hive_mind_tt: "$transcendent_trait_tt$\n§YLeaders§! her $DELVE$.\n$MOD_PLANET_STABILITY_MULT$ sonrasinda §Y$@transcendent_hive_mind_leader_exp|0$§! deneyim kazanir: §G+10%§!\n$mod_planet_jobs_complex_drone_produces_mult$: §G+10%§!\n$MOD_EMPIRE_SIZE_MULT$: §G-10%§!\n$MOD_POP_ENVIRONMENT_TOLERANCE$: §R-10%§!"
+ transcendent_hive_mind_tt: "$transcendent_trait_tt$\n§YLiderler§! her $DELVE$.\n$MOD_PLANET_STABILITY_MULT$ sonrasinda §Y$@transcendent_hive_mind_leader_exp|0$§! deneyim kazanir: §G+10%§!\n$mod_planet_jobs_complex_drone_produces_mult$: §G+10%§!\n$MOD_EMPIRE_SIZE_MULT$: §G-10%§!\n$MOD_POP_ENVIRONMENT_TOLERANCE$: §R-10%§!"
  gov_shroud_transcendent_hive: "$auth_shroud_hive_transcendent$"
  gov_shroud_transcendent_hive_desc: "$auth_shroud_hive_transcendent_desc$"
 
@@ -168,7 +168,7 @@
  gov_shroud_transcendent_machine_desc: "$auth_shroud_machine_transcendent_desc$"
  transcendent_machine_research_modifier: "$auth_shroud_machine_transcendent$"
 
- AUTH_HIVE_MIND_GENEMODDING_ASCENDED: "£pop£ §HPops§! degistirilerek §HHive Mind§! haline getirilebilir"
+ AUTH_HIVE_MIND_GENEMODDING_ASCENDED: "£pop£ §HPoplar§! degistirilerek §HHive Mind§! haline getirilebilir"
 
  MOD_ENVOY_ATTUNEMENT_MULT: "Elci Kefen Uyumlamasi"
 
@@ -371,7 +371,7 @@
 #==========================
 
  TUTORIAL_SHROUD_TAB_TITLE: "Egitim: $THE_SHROUD_TITLE$"
- TUTORIAL_SHROUD_TAB_DESC: "Bu §SShroud§! sekmesidir. Sol panel, imparatorlugumuzun §SPatrons§!.\n\n olarak bilinen dort psionik varligin §Sdomain§! tarafindan temsil edilen Kefendeki konumunu gorsellestirir. Konumumuz, fiziksel alemdeki bir eylem bir Patronun begenisini buldugunda kazanilan §S$concept_attunement$§! tarafindan belirlenir. Bir Kullanicinin kimligini ortaya cikarma surecini baslatmak icin $concept_attunement$ kazanin. Ortaya ciktiktan sonra, Kullanici panelini acmak icin bir Kullanicinin alan adina tiklayin.\n\nPerdeye girmek ve psionik alemi kesfetmek icin §S$DELVE$§!'ye veya sol panelin ortasina tiklayin. Kesfederken kesfettiklerimiz, etki alanlari icindeki $concept_attunement$ konumumuzdan etkilenebilir."
+ TUTORIAL_SHROUD_TAB_DESC: "Bu §SShroud§! sekmesidir. Sol panel, imparatorlugumuzun §SPatronlar§! olarak bilinen dort psionik varligin §Salanlari§! tarafindan temsil edilen Kefendeki konumunu gorsellestirir. Konumumuz, fiziksel alemdeki bir eylem bir Patronun begenisini buldugunda kazanilan §S$concept_attunement$§! tarafindan belirlenir. Bir Kullanicinin kimligini ortaya cikarma surecini baslatmak icin $concept_attunement$ kazanin. Ortaya ciktiktan sonra, Kullanici panelini acmak icin bir Kullanicinin alan adina tiklayin.\n\nPerdeye girmek ve psionik alemi kesfetmek icin §S$DELVE$§!'ye veya sol panelin ortasina tiklayin. Kesfederken kesfettiklerimiz, etki alanlari icindeki $concept_attunement$ konumumuzdan etkilenebilir."
 
  TUTORIAL_SHROUD_PATRON_TITLE: "Ogretici: Shroud Kullanicilari"
  TUTORIAL_SHROUD_PATRON_DESC: "§SPatron§! paneli, Shroud Kullanicisina iliskin bilgi ve secenekler saglar. Bu ozel varlikla §S$concept_attunement$§! kazanmak icin §S$concept_callings$§! ve §S$concept_deeds$§! tarafindan saglanan hedefleri tamamlayin.\n\nImparatorlugumuza avantajlar saglayan §S$PASSIVE_ACCORDS$§! kilidini acmak icin $concept_attunement$ degerini artirin. Bir §SCovenant§! olusturma surecini baslatmak icin bir Kullaniciya onemli miktarda $concept_attunement$ kazanin; bu, daha da onemli etkiler saglayacaktir."
@@ -381,10 +381,10 @@
  tutorial.shroud_covenant.shared: "Etkilerini £sr_zro£ §S$sr_zro$§! tutarinda etkinlestirmek icin bir $ACTIVE_ACCORD$ simgesine tiklayin. Bu, ana Shroud panelinde veya bireysel Kullanici panelinde yapilabilir.\n\nAktivasyondan sonra, bir $ACTIVE_ACCORD$ tekrar etkinlestirilmeden once yeniden sarj olmasi icin bir sure gerekir."
 
  TUTORIAL_SHROUD_SHAPING_TITLE: "Ogretici: Ortu Sekillendirme"
- TUTORIAL_SHROUD_SHAPING_DESC: "Artik normalde bir §SPatron§!.\n\n ile §SCovenant§! gerektiren belirli gucler elde etme imkanina sahibiz. Bir Kullanicinin her iki §S$PASSIVE_ACCORDS$§! kilidini actiktan sonra, bize bir §S$ACTIVE_ACCORD$§! erisimi verilecek. $tutorial.shroud_covenant.shared$"
+ TUTORIAL_SHROUD_SHAPING_DESC: "Artik normalde bir §SPatron§! ile §SSozlesme§! gerektiren belirli gucler elde etme imkanina sahibiz. Bir Kullanicinin her iki §S$PASSIVE_ACCORDS$§! kilidini actiktan sonra, bize bir §S$ACTIVE_ACCORD$§! erisimi verilecek. $tutorial.shroud_covenant.shared$"
 
  tutorial.2600.name: "Egitim: $PSIONIC_AURA_PLURAL$"
- tutorial.2600.desc: "Psiyonik populasyonlara sahip kolonilerimiz artik §S$PSIONIC_AURA$§! yayma yetenegine sahip. Bu Aura, su anda en yuksek §S$concept_attunement$§!.\n\n$PSIONIC_AURA_PLURAL$'ye sahip oldugumuz §SShroud Patron§!'den alinmistir ve kendi imparatorlugumuz uzerinde cesitli etkilere sahiptir ve ayni zamanda dost veya dusman imparatorluklari da etkileyebilir. Auramizi daha fazla sisteme genisletmek icin, £research£§S$tech_aura_intensification$§! teknolojisinin kilidini acmak icin bir Kullaniciya daha tam uyum saglamamiz gerekecek.\n\n$PSIONIC_AURA$'mizin etkilerini gozlemlemek icin, §SShroud§! sekmesini acin veya alt orta paneldeki Aura simgesinin uzerine gelin. £interface£ §SSistem Gorunumu§!."
+ tutorial.2600.desc: "Psiyonik populasyonlara sahip kolonilerimiz artik §S$PSIONIC_AURA$§! yayma yetenegine sahip. Bu Aura, su anda en yuksek §S$concept_attunement$§! degerine sahip oldugumuz §SShroud Patron§!'den alinmistir ve kendi imparatorlugumuz uzerinde cesitli etkilere sahiptir ve ayni zamanda dost veya dusman imparatorluklari da etkileyebilir. Auramizi daha fazla sisteme genisletmek icin, £research£§S$tech_aura_intensification$§! teknolojisinin kilidini acmak icin bir Kullaniciya daha tam uyum saglamamiz gerekecek.\n\n$PSIONIC_AURA$'mizin etkilerini gozlemlemek icin, §SShroud§! sekmesini acin veya alt orta paneldeki Aura simgesinin uzerine gelin. £interface£ §SSistem Gorunumu§!."
 
  tutorial.2610.name: "Egitim: $tech_aura_intensification$"
  tutorial.2610.desc: "Bizim §S$PSIONIC_AURA$§! artik §SYogunluk§! kazanma ve diger sistemlere yayilma yetenegine sahip.\n\n$PSIONIC_AURA_PLURAL$ olceklendirme efektleriyle uc Yogunluk esigine ulasabilir. Bir $PSIONIC_AURA$ yeni bir Yogunluk seviyesine ulasirsa veya Yogunlugunu en ust duzeye cikarirsa, bitisik sistemlere yayilmaya calisacaktir. Cogu $PSIONIC_AURA_PLURAL$ kaynagindan yayabilecekleri maksimum menzile sahiptir.\n\nAura Yogunlugu, yuksek $trait_psionic$ populasyonlari, £happiness£ §SMutluluk§! seviyeleri, £job_telepath£ [GetTelepathCap] Isler ve Psisik Yoneticiler veya £leader£ Sektorlerin Liderleri gibi cesitli yollarla artirilabilir."
@@ -435,7 +435,7 @@
  tech_psionic_disruptor_desc: "Bu son derece gelismis bozucular, dusman govdelerine guclu bir psiyonik enerji mizragi atesleyerek dusman silahlarinin hedefli olarak devre disi birakilmasina olanak tanir."
  tech_bio_psionic_disruptor: "$tech_psionic_disruptor$"
 
- tech_zro_launcher: "Sifir Baslaticilar"
+ tech_zro_launcher: "Zro Baslaticilar"
  tech_zro_launcher_desc: "Bu yuksek konsantrasyonlu $zro_lower$ topaklari, birden fazla gerceklik arasinda gecis yaparak dusman kalkanlarinin icinden hic azalmadan dagilabilir. Fiziksel bir nesneyle temas kuruldugunda, etkiler katlanarak artar."
  tech_bio_zro_launcher: "$tech_zro_launcher$"
 
@@ -1079,7 +1079,7 @@
  deed_arc_site_stage: "Kazi"
  deed_arc_rift_stage: "Kesfetmek"
  deed_research_rare_tech: "Arastirma"
- deed_pick_tradition: "Evlat edinme"
+ deed_pick_tradition: "Gelenek Benimse"
  deed_change_policy: "Dusunuluyor"
  deed_reform_council: "Reform"
  deed_research_repeatable_tech: "Ilerliyor"
@@ -1103,7 +1103,7 @@
 #==========================
  effect_random_exhibit: "Rastgele sergi"
  REVERT_ACCORDS: "$PATRON$'nin tum uyumlarini geri al"
- SACRIFICE_POP_GROUP_EFFECT: "$AMOUNT|Y$ £pop£ §HPops§! feda edildi\n"
+ SACRIFICE_POP_GROUP_EFFECT: "$AMOUNT|Y$ £pop£ §HPoplar§! feda edildi\n"
  OPEN_SHROUD_TAB_EFFECT: "Ortu Sekmesini acin"
  SET_AI_PREFERRED_PATRON_EFFECT_DEBUG: "$PATRON$'yi $COUNTRY$'nin tercih ettigi Ortu Kullanicisi olarak ayarlayin" # Used only for debug purposes
  effect_psionic_aura: "- $MOD_SHIP_FIRE_RATE_MULT$: §R-80%§!\n- $MOD_SHIP_SHIELD_MULT$: §R-100%§!\n- $mod_planet_jobs_produces_mult$: §R-30%§!\n- $mod_planet_pops_upkeep_mult$: §R+100%§!\n- $MOD_PLANET_BUILDING_TIME_MULT$: §R+%100§!"
@@ -1808,7 +1808,7 @@
  shroud.2510.extra_default: "hafif, semptomsuz anevrizmalar"
  shroud.2510.extra_machine: "asiri yuklenmis devre"
  shroud.2510.a: "Guclu olan hayatta kalacak."
- shroud.2510.a_tt: "Sahip olunan her koloninin 100 kaybetme sansi £pops£ §YPops§!: §R33%§!"
+ shroud.2510.a_tt: "Sahip olunan her koloninin 100 kaybetme sansi £pops£ §YPoplar§!: §R33%§!"
  shroud.2510.b: "[Owner.GetImplantName]'ya yatirim yapin."
  shroud.2510.c: "Meditasyonun zihnimizi sakinlestirmesine izin verin."
  shroud.2510.c_corporate: "Psiyonik sinerji egitimi planlayin."
@@ -2310,7 +2310,7 @@
  cycle_of_fortune_concept_effects_gestalt: "$cycle_of_fortune_concept_effects_base$"
  cycle_of_fortune_concept_effects_individual: "$cycle_of_fortune_concept_effects_base$\n$t$- $MOD_POP_HAPPINESS$: $@sb_cycle_positive_value|0=+%$"
  cycle_of_fortune_effects: "[GetCycleOfFortuneDesc]"
- cycle_of_fortune_effects_base: "§YLeaders§! ek bir §Gpozitif ozellik ile baslar§!\n$MOD_SHIP_FIRE_RATE_MULT$: §G+[GetCyclePositiveBonusEffectsValue]%§!\n$MOD_SHIP_SHIELD_MULT$: §G+[GetCyclePositiveBonusEffectsValue]%§!\n$MOD_SHIP_SPEED_MULT$: §G+[GetCyclePositiveBonusEffectsValue]%§!\n$mod_planet_jobs_produces_mult$: §G+[GetCyclePositiveBonusEffectsValue]%§!"
+ cycle_of_fortune_effects_base: "§YLiderler§! ek bir §Gpozitif ozellik ile baslar§!\n$MOD_SHIP_FIRE_RATE_MULT$: §G+[GetCyclePositiveBonusEffectsValue]%§!\n$MOD_SHIP_SHIELD_MULT$: §G+[GetCyclePositiveBonusEffectsValue]%§!\n$MOD_SHIP_SPEED_MULT$: §G+[GetCyclePositiveBonusEffectsValue]%§!\n$mod_planet_jobs_produces_mult$: §G+[GetCyclePositiveBonusEffectsValue]%§!"
  cycle_of_fortune_effects_gestalt: "$cycle_of_fortune_effects_base$"
  cycle_of_fortune_effects_individual: "$cycle_of_fortune_effects_base$\n$MOD_POP_HAPPINESS$: §G+[GetCyclePositiveBonusEffectsValue]%§!"
  mod_cycle_positive_effects_bonus_mult: "Pozitif ['concept_sb_cycle'] Etkileri"
@@ -3400,7 +3400,7 @@
  SHROUD_SHAPING_PROJECT_DESC: "§HShroud§! icindeki varliklar coktur ve her biri buyuk bir gucun birikimidir. En buyuk nimetlerini vermeden once geri donulemez bir bag bekliyorlar.\n\nYine de kendi yolumuzu cizmenin bir yolunu goruyoruz. Psiyonik [GetResearchers], ruhlarimizi tek bir kullaniciya baglamak yerine, her birinden daha kucuk miktardaki enerjiyi kanalize edecek araclar gelistirebilir ve Kefeni kendi istegimize gore sekillendirebilir."
 
  EXPLORE_BORDER_SYSTEM: "[exiled_system_border.GetName]'yi kesfetmek"
- EXPLORE_BORDER_SYSTEM_DESC: "Uzun mesafeli goruntuler, §H[exiled_system_border.GetName]§! sistemindeki son zamanlardaki tuhaf enerji akisi patlamasini gostermektedir; bu, $building_ancient_ward_1$ tarafindan [owner.GetHomeWorldName].\n\n uzerinde uretilen duzensiz okumalarla iliskilidir. Bu fenomeni anlamak istiyorsak, [exiled_system_border.GetName]'yi kesfetmemiz gerekir."
+ EXPLORE_BORDER_SYSTEM_DESC: "Uzun mesafeli goruntuler, §H[exiled_system_border.GetName]§! sistemindeki son zamanlardaki tuhaf enerji akisi patlamasini gostermektedir; bu, $building_ancient_ward_1$ tarafindan [owner.GetHomeWorldName] uzerinde uretilen duzensiz okumalarla iliskilidir. Bu fenomeni anlamak istiyorsak, [exiled_system_border.GetName]'yi kesfetmemiz gerekir."
  EXPLORE_BORDER_SYSTEM_TOOLTIP: "§Y[exiled_system_border.GetName]§! kesfetmek icin §Yship§! veya §Yfleet§! gonderin."
 
 #==========================
@@ -4307,7 +4307,7 @@
  RECKONING_ARRIVAL_PROJECT_DESC: "Galaksi, §R$NAME_Reckoning$§! olarak bilinen son derece guclu bir varligin tehdidi altinda. Saf enerjiden olusan bu yaratik aniden ortaya cikti ve bir yikim kampanyasi baslatti.\n\nMevcut tum veriler, bu varligin daha once karsilastigimiz hicbir seye benzemeyen bir rakip oldugunu gosteriyor. Bu tehditle yuzlesmek istiyorsak, daha etkili mudahale yontemlerini belirlemek icin acil durum arastirmalari yapmaliyiz."
 
  shroud.11235.title: "$RECKONING_ARRIVAL_PROJECT$"
- shroud.11235.desc: "[GetScientistPlural]'imiz, §R$NAME_Reckoning$§!.\n\n olarak bilinen guclu varlik hakkinda kapsamli arastirmayi tamamladi. Bulgularina dayanarak, bu dusmanla mevcut teknolojimizle yuzlesmek icin etkili bir yontem belirledik; $NAME_Reckoning$'yi olusturan enerji, enerji kalkanlarini delmek icin tasarlanmis degistirilmis bir silah turu kullanilarak azaltilabilir.\n\nHer ne kadar zorlu olsa da, artik bu tehdide karsi cikma sansimiz daha yuksek."
+ shroud.11235.desc: "[GetScientistPlural]'imiz, §R$NAME_Reckoning$§! olarak bilinen guclu varlik hakkinda kapsamli arastirmayi tamamladi. Bulgularina dayanarak, bu dusmanla mevcut teknolojimizle yuzlesmek icin etkili bir yontem belirledik; $NAME_Reckoning$'yi olusturan enerji, enerji kalkanlarini delmek icin tasarlanmis degistirilmis bir silah turu kullanilarak azaltilabilir.\n\nHer ne kadar zorlu olsa da, artik bu tehdide karsi cikma sansimiz daha yuksek."
  shroud.11235.a: "$extreme_frontiers.1531.i$"
 
  RECKONING_VULNERABILITY_PROJECT: "Bir Zayifligi Olmalidir"
@@ -4697,15 +4697,15 @@
  ACCORD_EXTERMINATION_COST: "£pop£ §Y3K§!"
  ACCORD_EXTERMINATION_COST_DISABLED: "£pop£ §R3K§!"
  ACCORD_EXTERMINATION_TRIGGER: "£trigger_no£ §R§Y$situation_end_of_the_cycle$§! §HDurum§! $stage_2$ orta noktasina ulasildi§!"
- ACCORD_EXTERMINATION_TRIGGER_POP: "£trigger_no£ §REn az §Y$@extermination_pop_loss|0$§! £pop£ §HPops§!§! var"
+ ACCORD_EXTERMINATION_TRIGGER_POP: "£trigger_no£ §REn az §Y$@extermination_pop_loss|0$§! £pop£ §HPoplar§!§! var"
  ACCORD_EXTERMINATION_TRIGGER_ONCE: "$ACCORD_INTENSIFICATION_TRIGGER_ONCE$"
  ACCORD_DESTRUCTION: "yikim"
  ACCORD_DESTRUCTION_desc: "Evler gecicidir; $end_of_the_cycle_article$'nin iyiligi sonsuzdur. Hicligin kacinilmazligi yasamin fazlaligini aciga cikarir."
- ACCORD_DESTRUCTION_TT: "En az §Y$@destruction_planet_pop_min|0$§! £pop£ §HPops§! ile sahip olunan bir £colony£ kolonisi, §H$pc_shrouded$§!.\n§Y$situation_end_of_the_cycle$§! §HSituation§! Ilerleme: §G-180§! olur"
+ ACCORD_DESTRUCTION_TT: "En az §Y$@destruction_planet_pop_min|0$§! £pop£ §HPoplar§! ile sahip olunan bir £colony£ kolonisi, §H$pc_shrouded$§!.\n§Y$situation_end_of_the_cycle$§! §HSituation§! Ilerleme: §G-180§! olur"
  ACCORD_DESTRUCTION_COST: "£colony£ §Y1§!"
  ACCORD_DESTRUCTION_COST_DISABLED: "£colony£ §R1§!"
  ACCORD_DESTRUCTION_TRIGGER: "£trigger_no£ §R§Y$situation_end_of_the_cycle$§! §HDurum§! $stage_3$ orta noktasina ulasildi§!"
- ACCORD_DESTRUCTION_TRIGGER_PLANET: "£trigger_no£ §REn az §Y$@destruction_planet_pop_min|0$§! £pop£ §HPops§!§! iceren bir koloniye sahip olun"
+ ACCORD_DESTRUCTION_TRIGGER_PLANET: "£trigger_no£ §REn az §Y$@destruction_planet_pop_min|0$§! £pop£ §HPoplar§!§! iceren bir koloniye sahip olun"
  ACCORD_DESTRUCTION_TRIGGER_ONCE: "$ACCORD_INTENSIFICATION_TRIGGER_ONCE$"
  ACCORD_ERADICATION: "Eradikasyon"
  ACCORD_ERADICATION_desc: "Unutmanin gerekliligini goremeyenler, tavizsiz bir gucle aydinlanacaklardir."
@@ -4998,7 +4998,7 @@
  shroud.4295.desc: "$shroud.4205.common$\n\nBaslangicta '$building_materiality_engine_plural$' raporunuzla ilgili endiselerimiz vardi. Ancak, daha ayrintili analizler sonucunda, bu cihazlarin §H'Shroud'§!.\n\n olarak adlandirilan seyin psiyonik olmayan kullanimi icin umut verici bir gelisme oldugunu dusunuyoruz. Bu teknolojiyi kullanmaya devam etmenizi tesvik ediyoruz ve gelecekte sizinle calismayi dort gozle bekliyoruz."
  mindwarden_opinion_materiality_engine_tt: "Gorus: £opinion£ §G+$@mindwarden_opinion_materiality_engine|0$§!"
 
- shroud.4300.desc: "Sizinle [mindwarden_enclave_country.GetName].\n\n'nin bir temsilcisi olarak konusuyorum. Psi-sensor okumalarimiza bakilirsa, [Root.GetName]'nin tamami §HShroud§!.\n\n tarafindan onarilamaz bir sekilde etkilendi. Eylemleriniz sonunuzu getirdi - ve biz bunu hizlandiracagiz."
+ shroud.4300.desc: "Sizinle [mindwarden_enclave_country.GetName].\n\n'nin bir temsilcisi olarak konusuyorum. Psi-sensor okumalarimiza bakilirsa, [Root.GetName]'nin tamami §HShroud§! tarafindan onarilamaz bir sekilde etkilendi. Eylemleriniz sonunuzu getirdi - ve biz bunu hizlandiracagiz."
  shroud.4300.a: "Kefenden neden korkuyorsun?"
 
  shroud.4310.desc: "Biz ondan ya da yozlasmis ajanlarindan korkmuyoruz, cunku onunla nasil savasacagimizi biliyoruz.\n\nSizin - onun etkisiyle cildirmis bir toplumun - anlamanizi beklemiyorum."
@@ -5273,7 +5273,7 @@
  shroud.6580.a: "Bunu savunmak cok onemli."
 
  shroud.6600.name: "Mindways Meclisi"
- shroud.6600.desc: "§H[current_planet.GetName]§! uzerindeki psionik tehdit kolonisi fethedildi.\n\nBu sistemde mevcut olan §H$PSIONIC_AURA$§!'nin, nufusun §HShroud§! ile olan psisik etkilesimleri tarafindan guclendirildigini ogrendik. Bu uygulamalar, §HMindways Meclisi§! adli bir grup elit telepat tarafindan yonetilmektedir. Bu psionik tarikat, yalnizca §H$r_the_lost_patron$§!.\n\n olarak bilinen, Kefenin icinden gelen guclu bir varlik oldugu iddia edilen 'patronlarina' bagliligi tesvik ediyor. Kutsal metinleri, bu varlikla ilgili bir eserden tekrar tekrar soz ediyor - gorunuse gore §H[other_planet.GetName]§! gezegeninde hala mevcut. Bu nesneyi ele gecirmek, etkilerinin daha fazla yayilmasini onlememize yardimci olacaktir."
+ shroud.6600.desc: "§H[current_planet.GetName]§! uzerindeki psionik tehdit kolonisi fethedildi.\n\nBu sistemde mevcut olan §H$PSIONIC_AURA$§!'nin, nufusun §HShroud§! ile olan psisik etkilesimleri tarafindan guclendirildigini ogrendik. Bu uygulamalar, §HMindways Meclisi§! adli bir grup elit telepat tarafindan yonetilmektedir. Bu psionik tarikat, yalnizca §H$r_the_lost_patron$§! olarak bilinen, Kefenin icinden gelen guclu bir varlik oldugu iddia edilen 'patronlarina' bagliligi tesvik ediyor. Kutsal metinleri, bu varlikla ilgili bir eserden tekrar tekrar soz ediyor - gorunuse gore §H[other_planet.GetName]§! gezegeninde hala mevcut. Bu nesneyi ele gecirmek, etkilerinin daha fazla yayilmasini onlememize yardimci olacaktir."
  shroud.6600.a: "[other_planet.GetName] rotasini ayarlayin."
 
  shroud.6601.name: "[current_planet.GetName] uzerindeki kalintilar"
@@ -5469,7 +5469,7 @@
  shroud.8110.a: "Bizi mi izliyorlardi?"
 
  shroud.8115.name: "Anlayisin Otesindeki Gucler"
- shroud.8115.desc: "§H[shrouded_planet.GetName]§! uzerindeki veri tabaninin sifresi cozuldu, bu da itibarsiz efsanelerimizin cogunun dogru oldugunu kanitladi. Zihin biliminde '$tech_psionic_theory$' olarak bilinen bir deneyin konusuyduk.\n\nTurumuzun bu gizli potansiyele sahip oldugu belirlendi. Atalarimizin cogu bu iletisimi ruyalarda ya da uzak sesler olarak hissetmis olmali; aksi halde akil hastaligina ya da paranoyaya isaret edebilecek fenomenler. Ancak deneyleri yarida kaldi; son gunlerinde burasi bir gozlem noktasi degil, bir hayatta kalma siginagiydi.\n\nToplumumuz hakkindaki raporlari, sermaye dunyalari uzerinde §H'Kefen'§! olarak bilinen gerceklikler arasindaki bariyerin pervasizca manipulasyonunu iceren feci bir deneyin ardindan sona eriyor. Bilim adamlari bu olaya 'Hesaplasma' adini verdiler ve biz de felaketin gercek kaynaginin bu oldugundan supheleniyoruz.\n\nBu olay her ne ise, etkisi kisa surede §H[shrouded_planet.GetName]§!'ye kadar yayildi. Son anlari tek bir kayit girisine kaydedilir:\n\n§LSon geldi.§!"
+ shroud.8115.desc: "§H[shrouded_planet.GetName]§! uzerindeki veri tabaninin sifresi cozuldu, bu da itibarsiz efsanelerimizin cogunun dogru oldugunu kanitladi. Zihin biliminde '$tech_psionic_theory$' olarak bilinen bir deneyin konusuyduk.\n\nTurumuzun bu gizli potansiyele sahip oldugu belirlendi. Atalarimizin cogu bu iletisimi ruyalarda ya da uzak sesler olarak hissetmis olmali; aksi halde akil hastaligina ya da paranoyaya isaret edebilecek fenomenler. Ancak deneyleri yarida kaldi; son gunlerinde burasi bir gozlem noktasi degil, bir hayatta kalma siginagiydi.\n\nToplumumuz hakkindaki raporlari, baskent dunyalari uzerinde §H'Kefen'§! olarak bilinen gerceklikler arasindaki bariyerin pervasizca manipulasyonunu iceren feci bir deneyin ardindan sona eriyor. Bilim adamlari bu olaya 'Hesaplasma' adini verdiler ve biz de felaketin gercek kaynaginin bu oldugundan supheleniyoruz.\n\nBu olay her ne ise, etkisi kisa surede §H[shrouded_planet.GetName]§!'ye kadar yayildi. Son anlari tek bir kayit girisine kaydedilir:\n\n§LSon geldi.§!"
  shroud.8115.a: "Bizim icin gelecek mi?"
 
  shroud.8120.name: "$fragment_of_reckoning$"
@@ -5517,7 +5517,7 @@
  shroud.8310.name: "$shroud.2750.name$"
  shroud.8310.desc: "Biz varolusun daha yuksek seviyelerine cagrildik. Aramizda sonucsuz direnise tutunanlar, yukselisimizin kutsalligini korumak icin tasfiye ediliyor. Kaderimiz muhurlendi; arkamizdaki yol $pc_shrouded$.\n\n§RSes§!'nin golgesine dustu artik bizimle ikna edici bir netlikle konusuyor.\n\n§R\"YOL AYARLANDI.\"§!\n\nIsteyerek fedakarlik yapmayi ozluyor."
  shroud.8310.a: "Bu kacinilmazdir."
- shroud.8310.a.tt: "Her koloni 100-300 £pop£ §HPops§! kaybeder."
+ shroud.8310.a.tt: "Her koloni 100-300 £pop£ §HPoplar§! kaybeder."
 
  situation_breach_shroud_endbringers: "$situation_breach_shroud$"
  situation_breach_shroud_endbringers_type: "$situation_breach_shroud_type$"
@@ -5531,11 +5531,11 @@
  approach_situation_breach_shroud_endbringers_blind: "Isteyeni Kor Et"
  approach_situation_breach_shroud_endbringers_blind_desc: "Nereye gittigimizi gormek icin [Owner.Species.GetEyeNamePlural]'a ihtiyacimiz olmayacak."
  breach_shroud_endbringers_blind_tooltip: "$situation_speed_tt$: §G+%50§!\n$breach_shroud_endbringers_blind_effects_tooltip$"
- breach_shroud_endbringers_blind_effects_tooltip: "['trait:trait_blindness'] ozelligini aylik $@nb_blinded_pop|0$ £pop£ §HPops§!'e ekler"
+ breach_shroud_endbringers_blind_effects_tooltip: "['trait:trait_blindness'] ozelligini aylik $@nb_blinded_pop|0$ £pop£ §HPoplar§!'e ekler"
  approach_situation_breach_shroud_endbringers_forsake_flesh: "Etten Vazgec"
  approach_situation_breach_shroud_endbringers_forsake_flesh_desc: "Bedenimizin sinirlari donusume giden yolu tikamaktadir."
  breach_shroud_endbringers_forsake_flesh_tooltip: "$situation_speed_tt$: §G+%100§!\n$breach_shroud_endbringers_forsake_flesh_effects_tooltip$"
- breach_shroud_endbringers_forsake_flesh_effects_tooltip: "Ayda $@nb_forsaken_pop|0$ £pop£ §HPops§! kaybedin"
+ breach_shroud_endbringers_forsake_flesh_effects_tooltip: "Ayda $@nb_forsaken_pop|0$ £pop£ §HPoplar§! kaybedin"
 
  approach_breach_shroud_endbringers_wait_cooldown_tooltip: "$TRIGGER_FAIL$§Y[Target.approach_breach_shroud_endbringers_cooldown_wait_time]§! tarihine kadar yeni bir Yaklasim secilemez."
  approach_breach_shroud_endbringers_blind_cooldown_tooltip: "$TRIGGER_FAIL$§Y[Target.approach_breach_shroud_endbringers_cooldown_blind_time]§! tarihine kadar yeni bir Yaklasim secilemez."

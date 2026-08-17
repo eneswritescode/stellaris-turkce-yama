@@ -181,7 +181,7 @@
  astral_rift.1325.desc.rig: "$astral_rift.1325.desc.common.1$\n\nAyrica, daha once kurtarmayi basardigimiz ornekleme techizati canavardan onemli miktarda malzeme almayi basardi. Biyologlarimiz bunun hangi sirlari icerebilecegini arastirmak icin sabirsizlaniyor.\n\n$astral_rift.1325.desc.common.2$"
 
  astral_rift.1330.name: "Cozunmus"
- astral_rift.1330.desc.gestalt: "[explorer.GetTeamMemberPlural].\n\n ile temasi kaybettik. Standart prosedur gibi, capayi geri cektik ve §Y$tech_rift_sphere$§!.\n\nCogunlukla cozunmus haldeyken kalan tum parcalari kaplayan oldukca konsantre bir biyokutle var. Bunun yeni atilimlara yol acacagina eminiz."
+ astral_rift.1330.desc.gestalt: "[explorer.GetTeamMemberPlural] ile temasi kaybettik. Standart prosedur gibi, capayi geri cektik ve §Y$tech_rift_sphere$§!.\n\nCogunlukla cozunmus haldeyken kalan tum parcalari kaplayan oldukca konsantre bir biyokutle var. Bunun yeni atilimlara yol acacagina eminiz."
  astral_rift.1330.desc.default: "Bilim ekibiyle temasi kaybettik.\n\nStandart prosedur gibi, capayi geri cektik ve §Y$tech_rift_sphere$§!.\n\nCogunlukla cozunmus haldeyken, kalan tum parcalari kaplayan oldukca konsantre bir biyokutle var. Biyologlarimiz bunun yeni buluslara yol acacagindan emin.\n\nMurettebati cesaretinden dolayi takdir ediyoruz. Isimleri anilacak."
 
 ##############
@@ -210,7 +210,7 @@
  astral_rift.1410.b: "Burayi inceleyin."
 
  astral_rift.1415.name: "Yangin"
- astral_rift.1415.desc: "Maalesef §Y$tech_rift_sphere$§!.\n\n gemisindeki bilim ekibiyle baglantiyi kaybettik. Iyilesmenin ardindan geminin yarisi tamamen eriyip curuf haline gelmisti. Gemideki herkes oldu.\n\nAstral duzlemlerde daha fazla arastirma yapilmasi icin bilim gemisine yeni bir §Y$tech_rift_sphere$§! yerlestirdik."
+ astral_rift.1415.desc: "Maalesef §Y$tech_rift_sphere$§! gemisindeki bilim ekibiyle baglantiyi kaybettik. Iyilesmenin ardindan geminin yarisi tamamen eriyip curuf haline gelmisti. Gemideki herkes oldu.\n\nAstral duzlemlerde daha fazla arastirma yapilmasi icin bilim gemisine yeni bir §Y$tech_rift_sphere$§! yerlestirdik."
 
  astral_rift.1420.name: "Kacis"
  astral_rift.1420.desc: "Buranin dogal tehlikesi riske girmeye degmezdi.\n\nGeri alinabilir capayi cektik ve [explorer.GetTeamMemberPlural]'mizi guvenli bir yere geri verdik.\n\nKurtardigimiz orneklerin bazi benzersiz ilginc ozellikleri var."
@@ -241,7 +241,7 @@
  astral_rift.1440.b: "Calismalara Devam Edin."
 
  astral_rift.1445.name: "Bitki Materyali"
- astral_rift.1445.desc: "§Y$tech_rift_sphere$§!.\n\n ile temasi kaybettik. Standart prosedur geregi, demiri geri cektik ve gemiyi kurtardik.\n\nBizim [explorer.GetTeamMemberPlural]'den herhangi birinin kaldigina dair bir kanit yok. Bununla birlikte, onlarin imza bilesenleri artik kabinin icinin tamamini kaplayan devasa kok sistemi arasinda tespit edilebiliyor.\n\nKurenin kendisi daha ileri calismalar icin baska bir yere nakledildi. Belki onu bir yere ekebiliriz."
+ astral_rift.1445.desc: "§Y$tech_rift_sphere$§! ile temasi kaybettik. Standart prosedur geregi, demiri geri cektik ve gemiyi kurtardik.\n\nBizim [explorer.GetTeamMemberPlural]'den herhangi birinin kaldigina dair bir kanit yok. Bununla birlikte, onlarin imza bilesenleri artik kabinin icinin tamamini kaplayan devasa kok sistemi arasinda tespit edilebiliyor.\n\nKurenin kendisi daha ileri calismalar icin baska bir yere nakledildi. Belki onu bir yere ekebiliriz."
  astral_rift.1445.b.evopred: "Onlarin fedakarliklari bosuna degildi. Simdi diseksiyona gecelim."
 
  astral_rift.1450.name: "Sonsuzluk Koku"
@@ -291,7 +291,7 @@
 
  astral_rift.1520.name: "Bir Secim"
  astral_rift.1520.desc.default: "Kafasi cok karisik bilim ekibimizle senkronize olduk.\n\nRaporu iki kez gonderdikleri ya da herhangi bir felaketle ilgili hicbir anilari yok. Yinelenen raporlarin zaman damgalari aynidir. Burada zamanin akisinda bir takim aksakliklar olsa gerek.\n\nBilim adamlarimiz tuzaga dusmus durumda. Kubbe muhurlendi ve §Y$tech_rift_sphere$§!'ya erisim yalnizca telsiz baglantisiyla sinirli.\n\nBu rapor ile son rapor arasindaki sureyi hesaplayan dis gorev ekibinin, cigliklar tekrarlanmadan once 3 saatlik bagil suresi var. Duvarlarin bu zaman dilimi icerisinde cevrilmesi pratik degildir. Bilim ekibinin yapabilecegi tek sey konsoldaki dugmelerden birine basmak ve bunun durumlarini iyilestirmesini ummaktir.\n\nNe §Bblue§! ne de §Ggreen§! dugmesinin islevine dair bir gosterge yok.\n\nSansa guvenmemiz gerekecek."
- astral_rift.1520.desc.gestalt: "Kayip [explorer.GetIndividualNamePlural].\n\n ile yeniden senkronizasyon yaptik: Iki rapor gondermeyi hatirlamiyorlar ve ani sessizliklerine neden olan olaylari da hatirlamiyorlar.\n\nBu rapor ile sonuncusu arasindaki zaman damgalarini hesapladigimizda, [explorer.GetIndividualNamePlural]'imizin baglantinin kesilmesi tekrarlanmadan once 3 saatlik goreceli suresi var. Duvarlarin bu zaman dilimi icerisinde cevrilmesi pratik degildir. Her ne kadar §Bblue§! veya §Ggreen§! Dugmelerinin islevine dair bir gosterge olmasa da, yapilacak tek sey, durumu iyilestirmesi umuduyla birini secmektir."
+ astral_rift.1520.desc.gestalt: "Kayip [explorer.GetIndividualNamePlural] ile yeniden senkronizasyon yaptik: Iki rapor gondermeyi hatirlamiyorlar ve ani sessizliklerine neden olan olaylari da hatirlamiyorlar.\n\nBu rapor ile sonuncusu arasindaki zaman damgalarini hesapladigimizda, [explorer.GetIndividualNamePlural]'imizin baglantinin kesilmesi tekrarlanmadan once 3 saatlik goreceli suresi var. Duvarlarin bu zaman dilimi icerisinde cevrilmesi pratik degildir. Her ne kadar §Bblue§! veya §Ggreen§! Dugmelerinin islevine dair bir gosterge olmasa da, yapilacak tek sey, durumu iyilestirmesi umuduyla birini secmektir."
  astral_rift.1520.a: "§Bblue§! dugmesine basin."
  astral_rift.1520.b: "§Ggreen§! dugmesine basin."
 
@@ -445,7 +445,7 @@
  astral_rift.1610.a: "Mukemmel."
 
  astral_rift.1611.name: "Kirik Zihin"
- astral_rift.1611.desc: "Gecen haftayi [mirrored_empire.GetName].\n\n ile kulturel bir alisveris icinde gecirdik. Bu varliklarin kirik bir kolektif bilincten geriye kalanlar oldugunu kesfettigimizde ilgimiz hizla alarma donustu. Medeniyetlerinin gelisiminin bir noktasinda zihinleri bireysellik kavramiyla zehirlendi. Zamanla kendini bilincli olarak bolumlere ayiran her dron, sonunda kendi dusuncelerini duymaya basladi."
+ astral_rift.1611.desc: "Gecen haftayi [mirrored_empire.GetName] ile kulturel bir alisveris icinde gecirdik. Bu varliklarin kirik bir kolektif bilincten geriye kalanlar oldugunu kesfettigimizde ilgimiz hizla alarma donustu. Medeniyetlerinin gelisiminin bir noktasinda zihinleri bireysellik kavramiyla zehirlendi. Zamanla kendini bilincli olarak bolumlere ayiran her dron, sonunda kendi dusuncelerini duymaya basladi."
  astral_rift.1615.name: "Diplomatik Firsat"
  astral_rift.1615.desc.common: "Gorunuse gore istasyondaki varligimiz onlarin emir komuta zincirini arttirmis. Halklarimizin gelecegini tartismak uzere yildiz ussune [mirrored_empire.GetName]'nin bir temsilcisi atandi."
  astral_rift.1615.desc.common.2: "Nasil yanit vermek istiyoruz?"
@@ -644,7 +644,7 @@
  astral_rift.1930.desc: "Obsidiyen kulenin dikisleri boyunca stratejik olarak yerlestirdigimiz yukler onu tamamen ikiye boldu.\n\nDikilitasin ust kismi kayarken, magarayi siddetli bir karanlik doldurdu. Daha once fark ettigimiz yuzen yaratiklar parlakliklarini yitirdiler ve agir, islak gumburtulerle yere dustuler.\n\nDuvarlari kaplayan odalarin bulundugu kapilar savrularak acildi. Sayisiz yaratik surusu bu deliklerden en yakin tunel sistemlerine dogru akin etti. Bu tunellerin nereye gittigine dair hicbir fikrimiz yok ama en azindan artik ozgurler.\n\nDikilitasin parcalanmis malzemesi benzersiz ve ilginc ozelliklere sahip. Daha ileri calismalar icin alabildigimiz kadarini gemiye aldik."
 
  astral_rift.1935.name: "Basarisizlik"
- astral_rift.1935.desc: "[Leader.GetName].\n\n ile temasi kaybettik. §Y$tech_rift_sphere$§!'yi aldigimizda, duman ve kulle dolu oldugunu gorduk. [Explorer.GetCrew]'nin cesetleri bulunamadi.\n\nYarikligin otesinde sonsuza kadar kaybolmus olmalari muhtemel."
+ astral_rift.1935.desc: "[Leader.GetName] ile temasi kaybettik. §Y$tech_rift_sphere$§!'yi aldigimizda, duman ve kulle dolu oldugunu gorduk. [Explorer.GetCrew]'nin cesetleri bulunamadi.\n\nYarikligin otesinde sonsuza kadar kaybolmus olmalari muhtemel."
 
  astral_rift.1940.name: "Ugursuz Ziyaretci"
  astral_rift.1940.desc: "Erimis bir varlik bizimle gorusme talebinde bulunuyor. Tam alti yil once yok ettigimiz siyah dikilitasin sahibi olduklarini iddia ediyorlar."

@@ -487,10 +487,10 @@
 
  planet_destruction.401.name:0 "Inanc Zorunlu"
  planet_destruction.401.desc:0 "[From.From.GetName]'nin psionik bobinlerinin goksel ugultusu zayifliyor ve bir an icin her sey sessizlesiyor. [From.GetName]'de insanlar gevsek ceneli (veya yerel fizyonomik esdegeri), psionik isinin zihinlerinin karmasik agindan kurtardigi guclu ve kisisel gerceklerin buyusune kapilmis halde duruyorlar.\n\nDaha once anlamadilarsa, simdi icgudusel olarak biliyorlar: hepimiz daha buyuk bir seyin parcasiyiz."
- planet_destruction.401.tooltip:0 "Herhangi bir §Y$trait_mechanical$§!, §Y$trait_machine_unit$§! veya §Y$trait_hive_mind$§! £pop£ §HPops§! psiyonik rezonans tarafindan §Ryok edilir§!.\n\nGeri kalanlarin tumu £pop£ §HBiyolojik Pops§! §Y$ethic_spiritualist$§!.\n\nolur §Y$god_rayed$§! degistiricisini §Y10 yil boyunca [This.GetName]'ye ekler§!:\nSpiritualist Ethics Attraction: §Y+%999§!."
+ planet_destruction.401.tooltip:0 "Herhangi bir §Y$trait_mechanical$§!, §Y$trait_machine_unit$§! veya §Y$trait_hive_mind$§! £pop£ §HPoplar§! psiyonik rezonans tarafindan §Ryok edilir§!.\n\nGeri kalanlarin tumu £pop£ §HBiyolojik Pops§! §Y$ethic_spiritualist$§! olur §Y$god_rayed$§! degistiricisini §Y10 yil boyunca [This.GetName]'ye ekler§!:\nSpiritualist Ethics Attraction: §Y+%999§!."
 
  planet_destruction.501.name:0 "Nanobotlar Dagildi"
- planet_destruction.501.desc:0 "[From.From.GetName], [From.GetName].\n\n uzerindeki tum sapient organiklere sibernetik olarak hakim olmak icin yeterli oldugu hesaplanan asimilasyon nanobot yukunun dagitimini tamamladi. [From.From.GetName]'u basarimizi olcmek icin herhangi bir sensor veya aracla olusturmadik, ancak biliyoruz. Gozlerimizi ilk kez [From.GetName] uzerinde aciyoruz. Kendimizi goruyoruz ve kendimiz goruluyoruz.\n\n[From.GetName]'nin yuzeyinde sadece biz variz."
+ planet_destruction.501.desc:0 "[From.From.GetName], [From.GetName] uzerindeki tum sapient organiklere sibernetik olarak hakim olmak icin yeterli oldugu hesaplanan asimilasyon nanobot yukunun dagitimini tamamladi. [From.From.GetName]'u basarimizi olcmek icin herhangi bir sensor veya aracla olusturmadik, ancak biliyoruz. Gozlerimizi ilk kez [From.GetName] uzerinde aciyoruz. Kendimizi goruyoruz ve kendimiz goruluyoruz.\n\n[From.GetName]'nin yuzeyinde sadece biz variz."
  planet_destruction.501.tooltip:0 "Tum £pop£ §HOrganik Pop'lar§!, §Y$trait_cybernetic$§! ozelligini kazanir."
 
  planet_destruction.701.name:0 "Gezegen Sirilsiklam"
@@ -724,7 +724,7 @@
  enclave_energy_trade_ended:1 "Tuccar Yerlesimleri ile kaynak anlasmalarini surdurmek icin yetersiz £energy£ §HEnerji Kredisi§!."
  leviathans.175.name:0 "Gida Ticareti Iptal Edildi"
  leviathans.175.desc:0 "Gida stoklarimizin tukenmesi nedeniyle bu kaynaga dayali ticaret anlasmalarimizi artik surduremiyoruz. Trader Enclaves ile yapilan tum bu tur anlasmalar iptal edildi."
- enclave_food_trade_ended:0 "Trader Enclaves ile kaynak anlasmalarini surdurmek icin yetersiz £food£ §HFood§!."
+ enclave_food_trade_ended:0 "Trader Enclaves ile kaynak anlasmalarini surdurmek icin yetersiz £food£ §HGida§!."
 
  leviathans.111.e:0 "Hepsi bu."
 

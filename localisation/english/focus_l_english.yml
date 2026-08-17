@@ -876,11 +876,11 @@
  conquest.500.fail: "£trigger_no£ $conquest.500.req$"
  conquest.500.success: "£trigger_yes£ $conquest.500.req$"
 
- conquest.505.name: "3 Konuya Sahip Olun"
+ conquest.505.name: "3 Tabiye Sahip Olun"
  conquest.505.desc: ""
  conquest.505.hint: "£interface£ ['concept_contacts_view']'in $contacts_view_tab_contacts$ sekmesinde, diger ['concept_empires'] ile bir ['concept_subjugation_war'] ilan edin ve onlari maglup edin.$focus_other$"
  conquest.505.lore: "§L'Bir konu muttefik degil, kaynaktir. Gelistirilmesi, kontrol edilmesi ve gerektiginde duzeltilmesi gereken bir sey.' - Sansolye Vel Wuhglaam§!"
- conquest.505.req: "3 Konuya Sahip Olun"
+ conquest.505.req: "3 Tabiye Sahip Olun"
  conquest.505.fail: "£trigger_no£ $conquest.505.req$"
  conquest.505.success: "£trigger_yes£ $conquest.505.req$"
 

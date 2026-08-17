@@ -75,7 +75,7 @@
  archaeologist_symbionts: "simbiyotik ekskavatorler"
 
  bombardment_pox:0 "Javorya Cicegi"
- bombardment_pox_desc:0 "$bombardment_pox$ Bombardimani gezegene olumcul bir patojen yagdiriyor.\n- §YOrta§! §YArmies§!\n- §ELight§! hasar §YPlanet§!\n- §ENo§! hasar §YMekanik Pops§!\n- §RFelaket§! hasar §YOrganik Pops§!\n- Savunmasiz gezegenleri bombalayacak\n- Gezegenleri cansiz Mezar Dunyalarina indirgeyebilir"
+ bombardment_pox_desc:0 "$bombardment_pox$ Bombardimani gezegene olumcul bir patojen yagdiriyor.\n- §YOrta§! §YOrdular§!\n- §ELight§! hasar §YGezegen§!\n- §ENo§! hasar §YMekanik Pops§!\n- §RFelaket§! hasar §YOrganik Pops§!\n- Savunmasiz gezegenleri bombalayacak\n- Gezegenleri cansiz Mezar Dunyalarina indirgeyebilir"
 
  pc_relic:0 "Kalinti Dunyasi"
  pc_relic_desc:0 "Bir zamanlar tum dunyaya yayilan bir sehir. Artik yalnizca eski ve terk edilmis kalintilar kaldi; asil sakinleri coktan ayrilmisti."
@@ -544,7 +544,7 @@
  relic_rubricator_active:2 "§Y500§! £minor_artifacts£Kucuk Yapilar olusturun."
  relic_galaxy_active:0 "Rastgele bir teknolojide §Y50%§! teknoloji ilerlemesi kazanin."
  relic_zro_crystal_passive:5 "§YBreach into the Shroud§! bekleme suresi §G50%§!.\n azaltilir §Y$edict_zro_crystal$§! fermanina erisim saglar, bu da lider deneyimi kazancini ve omrunu artirir."
- edict_zro_crystal:0 "Sifir Katki Maddeleri"
+ edict_zro_crystal:0 "Zro Katki Maddeleri"
  edict_zro_crystal_desc:0 "Zro'nun ozellikleri gizemlidir. Ancak liderlerimize verildiginde, daha hizli ogrenmelerine ve hayatlarini erken sonlandirabilecek tehlikelerden kacinmalarina olanak taniyan, hafif bir ongoru yetenegi elde ettikleri goruluyor."
  edict_zro_crystal_machine:0 "$edict_zro_crystal$"
  edict_zro_crystal_machine_desc:0 "Zro'nun ozellikleri gizemlidir. Ancak liderimizin anakartlarina serpilirse, onlara hafif bir ongoru yetenegi kazandiriyor, daha hizli ogrenmelerine ve varliklarini sona erdirebilecek tehlikelerden kacinmalarina olanak taniyor gibi gorunuyor."
@@ -598,7 +598,7 @@
  r_pox_sample_desc:0 "Iran turlerini yok eden korkunc Javorian Pox'un bir ornegi. Diger yasam formlarinin coguna zararsiz olsa da, hastaliga neden olan virus bircok benzersiz genetik ozellige sahiptir ve bunlardan bazilari aslinda cogu organik maddenin omrunu uzatabilmektedir.\n\nVirus ayni zamanda Iranli olmayanlari da enfekte edebilecek yeni bir Javorian Pox turu olusturmak icin de kullanilabilir. Her ne kadar orijinal hastalik Iranlilar icin oldugu kadar oldurucu veya oldurucu olmasa da yine de guclu bir biyolojik silah olacakti."
  r_cryo_core:0 "Yuht Cryo Cekirdegi"
  r_cryo_core_desc:0 "Yuht, hiperuzayin varligini hicbir zaman kesfetmediginden, yildizlar arasinda seyahat etmek icin uzun omurlerine ve kriyojenik teknolojiye guvendiler. Bu prototip kriyo cekirdegi Yuht bilim adamlari tarafindan, imparatorluklari Jabbardeeni'lerin eline gecmeden kisa bir sure once olusturuldu.\n\nBu cekirdegin urettigi kriyo alani, mevcut teknoloji seviyemizin cok otesinde."
- r_cryo_core_effect:0 "Yeni koloniler §G100§! ek £pop£ §HPops§! ile baslar."
+ r_cryo_core_effect:0 "Yeni koloniler §G100§! ek £pop£ §HPoplar§! ile baslar."
 
  r_war_forge:0 "Cybrex Savas Ocagi"
  r_war_forge_desc:1 "Nispeten kucuk ve tasinabilir bir savas ocagi, evrende turunun son ornegi. Bu, Cybrex'in galaksiye savas actigi, "Ayarlamalari" onlarin yollarini degistirmesine neden olmadan oncesine ait bir kalintidir.\n\nDovme ocaginin savas gemisi uretme yetenegi Cybrex tarafindan kalici olarak devre disi birakildi, ancak hala buyuk miktarlarda mineralleri alasimlara donusturme kapasitesine sahip."
@@ -784,8 +784,8 @@
  d_hab_alloy_10_desc:0 "$d_hab_alloy_1_desc$"
  d_hab_alloy_25:0 "$d_hab_alloy_1$"
  d_hab_alloy_25_desc:0 "$d_hab_alloy_1_desc$"
- d_hab_zro_1:0 "Sifir Mevduat"
- d_hab_zro_1_desc:1 "Bu $habitat_complex$ somurulebilir sifir mevduatin yakininda insa edilmistir."
+ d_hab_zro_1:0 "Zro Yatagi"
+ d_hab_zro_1_desc:1 "Bu $habitat_complex$ somurulebilir Zro yataginin yakininda insa edilmistir."
  d_hab_zro_2:0 "$d_hab_zro_1$"
  d_hab_zro_2_desc:0 "$d_hab_zro_1_desc$"
  d_hab_zro_3:0 "$d_hab_zro_1$"

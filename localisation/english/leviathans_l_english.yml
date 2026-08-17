@@ -180,9 +180,9 @@
  leviathans.104e.desc:0 "Selamlar, [Root.GetSpeciesName]. Bizimle ticaret yapmak icin buradasiniz, degil mi?"
  leviathans.104f.desc:0 "Halkim arasinda "indirim" kelimesi kufur sayilir. Bizimle sohbet ederken lutfen bunu aklinizda bulundurun."
 
-#  leviathans.105.a:0 "We would like to trade for £minerals£ §YMinerals§!."
+#  leviathans.105.a:0 "We would like to trade for £minerals£ §YMineral§!."
 #  leviathans.105.b:0 "We would like to trade for £energy£ §YEnergy Credits§!."
-#  leviathans.105.f:0 "We would like to trade for £food£ §YFood§!."
+#  leviathans.105.f:0 "We would like to trade for £food£ §YGida§!."
  leviathans.105.c:1 "§YStratejik Kaynaklar§! ile ilgileniyoruz."
  trader_tt_strategicresource:0 "§Ystratejik kaynaklarin§! aylik sevkiyatlarini satin alin."
  leviathans.105.c.sr1:0 "Zaten bir §YRiggan Ticaret Anlasmamiz var§!\n"
@@ -236,7 +236,7 @@
  leviathans.126.desc.alt: "Mukemmel! Ikimiz de birbirimizin ticarete farkli yaklasimindan faydalanalim."
 
  already_hired_trader_official:2 "§RZaten [enclave_country.GetName]§!'den bir lider aldik."
- recruit_trader_leader:1 "§HLeaders§! havuzuna §Y$councilor_enclave_trader$§! Ozelligine sahip bir [enclave_country.GetAdj] §YOfficial§! ekler."
+ recruit_trader_leader:1 "§HLiderler§! havuzuna §Y$councilor_enclave_trader$§! Ozelligine sahip bir [enclave_country.GetAdj] §YOfficial§! ekler."
  requires_trader_enclave:0 "§RSistemde §YTrader Enclave§! gerektirir.§!"
 
  sm_trader_proxy_office:0 "Yatirimci Vekil Ofisi"

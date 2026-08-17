@@ -286,13 +286,16 @@
  tech_planetary_infrastructure_2_nomads_desc: "$tech_planetary_infrastructure_2_desc$"
  tech_capital_productivity_1:0 "Gelistirilmis Uretim"
  tech_capital_productivity_1_desc: "Kolonilerimiz gelistikce verimimizde onemli gelismeler elde edebiliriz."
- tech_capital_productivity_1_effect:0 "Sermaye Binalari:\n $MOD_POP_BONUS_WORKFORCE_MULT$: §G+5%§!"
+ tech_capital_productivity_1_effect:0 "Baskent Binalari:
+ $MOD_POP_BONUS_WORKFORCE_MULT$: §G+5%§!"
  tech_capital_productivity_2:0 "Olcek Verimliligi"
  tech_capital_productivity_2_desc:0 "Artan nufus yogunlugu bize verimliligi daha da artirma firsati veriyor."
- tech_capital_productivity_2_effect:0 "Yukseltilmis Sermaye Binalari:\n $MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!"
+ tech_capital_productivity_2_effect:0 "Yukseltilmis Baskent Binalari:
+ $MOD_POP_BONUS_WORKFORCE_MULT$: §G+10%§!"
  tech_capital_productivity_3:0 "Maksimum Verimlilik"
  tech_capital_productivity_3_desc:0 "Teknolojideki surekli ilerlemeler, en gelismis gezegenlerimizin daha once duyulmamis uretkenlik seviyelerine ulasmasini sagliyor."
- tech_capital_productivity_3_effect:0 "Buyuk Sermaye Binalari:\n $MOD_POP_BONUS_WORKFORCE_MULT$: §G+15%§!"
+ tech_capital_productivity_3_effect:0 "Buyuk Baskent Binalari:
+ $MOD_POP_BONUS_WORKFORCE_MULT$: §G+15%§!"
 
  edict_enhanced_surveillance:0 "Gelismis Gozetim"
  edict_enhanced_surveillance_desc:0 "Korkunc tehditler savunmamizi arastiriyor ve gardimizi dusurmemizi bekliyor. Kendimizi korumak icin ic gizli guvenlik departmanlarina artan kaynaklar gonderilmelidir."

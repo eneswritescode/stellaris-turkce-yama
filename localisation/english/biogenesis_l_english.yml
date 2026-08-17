@@ -258,7 +258,7 @@
  situation_evolutionary_predators_incorporate: "Dahil et"
  evolutionary_predators_incorporate_tooltip: "§YGezegen Kolonileri§!'den Durum Ilerlemesini §G+%50§! artirir"
  situation_evolutionary_predators_synthesize: "Sentezle"
- evolutionary_predators_synthesize_tooltip: "Kole veya daha iyi olan uzayli §YTurler§!, §YLeaders§! ve §YSubjects§! §G+%50§! ile ilgili Durum Ilerlemesini artirir"
+ evolutionary_predators_synthesize_tooltip: "Kole veya daha iyi olan uzayli §YTurler§!, §YLiderler§! ve §YTabiyetler§! §G+%50§! ile ilgili Durum Ilerlemesini artirir"
  evolutionary_predators_planets: "Gezegensel Biyoloji"
  evolutionary_predators_purge: "Biyolojik Isleme"
  evolutionary_predators_species: "Tur Cesitliligi"
@@ -472,7 +472,7 @@
  bio.85.b: "Bize bir klon ordusu miras kaldi."
  bio.85.b.tt: "([owner.capital_scope.GetName]):\nBir §Y$clone_army$§! olusturulur."
  bio.85.c: "Klonlari serbest birakin."
- bio.85.c.tt: "Bir grup §YPops§! kazanacagiz."
+ bio.85.c.tt: "Bir grup §YPoplar§! kazanacagiz."
 
  bio.86.name: "Beklenmedik Tepki"
  bio.86.desc: "Bu kadar cok klonun otenazi edilmesi ofkeye yol acti ve ciddi tartismalari tetikledi. Hosnutsuz [Owner.GetSpeciesAdj] hak savunuculari ve dini gruplar genis capli protestolar duzenliyor.\n\nBu arada, bazi klonlarin kactigina ve halk arasinda gizlendigine dair soylentiler var."
@@ -493,7 +493,7 @@
  bio.100.name: "Beklenmeyen Dezavantajlar"
  bio.100.desc: "Genetik manipulasyonun uygarligimiz genelinde yaygin olarak benimsenmesi, sasirtici bir dizi fiziksel varyasyona yol acti.\n\nBir zamanlar tahmin edilebilir biyolojik surecler artik beklenmedik sapmalar sergiliyor ve standardizasyonu neredeyse imkansiz hale getiriyor.\n\nBir zamanlar turumuzu birlestiren ortak fiziksel benzerlik duygusu cozuluyor, yerini toplumsal uyumu zorlayan bicimler ve islevlerden olusan bir kaleydoskop aliyor."
  bio.100.a: "Cesitliligi tesvik edin."
- bio.100.a.tt: "§Y400§! rastgele £pop£ §HPops§!, ['trait:trait_bioadaptability'], ['trait:trait_social_pheromones'] veya ['trait:trait_limited_rejenerasyon'] Ozelligini alacaktir."
+ bio.100.a.tt: "§Y400§! rastgele £pop£ §HPoplar§!, ['trait:trait_bioadaptability'], ['trait:trait_social_pheromones'] veya ['trait:trait_limited_rejenerasyon'] Ozelligini alacaktir."
  bio.100.b: "Standart bir genetik sablonu uygulayin."
 
  bio.105.name: "Hucresel Amorfluk"
@@ -1346,8 +1346,8 @@
  cloning_tradition_unlocked: "Gelenek Agacini Benimseme: ['tradition_category:tradition_cloning']"
  mutation_tradition_unlocked: "Gelenek Agacini Benimseme: ['tradition_category:tradition_mutation']"
 
- CAN_ALTER_POP_APPEARANCE: "Tur Degisikligi ile §Ydegisebilir§! £pop£ §YPopuler Gorunum§!"
- CAN_ASSIMILATE_HIVES: "£pop£ §HPops§!'un §YAsimilation§!'sinin §YHive-Mind§! icine veya disina cikmasina izin verir"
+ CAN_ALTER_POP_APPEARANCE: "Tur Degisikligi ile §Ydegisebilir§! £pop£ §YPop Gorunumu§!"
+ CAN_ASSIMILATE_HIVES: "£pop£ §HPoplar§!'un §YAsimilation§!'sinin §YHive-Mind§! icine veya disina cikmasina izin verir"
  CAN_DO_ADVANCED_GENE_MODDING: "§YGelismis§! Organik Tur Ozellikleri Tur Degisikligi ile §YEklenebilir veya Kaldirilabilir§!"
 
  # Purity
@@ -1366,7 +1366,7 @@
  tr_purity_genotype_regeneration_tt: "$CAN_ASSIMILATE_HIVES$\n§YPozitif§! Organik Tur Ozellikleri Tur Degisikligi ile §YKaldirilabilir§!\n§YNegatif§! Organik Tur Ozellikleri Tur Degisikligi ile §YEklenebilir§!"
  tr_purity_genotype_regeneration_wilderness: "$tr_purity_genotype_regeneration$"
  tr_purity_genotype_regeneration_wilderness_delayed: "Korunan genetik kapsuller sayesinde mikro-sembiyozlarimiz yabanci organlara nufuz edebilir, onlari degistirebilir veya iyilestirebilir."
- tr_purity_genotype_regeneration_wilderness_tt: "£pop£§HPops§!'nin §YAsimile edilmesine§! izin verir\n§YPositive§! Organik Tur Ozellikleri Tur Degisikligi ile §YKaldirilabilir§!\n§YNegative§! Organik Tur Ozellikleri §YEklenebilir§! Tur Degisikligi ile"
+ tr_purity_genotype_regeneration_wilderness_tt: "£pop£§HPoplar§!'nin §YAsimile edilmesine§! izin verir\n§YPositive§! Organik Tur Ozellikleri Tur Degisikligi ile §YKaldirilabilir§!\n§YNegative§! Organik Tur Ozellikleri §YEklenebilir§! Tur Degisikligi ile"
  tr_purity_imperfection_remediation_wilderness: "$tr_purity_imperfection_remediation$"
  tr_purity_imperfection_remediation_wilderness_delayed: "Ekosistemimizdeki dengesizligin kokunu kazimak, daha da buyuk basarilarin elde edilmesini saglar."
  tr_purity_imperfection_remediation_wilderness_tt: "§Y$decision_wilderness_expand$§! Maksimum Gezegen Boyutu: §G+5§!"
@@ -1611,9 +1611,9 @@
 
  concept_automodding_habitability: "Otomatik Modlama Yasanabilirlik Tercihi Ozelligi"
  concept_automodding_habitability_plural: "Otomatik Modlama Yasanabilirlik Tercihi Ozellikleri"
- concept_automodding_habitability_desc: "- Degistiriciler, mevcut gezegenle eslesmesi icin onceden belirlenmis bir ozellik listesindeki ozelliklerle otomatik olarak birlestirilir.\n- £pop£ §HPops§! ve §Y$concept_automodding_traits$§! Koloni basina her ay kontrol edilir: §G100§!\n- Pop Buyumesi ve Montaj Binalari Otomatik Modlananlarin sayisini artirir £pop£ §HPops§! her ay guncellenir."
+ concept_automodding_habitability_desc: "- Degistiriciler, mevcut gezegenle eslesmesi icin onceden belirlenmis bir ozellik listesindeki ozelliklerle otomatik olarak birlestirilir.\n- £pop£ §HPoplar§! ve §Y$concept_automodding_traits$§! Koloni basina her ay kontrol edilir: §G100§!\n- Pop Buyumesi ve Montaj Binalari Otomatik Modlananlarin sayisini artirir £pop£ §HPoplar§! her ay guncellenir."
 
- automodding_habitability_tooltip_all: "['concept_automodding_habitability', $concept_automodding_habitability_plural$] otomatik olarak £planet£ §YPlanet Class§!'e uyum sagliyor ve £pop£ §HPops§! su anda varligini surduruyor."
+ automodding_habitability_tooltip_all: "['concept_automodding_habitability', $concept_automodding_habitability_plural$] otomatik olarak £planet£ §YPlanet Class§!'e uyum sagliyor ve £pop£ §HPoplar§! su anda varligini surduruyor."
 
  trait_auto_hab_preference: "Mutajenik Yasanabilirlik"
  trait_auto_hab_preference_tt_mod: "Kuru Iklim Yasanabilirligi: §Y$@auto_base|0%$§!\n$t$- Nemli Iklim Yasanabilirligi: §Y$@auto_base|0%$§!\n$t$- Soguk Iklim Yasanabilirligi: §Y$@auto_base|0%$§!\n$t$- $pc_nuked$ Yasanabilirlik: §Y$@auto_base|0%$§!\n$t$- $pc_volcanic$ Yasanabilirlik: §Y$@auto_base|0%$§!"
@@ -1690,7 +1690,7 @@
  authority_grants_genetic_purist_tt: "$leaders_gain_genetic_purity_trait$ $NEW_LINE$$genetic_purist_effects_header$"
 
  concept_genetic_purity: "Turlerin Genetik Mukemmelligi"
- concept_genetic_purity_desc: "['gelenek_kategorisi:gelenek_saflik']'i benimseyen yetkililer, £pop£ §HOrganik Pop'lar§! ve £leader£ §HLeaders§!.$TABBED_NEW_LINE$- icin gecerli olan olceklendirme efektlerine ve degistiricilere sahiptir.- §GPozitif§! Tur Ozellikleri icin harcanan Ozellik Puanlari kadar artar.$TABBED_NEW_LINE$- Sunlardan kazanilan Ozellik Puanlari tarafindan azaltilir: §RNegatif§! Tur Ozellikleri."
+ concept_genetic_purity_desc: "['gelenek_kategorisi:gelenek_saflik']'i benimseyen yetkililer, £pop£ §HOrganik Pop'lar§! ve £leader£ §HLiderler§!.$TABBED_NEW_LINE$- icin gecerli olan olceklendirme efektlerine ve degistiricilere sahiptir.- §GPozitif§! Tur Ozellikleri icin harcanan Ozellik Puanlari kadar artar.$TABBED_NEW_LINE$- Sunlardan kazanilan Ozellik Puanlari tarafindan azaltilir: §RNegatif§! Tur Ozellikleri."
 
  trait_leader_genetic_purist: "Genetik Saflikci"
  trait_leader_genetic_purist_desc: "Bu liderin calismalarina sarsilmaz bir genetik mukemmellik vizyonu ve her turlu kusura karsi hosgorusuzluk rehberlik ediyor."
@@ -1740,7 +1740,7 @@
  policy_replicatory_association_insurance_desc: "Ucretlerinin bir parcasi olarak Yonetim Kurulu uyelerine ve diger secilmis kilit personele oncelikli klon erisimi verilmektedir."
  replicatory_association_insurance_stellar: "Yildiz Sigortasi"
  replicatory_association_insurance_stellar_name: "$replicatory_association_insurance_stellar$"
- replicatory_association_insurance_stellar_desc: "$leader_upkeep_skill_header_energy$ §R+$@replicatory_association_insurance_upkeep|0$§!\n§Y$leader_trait_has_backup_clone_plural$§! / §YLeaders§! azaltti ['concept_clone_leader_degradation', Bozulma]"
+ replicatory_association_insurance_stellar_desc: "$leader_upkeep_skill_header_energy$ §R+$@replicatory_association_insurance_upkeep|0$§!\n§Y$leader_trait_has_backup_clone_plural$§! / §YLiderler§! azaltti ['concept_clone_leader_degradation', Bozulma]"
  replicatory_association_insurance_platinium: "Platin Sigorta"
  replicatory_association_insurance_platinium_name: "$replicatory_association_insurance_platinium$"
  replicatory_association_insurance_platinium_desc: "$councilor_upkeep_skill_header_energy$ §R+$@replicatory_association_insurance_upkeep|0$§!\n§Y$leader_trait_has_backup_clone_plural$§! ve §YMeclis Uyeleri§! azaltti ['concept_clone_leader_degradation', Bozulma]"
@@ -1750,7 +1750,7 @@
 
  leader_upkeep_skill_header_energy: "£leader£ Lider $i_energy$ Beceri Seviyesine Gore Bakim:"
  councilor_upkeep_skill_header_energy: "£leader£ Meclis Uyesi $i_energy$ Beceri Seviyesine Gore Bakim:"
- ruler_upkeep_skill_header_energy: "£leader£ Cetvel $i_energy$ Beceri Seviyesine Gore Bakim:"
+ ruler_upkeep_skill_header_energy: "£leader£ Hukumdar $i_energy$ Beceri Seviyesine Gore Bakim:"
 
  policy_homogenous_class: "Genom Duzenleme"
  policy_homogenous_class_desc: "Liderlerimizin klonlarini korumak icin kullanilan temel genomun dikkatli bir sekilde uyarlanmasi, secilmis bir kadronun optimizasyonuna olanak tanir."
@@ -2275,13 +2275,13 @@
  bio.815.tt: "Bu eylem icin hedef turun yeterli Pop'una sahip degiliz."
  bio.815.a: "Elimizden geleni gonderdik."
  bio.815.b: "Karakollarinin bizim olmasini saglayin."
- bio.815.b.tt: "Gonder §Y100§! £pop£ §HPops§!.\n$bio.815.reminder$"
+ bio.815.b.tt: "Gonder §Y100§! £pop£ §HPoplar§!.\n$bio.815.reminder$"
  bio.815.c: "Gezegenleri icin istilalar hazirlayin."
- bio.815.c.tt: "Gonder §Y300§! £pop£ §HPops§!.\n$bio.815.reminder$"
+ bio.815.c.tt: "Gonder §Y300§! £pop£ §HPoplar§!.\n$bio.815.reminder$"
  bio.815.d: "Kalelerine sizin!"
- bio.815.d.tt: "Gonder §Y500§! £pop£ §HPops§!.\n$bio.815.reminder$"
+ bio.815.d.tt: "Gonder §Y500§! £pop£ §HPoplar§!.\n$bio.815.reminder$"
  bio.815.e: "Hepsi bizim olsun!"
- bio.815.e.tt: "Gonder §Y2k§! £pop£ §HPops§!.\n$bio.815.reminder$"
+ bio.815.e.tt: "Gonder §Y2k§! £pop£ §HPoplar§!.\n$bio.815.reminder$"
  bio.815.reminder: "§Y[From.Target.GetName]§!'ye karsi ilan edecegimiz veya §G10§! yil icinde bize karsi ilan edilecek olan bir sonraki savas, hazirlikli casuslarimizdan faydalanacaktir."
 
  bio.825.name: "[From.GetSpeciesNamePlural] istilasi"
@@ -2317,7 +2317,7 @@
  bio.915.b: "Diger [Root.GetSpeciesNamePlural]'yi serbest birakmaya odaklanin."
  bio.915.c: "Daha fazlasini cikarmaliyiz!"
  bio.915.d: "Arkanizda [GetSpeciesName] birakmayin."
- bio.915.tt: "Gozetimsiz £pop£ §HPops§! uygun dunyalara sizin."
+ bio.915.tt: "Gozetimsiz £pop£ §HPoplar§! uygun dunyalara sizin."
  bio.915.asset.tt: "$bio.915.tt$\nEger §Y[From.Target.GetName]§! daha once bizden haberdar degilse, §Rsu anda kesinlikle farkindalar.§!"
 
  MESSAGE_POPS_SMUGGLED_TITLE: "Calinan Populus"
@@ -2637,7 +2637,7 @@
  bio.3210.desc.world_of_thought: "$bio.3210.desc.base$\n\nGezegen capinda, bir zamanlar otlamakla ve camur banyosuyla yetinen yaratiklar, artik bizi varolusa dair rahatsiz edici sorularla karsi karsiya birakiyor. Dusmus Imparatorluk, dunyadaki faunanin buyuk bir bolumunu kurcaladi."
  bio.3210.world_of_thought: "[fallen_empire_hive_growth.GetName] bunu yapabilir mi?"
  bio.3210.world_of_thought.homicidal: "Onlar icin talihsizlik."
- bio.3210.world_of_thought.tt: "§Y500§! yeni £pop£ §HPops§! §Y[This.GetName]§! konusunda bilgi sahibi oldu"
+ bio.3210.world_of_thought.tt: "§Y500§! yeni £pop£ §HPoplar§! §Y[This.GetName]§! konusunda bilgi sahibi oldu"
 
  bio.3210.desc.world_alight: "$bio.3210.desc.base$\n\nDunya parliyor. Gercekten. Degisiklikler bir sekilde dunyadaki cesitli turlere biyoluminesansli bir isilti ve calisan bir motorunkine benzer araliksiz bir ugultu kazandirdi. [owner.GetColonistPlural]'umuz artik gercek bir gece dongusunu deneyimleyemeyecek, onlara karartma ekipmani saglamamiz gerekecek."
  bio.3210.world_alight.accept: "[owner.GetEyeNamePlural] icin ne kadar berbat bir gun."
@@ -2892,7 +2892,7 @@
  job_transference_volunteer: "Aktarim Gonullusu"
  job_transference_volunteer_plural: "$job_transference_volunteer$s"
  job_transference_volunteer_desc: "Cogu kisi icin Canavar'la olan zihin bagi sonradan akla gelen bir dusuncedir. Surekli ama uzak. Ancak bazilari icin onunla birlesme ihtiyaci onlenemez. Bu gonulluler, zihinleri yavas yavas canavarca kolektife cekilirken bir kanal gorevi goruyor."
- job_transference_volunteer_effect_desc: "\n£job_transference_volunteer£ [GetTransferenceVolunteerDrone] £unity£ §YUnity§! uretin, $r_stability$ gezegenini artirin ve §YGemilerimizi§! daha guclu hale getirin.\n§Y10%§! Bu iste calisan Pop'lar her 6 ayda bir §YTransfer§! alacak. Onlari olduruyorum ama Bolgenin kaynak ciktisini cogaltiyorum.\n\n§GPops Transfer Edildi§!: [num_tranferred_pops]"
+ job_transference_volunteer_effect_desc: "\n£job_transference_volunteer£ [GetTransferenceVolunteerDrone] £unity£ §YBirlik§! uretin, $r_stability$ gezegenini artirin ve §YGemilerimizi§! daha guclu hale getirin.\n§Y10%§! Bu iste calisan Pop'lar her 6 ayda bir §YTransfer§! alacak. Onlari olduruyorum ama Bolgenin kaynak ciktisini cogaltiyorum.\n\n§GPops Transfer Edildi§!: [num_tranferred_pops]"
  mod_job_transference_drone_add: "[GetTransferenceVolunteerDrone] Isler"
  job_transference_drone: "Aktarim Drone'u"
  job_transference_drone_plural: "$job_transference_drone$s"
@@ -3247,7 +3247,7 @@
 
  behemoth_finale_situation: "Buyume Agrilari"
  behemoth_finale_situation_type: "$behemoth_finale_situation$"
- behemoth_finale_situation_monthly_change_tooltip: "§YBuyume Faktoru§!'nizi su sekilde artirin:\n- Diger §YBehemoth'lari§!, §YLeviathans§! veya §YBiyolojik Gemileri oldurerek§!\n- Yemek §YYasanabilir Gezegenler§!.\n- Yemek £pop£ §HPops§!."
+ behemoth_finale_situation_monthly_change_tooltip: "§YBuyume Faktoru§!'nizi su sekilde artirin:\n- Diger §YBehemoth'lari§!, §YLeviathans§! veya §YBiyolojik Gemileri oldurerek§!\n- Yemek §YYasanabilir Gezegenler§!.\n- Yemek £pop£ §HPoplar§!."
  behemoth_empire_size_desc: "Imparatorluk Buyuklugu"
  growth_factor_desc: "Buyume Faktoru"
  wilderness_behemoth: "$origin_wilderness$"

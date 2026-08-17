@@ -16,7 +16,7 @@
 
  GOTO_COLLECTION: "§YGit $COLLECTION$§!"
 
- must_have_2500_pops: "En az §Y2500§! £pop£ §HPops§! iceren bir yildiz govdesi gerektirir."
+ must_have_2500_pops: "En az §Y2500§! £pop£ §HPoplar§! iceren bir yildiz govdesi gerektirir."
 
  STARBASE_CANNOT_UPGRADE_CONSTRUCTION_TYPE: "§RBu filo Yildizuslerimizin hicbiri tarafindan yukseltilemez§!"
 
@@ -466,7 +466,7 @@
  hunter_drone: "$job_hunter_drone$"
  symbiosis_integrator: "$job_symbiosis_integrator$"
 
- GET_UNIQUE_EDICT: "Benzersiz bir §YEdict§!'ye erisim kazanin"
+ GET_UNIQUE_EDICT: "Benzersiz bir §YFerman§!'ye erisim kazanin"
 
  primal_calling_exhibit_modifier: "Bosluk Kaynakli Hayvancilik"
  primal_calling_exhibit_modifier_tt: "- $r_trade$: §G+$@primal_calling_exhibit_trade_value|2%$§! isgal edilen Vivaryum Kapasitesi basina\n- $mod_specimens_produces_mult$: §G+$@primal_calling_exhibit_specimen|2%$§! isgal edilen Vivaryum Kapasitesi basina"
@@ -692,7 +692,7 @@
  grand_archive.1100.a: "Ilgili."
 
  grand_archive.1105.name: "Ciglik atan Hiclik Solucanlari"
- grand_archive.1105.desc: "Bu hayvani cigliklarin kaynagini tespit ettik; [frenzied_voidworms_target.solar_system.GetName].\n\n yakininda §YVoidworm§! tarafindan doldurulan gizli bir sistem. Bu sistemdeki Voidworm'lar daha once karsilastiklarimiza benzemiyor. Bu yaratiklar mutasyona ugramis; hicbir troyka olusmadi ve bireysel olgun ornekler, yalnizca siddetli bir ciftlesme cilginligi olarak tanimlanabilecek bir olayla mesgul.\n\nBu endise verici: bu parazitik olmayan davranis, bu kovanin gezegen kaynakli konakcilara ihtiyac duymadan bagimsiz olarak ureyebilecegi anlamina geliyor."
+ grand_archive.1105.desc: "Bu hayvani cigliklarin kaynagini tespit ettik; [frenzied_voidworms_target.solar_system.GetName] yakininda §YVoidworm§! tarafindan doldurulan gizli bir sistem. Bu sistemdeki Voidworm'lar daha once karsilastiklarimiza benzemiyor. Bu yaratiklar mutasyona ugramis; hicbir troyka olusmadi ve bireysel olgun ornekler, yalnizca siddetli bir ciftlesme cilginligi olarak tanimlanabilecek bir olayla mesgul.\n\nBu endise verici: bu parazitik olmayan davranis, bu kovanin gezegen kaynakli konakcilara ihtiyac duymadan bagimsiz olarak ureyebilecegi anlamina geliyor."
  grand_archive.1105.desc_no_homicidal: "\nEger bu turlerin kontrolsuzce yayilmasina izin verilirse galaktik ekosistemin dengesi tamamen bozulabilir. Artan saldirganliklarina dayanarak, bu yaratiklarin [frenzied_voidworms_target.GetName]'ye bir saldiriya hazirlandiklarini dusunuyoruz."
  grand_archive.1105.desc_2: "\nSavunmalarimizi hazirlamaliyiz."
  grand_archive.1105.a: "Kirmizi alarm!"
@@ -935,9 +935,9 @@
 
  bombardment_damage_moderate: "§YOrta§!"
  bombardment_damage_massive: "§RMasif§!"
- bombardment_voidworm_invasion_desc_common: "$bombardment_voidworm_invasion$ populasyonu yok edin ve yeni Voidworm Perileri yaratin.\n- §YOrta duzeyde§! §YArmies§!\n-'ye hasar [GetVoidwormFleetBombardmentDamageIntensity] §YPlanet§!'ye kadar hasar §Y25%§! yikim\n- §YOrta duzeyde§! hasar §YPops§!"
+ bombardment_voidworm_invasion_desc_common: "$bombardment_voidworm_invasion$ populasyonu yok edin ve yeni Voidworm Perileri yaratin.\n- §YOrta duzeyde§! §YOrdular§!\n-'ye hasar [GetVoidwormFleetBombardmentDamageIntensity] §YGezegen§!'ye kadar hasar §Y25%§! yikim\n- §YOrta duzeyde§! hasar §YPoplar§!"
  bombardment_voidworm_invasion: "Hiclik Solucani Sporlari"
- bombardment_voidworm_invasion_desc: "$bombardment_voidworm_invasion_desc_common$\n- Sonuncuyu §RNOT§! oldurecek mi §Y$MIN_POPS$§! £pop£ §HPops§!"
+ bombardment_voidworm_invasion_desc: "$bombardment_voidworm_invasion_desc_common$\n- Sonuncuyu §RNOT§! oldurecek mi §Y$MIN_POPS$§! £pop£ §HPoplar§!"
  bombardment_voidworm_invasion_crisis: "$bombardment_voidworm_invasion$ (Kriz)"
  bombardment_voidworm_invasion_crisis_desc: "$bombardment_voidworm_invasion_desc_common$"
  bombardment_frenzied_voidworm_invasion: "Mutasyona ugramis $bombardment_voidworm_invasion$"
@@ -1518,7 +1518,7 @@
 
  r_mutated_voidworm_nest: "Mutasyona Ugramis Hiclik Solucani Yuvasi"
  r_mutated_voidworm_nest_desc: "Mutasyona ugramis Hiclik Solucanlarindan olusan bir yuva, parazit enfeksiyonuna ihtiyac duymadan cogalacak sekilde gelisti. Bu yumurtlamalardan bazilari birkac gun icinde tamamen olgunlasabilir."
- r_mutated_voidworm_nest_effect_tt: "Sermaye sisteminde Olgun $NAME_Frenzied_Voidworms$ filosunu dogur"
+ r_mutated_voidworm_nest_effect_tt: "Baskent sisteminde Olgun $NAME_Frenzied_Voidworms$ filosunu dogur"
 
  ######################################
  # Collection - Curators Interactions #
@@ -1549,7 +1549,7 @@
  leviathans.4105.b.aesthetic_wonder: "$leviathans.4105.b.common$ ve §Y$EXHIBITION_AESTHETIC_WONDERS$§! muzesi."
  leviathans.4105.b.historical_item: "$leviathans.4105.b.common$ ve §Y$EXHIBITION_GALACTIC_HISTORY$§! muzesi."
  leviathans.4105.b.xeno_geology: "$leviathans.4105.b.common$ ve §Y$EXHIBITION_XENO_GEOLOGY$§! muzesi."
- leviathans.4105.c: "Bir §YRelic§! satin almakla ilgileniyoruz."
+ leviathans.4105.c: "Bir §YKalinti§! satin almakla ilgileniyoruz."
  leviathans.506.g: "§YCollection§! ile baska nelere yardimci olabilirsiniz?"
 
  leviathans.4110.desc: "Kredi verme uzmanligini yalnizca bir alanda destekleyebiliriz. Biz aziz ve galaksi buyuk.\n\nNe konuda yardima ihtiyaciniz var?"
@@ -2047,7 +2047,7 @@
  tr_archivism_frontier_archaeology: "Sinir Arkeolojisi"
  tr_archivism_frontier_archaeology_delayed: "Bizi cevreleyen tarihi gercekten kavramak istiyorsak, kendi sistemlerimizin sinirlarini zorlamaliyiz."
  tr_archivism_frontier_archaeology_tt: "$science_plural$ cihazinizin §Ysahip olunmayan Sistemler§!.\n'de ['concept_archaeology_site',Arkeolojik Siteleri] kazmasina ve rastgele bir §Y$EXHIBITION_XENO_GEOLOGY$§! ['concept_specimen'] kazanmasina olanak tanir."
- tr_archivism_frontier_archaeology_nomads_tt: "$science_plural$ cihazinizin §GAny§! §YSystems§!.\n'de ['concept_archaeology_site',Arkeolojik Siteler]'i kazmasina ve rastgele bir §Y$EXHIBITION_XENO_GEOLOGY$§! ['concept_specimen'] kazanmasina olanak tanir."
+ tr_archivism_frontier_archaeology_nomads_tt: "$science_plural$ cihazinizin §GAny§! §YSistemler§!.\n'de ['concept_archaeology_site',Arkeolojik Siteler]'i kazmasina ve rastgele bir §Y$EXHIBITION_XENO_GEOLOGY$§! ['concept_specimen'] kazanmasina olanak tanir."
  tr_archivism_flawless_display: "Kusursuz Ekran"
  tr_archivism_flawless_display_delayed: "Olaganustu ornekler olaganustu gosterileri hak eder."
  tr_archivism_flawless_display_tt: "Sergilenen her §1Rare§! veya daha iyi ['kavram_ornek'], kategorisinin toplam uretimini §G+$@archivism_flawless_display_produce_value|0%$§!\nKazan rastgele bir §Y$EXHIBITION_AESTHETIC_WONDERS$§! ['kavram_ornek'] artirir."
@@ -2143,7 +2143,7 @@
  smeegibb_shelter_system_2_poi: "[smeegibb_system.GetName]'a seyahat"
  smeegibb_shelter_system_2_poi_desc: "$NAME_Smeegibb$ ile iletisimi yeniden kuramadik. §H$celestial_chart$§!'un bir sonraki parcasina dair tek ipucumuz olarak, durumu arastirmak icin [smeegibb_system.GetName]'e donmeliyiz. Temasin ani kopmasinin nedeni su anda bilinmiyor."
  black_needle_fleet_2_poi: "$NAME_CaptainInax$'yi yen"
- black_needle_fleet_2_poi_desc: "§Y$NAME_BlackNeedle$§! bir kez daha bizi yakaladi, baglantimiz $NAME_Smeegibb$'u oldurdu ve [from.GetName] sistemini bloke etti. §H$celestial_chart$§!'nin dorduncu parcasinin [smeegibb_shelter.GetName].\n\n yuzeyinde bir yerde saklandigina inaniyoruz. Kapsulu aramak icin dusman filosunu yenmeliyiz."
+ black_needle_fleet_2_poi_desc: "§Y$NAME_BlackNeedle$§! bir kez daha bizi yakaladi, baglantimiz $NAME_Smeegibb$'u oldurdu ve [from.GetName] sistemini bloke etti. §H$celestial_chart$§!'nin dorduncu parcasinin [smeegibb_shelter.GetName] yuzeyinde bir yerde saklandigina inaniyoruz. Kapsulu aramak icin dusman filosunu yenmeliyiz."
 
 # Modifiers
  celestial_chart_modifier: "Maceraci Ruh"
@@ -2256,7 +2256,7 @@
 
  TREASURE_HUNTERS_EXHIBITION_PROJECT: "Sergi Gelistirme Plani"
  TREASURE_HUNTERS_EXHIBITION_PROJECT_DESC: "Ytterite orneginin yani sira, korunmasina yardimci olacak karmasik bir vitrin icin gelismis bir tasarim da kesfettik.\n\nBu planda kullanilan teknikleri arastirmak muhtemelen gelecekteki koruma ve sergileme cabalarina yardimci olacaktir."
- TREASURE_HUNTERS_EXHIBITION_PROJECT_TOOLTIP: "2,5K veya daha fazla £pop£ §HPops§!.\nGerektiren: §H£society_research£$tech_galactic_archivism$§! olan bir gezegenin etrafinda bir §YBuyuk Arsiv§! insa etmek icin §YInsaat Gemisi§! kullanin."
+ TREASURE_HUNTERS_EXHIBITION_PROJECT_TOOLTIP: "2,5K veya daha fazla £pop£ §HPoplar§!.\nGerektiren: §H£society_research£$tech_galactic_archivism$§! olan bir gezegenin etrafinda bir §YBuyuk Arsiv§! insa etmek icin §YInsaat Gemisi§! kullanin."
 
  grand_archive.8080.name: "Sergi Gelistirme"
  grand_archive.8080.desc: "Itterit planinin dikkatli analizinden sonra, atoma kadar hassas atmosferik izleme ozelligine sahip gelismis bir muhafaza unitesi insa ettik. Bu, kuratorlerin hassas Ytterite orneginin atmosferik kosullarini son derece ayrintili bir duzeyde izlemesine ve potansiyel bozulmaya iliskin uyari isaretlerini tespit etmesine olanak taniyacak. Sonsuza kadar oldugu gibi kalacak.\n\nKoleksiyonumuzdaki her ogenin saklama kosullarini daha da iyilestirmek icin bu teknikleri uygulayabiliriz."
@@ -2600,7 +2600,7 @@
  grand_archive.8520.a.default: "Hainleri idam edin."
  grand_archive.8520.a.machine: "Sapkin birimleri devre disi birakin."
  grand_archive.8520.a.hive: "Sapkin dronlari ortadan kaldirin."
- grand_archive.8520.a.tt: "§R100§! £pop£ §HPops§! nufuslu her gezegende oldurulur."
+ grand_archive.8520.a.tt: "§R100§! £pop£ §HPoplar§! nufuslu her gezegende oldurulur."
  grand_archive.8520.b.default: "Hainleri yeniden egitin."
  grand_archive.8520.b.machine: "Sapkin birimleri yeniden programlayin."
  grand_archive.8520.b.hive: "Sapkin dronlari yeniden asimile edin."
@@ -2717,7 +2717,7 @@
  grand_archive.9960.a: "$valuable_insight$"
 
  grand_archive.9970.name: "Mutasyon Potansiyeli"
- grand_archive.9970.desc: "Basarili bir sekilde klonlanan ilk Uzay Faunasi [from.solar_system.GetName].\n\n yilinda yaratildi. Ksenobiyolojiye yonelik arastirmalarimiz, eger istersek, bu canlilarin fizyolojilerini gelistirmek icin cok daha fazlasinin yapilabilecegini gosteriyor. Bu, biyolojik filolarimizi ozel savas bilesenleriyle donatmamiza olanak taniyacak."
+ grand_archive.9970.desc: "Basarili bir sekilde klonlanan ilk Uzay Faunasi [from.solar_system.GetName] yilinda yaratildi. Ksenobiyolojiye yonelik arastirmalarimiz, eger istersek, bu canlilarin fizyolojilerini gelistirmek icin cok daha fazlasinin yapilabilecegini gosteriyor. Bu, biyolojik filolarimizi ozel savas bilesenleriyle donatmamiza olanak taniyacak."
  grand_archive.9970.a: "$valuable_insight$"
 
  opinion_return_traceable_items_tier_1: "Galaktik Hayirsever"
@@ -2840,7 +2840,7 @@
  tech_unique_mutation_starborne_biology: "$starborne_biology$"
  tech_unique_mutation_starborne_biology_desc: "$starborne_biology_desc$"
 
- berserker_glands_modifier: "Alinan Hull and Armor hasari, ates oranini $@unique_mutation_berserker_glands_days|0$ gun boyunca: §Y$@unique_mutation_berserker_glands_fire_rate|0%$§! artirir"
+ berserker_glands_modifier: "Alinan Govde ve Zirh hasari, ates hizini $@unique_mutation_berserker_glands_days|0$ gun boyunca: §Y$@unique_mutation_berserker_glands_fire_rate|0%$§! artirir"
  BERSERKER_GLANDS_TOOLTIP: "$berserker_glands_modifier$"
 
  REPAIR_ARMOR_PERCENTAGE_EFFECT: "$VALUE|Y%$ Zirhini onarin"

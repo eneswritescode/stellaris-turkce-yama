@@ -16,11 +16,11 @@ TRAIT_INFERNAL_EFFECT: "$r_alloys$ $pop_group_unit$ £pop£ Pops basina bakim: �
 
 trait_unbreakable_resolve: "Kirilmaz Kararlilik"
 trait_unbreakable_resolve_desc: "Karmasik bir ayna noron agiyla bagli olan bu bireyler, iradelerini senkronize etme konusunda dogustan gelen bir yetenege sahiptir. Gorev bir yuk degil, ortak bir amactir ve zorluklar sarsilmaz bir birlik ile karsilanir."
-trait_unbreakable_resolve_tooltip: "Gezegendeki bu ozellige sahip her $pop_group_unit$ £pop£§HPops§! sunu ekler: §G+0.2§! £stability£ $PLANET_STABILITY_TITLE$ (Maks: §G+15§!) \n- §RKoleleri veya alt nufus katmanlarini icermez.§!"
+trait_unbreakable_resolve_tooltip: "Gezegendeki bu ozellige sahip her $pop_group_unit$ £pop£§HPoplar§! sunu ekler: §G+0.2§! £stability£ $PLANET_STABILITY_TITLE$ (Maks: §G+15§!) \n- §RKoleleri veya alt nufus katmanlarini icermez.§!"
 
 trait_shell_slag: "Kabuk Curufu"
 trait_shell_slag_desc: "$r_living_metal$ ile karmasik bir simbiyoz, bu turun geleneksel anlamda degil, biyo-demirli yapilarin birikmesi ve kendiliginden birlesmesi yoluyla buyumesine olanak tanir."
-trait_shell_slag_tooltip: "Bu ozellige sahip her $pop_group_unit$ £pop£ §HPops§! kole olarak veya daha iyisi olarak calisir ve ayda §G$@shell_slag_trait_resource_production|3$§!§Y$r_living_metal$§! uretir."
+trait_shell_slag_tooltip: "Bu ozellige sahip her $pop_group_unit$ £pop£ §HPoplar§! kole olarak veya daha iyisi olarak calisir ve ayda §G$@shell_slag_trait_resource_production|3$§!§Y$r_living_metal$§! uretir."
 trait_robot_assembly_slag: "Montaj Curufu"
 trait_robot_assembly_slag_desc: "$r_living_metal$'nin karmasik entegrasyonu, bu makine turunun geleneksel yapi yoluyla degil, otomotiv demirli cercevelerin eklenmesi ve kendiliginden montaji yoluyla genislemesine olanak tanir."
 
@@ -30,7 +30,7 @@ trait_pyroclastic_tooltip: "$MOD_LOGISTIC_GROWTH_MULT$ on $pc_volcanic_plural$: 
 
 trait_crucible_community: "Pota Toplulugu"
 trait_crucible_community_desc: "Zorluklarla sekillenen ve ortak mucadeleyle birbirine baglanan bu tur, kirilmaz bir butun haline geldi. Kolektif iradeleri yonetimi besler ve her uye birlik zincirinde hayati bir halkadir."
-trait_crucible_community_tooltip: "Bu ozellige sahip her $pop_group_unit$ £pop£ §HPops§!, §G+0.25§! §Y$MOD_COUNTRY_EDICT_FUND_ADD$§! ekler"
+trait_crucible_community_tooltip: "Bu ozellige sahip her $pop_group_unit$ £pop£ §HPoplar§!, §G+0.25§! §Y$MOD_COUNTRY_EDICT_FUND_ADD$§! ekler"
 
 trait_ductile: "Sunek"
 trait_ductile_desc: "§LBu tur, yeniden kullanilabilir alasim bilesikleri yetistirmek uzere tasarlanmistir.§!\n"
@@ -84,7 +84,7 @@ job_polytechnic_mentor_desc: "Farkli becerilere sahip bu mentor, uzman calisanla
 mod_job_polytechnic_mentor_add: "$job_polytechnic_mentor$ Isler"
 job_polytechnic_mentor_effect: "£job_polytechnic_mentor£ $job_polytechnic_mentor_plural$ diger isler tarafindan artirilir. \n\n$job_polytechnic_job_tt$"
 concept_polytechnic_mentor: "$job_polytechnic_mentor_plural$"
-concept_polytechnic_mentor_desc: "$pop_group_unit$ £pop£ §HPops§!\n basina uretilen ekstra kaynaklar(Sinir: §Y4000§! £job£ Kategori basina isler):\n- £job_miner£ ['concept_planet_miners']: §G+$@polytechnic_output$§! £unity£ $unity$\n- £job_technician£ ['concept_planet_technician']: §G+$@polytechnic_output$§! £physics_research£ $physics_research$\n- £job_foundry£ ['concept_planet_metallurgists']: §G+$@polytechnic_output$§! £engineering_research£ $engineering_research$\n- £job_artisan£ ['concept_planet_artisans']: §G+$@polytechnic_output$§! £society_research£ $society_research$"
+concept_polytechnic_mentor_desc: "$pop_group_unit$ £pop£ §HPoplar§!\n basina uretilen ekstra kaynaklar(Sinir: §Y4000§! £job£ Kategori basina isler):\n- £job_miner£ ['concept_planet_miners']: §G+$@polytechnic_output$§! £unity£ $unity$\n- £job_technician£ ['concept_planet_technician']: §G+$@polytechnic_output$§! £physics_research£ $physics_research$\n- £job_foundry£ ['concept_planet_metallurgists']: §G+$@polytechnic_output$§! £engineering_research£ $engineering_research$\n- £job_artisan£ ['concept_planet_artisans']: §G+$@polytechnic_output$§! £society_research£ $society_research$"
 job_polytechnic_job_tt: "$concept_polytechnic_mentor_desc$"
 
 job_polytechnic_drone: "Piroklastik Drone"

@@ -12,7 +12,7 @@
  GAMESETUP_COUNTRY_INVALID_ORIGIN:0 "Devam etmeden once bir Kaynak secmeniz gerekiyor"
  ORIGIN_INITIALIZER_RESTRICTION:0 "Mevcut Mense secimi nedeniyle degistirilemiyor"
 
- INITIAL_POPS: "Ilk £pop£ §IPops§!:"
+ INITIAL_POPS: "Ilk £pop£ §IPoplar§!:"
  ADDITIONAL_TECHNOLOGIES_STRING: "Ek Baslatma Teknolojileri:"
  MISSING_TECHNOLOGIES_STRING: "Eksik Baslangic Teknolojileri:"
  GUARANTEED_RESEARCH_OPTION_STRING: "Garantili Arastirma Secenekleri:"
@@ -51,7 +51,7 @@
 
  origin_mechanists:0 "$civic_mechanists$"
  origin_mechanists_desc:0 "Bu uygarlik, erken Buhar Cagi'ndan bu yana metalik otomatlar fikriyle mesgul olmustur. Bircogu bunun yapilamayacagini soylese de, ilk gercek robotlar, ilkel uzay ucusu bile gerceklestirilmeden cok once montaj hatlarindan ayrildi."
- origin_tooltip_mechanists_effects:3 "- ['concept_robots', £mod_planet_jobs_robotic_produces_mult£ Robot] £pop£ §HPops§!: 800$TABBED_NEW_LINE$- Mekanik Ozellik: ['concept_adaptive_frames']$NEW_LINE$- Ana Dunya: ['concept_robot_assembly_plant',£building£ Robot Montaj Tesisi]$NEW_LINE$- $ADDITIONAL_TECHNOLOGIES_STRING$$TABBED_NEW_LINE$- ['concept_powered_exoskeletons', £engineering_research£ $tech_powered_exoskeletons$]$TABBED_NEW_LINE$- ['concept_robotic_workers', £engineering_research£ $tech_robotic_workers$]$NEW_LINE$- $GUARANTEED_RESEARCH_OPTION_STRING$ ['concept_robomodding', £engineering_research£ $tech_robomodding$]"
+ origin_tooltip_mechanists_effects:3 "- ['concept_robots', £mod_planet_jobs_robotic_produces_mult£ Robot] £pop£ §HPoplar§!: 800$TABBED_NEW_LINE$- Mekanik Ozellik: ['concept_adaptive_frames']$NEW_LINE$- Ana Dunya: ['concept_robot_assembly_plant',£building£ Robot Montaj Tesisi]$NEW_LINE$- $ADDITIONAL_TECHNOLOGIES_STRING$$TABBED_NEW_LINE$- ['concept_powered_exoskeletons', £engineering_research£ $tech_powered_exoskeletons$]$TABBED_NEW_LINE$- ['concept_robotic_workers', £engineering_research£ $tech_robotic_workers$]$NEW_LINE$- $GUARANTEED_RESEARCH_OPTION_STRING$ ['concept_robomodding', £engineering_research£ $tech_robomodding$]"
  origin_syncretic_evolution:0 "$civic_syncretic_evolution$"
  origin_syncretic_evolution_desc:0 "Ikinci bir tur ise bu medeniyetin ayrilmaz bir parcasini olusturuyor. Buyukler, gucluler ve cogu gerizekali bir cocugun zekasina sahip. Eski savaslar, turlerini en saldirgan egilimlerinden arindirarak onlari oldukca kole hale getirdi."
  origin_tooltip_syncretic_evolution_effects: "- £pop£ §IOrganik Poplar§! ve ['concept_syncretic_proles'] Ozelligi: 2,4K"
@@ -926,7 +926,7 @@
  president_spiritualist_2_desc:0 "Bu kutsal antlasmanin liderligi ruhsal yukselise dogru atilmis buyuk bir adimdir."
  all_the_priests_1:0 "Rahip Sinifinin Guclendirilmesi"
  all_the_priests_1_desc:0 "Ne kadar cok rahip olursa, o kadar az manevi kirlilige katlanmak zorunda kalacagiz."
- all_the_priests_1_effect:0 "£unity£ Birlik odakli §YKoloni Tanimlari§!, 25 £pop£ §YPops§! basina fazladan bir §G+1§! £job_priest£ §Y$job_priest_plural$§! isi uretecektir (bu, Koloni Yukselisi araciligiyla daha da artirilabilir)."
+ all_the_priests_1_effect:0 "£unity£ Birlik odakli §YKoloni Tanimlari§!, 25 £pop£ §YPoplar§! basina fazladan bir §G+1§! £job_priest£ §Y$job_priest_plural$§! isi uretecektir (bu, Koloni Yukselisi araciligiyla daha da artirilabilir)."
  all_the_priests_2:0 "Aziz Hiyerarsisi"
  all_the_priests_2_desc:0 "Maneviyat meselelerine daha fazla odaklanmamizla birlikte, rahiplik siniflari hantal boyutlara ulasti. Aralarinda en yetenekli olanlar artik genisletilmis bir dini liderlige terfi ettirilecek."
  all_the_priests_2_effect:0 "§YKutsal Nexuses§! ve esdeger binalar §G+$pop_group_unit$§! £job_high_priest£ §Y$job_high_priest_plural$§! saglar."
@@ -935,7 +935,7 @@
  make_spiritualist_1:0 "Bir Inanc Birligi"
  make_spiritualist_1_desc:0 "Imanimiz kutsal antlasmanin ozundedir. Artik sapkinliga izin verilmeyecek: Birligimizde kalmak istiyorlarsa tum uyeler uzerlerine duseni yapmali."
  make_spiritualist_1_effect:0 "Spiritualist olmayan, Gestalt olmayan imparatorluklarin §YBurokratik§! binalari §YTapinak§!.\nSpiritualist imparatorluklarla degistirildi §G+1§! $r_unity$ $produced_per_pop_group_unit$ £job_priest£ §Y$job_priest_plural$§!.\nTum imparatorluklar karsi karsiya §R30%§! daha yavas robotik pop olusumu ancak §G+%15§! daha hizli organik pop buyumesi."
- zro_catalysis_1:0 "Sifir Kataliz"
+ zro_catalysis_1:0 "Zro Katalizi"
  zro_catalysis_1_desc:0 "Sifir mevduat buyuk olcude kullanilmayan bir kaynaktir. En iyi beyinlerimiz kesinlikle onu daha fazla kullanmanin yollarini bulabilir."
  zro_catalysis_1_effect:0 "§YZro Kataliz§! Fermaninin kilidini acar; bu, £sr_zro£ §YZro§!'yi artirilmis kaynak ciktisina donusturmemize olanak tanir."
  president_spiritualist_4:0 "Saygideger Fermanlar"
@@ -2016,7 +2016,7 @@
 
  col_bureau:2 "Birlestirme Merkezi"
  col_bureau_tt:4 "Imparatorlugumuzu birlestirmeye adanmis butun bir dunya."
- col_bureau_desc:1 "£unity£ §SUnity§! ciktisini artirir."
+ col_bureau_desc:1 "£unity£ §SBirlik§! ciktisini artirir."
  col_bureaucracy_custom:1 "Burokratlarin Idari Kapasitesi §G2§!.\nBurokrat Is Bakimi §G10%§! azaltildi."
 
 
@@ -2363,7 +2363,7 @@
  site_in_memoriam:0 "Anit olarak"
  site_in_memoriam_intro:0 "Yeralti yapilari gorunuse gore gizemli Hayirseverlerimiz arasinda populer bir motif."
  origin.1250.name:0 "Cok Karmasik"
- origin.1250.desc:0 "Kapsamli sismografik okumalar, [From.Planet.GetName].\n\n uzerindeki yeralti yapisinin son derece dogru, gorsel bir modelinde derlendi. Her biri birkac kilometre uzunlugunda olan genis bir acisal koridorlar agi gibi gorunuyor. Binanin alt kismindaki bir acik alan disinda tum yapi cogunlukla koridorlardan olusuyor.\n\nBundan fazlasi biz alana ulasip duzgun bir sekilde arastirana kadar yorumlanamaz."
+ origin.1250.desc:0 "Kapsamli sismografik okumalar, [From.Planet.GetName] uzerindeki yeralti yapisinin son derece dogru, gorsel bir modelinde derlendi. Her biri birkac kilometre uzunlugunda olan genis bir acisal koridorlar agi gibi gorunuyor. Binanin alt kismindaki bir acik alan disinda tum yapi cogunlukla koridorlardan olusuyor.\n\nBundan fazlasi biz alana ulasip duzgun bir sekilde arastirana kadar yorumlanamaz."
  origin.1250.a:0 "Oyleyse daha derine inelim!"
  origin.1255.name:0 "Sonsuz Anit"
  origin.1255.desc:1 "Bilim ekibi sonunda yeralti kompleksini asti ve bos koridorlara girdi.\n\nUzun tuneller tamamen bostu. Daha yakindan bakildiginda duvarlarin kucuk, tuhaf yazilarla kapli oldugu goruluyordu. Yabanci dilin cevirisi oldukca kafa karistirici bir surecti, ta ki yazilarin milyonlarca uzayli isminden olustugu kesfedilene kadar.\n\nArkeologlar su anda alt odaya dogru ilerliyor, ancak cabalari, temizlenmesi gereken cokmus koridorlar tarafindan engelleniyor."
@@ -2441,7 +2441,7 @@
  origin.1351.name:0 "Yolun Sonu"
  origin.1351.desc:1 "Hayirseverlerin izi bu kesfedilmemis sistemde sona eriyor. Uzun menzilli sensorumuz olagandisi hicbir sey tespit etmiyor ancak ne bulabilecegimizi gormek icin sistemi duzgun bir sekilde incelememiz gerekiyor."
  origin.1355.name:0 "Son Dinlenme"
- origin.1355.desc:1 "Bu sistemde bulunan [GetPreFTLLower] turu, kulturumuzde daha yaygin olarak §LHayirseverler§!.\n\n olarak bilinen §Y$NAME_ThwaaPhyr$§!'den baskasi degildir. Ksenologlarimiz ayrintilardan emin degiller, ancak her sey onlarin bir sekilde kendi zihin silme teknolojilerinin kurbani olduklarini ve bu gezegende kendi baslarinin caresine bakmak uzere birakildiklarini gosteriyor. Hic kimse bu kaderin sonuclarini bizden daha iyi bilemez.\n\nBir sonraki adimimizi dikkatle dusunmeliyiz."
+ origin.1355.desc:1 "Bu sistemde bulunan [GetPreFTLLower] turu, kulturumuzde daha yaygin olarak §LHayirseverler§! olarak bilinen §Y$NAME_ThwaaPhyr$§!'den baskasi degildir. Ksenologlarimiz ayrintilardan emin degiller, ancak her sey onlarin bir sekilde kendi zihin silme teknolojilerinin kurbani olduklarini ve bu gezegende kendi baslarinin caresine bakmak uzere birakildiklarini gosteriyor. Hic kimse bu kaderin sonuclarini bizden daha iyi bilemez.\n\nBir sonraki adimimizi dikkatle dusunmeliyiz."
  origin.1360.name:0 "Kapatma"
  origin.1360.desc:1 "Bazen evrendeki olaylar son derece siirsel bir bicimde ortaya cikar. Bir zamanlar atalarimizin tartisilmaz efendileri olan $NAME_ThwaaPhyr$ turu, sonunda atalarimizla ayni kaderi paylasmis buldu.\n\nNiyetleri ne olursa olsun, bir dereceye kadar caresiz ve asiri davranislarinin karsiligini almaya calistiklarini kabul etmeliyiz.\n\nArtik caglar gecti, taraflar tersine dondu ve biz de onlarin iyiligine karsilik verdik.\n\nTipki [Root.Owner.GetSpeciesName] turunun bir zamanlar oldugu gibi yapti, simdi $NAME_ThwaaPhyr$ icin devlerin omuzlarinda durmanin ne demek oldugunu deneyimleme zamani."
  origin.1360.a:0 "Iyi sanslar!"
@@ -3612,7 +3612,7 @@
  federations3.125.desc:0 "Muhtesem! Kilavuzlar size en kisa surede iletilecektir.\n\nOzet olarak: WAPP-715 Direktifi, $NAME_Wenkwort$ bahcelerinin sorumlu, tahribatsiz kullanimina izin verir. Bu dunyalarin mevcut karakterinin korunmasina buyuk onem veriliyor, ancak gelismeyi engellemek istemiyoruz -<HATA: imparatorluk isaretcisi menzil disi>.\n\n<19c14a05 koordinatlarina acil Izleme Bolumu gonderilmesi talep ediliyor... Basarisiz oldu. Yeniden deneniyor... Basarisiz oldu. Yeniden deneniyor...>"
  federations3.130.desc:0 "Ne kadar hayal kirikligi. Oyle olsun.\n\n<Koordinatlara Uygulayici Biriminin gonderilmesi isteniyor-\n<HATA: imparatorluk isareti bulunamadi. Yedek navigasyon sistemlerine geri donuluyor... Basarili.>\n<Uygulayici Tumeni yolda; tahmini varis 2 bin dongu. Nezaket protokolleri devre disi birakildi.>"
  federations3.131.name:0 "Noktaya Basmak"
- federations3.131.desc:0 "Izinsiz giris yapan varlik: [root.Planet.GetName].\n\n adresindeki $NAME_Wenkwort$ bahcelerinin tahribatsiz kullanimina iliskin §YYonerge WAPP-715§!'yi acik bir sekilde ihlal etmeye devam edersiniz, bu, yonergelerimize uymak icin son firsatinizdir, aksi takdirde hizli cezayla karsi karsiya kalirsiniz."
+ federations3.131.desc:0 "Izinsiz giris yapan varlik: [root.Planet.GetName] adresindeki $NAME_Wenkwort$ bahcelerinin tahribatsiz kullanimina iliskin §YYonerge WAPP-715§!'yi acik bir sekilde ihlal etmeye devam edersiniz, bu, yonergelerimize uymak icin son firsatinizdir, aksi takdirde hizli cezayla karsi karsiya kalirsiniz."
  federations3.131.a:0 "Direktifinizin sartlarini kabul ediyoruz."
  federations3.131.tooltip:0 "§Y$pm_wenkwort_custodian$§! degistiricisini [root.GetName] ogesine ekler."
 
@@ -3863,7 +3863,7 @@
  FED_WE_WILL_NOT_SUBMIT:0 "Teslim olmayacagiz!"
  FED_WE_WILL_BE_IN_BREACH:0 "Imparatorlugumuz §RGalaktik Yasanin Ihlalinde§! olacak."
 
- federations.10100.desc:2 "[global_event_country.GetGalCommunityOrGalImperium], imparatorluklarin AI§!'yi yasa disi ilan etmesini veya [GetPreFTLLowerPlural].\n\n ile ilgili §Ymudahale etmeme politikalarini§! tutmasini yasaklayan §Y$resolution_galacticstudies_advanced_xenostudies$§! kararini kabul etti. Imparatorlugumuz su anda bu karari ihlal ediyor. Politikalarimizi uyumlu olacak sekilde degistirelim mi?"
+ federations.10100.desc:2 "[global_event_country.GetGalCommunityOrGalImperium], imparatorluklarin AI§!'yi yasa disi ilan etmesini veya [GetPreFTLLowerPlural] ile ilgili §Ymudahale etmeme politikalarini§! tutmasini yasaklayan §Y$resolution_galacticstudies_advanced_xenostudies$§! kararini kabul etti. Imparatorlugumuz su anda bu karari ihlal ediyor. Politikalarimizi uyumlu olacak sekilde degistirelim mi?"
  federations.10100.change_ai:0 "Imparatorlugumuz §Y$policy_artificial_intelligence_policy$§! politikamizi §Y$ai_servitude$§! olarak degistirecek."
  federations.10100.change_interference:0 "Imparatorlugumuz §Y$policy_interference$§! politikamizi §Y$interference_active$§! olarak degistirecek."
 
